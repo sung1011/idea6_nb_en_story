@@ -142,6 +142,7 @@ function tileById(id: string | null) {
 }
 
 function finishMatch(first: GardenTile, second: GardenTile) {
+  selectedId.value = null
   matchingIds.value = [first.id, second.id]
   praise.value = pickPraiseLine()
   niceTick.value += 1
@@ -244,7 +245,11 @@ onUnmounted(() => {
     <div v-else class="stage">
       <p v-if="storyTitle" class="story">{{ storyTitle }}</p>
       <p v-if="showNice" class="nice" :key="niceTick">{{ praise }}</p>
-      <ul class="board" aria-label="Word and picture tiles">
+      <ul
+        class="board"
+        :class="{ 'has-selected': selectedId !== null && phase !== 'done' }"
+        aria-label="Word and picture tiles"
+      >
         <li v-for="tile in tiles" :key="tile.id">
           <button
             type="button"
@@ -263,14 +268,17 @@ onUnmounted(() => {
             :aria-pressed="isSelected(tile.id)"
             @click="tapTile(tile)"
           >
-            <img
-              v-if="tile.kind === 'picture'"
-              class="art"
-              :src="mediaUrl(tile.image)"
-              :alt="tile.word"
-              draggable="false"
-            />
-            <span v-else class="word">{{ tile.word }}</span>
+            <span class="face">
+              <img
+                v-if="tile.kind === 'picture'"
+                class="art"
+                :src="mediaUrl(tile.image)"
+                :alt="tile.word"
+                draggable="false"
+              />
+              <span v-else class="word">{{ tile.word }}</span>
+            </span>
+            <span v-if="isSelected(tile.id)" class="selected-badge" aria-hidden="true">★</span>
           </button>
         </li>
       </ul>
@@ -387,14 +395,30 @@ onUnmounted(() => {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 10px;
   border-radius: 22px;
+  overflow: visible;
   background:
     radial-gradient(circle at 18% 12%, rgba(255, 255, 255, 0.55), transparent 28%),
     linear-gradient(#9fd0ef 0%, #b7e08a 52%, #7cb86a 100%);
   box-shadow: inset 0 0 0 3px rgba(47, 63, 59, 0.12);
 }
 
+.board > li {
+  position: relative;
+  min-width: 0;
+  overflow: visible;
+}
+
+.board > li:has(.tile.selected) {
+  z-index: 2;
+}
+
+.board.has-selected .tile:not(.selected):not(.cleared):not(.matching):not(.shake) {
+  opacity: 0.78;
+}
+
 .tile {
   position: relative;
+  display: block;
   width: 100%;
   aspect-ratio: 1;
   padding: 0;
@@ -404,7 +428,13 @@ onUnmounted(() => {
   color: inherit;
   font: inherit;
   box-shadow: 0 4px 0 rgba(47, 63, 59, 0.18);
-  overflow: hidden;
+  overflow: visible;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease,
+    border-color 0.18s ease,
+    opacity 0.18s ease,
+    background-color 0.18s ease;
 }
 
 .tile.word {
@@ -412,10 +442,24 @@ onUnmounted(() => {
 }
 
 .tile.selected {
+  z-index: 2;
+  border-color: #ff9f1c;
+  background-color: #fffdf7;
   box-shadow:
-    0 0 0 3px rgba(31, 138, 128, 0.55),
-    0 4px 0 rgba(47, 63, 59, 0.18);
-  border-color: var(--teal-dark);
+    0 0 0 3px #fffdf7,
+    0 0 0 7px #ffd166,
+    0 10px 18px rgba(47, 63, 59, 0.28);
+  transform: translateY(-4px) scale(1.05);
+}
+
+.tile.word.selected {
+  background: #fff0b3;
+  background-color: #fff0b3;
+}
+
+.tile.shake,
+.tile.matching {
+  transition: none;
 }
 
 .tile.matching {
@@ -437,11 +481,43 @@ onUnmounted(() => {
   transform: scale(0.97);
 }
 
+.tile.selected:not(:disabled):active {
+  transform: translateY(-4px) scale(1.05);
+}
+
+.face {
+  position: absolute;
+  inset: 0;
+  display: block;
+  border-radius: 15px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
 .art {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  pointer-events: none;
+}
+
+.selected-badge {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #ff9f1c;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
   pointer-events: none;
 }
 
@@ -532,6 +608,14 @@ onUnmounted(() => {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .tile,
+  .tile.selected,
+  .tile:not(:disabled):active,
+  .tile.selected:not(:disabled):active {
+    transition: none;
+    transform: none;
+  }
+
   .tile.shake,
   .tile.matching,
   .nice {
