@@ -41,6 +41,20 @@
         "one-hundred-steps",
         "mia-can-cook"
       ]
+    },
+    {
+      "id": "star-slingshot",
+      "title": "Star Slingshot",
+      "titleZh": "星星弹弓",
+      "cover": "games/star-slingshot/img/cover.svg",
+      "openStoryIds": [
+        "flag-in-the-fog",
+        "spot-the-cub",
+        "a-lot-of-dots",
+        "the-big-tug",
+        "one-hundred-steps",
+        "mia-can-cook"
+      ]
     }
   ]
 }

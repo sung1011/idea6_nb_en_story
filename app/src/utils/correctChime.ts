@@ -34,6 +34,17 @@ function strike(audio: AudioContext, freq: number, when: number, dur: number) {
   }
 }
 
+/** Resume the shared context during a pointer gesture so a later chime is allowed to play. */
+export function warmCorrectChime(): void {
+  try {
+    const audio = sharedContext()
+    if (!audio || audio.state === 'running') return
+    void audio.resume().catch(() => {})
+  } catch {
+    /* autoplay or unsupported */
+  }
+}
+
 /** Soft two-note chime (C6 → E6). Swallows autoplay and unsupported errors. */
 export function playCorrectChime(): void {
   try {

@@ -1,0 +1,988 @@
+<script setup lang="ts">
+import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
+import hashes from 'virtual:media-manifest'
+import CorrectBurst from '@/components/correctBurst.vue'
+import GameWinBanner from '@/components/gameWinBanner.vue'
+import type { LearnItem, Story } from '@/types/story'
+import { playCorrectChime, warmCorrectChime } from '@/utils/correctChime'
+import { mediaUrl } from '@/utils/mediaUrl'
+import { pickPraiseLine } from '@/utils/praiseLine'
+import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
+import {
+  SLINGSHOT_MIN_WORDS,
+  SLING_HIT_PAD,
+  advanceStar,
+  computeAim,
+  hitAlongPath,
+  layoutBubbles,
+  makeSlingshotRound,
+  playBounds,
+  previewPath,
+  shotVelocity,
+  slingshotLayout,
+  starPixelSize,
+  starRadiusFor,
+  stepBubbles,
+  type BubbleBody,
+  type Point,
+  type SlingshotQuestion,
+  type StarBody,
+} from '@/utils/starSlingshot'
+import { collectWordCards } from '@/utils/wordMatchGarden'
+
+const props = defineProps<{
+  storyId: string
+}>()
+
+const emit = defineEmits<{
+  back: []
+}>()
+
+type Phase = 'aim' | 'fly' | 'correct' | 'done'
+
+const TAP_SLOP = 18
+
+const error = ref('')
+const loading = ref(true)
+const pool = ref<LearnItem[]>([])
+const questions = ref<SlingshotQuestion[]>([])
+const questionIndex = ref(0)
+const phase = ref<Phase>('aim')
+const bubbles = ref<BubbleBody[]>([])
+const shakingWord = ref('')
+const poppedWord = ref('')
+const burstTick = ref(0)
+const praise = ref('')
+const stageW = ref(0)
+const stageH = ref(0)
+const aiming = ref(false)
+const aimPull = ref(false)
+const aimOrigin = ref<Point | null>(null)
+const aimPts = ref<Point[]>([])
+const flightX = ref(0)
+const flightY = ref(0)
+const trail = ref<Point[]>([])
+const stageRef = ref<HTMLElement | null>(null)
+
+let audio: HTMLAudioElement | null = null
+let uttering: SpeechSynthesisUtterance | null = null
+let shakeTimer: ReturnType<typeof setTimeout> | null = null
+let advanceTimer: ReturnType<typeof setTimeout> | null = null
+let resizeObserver: ResizeObserver | null = null
+let pointerId: number | null = null
+let moved = false
+let startPoint: Point = { x: 0, y: 0 }
+let body: StarBody = { x: 0, y: 0, vx: 0, vy: 0 }
+let raf = 0
+let lastStamp = 0
+let laidW = 0
+let laidH = 0
+let reduceMotion = false
+let mounted = true
+let stopMotionWatch = () => {}
+
+const current = computed(() => questions.value[questionIndex.value] ?? null)
+const total = computed(() => questions.value.length)
+const targetWord = computed(() => current.value?.target ?? '')
+const progressLabel = computed(() => {
+  if (!total.value) return ''
+  return `${Math.min(total.value, questionIndex.value + 1)} / ${total.value}`
+})
+const sling = computed(() => slingshotLayout(stageW.value, stageH.value))
+const aimPointStr = computed(() => {
+  if (aimPts.value.length < 2) return ''
+  return aimPts.value.map((point) => `${point.x.toFixed(1)},${point.y.toFixed(1)}`).join(' ')
+})
+const bandTarget = computed(() => {
+  if (phase.value === 'aim' && aiming.value && aimPull.value && aimOrigin.value) return aimOrigin.value
+  return sling.value.anchor
+})
+const bandPath = computed(() => {
+  const fork = sling.value
+  const target = bandTarget.value
+  return `M ${fork.left.x.toFixed(1)} ${fork.left.y.toFixed(1)} L ${target.x.toFixed(1)} ${target.y.toFixed(1)} L ${fork.right.x.toFixed(1)} ${fork.right.y.toFixed(1)}`
+})
+const starPos = computed(() => {
+  if (phase.value === 'fly') return { x: flightX.value, y: flightY.value }
+  if (aiming.value && aimOrigin.value) return aimOrigin.value
+  return sling.value.anchor
+})
+const starStyle = computed(() => ({
+  left: `${starPos.value.x}px`,
+  top: `${starPos.value.y}px`,
+  fontSize: `${starPixelSize(stageW.value)}px`,
+}))
+const showStar = computed(() => (phase.value === 'aim' || phase.value === 'fly') && stageW.value > 20)
+
+function storiesUrl(file: string) {
+  return `${import.meta.env.BASE_URL}stories/${file}`
+}
+
+function bubbleStyle(bubble: BubbleBody) {
+  const size = bubble.r * 2
+  return {
+    left: `${bubble.x}px`,
+    top: `${bubble.y}px`,
+    width: `${size}px`,
+    height: `${size}px`,
+  }
+}
+
+function stopAudio() {
+  if (audio) {
+    audio.pause()
+    audio = null
+  }
+  resetSystemTts()
+  uttering = null
+}
+
+function speakFallback(word: string) {
+  if (!mounted || !window.speechSynthesis) return
+  const utter = new SpeechSynthesisUtterance(word)
+  utter.lang = 'en-US'
+  utter.rate = 1
+  utter.pitch = 1
+  uttering = utter
+  speakSystemTts(utter, () => uttering === utter)
+}
+
+function playWordAudio(word: string) {
+  stopAudio()
+  const key = word.trim().toLowerCase()
+  if (!key) return
+  const file = `games/wormhole-orchard/audio/${key}.mp3`
+  if (!hashes[file]) {
+    speakFallback(key)
+    return
+  }
+  const src = mediaUrl(file)
+  if (!src) {
+    speakFallback(key)
+    return
+  }
+  const el = new Audio(src)
+  audio = el
+  void el.play().catch(() => {
+    if (audio === el) speakFallback(key)
+  })
+}
+
+function clearTimers() {
+  if (shakeTimer) {
+    clearTimeout(shakeTimer)
+    shakeTimer = null
+  }
+  if (advanceTimer) {
+    clearTimeout(advanceTimer)
+    advanceTimer = null
+  }
+}
+
+function syncStageSize() {
+  const el = stageRef.value
+  if (!el) return
+  stageW.value = el.clientWidth || 0
+  stageH.value = el.clientHeight || 0
+  ensureLayout(false)
+  if (phase.value === 'aim' && pointerId === null) parkStar()
+}
+
+function ensureLayout(force: boolean) {
+  const cards = current.value?.bubbles
+  if (!cards?.length) return
+  const w = stageW.value
+  const h = stageH.value
+  if (w < 40 || h < 40) return
+  const bigChange = Math.abs(w - laidW) > 120 || Math.abs(h - laidH) > 120
+  if (!force && bubbles.value.length && !bigChange) return
+  if (phase.value === 'fly' && bubbles.value.length && !force) {
+    const fitted = layoutBubbles(cards, w, h)
+    const radius = fitted[0]?.r
+    if (radius) bubbles.value = bubbles.value.map((bubble) => ({ ...bubble, r: radius }))
+    laidW = w
+    laidH = h
+    return
+  }
+  bubbles.value = layoutBubbles(cards, w, h)
+  laidW = w
+  laidH = h
+}
+
+function parkStar() {
+  const anchor = slingshotLayout(stageW.value, stageH.value).anchor
+  body = { x: anchor.x, y: anchor.y, vx: 0, vy: 0 }
+  flightX.value = anchor.x
+  flightY.value = anchor.y
+  trail.value = []
+  aiming.value = false
+  aimPull.value = false
+  aimOrigin.value = null
+  aimPts.value = []
+}
+
+function beginQuestion() {
+  clearTimers()
+  poppedWord.value = ''
+  shakingWord.value = ''
+  phase.value = 'aim'
+  laidW = 0
+  laidH = 0
+  ensureLayout(true)
+  parkStar()
+  if (targetWord.value) playWordAudio(targetWord.value)
+}
+
+function dealRound() {
+  clearTimers()
+  stopAudio()
+  const round = makeSlingshotRound(pool.value)
+  if (!round.length) {
+    error.value = 'Need at least 3 word cards to play.'
+    return
+  }
+  questions.value = round
+  questionIndex.value = 0
+  burstTick.value = 0
+  praise.value = ''
+  beginQuestion()
+}
+
+function goNext() {
+  if (questionIndex.value + 1 < questions.value.length) {
+    questionIndex.value += 1
+    beginQuestion()
+    return
+  }
+  phase.value = 'done'
+  poppedWord.value = ''
+  shakingWord.value = ''
+  parkStar()
+  stopAudio()
+}
+
+function replay() {
+  if (phase.value === 'done' || !targetWord.value) return
+  playWordAudio(targetWord.value)
+}
+
+function resolveMiss() {
+  phase.value = 'aim'
+  parkStar()
+}
+
+function resolveHit(word: string) {
+  const target = targetWord.value
+  trail.value = []
+  if (word.toLowerCase() === target.toLowerCase()) {
+    poppedWord.value = word
+    shakingWord.value = ''
+    phase.value = 'correct'
+    praise.value = pickPraiseLine()
+    burstTick.value += 1
+    playCorrectChime()
+    advanceTimer = setTimeout(() => {
+      if (mounted) goNext()
+    }, 700)
+    return
+  }
+  shakingWord.value = word
+  phase.value = 'aim'
+  parkStar()
+  if (target) playWordAudio(target)
+  if (shakeTimer) clearTimeout(shakeTimer)
+  shakeTimer = setTimeout(() => {
+    if (shakingWord.value === word) shakingWord.value = ''
+  }, 480)
+}
+
+function pushTrail(point: Point) {
+  const prev = trail.value[trail.value.length - 1]
+  if (prev && Math.hypot(point.x - prev.x, point.y - prev.y) < 14) return
+  trail.value = [...trail.value, point].slice(-8)
+}
+
+function loop(now: number) {
+  raf = requestAnimationFrame(loop)
+  if (!mounted) return
+  const dt = lastStamp ? Math.min(0.034, (now - lastStamp) / 1000) : 0.016
+  lastStamp = now
+  const w = stageW.value
+  const h = stageH.value
+  if (w < 40 || h < 40) return
+  if (bubbles.value.length) {
+    bubbles.value = stepBubbles(bubbles.value, dt, now / 1000, w, h, reduceMotion, poppedWord.value)
+  }
+  if (phase.value !== 'fly') return
+  const radius = starRadiusFor(w)
+  const advanced = advanceStar(body, dt, playBounds(w, h, radius, -radius))
+  const hit = hitAlongPath(advanced.path, bubbles.value, poppedWord.value, SLING_HIT_PAD)
+  if (hit) {
+    body = { x: hit.x, y: hit.y, vx: 0, vy: 0 }
+    flightX.value = hit.x
+    flightY.value = hit.y
+    resolveHit(hit.word)
+    return
+  }
+  body = advanced.body
+  flightX.value = body.x
+  flightY.value = body.y
+  pushTrail({ x: body.x, y: body.y })
+  if (advanced.missed) resolveMiss()
+}
+
+function startLoop() {
+  if (raf) return
+  lastStamp = 0
+  raf = requestAnimationFrame(loop)
+}
+
+function localPoint(event: PointerEvent): Point {
+  const el = stageRef.value
+  if (!el) return { x: 0, y: 0 }
+  const box = el.getBoundingClientRect()
+  return { x: event.clientX - box.left, y: event.clientY - box.top }
+}
+
+function updateAim(point: Point) {
+  const layout = slingshotLayout(stageW.value, stageH.value)
+  const aim = computeAim(layout.anchor, point, layout.maxPull)
+  if (!aim) {
+    aimOrigin.value = null
+    aimPull.value = false
+    aimPts.value = []
+    return
+  }
+  aimOrigin.value = { x: aim.originX, y: aim.originY }
+  aimPull.value = aim.pull
+  const radius = starRadiusFor(stageW.value)
+  aimPts.value = previewPath(
+    { x: aim.originX, y: aim.originY },
+    { x: aim.dirX, y: aim.dirY },
+    playBounds(stageW.value, stageH.value, radius, 0),
+  )
+}
+
+function tryLaunch(point: Point) {
+  const layout = slingshotLayout(stageW.value, stageH.value)
+  const aim = computeAim(layout.anchor, point, layout.maxPull)
+  aiming.value = false
+  aimPull.value = false
+  aimOrigin.value = null
+  aimPts.value = []
+  if (!aim || phase.value !== 'aim') return
+  shakingWord.value = ''
+  const velocity = shotVelocity(
+    stageH.value,
+    aim.dirX,
+    aim.dirY,
+    aim.pull,
+    aim.pullDist,
+    layout.maxPull,
+  )
+  body = { x: aim.originX, y: aim.originY, vx: velocity.vx, vy: velocity.vy }
+  flightX.value = body.x
+  flightY.value = body.y
+  trail.value = [{ x: body.x, y: body.y }]
+  phase.value = 'fly'
+}
+
+function onPointerDown(event: PointerEvent) {
+  if (phase.value !== 'aim' || pointerId !== null) return
+  const el = stageRef.value
+  if (!el) return
+  pointerId = event.pointerId
+  moved = false
+  startPoint = localPoint(event)
+  warmCorrectChime()
+  try {
+    el.setPointerCapture(event.pointerId)
+  } catch {
+    /* already captured */
+  }
+}
+
+function onPointerMove(event: PointerEvent) {
+  if (pointerId !== event.pointerId || phase.value !== 'aim') return
+  const point = localPoint(event)
+  if (!moved && Math.hypot(point.x - startPoint.x, point.y - startPoint.y) < TAP_SLOP) return
+  moved = true
+  aiming.value = true
+  updateAim(point)
+}
+
+function onPointerUp(event: PointerEvent) {
+  if (pointerId !== event.pointerId) return
+  const point = localPoint(event)
+  const wasDrag = moved
+  pointerId = null
+  moved = false
+  try {
+    stageRef.value?.releasePointerCapture(event.pointerId)
+  } catch {
+    /* already released */
+  }
+  if (phase.value !== 'aim') {
+    aiming.value = false
+    aimPts.value = []
+    return
+  }
+  if (!wasDrag) {
+    const anchor = slingshotLayout(stageW.value, stageH.value).anchor
+    if (point.y < anchor.y - 16) tryLaunch(point)
+    else {
+      aiming.value = false
+      aimPts.value = []
+      aimOrigin.value = null
+    }
+    return
+  }
+  tryLaunch(point)
+}
+
+function onPointerCancel(event: PointerEvent) {
+  if (pointerId !== event.pointerId) return
+  pointerId = null
+  moved = false
+  aiming.value = false
+  aimPull.value = false
+  aimOrigin.value = null
+  aimPts.value = []
+  try {
+    stageRef.value?.releasePointerCapture(event.pointerId)
+  } catch {
+    /* already released */
+  }
+}
+
+function onLostCapture(event: PointerEvent) {
+  if (pointerId !== event.pointerId) return
+  pointerId = null
+  moved = false
+  aiming.value = false
+  aimPull.value = false
+  aimOrigin.value = null
+  aimPts.value = []
+}
+
+onMounted(async () => {
+  const motion = window.matchMedia('(prefers-reduced-motion: reduce)')
+  reduceMotion = motion.matches
+  const onMotion = () => {
+    reduceMotion = motion.matches
+  }
+  motion.addEventListener('change', onMotion)
+  stopMotionWatch = () => motion.removeEventListener('change', onMotion)
+  try {
+    const response = await fetch(storiesUrl(`${props.storyId}.json`))
+    if (!response.ok) throw new Error(`Failed to load story (${response.status})`)
+    const story = (await response.json()) as Story
+    if (!mounted) return
+    const cards = collectWordCards(story)
+    if (cards.length < SLINGSHOT_MIN_WORDS) {
+      error.value = 'Need at least 3 word cards to play.'
+      return
+    }
+    pool.value = cards
+    loading.value = false
+    await nextTick()
+    if (!mounted) return
+    syncStageSize()
+    dealRound()
+    startLoop()
+  } catch (err) {
+    if (!mounted) return
+    error.value = err instanceof Error ? err.message : 'Failed to load slingshot'
+  } finally {
+    loading.value = false
+  }
+})
+
+watch(stageRef, (el) => {
+  resizeObserver?.disconnect()
+  resizeObserver = null
+  if (!el || typeof ResizeObserver === 'undefined') return
+  resizeObserver = new ResizeObserver(() => syncStageSize())
+  resizeObserver.observe(el)
+  syncStageSize()
+})
+
+onUnmounted(() => {
+  mounted = false
+  stopMotionWatch()
+  if (raf) cancelAnimationFrame(raf)
+  raf = 0
+  stopAudio()
+  clearTimers()
+  resizeObserver?.disconnect()
+  resizeObserver = null
+})
+</script>
+
+<template>
+  <section class="sling">
+    <header class="bar">
+      <button
+        type="button"
+        class="back tap"
+        :class="{ idle: phase === 'done' }"
+        aria-label="Back to Games"
+        :disabled="phase === 'done'"
+        :tabindex="phase === 'done' ? -1 : undefined"
+        @click="emit('back')"
+      >
+        ← Back
+      </button>
+      <div class="titles">
+        <h1>Star Slingshot</h1>
+        <p class="zh">星星弹弓</p>
+      </div>
+      <span v-if="progressLabel" class="progress" aria-live="polite">{{ progressLabel }}</span>
+      <span v-else class="spacer" aria-hidden="true" />
+    </header>
+
+    <p v-if="error" class="status error">{{ error }}</p>
+    <p v-else-if="loading" class="status">Loading…</p>
+
+    <div v-else class="play">
+      <div class="prompt">
+        <button
+          type="button"
+          class="listen tap"
+          :disabled="phase === 'done' || !targetWord"
+          :aria-label="targetWord ? `Replay ${targetWord}` : 'Replay'"
+          @click="replay"
+        >
+          <span class="emoji" aria-hidden="true">🔊</span>
+          <span class="word">{{ targetWord }}</span>
+        </button>
+      </div>
+
+      <div
+        ref="stageRef"
+        class="stage"
+        :class="{ dragging: aiming }"
+        role="application"
+        aria-label="Slingshot stage. Drag to aim, or tap the sky to shoot the star at the matching bubble."
+        @pointerdown.prevent="onPointerDown"
+        @pointermove.prevent="onPointerMove"
+        @pointerup="onPointerUp"
+        @pointercancel="onPointerCancel"
+        @lostpointercapture="onLostCapture"
+        @contextmenu.prevent
+      >
+        <div
+          v-for="bubble in bubbles"
+          :key="`${questionIndex}-${bubble.word}`"
+          class="bubble"
+          :class="{ shake: shakingWord === bubble.word, pop: poppedWord === bubble.word }"
+          :style="bubbleStyle(bubble)"
+        >
+          <img :src="mediaUrl(bubble.image)" alt="" draggable="false" />
+          <span class="gloss" aria-hidden="true"></span>
+        </div>
+
+        <svg
+          v-if="stageW > 0 && stageH > 0"
+          class="overlay"
+          :viewBox="`0 0 ${stageW} ${stageH}`"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <ellipse
+            :cx="stageW * 0.32"
+            :cy="stageH + 8"
+            :rx="stageW * 0.48"
+            :ry="stageH * 0.12"
+            fill="#c6eba8"
+          />
+          <ellipse
+            :cx="stageW * 0.74"
+            :cy="stageH + 14"
+            :rx="stageW * 0.52"
+            :ry="stageH * 0.13"
+            fill="#9ed684"
+          />
+          <path
+            :d="sling.handle"
+            stroke="#c9843a"
+            :stroke-width="sling.woodWidth"
+            stroke-linecap="round"
+            fill="none"
+          />
+          <path
+            :d="sling.leftProng"
+            stroke="#c9843a"
+            :stroke-width="sling.woodWidth * 0.92"
+            stroke-linecap="round"
+            fill="none"
+          />
+          <path
+            :d="sling.rightProng"
+            stroke="#c9843a"
+            :stroke-width="sling.woodWidth * 0.92"
+            stroke-linecap="round"
+            fill="none"
+          />
+          <path
+            :d="`M ${sling.handleBottom.x - 3} ${sling.handleBottom.y - 6} L ${sling.crotch.x - 3} ${sling.crotch.y + 2}`"
+            stroke="#f6d7ad"
+            stroke-width="3"
+            stroke-linecap="round"
+            opacity="0.9"
+          />
+          <path :d="bandPath" stroke="#3a2c24" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <circle :cx="bandTarget.x" :cy="bandTarget.y" r="6" fill="#5c4030" />
+          <g v-if="aimPointStr">
+            <polyline
+              :points="aimPointStr"
+              fill="none"
+              stroke="rgba(255, 214, 90, 0.4)"
+              stroke-width="11"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <polyline
+              :points="aimPointStr"
+              fill="none"
+              stroke="#ffe58a"
+              stroke-width="5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-dasharray="0.6 14"
+            />
+          </g>
+        </svg>
+
+        <span
+          v-for="(spark, index) in trail"
+          v-show="phase === 'fly'"
+          :key="index"
+          class="spark"
+          :style="{
+            left: `${spark.x}px`,
+            top: `${spark.y}px`,
+            opacity: (index + 1) / trail.length,
+          }"
+        ></span>
+        <div v-show="showStar" class="star" :style="starStyle" aria-hidden="true">★</div>
+        <CorrectBurst :tick="burstTick" :text="praise" />
+      </div>
+      <p class="hint">Pull back or tap the sky.</p>
+      <GameWinBanner
+        v-if="phase === 'done'"
+        sub="Every bubble popped!"
+        :count="`${total} stars`"
+        @play-again="dealRound"
+        @back="emit('back')"
+      />
+    </div>
+  </section>
+</template>
+
+<style scoped>
+.sling {
+  max-width: 720px;
+  margin: 0 auto;
+  background: var(--paper);
+  border-radius: 28px;
+  box-shadow: var(--shadow);
+  padding: 22px 22px 28px;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.titles {
+  flex: 1;
+  text-align: center;
+  min-width: 0;
+}
+
+.titles h1 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.zh {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.back {
+  min-height: 44px;
+  padding: 0 14px;
+  border: 2px solid var(--outline);
+  border-radius: 999px;
+  background: rgba(31, 138, 128, 0.14);
+  color: var(--teal-dark);
+  font: inherit;
+  font-weight: 700;
+}
+
+.back.idle {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.spacer {
+  width: 72px;
+}
+
+.progress {
+  min-width: 72px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(31, 138, 128, 0.14);
+  color: var(--teal-dark);
+  font-weight: 800;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.status {
+  text-align: center;
+  color: var(--muted);
+  padding: 28px 8px;
+}
+
+.error {
+  color: var(--coral);
+}
+
+.play {
+  position: relative;
+}
+
+.prompt {
+  display: flex;
+  justify-content: center;
+  margin: 2px 0 12px;
+}
+
+.listen {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  min-height: 54px;
+  padding: 6px 18px 6px 12px;
+  border: 3px solid var(--outline);
+  border-radius: 999px;
+  background: #fffdf7;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 800;
+  font-size: 1.28rem;
+  box-shadow: 0 5px 0 rgba(47, 63, 59, 0.12);
+  user-select: none;
+}
+
+.listen:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 3px 0 rgba(47, 63, 59, 0.12);
+}
+
+.listen:disabled {
+  opacity: 0.55;
+}
+
+.emoji {
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+.word {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 52vw;
+}
+
+.stage {
+  position: relative;
+  width: min(100%, 540px, calc(70vh * 5 / 6));
+  aspect-ratio: 5 / 6;
+  min-height: 280px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 22px;
+  background:
+    radial-gradient(circle at 14% 16%, rgba(255, 255, 255, 0.78), transparent 22%),
+    radial-gradient(circle at 84% 8%, rgba(255, 228, 170, 0.75), transparent 18%),
+    linear-gradient(#b7e3fb 0%, #e7f6ff 40%, #e7f6d4 72%, #b7e39a 100%);
+  box-shadow: inset 0 0 0 3px rgba(47, 63, 59, 0.12);
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  cursor: crosshair;
+}
+
+.stage.dragging {
+  cursor: grabbing;
+}
+
+.bubble {
+  position: absolute;
+  z-index: 2;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(
+    circle at 50% 58%,
+    rgba(255, 255, 255, 0.62),
+    rgba(190, 224, 255, 0.32) 62%,
+    rgba(255, 255, 255, 0.78)
+  );
+  border: 3px solid rgba(255, 255, 255, 0.94);
+  box-shadow:
+    inset 0 -10px 16px rgba(120, 168, 206, 0.28),
+    inset 0 8px 12px rgba(255, 255, 255, 0.88),
+    0 8px 16px rgba(70, 110, 140, 0.16);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bubble img {
+  position: absolute;
+  left: 15%;
+  top: 16%;
+  width: 70%;
+  height: 70%;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+}
+
+.gloss {
+  position: absolute;
+  left: 16%;
+  top: 10%;
+  width: 42%;
+  height: 26%;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.84);
+  transform: rotate(-18deg);
+}
+
+.bubble.shake {
+  animation: wobble 0.48s ease;
+}
+
+.bubble.pop {
+  animation: pop 0.42s ease forwards;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.spark {
+  position: absolute;
+  z-index: 4;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fff6c2;
+  box-shadow: 0 0 8px 2px rgba(255, 210, 74, 0.95);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.star {
+  position: absolute;
+  z-index: 5;
+  line-height: 1;
+  color: #ffd45a;
+  text-shadow:
+    0 0 10px #fff4c2,
+    0 2px 0 #e2a322,
+    0 8px 12px rgba(226, 163, 34, 0.35);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  user-select: none;
+}
+
+.hint {
+  margin: 10px 0 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.tap {
+  touch-action: manipulation;
+}
+
+@keyframes wobble {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) rotate(0);
+  }
+  30% {
+    transform: translate(-50%, -50%) rotate(-8deg) scale(1.04);
+  }
+  60% {
+    transform: translate(-50%, -50%) rotate(7deg);
+  }
+}
+
+@keyframes pop {
+  0% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+  35% {
+    transform: translate(-50%, -50%) scale(1.16);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.42);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .sling {
+    padding: 16px 12px 20px;
+    border-radius: 22px;
+  }
+
+  .titles h1 {
+    font-size: 1.12rem;
+  }
+
+  .listen {
+    min-height: 50px;
+    font-size: 1.12rem;
+  }
+
+  .stage {
+    border-radius: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bubble.shake {
+    animation: none;
+    box-shadow:
+      inset 0 0 0 3px rgba(255, 255, 255, 0.95),
+      0 0 0 3px rgba(255, 209, 102, 0.95);
+  }
+
+  .bubble.pop {
+    animation: none;
+    opacity: 0;
+  }
+}
+</style>

@@ -151,7 +151,7 @@ export default defineConfig({
             },
           },
           {
-            urlPattern: /\/games\/.*\.(?:webp|png|jpe?g|mp3|json)(?:\?|$)/i,
+            urlPattern: /\/games\/.*\.(?:webp|png|jpe?g|svg|mp3|json)(?:\?|$)/i,
             handler: 'CacheFirst',
             options: {
               cacheName: 'games-media-cache-first-v0.6.69',
