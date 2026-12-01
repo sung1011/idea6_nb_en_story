@@ -60,7 +60,7 @@
       "id": "word-rain-basket",
       "title": "Word Rain Basket",
       "titleZh": "小篮子接词",
-      "cover": "games/word-rain-basket/img/cover.svg",
+      "cover": "games/word-rain-basket/img/cover.webp",
       "openStoryIds": [
         "flag-in-the-fog",
         "spot-the-cub",

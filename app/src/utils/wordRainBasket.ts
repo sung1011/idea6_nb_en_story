@@ -25,11 +25,11 @@ export interface RainLook {
 }
 
 export const RAIN_LOOKS: RainLook[] = [
-  { canopy: '#ffc2dd', shade: '#ff8fb8', string: '#e07aa0', balloon: false },
-  { canopy: '#ffe08a', shade: '#ffc14d', string: '#e0a040', balloon: true },
-  { canopy: '#bdf3e6', shade: '#7adcc8', string: '#4eae9c', balloon: false },
-  { canopy: '#d5e0ff', shade: '#9eb4ff', string: '#7a90e0', balloon: true },
-  { canopy: '#ffd4c2', shade: '#ffb08a', string: '#e09070', balloon: false },
+  { canopy: '#ffd4c6', shade: '#ef6a52', string: '#c45a3e', balloon: false },
+  { canopy: '#ffe7a8', shade: '#f0b429', string: '#c4843c', balloon: true },
+  { canopy: '#d8f6ea', shade: '#5ec8a8', string: '#3d9a7e', balloon: false },
+  { canopy: '#f7c6de', shade: '#e06a9a', string: '#b84e78', balloon: true },
+  { canopy: '#d5e4ff', shade: '#7aa4ef', string: '#5c78c4', balloon: false },
 ]
 
 export type DropMode = 'fall' | 'catch' | 'reject' | 'miss' | 'fade'

@@ -75,6 +75,20 @@ const progressLabel = computed(() => {
   if (!total.value) return ''
   return `${Math.min(total.value, questionIndex.value + 1)} / ${total.value}`
 })
+const stageBg = computed(() => mediaUrl('games/word-rain-basket/img/bg.webp'))
+const stageStyle = computed(() => {
+  const src = stageBg.value
+  return src ? { backgroundImage: `url("${src}")` } : {}
+})
+const pipKinds = ['apple', 'blossom', 'berry', 'butter'] as const
+
+function pipKind(index: number) {
+  return pipKinds[(index - 1) % pipKinds.length] ?? 'apple'
+}
+
+function berryLit(index: number) {
+  return phase.value === 'done' || index <= questionIndex.value
+}
 
 function storiesUrl(file: string) {
   return `${import.meta.env.BASE_URL}stories/${file}`
@@ -318,6 +332,10 @@ function chuteId(id: number) {
   return `rain-chute-${id}`
 }
 
+function chuteClip(id: number) {
+  return `rain-clip-${id}`
+}
+
 onMounted(async () => {
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)')
   reduceMotion = motion.matches
@@ -398,7 +416,17 @@ onUnmounted(() => {
         <h1>Word Rain Basket</h1>
         <p class="zh">小篮子接词</p>
       </div>
-      <span v-if="progressLabel" class="progress" aria-live="polite">{{ progressLabel }}</span>
+      <span v-if="total" class="progress" aria-live="polite">
+        <span class="tray" aria-hidden="true">
+          <span
+            v-for="index in total"
+            :key="index"
+            class="pip"
+            :class="[pipKind(index), { lit: berryLit(index) }]"
+          ></span>
+        </span>
+        <span class="count">{{ progressLabel }}</span>
+      </span>
       <span v-else class="spacer" aria-hidden="true" />
     </header>
 
@@ -423,6 +451,7 @@ onUnmounted(() => {
         ref="stageRef"
         class="stage"
         :class="{ dragging }"
+        :style="stageStyle"
         role="application"
         aria-label="Word rain. Slide the basket left or right to catch the matching word."
         @pointerdown.prevent="onPointerDown"
@@ -432,11 +461,6 @@ onUnmounted(() => {
         @lostpointercapture="endPointer"
         @contextmenu.prevent
       >
-        <span class="cloud one" aria-hidden="true"></span>
-        <span class="cloud two" aria-hidden="true"></span>
-        <span class="hill near" aria-hidden="true"></span>
-        <span class="hill far" aria-hidden="true"></span>
-
         <div
           v-for="drop in drops"
           :key="drop.id"
@@ -444,49 +468,81 @@ onUnmounted(() => {
           :style="dropStyle(drop)"
           aria-hidden="true"
         >
-          <svg class="fly" viewBox="0 0 100 82">
+          <svg class="fly" viewBox="0 0 100 84">
             <defs>
               <linearGradient :id="chuteId(drop.id)" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" :stop-color="rainLook(drop.look).canopy" />
+                <stop offset="0" stop-color="#fffef8" />
+                <stop offset="0.2" :stop-color="rainLook(drop.look).canopy" />
                 <stop offset="1" :stop-color="rainLook(drop.look).shade" />
               </linearGradient>
+              <clipPath :id="chuteClip(drop.id)">
+                <path
+                  v-if="rainLook(drop.look).balloon"
+                  d="M50 4 C76 4 94 24 91 46 C88 64 72 72 50 74 C28 72 12 64 9 46 C6 24 24 4 50 4Z"
+                />
+                <path
+                  v-else
+                  d="M7 50 C7 16 26 3 50 3 C74 3 93 16 93 50 C78 37 64 46 50 50 C36 46 22 37 7 50Z"
+                />
+              </clipPath>
             </defs>
             <template v-if="rainLook(drop.look).balloon">
-              <line
-                x1="50"
-                y1="36"
-                x2="50"
-                y2="80"
+              <path
+                d="M32 70 L46 82 M68 70 L54 82 M50 74 L50 82"
                 :stroke="rainLook(drop.look).string"
-                stroke-width="1.6"
+                stroke-width="1.15"
+                fill="none"
+                stroke-linecap="round"
               />
-              <circle cx="32" cy="28" r="16" :fill="rainLook(drop.look).canopy" />
-              <circle cx="68" cy="28" r="16" :fill="rainLook(drop.look).shade" />
-              <circle cx="50" cy="20" r="17" :fill="`url(#${chuteId(drop.id)})`" />
-              <ellipse cx="43" cy="14" rx="5" ry="3" fill="#ffffff" opacity="0.8" />
+              <g :clip-path="`url(#${chuteClip(drop.id)})`">
+                <rect x="0" y="0" width="100" height="80" :fill="`url(#${chuteId(drop.id)})`" />
+                <rect x="18" y="0" width="9" height="80" :fill="rainLook(drop.look).shade" />
+                <rect x="36" y="0" width="8" height="80" fill="#fffaf2" opacity="0.78" />
+                <rect x="54" y="0" width="9" height="80" :fill="rainLook(drop.look).shade" opacity="0.82" />
+                <rect x="72" y="0" width="8" height="80" fill="#fffaf2" opacity="0.58" />
+                <ellipse cx="34" cy="16" rx="16" ry="8" fill="#ffffff" opacity="0.72" />
+                <rect x="0" y="54" width="100" height="24" fill="#6e4416" opacity="0.12" />
+              </g>
+              <path
+                d="M50 4 C76 4 94 24 91 46 C88 64 72 72 50 74 C28 72 12 64 9 46 C6 24 24 4 50 4Z"
+                fill="none"
+                :stroke="rainLook(drop.look).shade"
+                stroke-width="1.7"
+              />
             </template>
             <template v-else>
               <path
-                :fill="`url(#${chuteId(drop.id)})`"
-                d="M6 46 C6 14 26 4 50 4 C74 4 94 14 94 46 C76 34 62 42 50 46 C38 42 24 34 6 46Z"
-              />
-              <path
-                d="M50 8 C50 22 50 34 50 46"
-                :stroke="rainLook(drop.look).shade"
-                stroke-width="1.5"
-                fill="none"
-                opacity="0.4"
-              />
-              <path
-                d="M18 44 L50 80 M50 46 L50 80 M82 44 L50 80"
+                d="M20 48 L46 82 M50 50 L50 82 M80 48 L54 82"
                 :stroke="rainLook(drop.look).string"
-                stroke-width="1.6"
+                stroke-width="1.15"
                 fill="none"
+                stroke-linecap="round"
               />
-              <ellipse cx="34" cy="20" rx="9" ry="4.5" fill="#ffffff" opacity="0.55" />
+              <g :clip-path="`url(#${chuteClip(drop.id)})`">
+                <rect x="0" y="0" width="100" height="58" :fill="`url(#${chuteId(drop.id)})`" />
+                <rect x="16" y="0" width="8" height="58" :fill="rainLook(drop.look).shade" opacity="0.92" />
+                <rect x="32" y="0" width="7" height="58" fill="#fffaf2" opacity="0.8" />
+                <rect x="48" y="0" width="8" height="58" :fill="rainLook(drop.look).shade" opacity="0.7" />
+                <rect x="64" y="0" width="7" height="58" fill="#fffaf2" opacity="0.62" />
+                <rect x="78" y="0" width="8" height="58" :fill="rainLook(drop.look).shade" opacity="0.5" />
+                <ellipse cx="34" cy="16" rx="16" ry="7" fill="#ffffff" opacity="0.7" />
+              </g>
+              <path
+                d="M7 50 C7 16 26 3 50 3 C74 3 93 16 93 50 C78 37 64 46 50 50 C36 46 22 37 7 50Z"
+                fill="none"
+                :stroke="rainLook(drop.look).shade"
+                stroke-width="1.6"
+              />
+              <path
+                d="M16 46 C28 39 38 43 50 48 C62 43 72 39 84 46"
+                fill="none"
+                stroke="#ffffff"
+                stroke-width="1.3"
+                opacity="0.55"
+              />
             </template>
           </svg>
-          <div class="badge" :style="{ borderColor: rainLook(drop.look).shade }">
+          <div class="badge" :style="{ '--accent': rainLook(drop.look).shade }">
             <img :src="mediaUrl(drop.image)" alt="" draggable="false" />
           </div>
         </div>
@@ -503,43 +559,89 @@ onUnmounted(() => {
           aria-hidden="true"
         >
           <svg class="basket-art" viewBox="0 0 120 96">
+            <defs>
+              <linearGradient id="rain-willow" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#f8e2c2" />
+                <stop offset="0.42" stop-color="#e2b06a" />
+                <stop offset="1" stop-color="#b8753a" />
+              </linearGradient>
+              <pattern id="rain-weave" width="10" height="7" patternUnits="userSpaceOnUse">
+                <rect width="10" height="7" fill="#e4b56c" />
+                <path d="M0 3.5 Q2.5 1.1 5 3.5 T10 3.5" fill="none" stroke="#c4843c" stroke-width="1.4" />
+                <path d="M0 7 Q2.5 4.7 5 7 T10 7" fill="none" stroke="#f8e6c4" stroke-width="1.15" />
+                <path d="M1.6 0 V7 M6.6 0 V7" stroke="#8d5524" stroke-width="1.05" opacity="0.62" />
+              </pattern>
+              <pattern id="rain-gingham" width="8" height="8" patternUnits="userSpaceOnUse">
+                <rect width="8" height="8" fill="#fffdf8" />
+                <rect width="4" height="4" fill="#e4544a" />
+                <rect x="4" y="4" width="4" height="4" fill="#e4544a" />
+              </pattern>
+              <clipPath id="rain-basket-body">
+                <path d="M16 42 H104 L93 91 H27 Z" />
+              </clipPath>
+            </defs>
+            <ellipse cx="60" cy="92.4" rx="38" ry="4.1" fill="rgba(92, 58, 18, 0.28)" />
             <path
-              d="M36 40 C36 14 84 14 84 40"
+              d="M34 41 C34 14 86 14 86 41"
               fill="none"
-              stroke="#c9843a"
+              stroke="#8d5524"
+              stroke-width="8.2"
+              stroke-linecap="round"
+            />
+            <path
+              d="M34 41 C34 14 86 14 86 41"
+              fill="none"
+              stroke="url(#rain-willow)"
               stroke-width="6"
               stroke-linecap="round"
             />
             <path
-              d="M38 36 C38 18 46 14 50 18"
+              d="M40 35 C40 20 48 16 52 20"
               fill="none"
-              stroke="#f6d7ad"
-              stroke-width="2.2"
+              stroke="#fff6e4"
+              stroke-width="2"
               stroke-linecap="round"
+              opacity="0.9"
             />
-            <path d="M16 40 H104 L94 92 H26 Z" fill="#e8b56a" />
+            <g clip-path="url(#rain-basket-body)">
+              <rect x="12" y="40" width="96" height="54" fill="url(#rain-weave)" />
+              <path d="M20 54 H100 M22 64 H98 M24 74 H96 M26 84 H94" stroke="#f6d7ad" stroke-width="1.25" opacity="0.5" />
+              <path
+                d="M32 44 C33 70 31 86 30 91 M50 44 C50 72 49 86 49 92 M72 44 C73 72 75 86 76 92 M90 44 C88 70 86 84 88 91"
+                stroke="#8d5524"
+                stroke-width="1.35"
+                fill="none"
+                opacity="0.4"
+              />
+            </g>
             <path
-              d="M16 40 H104 L94 92 H26 Z"
+              d="M16 42 H104 L93 91 H27 Z"
               fill="none"
-              stroke="#a86b32"
-              stroke-width="3"
+              stroke="#8d5524"
+              stroke-width="2.4"
               stroke-linejoin="round"
             />
             <path
-              d="M20 54 H100 M22 66 H98 M24 78 H96"
-              stroke="#c9843a"
+              d="M24 44 Q40 56 60 48 Q80 56 96 44 L94 51 Q78 61 60 55 Q42 61 26 51 Z"
+              fill="url(#rain-gingham)"
+              stroke="#c43c38"
+              stroke-width="0.7"
+            />
+            <ellipse cx="60" cy="38" rx="46" ry="11" fill="#d3924a" />
+            <ellipse cx="60" cy="38" rx="46" ry="11" fill="none" stroke="#8d5524" stroke-width="2.6" />
+            <ellipse
+              cx="60"
+              cy="35.2"
+              rx="40"
+              ry="6.2"
+              fill="none"
+              stroke="#fff1d4"
               stroke-width="2"
-              opacity="0.55"
+              stroke-dasharray="3.2 2.4"
             />
-            <path
-              d="M38 42 L34 90 M60 42 L60 92 M82 42 L86 90"
-              stroke="#f8e2c0"
-              stroke-width="2.2"
-              opacity="0.75"
-            />
-            <ellipse cx="60" cy="38" rx="46" ry="11" fill="#f3d09a" stroke="#a86b32" stroke-width="3" />
-            <ellipse cx="60" cy="36" rx="34" ry="6" fill="#d08940" opacity="0.35" />
-            <ellipse cx="48" cy="34" rx="10" ry="3" fill="#ffffff" opacity="0.35" />
+            <ellipse cx="60" cy="40.4" rx="42" ry="7" fill="none" stroke="#7a4a22" stroke-width="1.5" opacity="0.55" />
+            <ellipse cx="60" cy="37" rx="30" ry="5.2" fill="#a86b32" opacity="0.28" />
+            <path d="M28 35.5 Q42 31.5 54 35" fill="none" stroke="#fffaf0" stroke-width="1.6" stroke-linecap="round" opacity="0.75" />
           </svg>
         </div>
         <CorrectBurst :tick="burstTick" :text="praise" />
@@ -560,10 +662,14 @@ onUnmounted(() => {
 .rain {
   max-width: 720px;
   margin: 0 auto;
-  background: var(--paper);
+  background: linear-gradient(170deg, #fffaf0 0%, #fef1d6 55%, #f8e5be 100%);
+  border: 3px solid #d79c59;
   border-radius: 28px;
-  box-shadow: var(--shadow);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.85),
+    0 16px 32px rgba(120, 74, 24, 0.16);
   padding: 22px 22px 28px;
+  color: #5c3518;
 }
 
 .bar {
@@ -582,23 +688,37 @@ onUnmounted(() => {
 .titles h1 {
   margin: 0;
   font-size: 1.35rem;
+  color: #5c3518;
+  text-shadow: 0 1px 0 rgba(255, 250, 240, 0.95);
 }
 
 .zh {
   margin: 2px 0 0;
-  color: var(--muted);
+  color: #8c5e35;
   font-size: 0.92rem;
 }
 
 .back {
   min-height: 44px;
   padding: 0 14px;
-  border: 2px solid var(--outline);
+  border: 2px solid #c68642;
   border-radius: 999px;
-  background: rgba(31, 138, 128, 0.14);
-  color: var(--teal-dark);
+  background: linear-gradient(180deg, #fff8eb 0%, #f5dfb8 100%);
+  color: #5c3518;
   font: inherit;
   font-weight: 700;
+  box-shadow: 0 3px 0 #b87938;
+}
+
+.back:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 0 0 #b87938;
+}
+
+.back:focus-visible,
+.listen:focus-visible {
+  outline: 2px solid #c45a2a;
+  outline-offset: 3px;
 }
 
 .back.idle {
@@ -611,19 +731,108 @@ onUnmounted(() => {
 }
 
 .progress {
-  min-width: 72px;
-  padding: 6px 10px;
-  border-radius: 999px;
-  background: rgba(31, 138, 128, 0.14);
-  color: var(--teal-dark);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+  min-width: 0;
+  color: #5c3518;
   font-weight: 800;
-  text-align: center;
+  line-height: 1;
+}
+
+.tray {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 7px 5px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fff8eb 0%, #f3d7a4 100%);
+  border: 2px solid #c68642;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 2px 0 #b87938;
+}
+
+.pip {
+  position: relative;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #f8ecd4;
+  box-shadow: inset 0 1px 2px rgba(120, 74, 24, 0.28);
+  flex: 0 0 auto;
+}
+
+.pip.lit {
+  animation: berry-pop 0.42s cubic-bezier(0.2, 1.45, 0.36, 1) both;
+}
+
+.pip.apple.lit {
+  background: radial-gradient(circle at 34% 30%, #ffd4c8 0%, #ef4d3a 46%, #b4232a 100%);
+  box-shadow: 0 1px 0 #8d1c22;
+}
+
+.pip.apple.lit::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: 6px;
+  width: 5px;
+  height: 3px;
+  background: #3c9a46;
+  border-radius: 0 80% 20% 80%;
+  transform: rotate(-28deg);
+}
+
+.pip.blossom.lit {
+  background:
+    radial-gradient(circle at 50% 50%, #fff6c2 0 2px, transparent 2.4px),
+    radial-gradient(circle at 50% 15%, #ffe9a0 0 3.2px, transparent 3.6px),
+    radial-gradient(circle at 85% 38%, #ffd56a 0 3.2px, transparent 3.6px),
+    radial-gradient(circle at 72% 82%, #f0b429 0 3.2px, transparent 3.6px),
+    radial-gradient(circle at 28% 82%, #ffe08a 0 3.2px, transparent 3.6px),
+    radial-gradient(circle at 15% 38%, #ffd56a 0 3.2px, transparent 3.6px);
+  box-shadow: none;
+}
+
+.pip.berry.lit {
+  border-radius: 46% 54% 50% 50%;
+  background:
+    radial-gradient(circle at 32% 36%, #fff 0 1px, transparent 1.4px),
+    radial-gradient(circle at 62% 48%, rgba(255, 255, 255, 0.7) 0 1px, transparent 1.4px),
+    radial-gradient(circle at 40% 34%, #ff7b98, #d42558 68%, #8e1638);
+  box-shadow: 0 1px 0 #6e1230;
+}
+
+.pip.butter.lit {
+  background:
+    radial-gradient(circle at 50% 50%, #fff8d4 0 2.2px, transparent 2.6px),
+    conic-gradient(
+      from 12deg,
+      #f6c445 0 20deg,
+      transparent 20deg 70deg,
+      #f0b429 70deg 90deg,
+      transparent 90deg 140deg,
+      #ffe08a 140deg 160deg,
+      transparent 160deg 210deg,
+      #f6c445 210deg 230deg,
+      transparent 230deg 280deg,
+      #f0b429 280deg 300deg,
+      transparent 300deg 360deg
+    );
+  box-shadow: none;
+}
+
+.count {
+  font-size: 0.68rem;
+  color: #8c5e35;
   font-variant-numeric: tabular-nums;
 }
 
 .status {
   text-align: center;
-  color: var(--muted);
+  color: #8c5e35;
   padding: 28px 8px;
 }
 
@@ -642,26 +851,45 @@ onUnmounted(() => {
 }
 
 .listen {
+  position: relative;
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   max-width: 100%;
   min-height: 54px;
-  padding: 6px 18px 6px 12px;
-  border: 3px solid var(--outline);
-  border-radius: 999px;
-  background: #fffdf7;
-  color: var(--ink);
+  padding: 6px 18px 12px 8px;
+  border: 3px solid #c9813d;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #ffffff 0%, #fff4dc 100%);
+  color: #5c3518;
   font: inherit;
   font-weight: 800;
   font-size: 1.28rem;
-  box-shadow: 0 5px 0 rgba(47, 63, 59, 0.12);
+  box-shadow:
+    0 0 0 2px #e07a4f,
+    0 5px 0 #a9672a,
+    0 8px 16px rgba(110, 68, 22, 0.18);
   user-select: none;
 }
 
+.listen::after {
+  content: '';
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 4px;
+  height: 6px;
+  border-radius: 3px;
+  background: repeating-linear-gradient(90deg, #e4544a 0 4px, #fffdf8 4px 8px);
+  pointer-events: none;
+}
+
 .listen:active:not(:disabled) {
-  transform: translateY(2px);
-  box-shadow: 0 3px 0 rgba(47, 63, 59, 0.12);
+  transform: translateY(4px);
+  box-shadow:
+    0 0 0 2px #e07a4f,
+    0 1px 0 #a9672a,
+    0 3px 8px rgba(110, 68, 22, 0.16);
 }
 
 .listen:disabled {
@@ -669,7 +897,17 @@ onUnmounted(() => {
 }
 
 .emoji {
-  font-size: 1.35rem;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #ffb089 0%, #e86a3c 100%);
+  box-shadow:
+    0 2px 0 #b84e28,
+    inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  color: #fff8f2;
+  font-size: 1.05rem;
   line-height: 1;
 }
 
@@ -688,11 +926,14 @@ onUnmounted(() => {
   margin: 0 auto;
   overflow: hidden;
   border-radius: 22px;
-  background:
-    radial-gradient(circle at 14% 16%, rgba(255, 255, 255, 0.78), transparent 22%),
-    radial-gradient(circle at 84% 8%, rgba(255, 228, 170, 0.75), transparent 18%),
-    linear-gradient(#b7e3fb 0%, #e7f6ff 40%, #e7f6d4 72%, #b7e39a 100%);
-  box-shadow: inset 0 0 0 3px rgba(47, 63, 59, 0.12);
+  border: 3px solid #d59752;
+  background-color: #f6e7c4;
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  box-shadow:
+    inset 0 0 18px rgba(120, 74, 24, 0.14),
+    0 8px 20px rgba(120, 74, 24, 0.16);
   touch-action: none;
   user-select: none;
   -webkit-user-select: none;
@@ -702,79 +943,6 @@ onUnmounted(() => {
 
 .stage.dragging {
   cursor: grabbing;
-}
-
-.cloud {
-  position: absolute;
-  z-index: 0;
-  height: 22px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.88);
-  pointer-events: none;
-}
-
-.cloud::before,
-.cloud::after {
-  content: '';
-  position: absolute;
-  background: rgba(255, 255, 255, 0.92);
-  border-radius: 50%;
-}
-
-.cloud.one {
-  top: 8%;
-  left: 8%;
-  width: 78px;
-}
-
-.cloud.one::before {
-  width: 28px;
-  height: 28px;
-  left: 12px;
-  top: -14px;
-}
-
-.cloud.one::after {
-  width: 22px;
-  height: 22px;
-  left: 36px;
-  top: -10px;
-}
-
-.cloud.two {
-  top: 5%;
-  right: 12%;
-  width: 54px;
-}
-
-.cloud.two::before {
-  width: 20px;
-  height: 20px;
-  left: 10px;
-  top: -10px;
-}
-
-.hill {
-  position: absolute;
-  z-index: 1;
-  pointer-events: none;
-  border-radius: 50%;
-}
-
-.hill.near {
-  left: -18%;
-  bottom: -10%;
-  width: 68%;
-  height: 24%;
-  background: #c6eba8;
-}
-
-.hill.far {
-  right: -22%;
-  bottom: -14%;
-  width: 78%;
-  height: 26%;
-  background: #9ed684;
 }
 
 .drop {
@@ -802,12 +970,14 @@ onUnmounted(() => {
   flex: 0 0 auto;
   display: grid;
   place-items: center;
-  border: 3px solid #fff;
-  border-radius: 18px;
-  background: #fffdf8;
+  border: 3px solid #e7c48a;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #fffefb 0%, #fff4dc 100%);
   box-shadow:
-    0 8px 0 rgba(47, 63, 59, 0.06),
-    0 10px 16px rgba(70, 100, 70, 0.16);
+    inset 0 0 0 2px #fff,
+    0 0 0 1.5px var(--accent, #c9813d),
+    0 4px 0 rgba(169, 103, 42, 0.28),
+    0 8px 14px rgba(110, 68, 22, 0.16);
   overflow: hidden;
 }
 
@@ -825,7 +995,7 @@ onUnmounted(() => {
   z-index: 4;
   transform-origin: 50% 92%;
   pointer-events: none;
-  filter: drop-shadow(0 8px 0 rgba(80, 110, 60, 0.12));
+  filter: drop-shadow(0 7px 5px rgba(80, 52, 16, 0.2));
 }
 
 .basket-art {
@@ -837,7 +1007,7 @@ onUnmounted(() => {
 .hint {
   margin: 10px 0 0;
   text-align: center;
-  color: var(--muted);
+  color: #8c5e35;
   font-size: 0.9rem;
 }
 
@@ -860,14 +1030,58 @@ onUnmounted(() => {
     font-size: 1.12rem;
   }
 
+  .emoji {
+    width: 32px;
+    height: 32px;
+  }
+
+  .pip {
+    width: 11px;
+    height: 11px;
+  }
+
+  .tray {
+    gap: 3px;
+    padding: 3px 5px 4px;
+  }
+
+  .count {
+    font-size: 0.62rem;
+  }
+
   .stage {
     border-radius: 18px;
   }
 }
 
+@keyframes berry-pop {
+  0% {
+    transform: scale(0.35);
+  }
+  62% {
+    transform: scale(1.28);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .pip.lit {
+    animation: none;
+  }
+
+  .back:active:not(:disabled) {
+    transform: none;
+    box-shadow: 0 3px 0 #b87938;
+  }
+
   .listen:active:not(:disabled) {
     transform: none;
+    box-shadow:
+      0 0 0 2px #e07a4f,
+      0 5px 0 #a9672a,
+      0 8px 16px rgba(110, 68, 22, 0.18);
   }
 }
 </style>
