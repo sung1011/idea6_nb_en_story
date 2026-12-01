@@ -6,12 +6,13 @@ import WormholeOrchard from './components/wormholeOrchard.vue'
 import WordMatchGarden from './components/wordMatchGarden.vue'
 import WormholeSpotlight from './components/wormholeSpotlight.vue'
 import StarSlingshot from './components/starSlingshot.vue'
+import WordRainBasket from './components/wordRainBasket.vue'
 import type { Story } from './types/story'
 import { parseStoryIndex, type StoryIndexEntry } from './types/storyIndex'
 import { progressKey, SELECTED_STORY_KEY } from './utils/appStorage'
 
 type Mode = 'story' | 'practice'
-type PracticeView = 'games' | 'orchard' | 'garden' | 'spotlight' | 'slingshot'
+type PracticeView = 'games' | 'orchard' | 'garden' | 'spotlight' | 'slingshot' | 'basket'
 
 const catalog = ref<StoryIndexEntry[]>([])
 const story = ref<Story | null>(null)
@@ -24,6 +25,7 @@ const orchardStoryId = ref('')
 const gardenStoryId = ref('')
 const spotlightStoryId = ref('')
 const slingshotStoryId = ref('')
+const basketStoryId = ref('')
 
 function storiesUrl(file: string) {
   return `${import.meta.env.BASE_URL}stories/${file}`
@@ -69,6 +71,7 @@ function openPractice() {
   gardenStoryId.value = ''
   spotlightStoryId.value = ''
   slingshotStoryId.value = ''
+  basketStoryId.value = ''
   practiceView.value = 'games'
   mode.value = 'practice'
 }
@@ -80,6 +83,7 @@ function backToStory() {
   gardenStoryId.value = ''
   spotlightStoryId.value = ''
   slingshotStoryId.value = ''
+  basketStoryId.value = ''
 }
 
 function playGame(gameId: string, storyId: string) {
@@ -101,6 +105,11 @@ function playGame(gameId: string, storyId: string) {
   if (gameId === 'star-slingshot') {
     slingshotStoryId.value = storyId
     practiceView.value = 'slingshot'
+    return
+  }
+  if (gameId === 'word-rain-basket') {
+    basketStoryId.value = storyId
+    practiceView.value = 'basket'
   }
 }
 
@@ -122,6 +131,11 @@ function backFromSpotlight() {
 function backFromSlingshot() {
   practiceView.value = 'games'
   slingshotStoryId.value = ''
+}
+
+function backFromBasket() {
+  practiceView.value = 'games'
+  basketStoryId.value = ''
 }
 
 onMounted(async () => {
@@ -173,6 +187,11 @@ onMounted(async () => {
         v-else-if="practiceView === 'slingshot'"
         :story-id="slingshotStoryId"
         @back="backFromSlingshot"
+      />
+      <WordRainBasket
+        v-else-if="practiceView === 'basket'"
+        :story-id="basketStoryId"
+        @back="backFromBasket"
       />
     </template>
     <p v-else-if="!story" class="status">Loading story…</p>

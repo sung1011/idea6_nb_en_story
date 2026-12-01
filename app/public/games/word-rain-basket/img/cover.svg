@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 216" role="img" aria-label="Word Rain Basket">
+  <defs>
+    <linearGradient id="rain-cover-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b7e4fb"/>
+      <stop offset="0.42" stop-color="#e7f7ff"/>
+      <stop offset="0.7" stop-color="#e5f6cf"/>
+      <stop offset="1" stop-color="#8fce78"/>
+    </linearGradient>
+    <radialGradient id="rain-cover-sun" cx="38%" cy="38%" r="62%">
+      <stop offset="0" stop-color="#fff8dc"/>
+      <stop offset="1" stop-color="#ffd36b"/>
+    </radialGradient>
+    <linearGradient id="rain-cover-pink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd0e6"/>
+      <stop offset="1" stop-color="#ff8fb8"/>
+    </linearGradient>
+    <linearGradient id="rain-cover-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff1b8"/>
+      <stop offset="1" stop-color="#ffc14d"/>
+    </linearGradient>
+    <linearGradient id="rain-cover-mint" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e5fff6"/>
+      <stop offset="1" stop-color="#7adcc8"/>
+    </linearGradient>
+    <linearGradient id="rain-cover-weave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6d7a8"/>
+      <stop offset="1" stop-color="#e0a04a"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="216" fill="url(#rain-cover-sky)"/>
+  <circle cx="304" cy="36" r="20" fill="url(#rain-cover-sun)"/>
+  <g fill="#ffffff">
+    <ellipse cx="54" cy="40" rx="26" ry="12" opacity="0.94"/>
+    <ellipse cx="76" cy="34" rx="16" ry="10" opacity="0.94"/>
+    <ellipse cx="36" cy="36" rx="14" ry="9" opacity="0.94"/>
+    <ellipse cx="188" cy="28" rx="18" ry="8" opacity="0.88"/>
+    <ellipse cx="204" cy="24" rx="10" ry="6" opacity="0.88"/>
+  </g>
+  <ellipse cx="78" cy="214" rx="150" ry="48" fill="#c6eba8"/>
+  <ellipse cx="270" cy="226" rx="168" ry="56" fill="#9ed684"/>
+  <g transform="translate(70 58)">
+    <path fill="url(#rain-cover-pink)" d="M4 28 C4 8 18 2 34 2 C50 2 64 8 64 28 C52 20 42 26 34 28 C26 26 16 20 4 28Z"/>
+    <path d="M14 26 L34 48 M34 28 L34 48 M54 26 L34 48" fill="none" stroke="#e07aa0" stroke-width="1.4"/>
+    <rect x="16" y="46" width="36" height="30" rx="8" fill="#fffdf8" stroke="#ff8fb8" stroke-width="2.4"/>
+    <path d="M28 54 h12 v8 h4 v4 h-4 v6 h-12 v-6 h-4 v-4 h4z" fill="#ff6b6b"/>
+  </g>
+  <g transform="translate(150 34)">
+    <path fill="url(#rain-cover-gold)" d="M4 30 C4 8 20 2 38 2 C56 2 72 8 72 30 C58 22 48 28 38 30 C28 28 18 22 4 30Z"/>
+    <path d="M16 28 L38 50 M38 30 L38 50 M60 28 L38 50" fill="none" stroke="#e0a040" stroke-width="1.4"/>
+    <rect x="18" y="48" width="40" height="32" rx="9" fill="#fffdf8" stroke="#ffc14d" stroke-width="2.4"/>
+    <path fill="#ffd45a" stroke="#e39b1e" stroke-width="1" d="M38 56 41.2 63.2 49 64 43.6 69.2 45.2 77 38 73 30.8 77 32.4 69.2 27 64 34.8 63.2Z"/>
+  </g>
+  <g transform="translate(250 62)">
+    <line x1="36" y1="28" x2="36" y2="52" stroke="#4eae9c" stroke-width="1.5"/>
+    <circle cx="22" cy="20" r="13" fill="url(#rain-cover-mint)"/>
+    <circle cx="50" cy="20" r="13" fill="#8ee0d0"/>
+    <circle cx="36" cy="14" r="14" fill="url(#rain-cover-mint)"/>
+    <ellipse cx="30" cy="10" rx="4" ry="2.2" fill="#ffffff" opacity="0.85"/>
+    <rect x="18" y="50" width="36" height="30" rx="8" fill="#fffdf8" stroke="#7adcc8" stroke-width="2.4"/>
+    <path d="M36 58c4 0 7 2.4 7 6 0 5-7 10-7 10s-7-5-7-10c0-3.6 3-6 7-6z" fill="#ff8fb8"/>
+  </g>
+  <g transform="translate(132 150)">
+    <path d="M28 28 C28 10 70 10 70 28" fill="none" stroke="#c9843a" stroke-width="5" stroke-linecap="round"/>
+    <path d="M8 30 H90 L82 70 H16 Z" fill="url(#rain-cover-weave)" stroke="#a86b32" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M14 42 H84 M16 52 H82 M18 62 H80" stroke="#c9843a" stroke-width="1.6" opacity="0.55"/>
+    <path d="M32 32 L28 68 M49 32 L49 70 M66 32 L70 68" stroke="#f8e2c0" stroke-width="1.6" opacity="0.75"/>
+    <ellipse cx="49" cy="30" rx="42" ry="9" fill="#f6d7ad" stroke="#a86b32" stroke-width="2.4"/>
+    <ellipse cx="49" cy="28" rx="30" ry="5" fill="#d08940" opacity="0.35"/>
+  </g>
+</svg>

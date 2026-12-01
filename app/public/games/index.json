@@ -55,6 +55,20 @@
         "one-hundred-steps",
         "mia-can-cook"
       ]
+    },
+    {
+      "id": "word-rain-basket",
+      "title": "Word Rain Basket",
+      "titleZh": "小篮子接词",
+      "cover": "games/word-rain-basket/img/cover.svg",
+      "openStoryIds": [
+        "flag-in-the-fog",
+        "spot-the-cub",
+        "a-lot-of-dots",
+        "the-big-tug",
+        "one-hundred-steps",
+        "mia-can-cook"
+      ]
     }
   ]
 }
