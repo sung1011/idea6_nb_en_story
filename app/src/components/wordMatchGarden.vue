@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, ref } from 'vue'
 import hashes from 'virtual:media-manifest'
+import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
 import type { LearnItem, Story } from '@/types/story'
+import { playCorrectChime } from '@/utils/correctChime'
 import { mediaUrl } from '@/utils/mediaUrl'
 import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
 import { pickPraiseLine } from '@/utils/praiseLine'
@@ -34,14 +36,12 @@ const selectedId = ref<string | null>(null)
 const shakingIds = ref<string[]>([])
 const matchingIds = ref<string[]>([])
 const phase = ref<Phase>('play')
-const niceTick = ref(0)
-const showNice = ref(false)
+const burstTick = ref(0)
 const praise = ref('')
 
 let audio: HTMLAudioElement | null = null
 let shakeTimer: ReturnType<typeof setTimeout> | null = null
 let matchTimer: ReturnType<typeof setTimeout> | null = null
-let niceTimer: ReturnType<typeof setTimeout> | null = null
 let uttering: SpeechSynthesisUtterance | null = null
 
 const remaining = computed(() => tiles.value.filter((tile) => !cleared.value.has(tile.id)).length)
@@ -100,10 +100,6 @@ function clearTimers() {
     clearTimeout(matchTimer)
     matchTimer = null
   }
-  if (niceTimer) {
-    clearTimeout(niceTimer)
-    niceTimer = null
-  }
 }
 
 function dealRound() {
@@ -112,8 +108,8 @@ function dealRound() {
   selectedId.value = null
   shakingIds.value = []
   matchingIds.value = []
-  niceTick.value = 0
-  showNice.value = false
+  burstTick.value = 0
+  praise.value = ''
   const picked = pickWordCards(pool.value)
   tiles.value = makeGardenTiles(picked)
   cleared.value = new Set()
@@ -145,12 +141,8 @@ function finishMatch(first: GardenTile, second: GardenTile) {
   selectedId.value = null
   matchingIds.value = [first.id, second.id]
   praise.value = pickPraiseLine()
-  niceTick.value += 1
-  showNice.value = true
-  if (niceTimer) clearTimeout(niceTimer)
-  niceTimer = setTimeout(() => {
-    showNice.value = false
-  }, 700)
+  burstTick.value += 1
+  playCorrectChime()
   matchTimer = setTimeout(() => {
     const next = new Set(cleared.value)
     next.add(first.id)
@@ -244,7 +236,7 @@ onUnmounted(() => {
 
     <div v-else class="stage">
       <p v-if="storyTitle" class="story">{{ storyTitle }}</p>
-      <p v-if="showNice" class="nice" :key="niceTick">{{ praise }}</p>
+      <CorrectBurst :tick="burstTick" :text="praise" />
       <ul
         class="board"
         :class="{ 'has-selected': selectedId !== null && phase !== 'done' }"
@@ -367,23 +359,6 @@ onUnmounted(() => {
   text-align: center;
   color: var(--muted);
   font-size: 0.95rem;
-}
-
-.nice {
-  position: absolute;
-  left: 50%;
-  top: 44px;
-  z-index: 3;
-  margin: 0;
-  padding: 4px 12px;
-  border-radius: 999px;
-  background: rgba(255, 253, 247, 0.94);
-  color: var(--teal-dark);
-  font-weight: 800;
-  box-shadow: var(--shadow);
-  transform: translateX(-50%);
-  animation: nice-in 0.45s ease both;
-  pointer-events: none;
 }
 
 .board {
@@ -576,17 +551,6 @@ onUnmounted(() => {
   }
 }
 
-@keyframes nice-in {
-  0% {
-    opacity: 0;
-    transform: translate(-50%, 8px);
-  }
-  100% {
-    opacity: 1;
-    transform: translate(-50%, 0);
-  }
-}
-
 @media (max-width: 480px) {
   .garden {
     padding: 16px 12px 20px;
@@ -617,8 +581,7 @@ onUnmounted(() => {
   }
 
   .tile.shake,
-  .tile.matching,
-  .nice {
+  .tile.matching {
     animation: none;
   }
 }

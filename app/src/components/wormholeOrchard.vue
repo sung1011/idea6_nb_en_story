@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
+import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
 import type { OrchardChapter, OrchardItem } from '@/types/games'
+import { playCorrectChime } from '@/utils/correctChime'
 import { mediaUrl } from '@/utils/mediaUrl'
 import { pickPraiseLine } from '@/utils/praiseLine'
 
@@ -27,6 +29,7 @@ const bloom = ref(false)
 const pickedChoice = ref<string | null>(null)
 const pulseStar = ref(0)
 const praise = ref('')
+const burstTick = ref(0)
 
 let audio: HTMLAudioElement | null = null
 let advanceTimer: ReturnType<typeof setTimeout> | null = null
@@ -108,6 +111,7 @@ function playAgain() {
   itemIndex.value = 0
   stars.value = 0
   praise.value = ''
+  burstTick.value = 0
   enterItem(first)
 }
 
@@ -151,6 +155,8 @@ function choose(choice: string) {
       pulseStar.value = 0
     }
     praise.value = pickPraiseLine()
+    burstTick.value += 1
+    playCorrectChime()
     phase.value = 'correct'
     advanceTimer = setTimeout(() => goNext(), 650)
     return
@@ -227,7 +233,6 @@ onUnmounted(() => {
         <div class="hole">
           <span class="hole-text" :class="{ whole: isWhole }">{{ item?.hole }}</span>
         </div>
-        <p v-if="phase === 'correct'" class="great">{{ praise }}</p>
       </div>
 
       <button
@@ -258,6 +263,8 @@ onUnmounted(() => {
       </div>
 
       <p v-if="bloom" class="bloom-note">Fruit bloom! Next round…</p>
+
+      <CorrectBurst :tick="burstTick" :text="praise" :show="phase === 'correct'" />
 
       <GameWinBanner
         v-if="phase === 'done'"
@@ -405,24 +412,6 @@ onUnmounted(() => {
   top: 42%;
   transform: translate(-50%, -50%);
   z-index: 2;
-}
-
-.great {
-  position: absolute;
-  left: 50%;
-  top: calc(100% + 10px);
-  transform: translateX(-50%);
-  margin: 0;
-  padding: 4px 12px;
-  border-radius: 999px;
-  background: rgba(255, 253, 247, 0.92);
-  color: #1f8a80;
-  font-weight: 800;
-  font-size: clamp(0.95rem, 2.4vw, 1.15rem);
-  white-space: nowrap;
-  box-shadow: var(--shadow);
-  animation: great-in 0.45s ease both;
-  pointer-events: none;
 }
 
 .hole {
@@ -580,17 +569,6 @@ onUnmounted(() => {
   }
 }
 
-@keyframes great-in {
-  0% {
-    opacity: 0;
-    transform: translate(-50%, 8px);
-  }
-  100% {
-    opacity: 1;
-    transform: translate(-50%, 0);
-  }
-}
-
 @keyframes star-pulse {
   0% {
     transform: scale(1);
@@ -642,12 +620,6 @@ onUnmounted(() => {
   .leaf.leaf-correct,
   .star.star-pulse {
     animation: none;
-  }
-
-  .great {
-    animation: none;
-    opacity: 1;
-    transform: translateX(-50%);
   }
 }
 </style>

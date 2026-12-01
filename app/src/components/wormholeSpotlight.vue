@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import hashes from 'virtual:media-manifest'
+import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
 import type { LearnItem, Story } from '@/types/story'
+import { playCorrectChime } from '@/utils/correctChime'
 import { mediaUrl } from '@/utils/mediaUrl'
 import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
 import { pickPraiseLine } from '@/utils/praiseLine'
@@ -33,8 +35,7 @@ const questions = ref<SpotlightQuestion[]>([])
 const questionIndex = ref(0)
 const phase = ref<Phase>('play')
 const shakingWord = ref('')
-const niceTick = ref(0)
-const showNice = ref(false)
+const burstTick = ref(0)
 const praise = ref('')
 const spot = ref({ x: 0.5, y: 0.42 })
 const stageW = ref(320)
@@ -47,7 +48,6 @@ const speakerSrc = computed(() => mediaUrl('games/wormhole-orchard/img/btn-speak
 let audio: HTMLAudioElement | null = null
 let shakeTimer: ReturnType<typeof setTimeout> | null = null
 let advanceTimer: ReturnType<typeof setTimeout> | null = null
-let niceTimer: ReturnType<typeof setTimeout> | null = null
 let uttering: SpeechSynthesisUtterance | null = null
 let resizeObserver: ResizeObserver | null = null
 let pointerId: number | null = null
@@ -127,10 +127,6 @@ function clearTimers() {
     clearTimeout(advanceTimer)
     advanceTimer = null
   }
-  if (niceTimer) {
-    clearTimeout(niceTimer)
-    niceTimer = null
-  }
 }
 
 function clamp(n: number, min: number, max: number) {
@@ -151,7 +147,7 @@ function resetSpot() {
 function enterQuestion() {
   resetSpot()
   shakingWord.value = ''
-  showNice.value = false
+  burstTick.value = 0
   const word = current.value?.target
   if (word) playWordAudio(word)
 }
@@ -160,8 +156,8 @@ function dealRound() {
   clearTimers()
   stopAudio()
   shakingWord.value = ''
-  niceTick.value = 0
-  showNice.value = false
+  burstTick.value = 0
+  praise.value = ''
   questions.value = makeSpotlightRound(pool.value)
   questionIndex.value = 0
   phase.value = 'play'
@@ -193,12 +189,8 @@ function pickCard(word: string) {
     shakingWord.value = ''
     phase.value = 'correct'
     praise.value = pickPraiseLine()
-    niceTick.value += 1
-    showNice.value = true
-    if (niceTimer) clearTimeout(niceTimer)
-    niceTimer = setTimeout(() => {
-      showNice.value = false
-    }, 700)
+    burstTick.value += 1
+    playCorrectChime()
     advanceTimer = setTimeout(() => goNext(), 720)
     return
   }
@@ -383,7 +375,7 @@ onUnmounted(() => {
         </div>
         <div class="veil" :style="veilStyle" aria-hidden="true" />
         <div class="beam" aria-hidden="true" />
-        <p v-if="showNice" class="nice" :key="niceTick">{{ praise }}</p>
+        <CorrectBurst :tick="burstTick" :text="praise" />
       </div>
       <p class="hint">Drag the light. Tap a picture inside it.</p>
       <GameWinBanner
@@ -548,8 +540,12 @@ onUnmounted(() => {
 }
 
 .pic.correct {
-  border-color: #7ec8c0;
-  box-shadow: 0 0 0 3px rgba(31, 138, 128, 0.55);
+  z-index: 2;
+  border-color: #ffd166;
+  animation: pic-glow 0.55s ease;
+  box-shadow:
+    0 0 0 3px rgba(46, 196, 182, 0.9),
+    0 0 16px 4px rgba(255, 209, 102, 0.75);
 }
 
 .veil {
@@ -571,23 +567,6 @@ onUnmounted(() => {
   box-shadow:
     0 0 18px rgba(255, 236, 176, 0.35),
     inset 0 0 22px rgba(255, 252, 230, 0.18);
-  pointer-events: none;
-}
-
-.nice {
-  position: absolute;
-  left: 50%;
-  top: 18px;
-  z-index: 3;
-  margin: 0;
-  padding: 4px 12px;
-  border-radius: 999px;
-  background: rgba(255, 253, 247, 0.94);
-  color: var(--teal-dark);
-  font-weight: 800;
-  box-shadow: var(--shadow);
-  transform: translateX(-50%);
-  animation: nice-in 0.45s ease both;
   pointer-events: none;
 }
 
@@ -621,14 +600,15 @@ onUnmounted(() => {
   }
 }
 
-@keyframes nice-in {
+@keyframes pic-glow {
   0% {
-    opacity: 0;
-    transform: translate(-50%, 8px);
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.08);
   }
   100% {
-    opacity: 1;
-    transform: translate(-50%, 0);
+    transform: scale(1);
   }
 }
 
@@ -663,7 +643,7 @@ onUnmounted(() => {
 
 @media (prefers-reduced-motion: reduce) {
   .pic.shake,
-  .nice {
+  .pic.correct {
     animation: none;
   }
 }
