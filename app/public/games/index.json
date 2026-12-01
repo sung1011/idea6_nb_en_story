@@ -69,6 +69,20 @@
         "one-hundred-steps",
         "mia-can-cook"
       ]
+    },
+    {
+      "id": "sub-treasure-claw",
+      "title": "Submarine Treasure",
+      "titleZh": "海底寻宝潜艇",
+      "cover": "games/sub-treasure-claw/img/cover.webp",
+      "openStoryIds": [
+        "flag-in-the-fog",
+        "spot-the-cub",
+        "a-lot-of-dots",
+        "the-big-tug",
+        "one-hundred-steps",
+        "mia-can-cook"
+      ]
     }
   ]
 }
