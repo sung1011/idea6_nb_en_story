@@ -113,6 +113,14 @@ const starStyle = computed(() => ({
   fontSize: `${starPixelSize(stageW.value)}px`,
 }))
 const showStar = computed(() => (phase.value === 'aim' || phase.value === 'fly') && stageW.value > 20)
+const stageBg = computed(() => mediaUrl('games/star-slingshot/img/bg.webp'))
+const stageStyle = computed(() => {
+  const src = stageBg.value
+  return src ? { backgroundImage: `url("${src}")` } : {}
+})
+function starLit(index: number) {
+  return phase.value === 'done' || index <= questionIndex.value
+}
 
 function storiesUrl(file: string) {
   return `${import.meta.env.BASE_URL}stories/${file}`
@@ -537,7 +545,17 @@ onUnmounted(() => {
         <h1>Star Slingshot</h1>
         <p class="zh">星星弹弓</p>
       </div>
-      <span v-if="progressLabel" class="progress" aria-live="polite">{{ progressLabel }}</span>
+      <span v-if="total" class="progress" aria-live="polite">
+        <span class="stars" aria-hidden="true">
+          <span
+            v-for="index in total"
+            :key="index"
+            class="badge-star"
+            :class="{ lit: starLit(index) }"
+          >{{ starLit(index) ? '★' : '☆' }}</span>
+        </span>
+        <span class="count">{{ progressLabel }}</span>
+      </span>
       <span v-else class="spacer" aria-hidden="true" />
     </header>
 
@@ -562,6 +580,7 @@ onUnmounted(() => {
         ref="stageRef"
         class="stage"
         :class="{ dragging: aiming }"
+        :style="stageStyle"
         role="application"
         aria-label="Slingshot stage. Drag to aim, or tap the sky to shoot the star at the matching bubble."
         @pointerdown.prevent="onPointerDown"
@@ -571,6 +590,9 @@ onUnmounted(() => {
         @lostpointercapture="onLostCapture"
         @contextmenu.prevent
       >
+        <div class="night-dust" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
         <div
           v-for="bubble in bubbles"
           :key="`${questionIndex}-${bubble.word}`"
@@ -589,56 +611,149 @@ onUnmounted(() => {
           preserveAspectRatio="none"
           aria-hidden="true"
         >
+          <defs>
+            <linearGradient id="sling-wood" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f3d2a4" />
+              <stop offset="28%" stop-color="#d4924a" />
+              <stop offset="62%" stop-color="#8d4e22" />
+              <stop offset="100%" stop-color="#5c3014" />
+            </linearGradient>
+            <linearGradient id="sling-wood-sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#fff1d4" stop-opacity="0.9" />
+              <stop offset="55%" stop-color="#fff1d4" stop-opacity="0.15" />
+              <stop offset="100%" stop-color="#fff1d4" stop-opacity="0" />
+            </linearGradient>
+            <linearGradient id="sling-band" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#c9842a" />
+              <stop offset="42%" stop-color="#fff4c4" />
+              <stop offset="100%" stop-color="#e2a43a" />
+            </linearGradient>
+            <radialGradient id="sling-pouch" cx="36%" cy="32%" r="68%">
+              <stop offset="0%" stop-color="#fff8dc" />
+              <stop offset="55%" stop-color="#ffd56a" />
+              <stop offset="100%" stop-color="#c47a14" />
+            </radialGradient>
+            <filter id="sling-glow" x="-40%" y="-40%" width="180%" height="180%">
+              <feGaussianBlur stdDeviation="2.4" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
           <ellipse
-            :cx="stageW * 0.32"
-            :cy="stageH + 8"
-            :rx="stageW * 0.48"
-            :ry="stageH * 0.12"
-            fill="#c6eba8"
-          />
-          <ellipse
-            :cx="stageW * 0.74"
-            :cy="stageH + 14"
-            :rx="stageW * 0.52"
-            :ry="stageH * 0.13"
-            fill="#9ed684"
+            :cx="sling.crotch.x"
+            :cy="stageH - 4"
+            :rx="sling.woodWidth * 4.4"
+            :ry="7"
+            fill="rgba(8, 8, 24, 0.32)"
           />
           <path
             :d="sling.handle"
-            stroke="#c9843a"
+            stroke="#3a2210"
+            :stroke-width="sling.woodWidth + 3.5"
+            stroke-linecap="round"
+            fill="none"
+            opacity="0.45"
+            transform="translate(1.6 2.2)"
+          />
+          <path
+            :d="sling.leftProng"
+            stroke="#3a2210"
+            :stroke-width="sling.woodWidth * 0.92 + 3"
+            stroke-linecap="round"
+            fill="none"
+            opacity="0.4"
+            transform="translate(1.4 2)"
+          />
+          <path
+            :d="sling.rightProng"
+            stroke="#3a2210"
+            :stroke-width="sling.woodWidth * 0.92 + 3"
+            stroke-linecap="round"
+            fill="none"
+            opacity="0.4"
+            transform="translate(1.4 2)"
+          />
+          <path
+            :d="sling.handle"
+            stroke="url(#sling-wood)"
             :stroke-width="sling.woodWidth"
             stroke-linecap="round"
             fill="none"
           />
           <path
             :d="sling.leftProng"
-            stroke="#c9843a"
+            stroke="url(#sling-wood)"
             :stroke-width="sling.woodWidth * 0.92"
             stroke-linecap="round"
             fill="none"
           />
           <path
             :d="sling.rightProng"
-            stroke="#c9843a"
+            stroke="url(#sling-wood)"
             :stroke-width="sling.woodWidth * 0.92"
             stroke-linecap="round"
             fill="none"
           />
           <path
-            :d="`M ${sling.handleBottom.x - 3} ${sling.handleBottom.y - 6} L ${sling.crotch.x - 3} ${sling.crotch.y + 2}`"
-            stroke="#f6d7ad"
-            stroke-width="3"
+            :d="sling.handle"
+            stroke="url(#sling-wood-sheen)"
+            :stroke-width="Math.max(2.5, sling.woodWidth * 0.28)"
             stroke-linecap="round"
-            opacity="0.9"
+            fill="none"
           />
-          <path :d="bandPath" stroke="#3a2c24" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-          <circle :cx="bandTarget.x" :cy="bandTarget.y" r="6" fill="#5c4030" />
+          <path
+            :d="`M ${sling.handleBottom.x - 3} ${sling.handleBottom.y - 6} L ${sling.crotch.x - 3} ${sling.crotch.y + 2}`"
+            stroke="#f8e2c0"
+            stroke-width="2.4"
+            stroke-linecap="round"
+            opacity="0.8"
+          />
+          <ellipse
+            :cx="sling.crotch.x"
+            :cy="sling.crotch.y - sling.woodWidth * 0.08"
+            :rx="sling.woodWidth * 1.05"
+            :ry="sling.woodWidth * 0.62"
+            fill="#f6c45a"
+            stroke="#a86a12"
+            stroke-width="1.6"
+          />
+          <ellipse
+            :cx="sling.crotch.x"
+            :cy="sling.crotch.y - sling.woodWidth * 0.22"
+            :rx="sling.woodWidth * 0.55"
+            :ry="sling.woodWidth * 0.28"
+            fill="rgba(255, 248, 220, 0.55)"
+          />
+          <text
+            :x="sling.crotch.x"
+            :y="sling.crotch.y + 1"
+            text-anchor="middle"
+            dominant-baseline="middle"
+            font-size="11"
+            fill="#fff8dc"
+          >★</text>
+          <circle :cx="sling.left.x" :cy="sling.left.y" :r="sling.woodWidth * 0.42" fill="#ffe7a6" stroke="#c9842a" stroke-width="1.4" />
+          <circle :cx="sling.right.x" :cy="sling.right.y" :r="sling.woodWidth * 0.42" fill="#ffe7a6" stroke="#c9842a" stroke-width="1.4" />
+          <path
+            :d="bandPath"
+            stroke="rgba(255, 226, 140, 0.55)"
+            stroke-width="7"
+            fill="none"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            filter="url(#sling-glow)"
+          />
+          <path :d="bandPath" stroke="url(#sling-band)" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+          <circle :cx="bandTarget.x" :cy="bandTarget.y" r="8.5" fill="rgba(255, 214, 110, 0.35)" />
+          <circle :cx="bandTarget.x" :cy="bandTarget.y" r="5.5" fill="url(#sling-pouch)" stroke="#a86a12" stroke-width="1" />
           <g v-if="aimPointStr">
             <polyline
               :points="aimPointStr"
               fill="none"
-              stroke="rgba(255, 214, 90, 0.4)"
-              stroke-width="11"
+              stroke="rgba(255, 214, 90, 0.45)"
+              stroke-width="12"
               stroke-linecap="round"
               stroke-linejoin="round"
             />
@@ -684,10 +799,14 @@ onUnmounted(() => {
 .sling {
   max-width: 720px;
   margin: 0 auto;
-  background: var(--paper);
+  background: linear-gradient(165deg, #1b1d45 0%, #252058 55%, #191a3c 100%);
+  border: 2px solid rgba(255, 214, 128, 0.35);
   border-radius: 28px;
-  box-shadow: var(--shadow);
+  box-shadow:
+    0 18px 40px rgba(8, 8, 28, 0.42),
+    inset 0 1px 0 rgba(255, 240, 200, 0.25);
   padding: 22px 22px 28px;
+  color: #fff7e2;
 }
 
 .bar {
@@ -706,23 +825,39 @@ onUnmounted(() => {
 .titles h1 {
   margin: 0;
   font-size: 1.35rem;
+  color: #fff7e2;
+  text-shadow: 0 1px 0 rgba(255, 214, 128, 0.45), 0 8px 16px rgba(255, 196, 90, 0.22);
 }
 
 .zh {
   margin: 2px 0 0;
-  color: var(--muted);
+  color: #c9c2f0;
   font-size: 0.92rem;
 }
 
 .back {
   min-height: 44px;
   padding: 0 14px;
-  border: 2px solid var(--outline);
+  border: 1.5px solid rgba(255, 214, 128, 0.45);
   border-radius: 999px;
-  background: rgba(31, 138, 128, 0.14);
-  color: var(--teal-dark);
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #fff7e2;
   font: inherit;
   font-weight: 700;
+  box-shadow: 0 3px 0 rgba(10, 10, 30, 0.45);
+}
+
+.back:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 rgba(10, 10, 30, 0.45);
+}
+
+.back:focus-visible,
+.listen:focus-visible {
+  outline: 2px solid #ffe7a8;
+  outline-offset: 2px;
 }
 
 .back.idle {
@@ -735,24 +870,46 @@ onUnmounted(() => {
 }
 
 .progress {
-  min-width: 72px;
-  padding: 6px 10px;
-  border-radius: 999px;
-  background: rgba(31, 138, 128, 0.14);
-  color: var(--teal-dark);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  min-width: 0;
+  color: #fff7e2;
   font-weight: 800;
-  text-align: center;
+  line-height: 1;
+}
+
+.stars {
+  display: flex;
+  gap: 1px;
+  font-size: 0.82rem;
+  letter-spacing: 0;
+}
+
+.badge-star {
+  color: rgba(201, 194, 240, 0.42);
+}
+
+.badge-star.lit {
+  color: #ffd56a;
+  text-shadow: 0 0 6px rgba(255, 210, 90, 0.95), 0 0 12px rgba(255, 176, 50, 0.45);
+}
+
+.count {
+  font-size: 0.68rem;
+  color: #e7e0ff;
   font-variant-numeric: tabular-nums;
 }
 
 .status {
   text-align: center;
-  color: var(--muted);
+  color: #e4def8;
   padding: 28px 8px;
 }
 
 .error {
-  color: var(--coral);
+  color: #ff9b9b;
 }
 
 .play {
@@ -768,24 +925,24 @@ onUnmounted(() => {
 .listen {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   max-width: 100%;
   min-height: 54px;
-  padding: 6px 18px 6px 12px;
-  border: 3px solid var(--outline);
+  padding: 6px 20px 6px 10px;
+  border: 3px solid #d9942a;
   border-radius: 999px;
-  background: #fffdf7;
-  color: var(--ink);
+  background: linear-gradient(180deg, #fffdf5 0%, #ffeec2 100%);
+  color: #5c3b12;
   font: inherit;
   font-weight: 800;
   font-size: 1.28rem;
-  box-shadow: 0 5px 0 rgba(47, 63, 59, 0.12);
+  box-shadow: 0 5px 0 #9c6214, 0 8px 18px rgba(8, 8, 28, 0.42);
   user-select: none;
 }
 
 .listen:active:not(:disabled) {
-  transform: translateY(2px);
-  box-shadow: 0 3px 0 rgba(47, 63, 59, 0.12);
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 #9c6214, 0 3px 8px rgba(8, 8, 28, 0.35);
 }
 
 .listen:disabled {
@@ -793,7 +950,16 @@ onUnmounted(() => {
 }
 
 .emoji {
-  font-size: 1.35rem;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff8dc 0%, #ffd56a 46%, #e09a22 100%);
+  box-shadow:
+    0 0 12px rgba(255, 196, 70, 0.75),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  font-size: 1.15rem;
   line-height: 1;
 }
 
@@ -812,11 +978,14 @@ onUnmounted(() => {
   margin: 0 auto;
   overflow: hidden;
   border-radius: 22px;
-  background:
-    radial-gradient(circle at 14% 16%, rgba(255, 255, 255, 0.78), transparent 22%),
-    radial-gradient(circle at 84% 8%, rgba(255, 228, 170, 0.75), transparent 18%),
-    linear-gradient(#b7e3fb 0%, #e7f6ff 40%, #e7f6d4 72%, #b7e39a 100%);
-  box-shadow: inset 0 0 0 3px rgba(47, 63, 59, 0.12);
+  border: 3px solid rgba(255, 216, 134, 0.42);
+  background-color: #141432;
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  box-shadow:
+    inset 0 0 28px rgba(12, 10, 38, 0.35),
+    0 10px 26px rgba(8, 8, 28, 0.45);
   touch-action: none;
   user-select: none;
   -webkit-user-select: none;
@@ -828,28 +997,63 @@ onUnmounted(() => {
   cursor: grabbing;
 }
 
+.night-dust {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.night-dust span {
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: rgba(255, 244, 214, 0.9);
+  box-shadow: 0 0 7px 1px rgba(255, 214, 140, 0.7);
+  animation: twinkle 3.4s ease-in-out infinite;
+}
+
+.night-dust span:nth-child(1) { left: 12%; top: 16%; }
+.night-dust span:nth-child(2) { left: 27%; top: 8%; width: 2px; height: 2px; animation-delay: 0.5s; }
+.night-dust span:nth-child(3) { left: 46%; top: 18%; animation-delay: 1.1s; }
+.night-dust span:nth-child(4) { left: 68%; top: 11%; width: 2px; height: 2px; animation-delay: 0.2s; }
+.night-dust span:nth-child(5) { left: 82%; top: 22%; animation-delay: 1.6s; }
+.night-dust span:nth-child(6) { left: 18%; top: 38%; width: 2px; height: 2px; animation-delay: 2.1s; }
+.night-dust span:nth-child(7) { left: 74%; top: 36%; animation-delay: 0.8s; }
+
 .bubble {
   position: absolute;
   z-index: 2;
   border-radius: 50%;
   transform: translate(-50%, -50%);
-  background: radial-gradient(
-    circle at 50% 58%,
-    rgba(255, 255, 255, 0.62),
-    rgba(190, 224, 255, 0.32) 62%,
-    rgba(255, 255, 255, 0.78)
-  );
-  border: 3px solid rgba(255, 255, 255, 0.94);
+  background:
+    radial-gradient(circle at 32% 26%, rgba(255, 255, 255, 0.55), transparent 34%),
+    radial-gradient(circle at 72% 78%, rgba(120, 220, 255, 0.28), transparent 42%),
+    radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.14), rgba(88, 64, 160, 0.16) 72%, rgba(16, 12, 40, 0.22));
+  border: 2.5px solid rgba(255, 245, 215, 0.65);
   box-shadow:
-    inset 0 -10px 16px rgba(120, 168, 206, 0.28),
-    inset 0 8px 12px rgba(255, 255, 255, 0.88),
-    0 8px 16px rgba(70, 110, 140, 0.16);
+    0 0 0 1px rgba(130, 220, 255, 0.38),
+    0 0 0 3px rgba(176, 120, 255, 0.2),
+    inset 0 0 16px rgba(190, 240, 255, 0.42),
+    inset 0 -10px 16px rgba(90, 40, 140, 0.16),
+    0 0 18px rgba(255, 214, 140, 0.28);
   overflow: hidden;
   pointer-events: none;
 }
 
+.bubble::before {
+  content: '';
+  position: absolute;
+  inset: 13%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 46%, #fffdf8 0%, #fff4dd 76%, #ffe7c2 100%);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.8);
+}
+
 .bubble img {
   position: absolute;
+  z-index: 1;
   left: 15%;
   top: 16%;
   width: 70%;
@@ -861,13 +1065,14 @@ onUnmounted(() => {
 
 .gloss {
   position: absolute;
+  z-index: 2;
   left: 16%;
-  top: 10%;
-  width: 42%;
+  top: 9%;
+  width: 44%;
   height: 26%;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.84);
-  transform: rotate(-18deg);
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.08) 72%);
+  transform: rotate(-20deg);
 }
 
 .bubble.shake {
@@ -890,11 +1095,13 @@ onUnmounted(() => {
 .spark {
   position: absolute;
   z-index: 4;
-  width: 8px;
-  height: 8px;
+  width: 9px;
+  height: 9px;
   border-radius: 50%;
-  background: #fff6c2;
-  box-shadow: 0 0 8px 2px rgba(255, 210, 74, 0.95);
+  background: #fff6c8;
+  box-shadow:
+    0 0 8px 2px rgba(255, 214, 90, 0.95),
+    0 0 16px 4px rgba(255, 170, 50, 0.35);
   transform: translate(-50%, -50%);
   pointer-events: none;
 }
@@ -902,12 +1109,20 @@ onUnmounted(() => {
 .star {
   position: absolute;
   z-index: 5;
+  display: grid;
+  place-items: center;
+  width: 1.28em;
+  height: 1.28em;
+  border-radius: 50%;
   line-height: 1;
-  color: #ffd45a;
-  text-shadow:
-    0 0 10px #fff4c2,
-    0 2px 0 #e2a322,
-    0 8px 12px rgba(226, 163, 34, 0.35);
+  color: #fff8dc;
+  background: radial-gradient(circle at 34% 30%, #fffdf2 0%, #ffe9a0 30%, #ffc83a 64%, #e09012 100%);
+  box-shadow:
+    0 0 12px 4px rgba(255, 220, 120, 0.8),
+    0 0 24px 8px rgba(255, 170, 50, 0.32),
+    inset 0 2px 3px rgba(255, 255, 255, 0.85),
+    inset 0 -3px 5px rgba(150, 80, 10, 0.32);
+  text-shadow: 0 1px 0 rgba(176, 110, 16, 0.4);
   transform: translate(-50%, -50%);
   pointer-events: none;
   user-select: none;
@@ -916,12 +1131,22 @@ onUnmounted(() => {
 .hint {
   margin: 10px 0 0;
   text-align: center;
-  color: var(--muted);
+  color: #c9c2f0;
   font-size: 0.9rem;
 }
 
 .tap {
   touch-action: manipulation;
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.28;
+  }
+  50% {
+    opacity: 1;
+  }
 }
 
 @keyframes wobble {
@@ -967,16 +1192,38 @@ onUnmounted(() => {
     font-size: 1.12rem;
   }
 
+  .emoji {
+    width: 32px;
+    height: 32px;
+  }
+
+  .stars {
+    font-size: 0.68rem;
+  }
+
+  .count {
+    font-size: 0.62rem;
+  }
+
   .stage {
     border-radius: 18px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .night-dust {
+    display: none;
+  }
+
+  .back:active:not(:disabled),
+  .listen:active:not(:disabled) {
+    transform: none;
+  }
+
   .bubble.shake {
     animation: none;
     box-shadow:
-      inset 0 0 0 3px rgba(255, 255, 255, 0.95),
+      inset 0 0 0 3px rgba(255, 245, 215, 0.85),
       0 0 0 3px rgba(255, 209, 102, 0.95);
   }
 

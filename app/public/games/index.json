@@ -46,7 +46,7 @@
       "id": "star-slingshot",
       "title": "Star Slingshot",
       "titleZh": "星星弹弓",
-      "cover": "games/star-slingshot/img/cover.svg",
+      "cover": "games/star-slingshot/img/cover.webp",
       "openStoryIds": [
         "flag-in-the-fog",
         "spot-the-cub",
