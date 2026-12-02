@@ -3,7 +3,7 @@ import { shuffleList } from '@/utils/wordMatchGarden'
 
 export const CLAW_ROUND_SIZE = 6
 export const CLAW_ADVANCE_MS = 650
-export const CLAW_SWING_PERIOD = 3
+export const CLAW_SWING_PERIOD = 5.2
 export const CLAW_MAX_ANGLE = 0.92
 
 const LOADED_SPEED = 2.4
@@ -155,8 +155,8 @@ function sandRope(metrics: ClawMetrics, angle: number) {
 }
 
 function treasureCount(poolSize: number) {
-  const max = Math.min(7, Math.max(1, poolSize))
-  const min = Math.min(5, max)
+  const max = Math.min(4, Math.max(1, poolSize))
+  const min = Math.min(3, max)
   if (max <= min) return max
   return min + Math.floor(Math.random() * (max - min + 1))
 }
@@ -371,7 +371,7 @@ function grabBetween(sim: ClawSim, metrics: ClawMetrics, fromRope: number, toRop
     const dy = item.y - metrics.pivotY
     const along = dx * sin + dy * cos
     const miss = Math.hypot(dx - sin * along, dy - cos * along)
-    const reach = item.r * 0.74 + 8
+    const reach = item.r * 0.52
     if (miss > reach || along < metrics.swingRope * 0.8) continue
     const offset = Math.sqrt(Math.max(0, reach * reach - miss * miss))
     const hitRope = along - offset
@@ -484,7 +484,7 @@ export function stepClaw(
   sim.time += step
   if (sim.fade > 0) sim.fade = Math.max(0, sim.fade - step)
   const events: ClawEvent[] = []
-  const period = reduceMotion ? 3.6 : CLAW_SWING_PERIOD
+  const period = reduceMotion ? 6.0 : CLAW_SWING_PERIOD
 
   if (sim.phase === 'swing') {
     sim.swingClock += step

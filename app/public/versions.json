@@ -1,5 +1,11 @@
 [
   {
+    "id": "v0.6.81",
+    "version": "0.6.81",
+    "date": "2026-12-02",
+    "summary": "Tuned Submarine Treasure: 3–4 seabed treasures per prompt, tighter claw grab radius, and slower pendulum swing."
+  },
+  {
     "id": "v0.6.80",
     "version": "0.6.80",
     "date": "2026-12-01",
