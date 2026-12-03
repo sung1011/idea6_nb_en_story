@@ -25,7 +25,10 @@ function isOpen(word: string) {
 
 <template>
   <section class="summary" aria-label="Story summary">
-    <h2>Words</h2>
+    <div class="sec-head">
+      <h2>Words</h2>
+      <span class="sec-badge">{{ words.length }}</span>
+    </div>
     <div class="word-grid">
       <button
         v-for="item in words"
@@ -43,7 +46,10 @@ function isOpen(word: string) {
       </button>
     </div>
 
-    <h2>Sentences</h2>
+    <div class="sec-head sentences-head">
+      <h2>Sentences</h2>
+      <span class="sec-badge">{{ phrases.length }}</span>
+    </div>
     <ul class="phrases">
       <li v-for="item in phrases" :key="item.phrase">
         <button
@@ -64,20 +70,46 @@ function isOpen(word: string) {
 
 <style scoped>
 .summary {
-  padding: 8px 4px 4px;
+  padding: 6px 2px 6px;
+}
+
+.sec-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 6px 0 12px;
+}
+
+.sentences-head {
+  margin-top: 22px;
 }
 
 h2 {
-  margin: 8px 0 12px;
+  margin: 0;
   color: var(--teal-dark);
-  font-size: 1.2rem;
+  font-size: 1.22rem;
+  font-weight: 800;
+}
+
+.sec-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 26px;
+  height: 24px;
+  padding: 0 8px;
+  border-radius: 999px;
+  background: var(--cream);
+  border: 1.5px solid rgba(43, 60, 56, 0.18);
+  color: var(--muted);
+  font-size: 0.78rem;
   font-weight: 800;
 }
 
 .word-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
-  gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(124px, 1fr));
+  gap: 12px;
 }
 
 .word-card {
@@ -86,19 +118,35 @@ h2 {
   align-items: center;
   gap: 4px;
   min-height: 44px;
-  padding: 10px 8px 12px;
-  border: 3px solid #2f3f3b;
-  border-radius: 18px;
-  background: var(--paper);
+  padding: 8px 8px 12px;
+  border: 2.5px solid var(--outline);
+  border-radius: 20px;
+  background: linear-gradient(180deg, #ffffff 0%, #fcf5e7 100%);
   color: inherit;
   font: inherit;
-  box-shadow: 0 3px 0 rgba(47, 63, 59, 0.16);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 4px 0 rgba(43, 60, 56, 0.22);
   text-align: center;
+  transition: transform 100ms ease, box-shadow 100ms ease, background 120ms ease;
+}
+
+.word-card:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 6px 0 rgba(43, 60, 56, 0.2);
+}
+
+.word-card:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 rgba(43, 60, 56, 0.22);
 }
 
 .word-card.open {
-  background: rgba(224, 106, 78, 0.16);
-  box-shadow: 0 0 0 3px rgba(224, 106, 78, 0.28);
+  background: var(--coral-light);
+  border-color: var(--coral-dark);
+  box-shadow: 0 0 0 3px rgba(226, 104, 75, 0.28);
 }
 
 .thumb {
@@ -107,8 +155,8 @@ h2 {
   aspect-ratio: 1;
   overflow: hidden;
   border-radius: 14px;
-  border: 3px solid #2f3f3b;
-  background: #f3ead8;
+  border: 1.5px solid rgba(43, 60, 56, 0.14);
+  background: var(--sand);
 }
 
 .thumb img {
@@ -119,9 +167,9 @@ h2 {
 }
 
 .en {
-  margin-top: 4px;
-  color: #b4452e;
-  font-size: 1.05rem;
+  margin-top: 5px;
+  color: var(--coral-dark);
+  font-size: 1.06rem;
   font-weight: 800;
   line-height: 1.2;
 }
@@ -136,28 +184,36 @@ h2 {
 .phrases {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 9px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .chip {
-  padding: 8px 12px;
-  border: 0;
+  padding: 8px 14px;
+  border: 2px solid rgba(19, 102, 94, 0.34);
   border-radius: 999px;
-  background: rgba(31, 138, 128, 0.12);
+  background: linear-gradient(180deg, #f3fbf9 0%, #dff2ee 100%);
   color: var(--teal-dark);
   font-family: inherit;
-  font-size: 0.92rem;
+  font-size: 0.93rem;
   font-weight: 700;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 2.5px 0 rgba(19, 102, 94, 0.2);
   cursor: pointer;
+}
+
+.chip:active {
+  transform: translateY(2px);
+  box-shadow: 0 0.5px 0 rgba(19, 102, 94, 0.2);
 }
 
 .chip.phrase {
   display: inline-flex;
   align-items: baseline;
-  gap: 0.35em;
+  gap: 0.38em;
   max-width: 100%;
   white-space: nowrap;
   overflow: hidden;
@@ -171,14 +227,15 @@ h2 {
 
 .chip.phrase .phrase-zh {
   flex-shrink: 0;
-  font-size: 0.62em;
-  font-weight: 500;
+  font-size: 0.75em;
+  font-weight: 600;
   color: var(--muted);
 }
 
 .chip.phrase.playing {
-  background: rgba(31, 138, 128, 0.28);
-  box-shadow: 0 0 0 3px rgba(31, 138, 128, 0.28);
+  background: #cdece7;
+  border-color: var(--teal-dark);
+  box-shadow: 0 0 0 3px rgba(29, 138, 127, 0.28);
 }
 
 @media (max-width: 720px) {
@@ -190,6 +247,17 @@ h2 {
 @media (min-width: 768px) {
   .word-grid {
     grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .word-card {
+    transition: none;
+  }
+  .word-card:hover,
+  .word-card:active,
+  .chip:active {
+    transform: none;
   }
 }
 </style>

@@ -36,12 +36,11 @@ let advanceTimer: ReturnType<typeof setTimeout> | null = null
 let shakeTimer: ReturnType<typeof setTimeout> | null = null
 
 const round = computed(() => chapter.value?.rounds[roundIndex.value] ?? null)
+const roundTotal = computed(() => chapter.value?.rounds.length ?? 0)
 const item = computed(() => round.value?.items[itemIndex.value] ?? null)
 const isWhole = computed(() => item.value?.mode === 'whole')
 const sceneBg = computed(() => mediaUrl('games/wormhole-orchard/img/scene-clean.webp'))
 const leafBg = computed(() => mediaUrl('games/wormhole-orchard/img/leaf.webp'))
-const titleBarBg = computed(() => mediaUrl('games/wormhole-orchard/img/title-bar.webp'))
-const btnBack = computed(() => mediaUrl('games/wormhole-orchard/img/btn-back.webp'))
 const btnSpeaker = computed(() => mediaUrl('games/wormhole-orchard/img/btn-speaker.webp'))
 const starOn = computed(() => mediaUrl('games/wormhole-orchard/img/star-on.webp'))
 const starOff = computed(() => mediaUrl('games/wormhole-orchard/img/star-off.webp'))
@@ -198,25 +197,24 @@ onUnmounted(() => {
 
 <template>
   <section class="orchard">
-    <p v-if="error" class="status error">{{ error }}</p>
-    <p v-else-if="!chapter" class="status">Loading…</p>
-
-    <div v-else class="stage" :class="{ bloom }">
-      <img class="scene" :src="sceneBg" alt="" draggable="false" />
-
-      <div class="hud" aria-label="Game controls">
-        <img class="title-bar" :src="titleBarBg" alt="" draggable="false" />
-        <button
-          type="button"
-          class="btn-back tap"
-          aria-label="Back to Games"
-          :disabled="phase === 'done'"
-          @click="emit('back')"
-        >
-          <img :src="btnBack" alt="" draggable="false" />
-        </button>
-        <h1 class="title">{{ chapter?.title || 'Worm Hole Orchard' }}</h1>
-        <div class="stars" aria-label="Stars">
+    <header class="bar">
+      <button
+        type="button"
+        class="back tap"
+        :class="{ idle: phase === 'done' }"
+        aria-label="Back to Games"
+        :disabled="phase === 'done'"
+        :tabindex="phase === 'done' ? -1 : undefined"
+        @click="emit('back')"
+      >
+        ← Back
+      </button>
+      <div class="titles">
+        <h1>{{ chapter?.title || 'Worm Hole Orchard' }}</h1>
+        <p class="zh">虫洞果园</p>
+      </div>
+      <div v-if="chapter" class="progress" aria-label="Stars">
+        <div class="stars">
           <img
             v-for="n in 3"
             :key="n"
@@ -227,89 +225,202 @@ onUnmounted(() => {
             draggable="false"
           />
         </div>
+        <span v-if="roundTotal" class="round-count">Round {{ roundIndex + 1 }} / {{ roundTotal }}</span>
       </div>
+      <span v-else class="spacer" aria-hidden="true" />
+    </header>
 
-      <div class="hole-wrap" aria-live="polite">
-        <div class="hole">
+    <p v-if="error" class="status error">{{ error }}</p>
+    <p v-else-if="!chapter" class="status">Loading…</p>
+
+    <div v-else class="play">
+      <div class="stage" :class="{ bloom }">
+        <img class="scene" :src="sceneBg" alt="" draggable="false" />
+
+        <div class="hole-wrap" aria-live="polite">
           <span class="hole-text" :class="{ whole: isWhole }">{{ item?.hole }}</span>
         </div>
-      </div>
 
-      <button
-        type="button"
-        class="speaker tap"
-        aria-label="Listen again"
-        title="Listen again"
-        :disabled="phase === 'done'"
-        @click="replay"
-      >
-        <img :src="btnSpeaker" alt="" draggable="false" />
-      </button>
-
-      <div class="choices" :class="{ shake: shaking }">
         <button
-          v-for="choice in shuffled"
-          :key="`${round?.id}-${itemIndex}-${choice}`"
           type="button"
-          class="leaf tap"
-          :class="{ whole: isWhole, 'leaf-correct': phase === 'correct' && pickedChoice === choice }"
-          :style="{ backgroundImage: `url(${leafBg})` }"
-          :disabled="phase === 'done' || (phase !== 'choose' && phase !== 'wrong')"
-          :aria-label="`Choose ${choice}`"
-          @click="choose(choice)"
+          class="speaker tap"
+          aria-label="Listen again"
+          title="Listen again"
+          :disabled="phase === 'done'"
+          @click="replay"
         >
-          <span class="leaf-text">{{ choice }}</span>
+          <img :src="btnSpeaker" alt="" draggable="false" />
         </button>
+
+        <div class="choices" :class="{ shake: shaking }">
+          <button
+            v-for="choice in shuffled"
+            :key="`${round?.id}-${itemIndex}-${choice}`"
+            type="button"
+            class="leaf tap"
+            :class="{ whole: isWhole, 'leaf-correct': phase === 'correct' && pickedChoice === choice }"
+            :style="{ backgroundImage: `url(${leafBg})` }"
+            :disabled="phase === 'done' || (phase !== 'choose' && phase !== 'wrong')"
+            :aria-label="`Choose ${choice}`"
+            @click="choose(choice)"
+          >
+            <span class="leaf-text">{{ choice }}</span>
+          </button>
+        </div>
+
+        <p v-if="bloom" class="bloom-note">🍎 Fruit bloom! Next round…</p>
+
+        <CorrectBurst :tick="burstTick" :text="praise" :show="phase === 'correct'" />
+
+        <GameWinBanner
+          v-if="phase === 'done'"
+          sub="All three fruit rounds are complete."
+          :stars="stars"
+          @play-again="playAgain"
+          @back="emit('back')"
+        />
       </div>
-
-      <p v-if="bloom" class="bloom-note">Fruit bloom! Next round…</p>
-
-      <CorrectBurst :tick="burstTick" :text="praise" :show="phase === 'correct'" />
-
-      <GameWinBanner
-        v-if="phase === 'done'"
-        sub="All three fruit rounds are complete."
-        :stars="stars"
-        @play-again="playAgain"
-        @back="emit('back')"
-      />
+      <p class="hint">Listen and tap the leaf that completes the word.</p>
     </div>
   </section>
 </template>
 
 <style scoped>
 .orchard {
-  max-width: 920px;
+  max-width: 780px;
   margin: 0 auto;
-  background: transparent;
-  padding: 0;
-  overflow: hidden;
+  background: linear-gradient(170deg, #fffdf6 0%, #f4f9e8 56%, #e3f1cf 100%);
+  border: 3px solid #6b9349;
+  border-radius: 28px;
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.9),
+    0 6px 0 #4d7031,
+    0 18px 38px rgba(38, 62, 22, 0.16);
+  padding: 20px 22px 24px;
+  color: #2c441d;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.titles {
+  flex: 1;
+  text-align: center;
+  min-width: 0;
+}
+
+.titles h1 {
+  margin: 0;
+  font-size: 1.38rem;
+  color: #3a5624;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.zh {
+  margin: 2px 0 0;
+  color: #657f4e;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.back {
+  min-height: 44px;
+  padding: 0 15px;
+  border: 2.5px solid #5f863f;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ffffff 0%, #e7f3d5 100%);
+  color: #2f4b1d;
+  font: inherit;
+  font-weight: 800;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 3px 0 #4a6c2e;
+}
+
+.back:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #4a6c2e;
+}
+
+.back.idle {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.spacer {
+  width: 78px;
+}
+
+.progress {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+  flex-shrink: 0;
+}
+
+.stars {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fffef8 0%, #f5e6bf 100%);
+  border: 2px solid #c9923b;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 2px 0 #9f6f24;
+}
+
+.star {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+}
+
+.star.star-pulse {
+  animation: star-pulse 0.5s ease;
+}
+
+.round-count {
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: #657f4e;
+  font-variant-numeric: tabular-nums;
 }
 
 .status {
   text-align: center;
   color: var(--muted);
-  padding: 40px 12px;
-  background: var(--paper);
-  border-radius: 28px;
-  box-shadow: var(--shadow);
+  padding: 36px 12px;
 }
 
 .error {
   color: var(--coral);
 }
 
+.play {
+  position: relative;
+}
+
 .stage {
   position: relative;
   border-radius: 22px;
+  border: 3px solid #6b9349;
   overflow: hidden;
   aspect-ratio: 16 / 9;
-  background: #9fd0ef;
-  box-shadow: var(--shadow);
+  background: #8cc5ea;
+  box-shadow:
+    inset 0 0 20px rgba(24, 52, 18, 0.14),
+    0 8px 20px rgba(38, 62, 22, 0.14);
 }
 
 .stage.bloom .scene {
-  filter: saturate(1.25) brightness(1.08);
+  filter: saturate(1.22) brightness(1.06);
 }
 
 .scene {
@@ -317,48 +428,53 @@ onUnmounted(() => {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center center;
   pointer-events: none;
   user-select: none;
 }
 
-.hud {
+.hole-wrap {
   position: absolute;
-  left: 50%;
-  top: 2.5%;
-  transform: translateX(-50%);
-  width: min(92%, 640px);
-  height: clamp(48px, 12%, 72px);
-  z-index: 5;
+  left: 50.2%;
+  top: 47.6%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  min-width: 10%;
   pointer-events: none;
 }
 
-.title-bar {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: fill;
-  pointer-events: none;
+.hole-text {
+  color: #fffaf0;
+  font-weight: 800;
+  font-size: clamp(1.45rem, 3.8vw, 2.25rem);
+  letter-spacing: 0.03em;
+  line-height: 1;
+  text-shadow:
+    0 2.5px 0 rgba(18, 10, 6, 0.82),
+    0 0 12px rgba(18, 10, 6, 0.55);
 }
 
-.btn-back {
+.hole-text.whole {
+  font-size: clamp(1.1rem, 2.8vw, 1.65rem);
+  letter-spacing: 0.06em;
+}
+
+.speaker {
   position: absolute;
-  left: 1.5%;
-  top: 50%;
-  transform: translateY(-50%);
-  width: clamp(40px, 11%, 58px);
-  height: clamp(40px, 90%, 58px);
+  left: 3.5%;
+  bottom: 12%;
+  z-index: 4;
+  width: clamp(54px, 10.5vw, 74px);
+  height: clamp(54px, 10.5vw, 74px);
   padding: 0;
   border: 0;
   background: transparent;
-  pointer-events: auto;
+  filter: drop-shadow(0 5px 6px rgba(20, 44, 16, 0.34));
+  transition: transform 90ms ease;
 }
 
-.btn-back:disabled {
-  pointer-events: none;
-}
-
-.btn-back img,
 .speaker img {
   display: block;
   width: 100%;
@@ -367,94 +483,14 @@ onUnmounted(() => {
   pointer-events: none;
 }
 
-.title {
-  position: absolute;
-  left: 14%;
-  right: 22%;
-  top: 50%;
-  transform: translateY(-50%);
-  margin: 0;
-  text-align: center;
-  font-size: clamp(0.85rem, 2.4vw, 1.25rem);
-  font-weight: 800;
-  color: #6b3f1f;
-  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.35);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  pointer-events: none;
-}
-
-.stars {
-  position: absolute;
-  right: 3%;
-  top: 50%;
-  transform: translateY(-50%);
-  display: flex;
-  gap: clamp(2px, 0.6vw, 6px);
-  align-items: center;
-  pointer-events: none;
-}
-
-.star {
-  width: clamp(22px, 5.5vw, 34px);
-  height: clamp(22px, 5.5vw, 34px);
-  object-fit: contain;
-}
-
-.star.star-pulse {
-  animation: star-pulse 0.5s ease;
-}
-
-.hole-wrap {
-  position: absolute;
-  left: 50%;
-  top: 42%;
-  transform: translate(-50%, -50%);
-  z-index: 2;
-}
-
-.hole {
-  width: clamp(88px, 16vw, 128px);
-  height: clamp(88px, 16vw, 128px);
-  border-radius: 50%;
-  background: radial-gradient(circle at 40% 35%, #3a2a22 0%, #120e0c 70%);
-  display: grid;
-  place-items: center;
-  box-shadow:
-    inset 0 8px 16px rgba(0, 0, 0, 0.45),
-    0 0 0 5px rgba(190, 40, 40, 0.28);
-}
-
-.hole-text {
-  color: #fff;
-  font-weight: 800;
-  font-size: clamp(1.5rem, 4.2vw, 2.3rem);
-  letter-spacing: 0.04em;
-  text-shadow: 0 2px 0 rgba(0, 0, 0, 0.35);
-}
-
-.hole-text.whole {
-  font-size: clamp(1.1rem, 3vw, 1.6rem);
-  letter-spacing: 0.08em;
-}
-
-.speaker {
-  position: absolute;
-  left: 3.5%;
-  bottom: 14%;
-  z-index: 4;
-  width: clamp(56px, 11vw, 78px);
-  height: clamp(56px, 11vw, 78px);
-  padding: 0;
-  border: 0;
-  background: transparent;
+.speaker:active:not(:disabled) {
+  transform: scale(0.93);
 }
 
 .choices {
   position: absolute;
   left: 50%;
-  bottom: 5%;
+  bottom: 4.5%;
   transform: translateX(-50%);
   display: flex;
   gap: clamp(10px, 2.4vw, 22px);
@@ -466,10 +502,10 @@ onUnmounted(() => {
 }
 
 .leaf {
-  width: clamp(68px, 14vw, 100px);
-  height: clamp(56px, 11.5vw, 82px);
-  min-width: 48px;
-  min-height: 48px;
+  width: clamp(68px, 13.5vw, 98px);
+  height: clamp(58px, 11.5vw, 84px);
+  min-width: 52px;
+  min-height: 50px;
   border: 0;
   background-color: transparent;
   background-size: contain;
@@ -478,57 +514,62 @@ onUnmounted(() => {
   display: grid;
   place-items: center;
   padding: 0;
-  filter: drop-shadow(0 4px 0 rgba(40, 70, 30, 0.25));
+  filter: drop-shadow(0 5px 5px rgba(22, 46, 16, 0.34));
+  transition: transform 90ms ease;
 }
 
 .leaf.whole {
-  width: clamp(92px, 18vw, 128px);
+  width: clamp(92px, 17.5vw, 124px);
 }
 
 .leaf:disabled {
   opacity: 0.92;
 }
 
+.leaf:not(:disabled):hover {
+  transform: translateY(-2px) scale(1.03);
+}
+
 .leaf:not(:disabled):active {
-  transform: scale(0.94);
+  transform: translateY(2px) scale(0.95);
 }
 
 .leaf.leaf-correct {
   animation: leaf-bounce 0.45s ease;
 }
 
-.btn-back:active,
-.speaker:active {
-  transform: translateY(-50%) scale(0.94);
-}
-
-.speaker:active {
-  transform: scale(0.94);
-}
-
 .leaf-text {
-  color: #fff;
+  color: #fffdf6;
   font-weight: 800;
-  font-size: clamp(1.35rem, 3.6vw, 2rem);
+  font-size: clamp(1.35rem, 3.4vw, 1.95rem);
   text-shadow:
-    0 2px 0 rgba(0, 0, 0, 0.35),
-    0 0 6px rgba(0, 0, 0, 0.25);
+    0 2px 0 rgba(20, 42, 16, 0.65),
+    0 0 8px rgba(20, 42, 16, 0.35);
   text-transform: lowercase;
 }
 
 .bloom-note {
   position: absolute;
   left: 50%;
-  top: 18%;
+  top: 12%;
   transform: translateX(-50%);
   margin: 0;
-  padding: 8px 16px;
+  padding: 8px 18px;
   border-radius: 999px;
-  background: rgba(255, 253, 247, 0.92);
-  color: #6b3f1f;
-  font-weight: 700;
+  border: 2px solid #c9923b;
+  background: rgba(255, 253, 247, 0.96);
+  color: #5c3816;
+  font-weight: 800;
   z-index: 6;
   box-shadow: var(--shadow);
+}
+
+.hint {
+  margin: 10px 0 0;
+  text-align: center;
+  color: #5b7644;
+  font-size: 0.9rem;
+  font-weight: 700;
 }
 
 .tap {
@@ -582,36 +623,47 @@ onUnmounted(() => {
 }
 
 @media (max-width: 640px) {
+  .orchard {
+    padding: 16px 12px 20px;
+    border-radius: 22px;
+  }
+
+  .titles h1 {
+    font-size: 1.12rem;
+  }
+
+  .zh {
+    font-size: 0.84rem;
+  }
+
+  .star {
+    width: 18px;
+    height: 18px;
+  }
+
   .stage {
     aspect-ratio: 4 / 5;
     border-radius: 18px;
   }
 
-  .hud {
-    top: 2%;
-    width: 94%;
-    height: clamp(44px, 10%, 58px);
-  }
-
-  .title {
-    font-size: clamp(0.78rem, 3.4vw, 1rem);
-    left: 16%;
-    right: 24%;
-  }
-
   .hole-wrap {
-    top: 38%;
+    left: 50.4%;
+    top: 47.6%;
+  }
+
+  .hole-text {
+    font-size: clamp(1.6rem, 6.2vw, 2.1rem);
   }
 
   .speaker {
     left: 4%;
     bottom: 18%;
-    width: clamp(52px, 16vw, 68px);
-    height: clamp(52px, 16vw, 68px);
+    width: clamp(52px, 15vw, 66px);
+    height: clamp(52px, 15vw, 66px);
   }
 
   .choices {
-    bottom: 6%;
+    bottom: 5.5%;
   }
 }
 
@@ -620,6 +672,10 @@ onUnmounted(() => {
   .leaf.leaf-correct,
   .star.star-pulse {
     animation: none;
+  }
+  .leaf,
+  .speaker {
+    transition: none;
   }
 }
 </style>

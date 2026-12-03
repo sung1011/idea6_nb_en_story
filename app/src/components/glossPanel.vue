@@ -114,7 +114,13 @@ onMounted(async () => {
         :aria-label="`Play ${heading}`"
         @click="emit('speakEn')"
       >
-        {{ heading }}
+        <svg class="word-ico" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+          <path
+            fill="currentColor"
+            d="M8.8 2.7a.8.8 0 0 1 .8.8v9a.8.8 0 0 1-1.32.6L4.9 10.3H2.8A1.3 1.3 0 0 1 1.5 9V7a1.3 1.3 0 0 1 1.3-1.3h2.1L8.28 2.9a.8.8 0 0 1 .52-.2Zm2.9 2.3a.75.75 0 0 1 1.06.08 5.2 5.2 0 0 1 0 5.84.75.75 0 1 1-1.14-.98 3.7 3.7 0 0 0 0-3.88.75.75 0 0 1 .08-1.06Z"
+          />
+        </svg>
+        <span>{{ heading }}</span>
       </button>
       <p class="meaning" :class="{ solo: !heading }">{{ body }}</p>
       <button
@@ -144,26 +150,26 @@ onMounted(async () => {
   position: fixed;
   z-index: 80;
   box-sizing: border-box;
-  min-width: 168px;
-  max-width: min(320px, calc(100vw - 16px));
-  padding: 16px 48px 16px 16px;
-  border-radius: 20px;
-  border: 3px solid #2f3f3b;
-  background: var(--paper);
+  min-width: 212px;
+  max-width: min(332px, calc(100vw - 16px));
+  padding: 16px 56px 16px 16px;
+  border-radius: 24px;
+  border: 3px solid var(--outline);
+  background: linear-gradient(180deg, #fffefb 0%, #fcf4e3 100%);
   color: var(--ink);
-  box-shadow: var(--shadow);
+  box-shadow: var(--book-stack);
   font-family: inherit;
 }
 
 .art {
-  width: clamp(120px, 36vw, 160px);
-  height: clamp(120px, 36vw, 160px);
-  margin: 0 0 10px;
+  width: clamp(128px, 36vw, 156px);
+  height: clamp(128px, 36vw, 156px);
+  margin: 0 0 12px;
   overflow: hidden;
   border-radius: 18px;
-  border: 3px solid #2f3f3b;
-  background: #f3ead8;
-  box-shadow: 0 3px 0 rgba(47, 63, 59, 0.16);
+  border: 2.5px solid rgba(43, 60, 56, 0.22);
+  background: var(--sand);
+  box-shadow: 0 4px 10px rgba(43, 60, 56, 0.12);
 }
 
 .art img {
@@ -174,37 +180,45 @@ onMounted(async () => {
 }
 
 .word {
-  display: block;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   width: fit-content;
   max-width: 100%;
   margin: 0;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  color: #b4452e;
+  padding: 4px 10px 4px 8px;
+  border: 1.5px solid rgba(180, 67, 41, 0.28);
+  border-radius: 999px;
+  background: var(--coral-light);
+  color: var(--coral-dark);
   font-family: inherit;
-  font-size: 1.35rem;
+  font-size: 1.25rem;
   font-weight: 800;
   line-height: 1.2;
   text-align: left;
   cursor: pointer;
 }
 
+.word-ico {
+  flex-shrink: 0;
+  opacity: 0.85;
+}
+
 .word[aria-pressed='true'] {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  background: #fbd6c8;
+  box-shadow: 0 0 0 3px rgba(226, 104, 75, 0.28);
 }
 
 .meaning {
-  margin: 6px 0 12px;
+  margin: 8px 0 12px 2px;
   color: var(--ink);
   font-size: 1.1rem;
   font-weight: 700;
-  line-height: 1.35;
+  line-height: 1.38;
 }
 
 .meaning.solo {
-  margin-top: 0;
+  margin-top: 2px;
 }
 
 .gloss.no-cn .meaning {
@@ -213,13 +227,13 @@ onMounted(async () => {
 
 .chip {
   padding: 8px 12px;
-  border: 0;
+  border: 2px solid var(--outline);
   border-radius: 999px;
-  background: rgba(31, 138, 128, 0.12);
+  background: var(--teal-light);
   color: var(--teal-dark);
   font-family: inherit;
   font-size: 0.92rem;
-  font-weight: 700;
+  font-weight: 800;
 }
 
 .chip.tap {
@@ -228,8 +242,8 @@ onMounted(async () => {
 
 .chip.zh.open,
 .chip.zh[aria-pressed='true'] {
-  background: rgba(31, 138, 128, 0.28);
-  box-shadow: 0 0 0 3px rgba(31, 138, 128, 0.28);
+  background: rgba(29, 138, 127, 0.28);
+  box-shadow: 0 0 0 3px rgba(29, 138, 127, 0.28);
 }
 
 .side-chip {
@@ -238,11 +252,11 @@ onMounted(async () => {
   align-items: center;
   justify-content: center;
   gap: 2px;
-  width: 44px;
-  min-width: 44px;
+  width: 46px;
+  min-width: 46px;
   min-height: 48px;
   padding: 6px 4px 5px;
-  font-size: 0.7rem;
+  font-size: 0.72rem;
   line-height: 1;
   letter-spacing: 0.02em;
 }
@@ -255,22 +269,28 @@ onMounted(async () => {
 
 .close {
   position: absolute;
-  top: 8px;
-  right: 8px;
+  top: 10px;
+  right: 10px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 44px;
-  height: 44px;
+  width: 38px;
+  height: 38px;
   padding: 0;
-  border: 3px solid #2f3f3b;
-  border-radius: 14px;
-  background: var(--paper);
+  border: 2.5px solid var(--outline);
+  border-radius: 50%;
+  background: var(--cream);
   color: var(--ink);
   font-family: inherit;
-  font-size: 1.15rem;
-  font-weight: 700;
+  font-size: 1rem;
+  font-weight: 800;
   line-height: 1;
+  box-shadow: 0 2px 0 var(--outline);
+}
+
+.close:active {
+  transform: translateY(2px);
+  box-shadow: none;
 }
 
 .arrow {
@@ -278,8 +298,8 @@ onMounted(async () => {
   left: var(--arrow-x, 24px);
   width: 14px;
   height: 14px;
-  background: var(--paper);
-  border: 3px solid #2f3f3b;
+  background: #fcf4e3;
+  border: 3px solid var(--outline);
   transform: translateX(-50%) rotate(45deg);
 }
 
@@ -291,6 +311,7 @@ onMounted(async () => {
 
 .gloss.below .arrow {
   top: -10px;
+  background: #fffefb;
   border-bottom: 0;
   border-right: 0;
 }

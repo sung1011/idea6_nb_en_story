@@ -410,7 +410,14 @@ onUnmounted(() => {
           :aria-label="targetWord ? `Replay ${targetWord}` : 'Replay'"
           @click="replay"
         >
-          <span class="emoji" aria-hidden="true">🔊</span>
+          <span class="emoji" aria-hidden="true">
+            <svg viewBox="0 0 20 20" width="18" height="18">
+              <path
+                fill="currentColor"
+                d="M10.8 3.2a1 1 0 0 1 1 1v11.6a1 1 0 0 1-1.64.77L5.9 13H3.4A1.6 1.6 0 0 1 1.8 11.4V8.6A1.6 1.6 0 0 1 3.4 7h2.5l4.26-3.57a1 1 0 0 1 .64-.23Zm3.55 2.9a.9.9 0 0 1 1.27.1 6.4 6.4 0 0 1 0 7.6.9.9 0 1 1-1.38-1.15 4.6 4.6 0 0 0 0-5.3.9.9 0 0 1 .11-1.25Z"
+              />
+            </svg>
+          </span>
           <span class="word">{{ targetWord }}</span>
         </button>
       </div>
@@ -424,8 +431,6 @@ onUnmounted(() => {
         @pointerdown.prevent="onPointerDown"
         @contextmenu.prevent
       >
-        <span class="kelp left" aria-hidden="true"></span>
-        <span class="kelp right" aria-hidden="true"></span>
         <span class="drift one" aria-hidden="true"></span>
         <span class="drift two" aria-hidden="true"></span>
         <span class="drift three" aria-hidden="true"></span>
@@ -455,65 +460,65 @@ onUnmounted(() => {
           <svg class="boat-art" viewBox="0 0 220 128">
             <defs>
               <linearGradient id="claw-hull" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#ffe98a" />
-                <stop offset="0.45" stop-color="#ffc83a" />
-                <stop offset="1" stop-color="#e09418" />
+                <stop offset="0" stop-color="#fff09c" />
+                <stop offset="0.45" stop-color="#ffca3a" />
+                <stop offset="1" stop-color="#de8f14" />
               </linearGradient>
               <linearGradient id="claw-tower" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#ffe07a" />
-                <stop offset="1" stop-color="#e0a020" />
+                <stop offset="0" stop-color="#ffe78c" />
+                <stop offset="1" stop-color="#dc9818" />
               </linearGradient>
               <radialGradient id="claw-glass" cx="38%" cy="34%" r="68%">
                 <stop offset="0" stop-color="#f7fdff" />
-                <stop offset="0.45" stop-color="#8fe0ea" />
-                <stop offset="1" stop-color="#1d6d78" />
+                <stop offset="0.48" stop-color="#89e0ec" />
+                <stop offset="1" stop-color="#186874" />
               </radialGradient>
             </defs>
-            <ellipse cx="108" cy="118" rx="62" ry="6" fill="rgba(12, 50, 60, 0.2)" />
-            <g transform="translate(186 84)">
-              <ellipse rx="13" ry="4.2" fill="#f0d48a" stroke="#a86b22" stroke-width="1.4" transform="rotate(-32)" />
-              <ellipse rx="13" ry="4.2" fill="#e2b45a" stroke="#a86b22" stroke-width="1.4" transform="rotate(58)" />
-              <circle r="5" fill="#fff1c2" stroke="#b8863a" stroke-width="1.6" />
+            <ellipse cx="108" cy="118" rx="64" ry="7" fill="rgba(10, 44, 54, 0.24)" />
+            <g transform="translate(188 83)">
+              <ellipse rx="14" ry="5" fill="#f6da8c" stroke="#6e4312" stroke-width="2.4" transform="rotate(-32)" />
+              <ellipse rx="14" ry="5" fill="#e6b652" stroke="#6e4312" stroke-width="2.4" transform="rotate(58)" />
+              <circle r="5.8" fill="#fff3c6" stroke="#6e4312" stroke-width="2.4" />
             </g>
-            <ellipse cx="104" cy="82" rx="86" ry="34" fill="url(#claw-hull)" stroke="#c9842a" stroke-width="3" />
-            <ellipse cx="86" cy="70" rx="40" ry="12" fill="#fff6c4" opacity="0.72" />
-            <path d="M32 86 H168" stroke="#e07a32" stroke-width="6" stroke-linecap="round" />
-            <path d="M36 80 H150" stroke="#fff4c8" stroke-width="2" stroke-linecap="round" opacity="0.55" />
-            <path d="M84 56 C84 36 132 36 132 56 V64 H84 Z" fill="url(#claw-tower)" stroke="#c9842a" stroke-width="2.4" />
-            <rect x="102" y="22" width="10" height="20" rx="4" fill="#e0a020" stroke="#a86b22" stroke-width="1.4" />
-            <circle cx="107" cy="20" r="6" fill="#ffe9a0" stroke="#c9842a" stroke-width="1.5" />
-            <circle cx="74" cy="80" r="16" fill="#145b6a" />
-            <circle cx="74" cy="80" r="12.5" fill="url(#claw-glass)" />
-            <ellipse cx="69" cy="75" rx="4" ry="2.4" fill="#ffffff" opacity="0.85" transform="rotate(-24 69 75)" />
-            <circle cx="118" cy="74" r="2.3" fill="#c47a14" />
-            <circle cx="132" cy="78" r="2.3" fill="#c47a14" />
-            <circle cx="146" cy="82" r="2.3" fill="#c47a14" />
-            <rect x="100" y="108" width="20" height="12" rx="4" fill="#d4a054" stroke="#a86b22" stroke-width="1.6" />
-            <circle cx="110" cy="120" r="4.2" fill="#f6e2a8" stroke="#a86b22" stroke-width="1.5" />
+            <path d="M84 56 C84 34 132 34 132 56 V66 H84 Z" fill="url(#claw-tower)" stroke="#6e4312" stroke-width="3.4" stroke-linejoin="round" />
+            <rect x="102" y="21" width="11" height="20" rx="5" fill="#e2a01e" stroke="#6e4312" stroke-width="2.6" />
+            <circle cx="107.5" cy="19" r="6.8" fill="#fff0a6" stroke="#6e4312" stroke-width="2.6" />
+            <ellipse cx="104" cy="82" rx="86" ry="34" fill="url(#claw-hull)" stroke="#6e4312" stroke-width="3.8" />
+            <ellipse cx="86" cy="69" rx="42" ry="12" fill="#fff9d2" opacity="0.78" />
+            <path d="M32 86 H168" stroke="#e2684b" stroke-width="7" stroke-linecap="round" />
+            <path d="M36 80 H150" stroke="#fff6d0" stroke-width="2.4" stroke-linecap="round" opacity="0.65" />
+            <circle cx="72" cy="80" r="17.5" fill="#d99426" stroke="#6e4312" stroke-width="3" />
+            <circle cx="72" cy="80" r="12.5" fill="url(#claw-glass)" stroke="#144e5a" stroke-width="2" />
+            <ellipse cx="67" cy="75" rx="4.4" ry="2.6" fill="#ffffff" opacity="0.9" transform="rotate(-24 67 75)" />
+            <circle cx="118" cy="74" r="2.8" fill="#7a4812" />
+            <circle cx="132" cy="78" r="2.8" fill="#7a4812" />
+            <circle cx="146" cy="82" r="2.8" fill="#7a4812" />
+            <rect x="99" y="108" width="22" height="12" rx="5" fill="#e0aa4e" stroke="#6e4312" stroke-width="2.6" />
+            <circle cx="110" cy="120" r="4.6" fill="#fff0b8" stroke="#6e4312" stroke-width="2.4" />
           </svg>
         </div>
 
         <div v-if="box" class="rig" :style="rigStyle" aria-hidden="true">
           <span class="rope"></span>
           <svg class="claw" :class="{ shut: holding }" viewBox="0 0 70 54">
-            <rect x="31" y="0" width="8" height="12" rx="3" fill="#f0d48a" stroke="#a86b22" stroke-width="1.5" />
-            <circle cx="35" cy="14" r="7" fill="#ffe7a8" stroke="#a86b22" stroke-width="2" />
-            <circle cx="33" cy="12" r="2" fill="#fff" opacity="0.8" />
+            <rect x="30.5" y="0" width="9" height="12" rx="4" fill="#f4d88c" stroke="#6e4312" stroke-width="2.2" />
+            <circle cx="35" cy="14" r="7.5" fill="#ffeba8" stroke="#6e4312" stroke-width="2.5" />
+            <circle cx="33" cy="12" r="2.2" fill="#fff" opacity="0.88" />
             <g class="pin left">
               <path
                 d="M28 16 C10 18 6 34 14 48 C20 40 22 30 32 26 Z"
-                fill="#f2c86a"
-                stroke="#a86b22"
-                stroke-width="2"
+                fill="#f6cc68"
+                stroke="#6e4312"
+                stroke-width="2.6"
                 stroke-linejoin="round"
               />
             </g>
             <g class="pin right">
               <path
                 d="M42 16 C60 18 64 34 56 48 C50 40 48 30 38 26 Z"
-                fill="#e7b84e"
-                stroke="#a86b22"
-                stroke-width="2"
+                fill="#eab846"
+                stroke="#6e4312"
+                stroke-width="2.6"
                 stroke-linejoin="round"
               />
             </g>
@@ -727,9 +732,10 @@ onUnmounted(() => {
   height: 36px;
   border-radius: 50%;
   background: radial-gradient(circle at 35% 30%, #fff8dc 0%, #f0d48a 48%, #d4a054 100%);
+  color: #6b4312;
   box-shadow:
     0 2px 0 #b8863a,
-    inset 0 1px 0 rgba(255, 255, 255, 0.75);
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
   font-size: 1.05rem;
   line-height: 1;
 }
@@ -762,32 +768,6 @@ onUnmounted(() => {
   -webkit-user-select: none;
   -webkit-touch-callout: none;
   cursor: pointer;
-}
-
-.kelp {
-  position: absolute;
-  bottom: -4px;
-  width: 54px;
-  height: 38%;
-  z-index: 2;
-  pointer-events: none;
-  background:
-    radial-gradient(ellipse at 50% 100%, transparent 40%, transparent 42%),
-    linear-gradient(#1f8f62, #146848);
-  clip-path: polygon(40% 100%, 48% 62%, 28% 48%, 52% 28%, 34% 0, 62% 22%, 70% 8%, 64% 40%, 82% 58%, 60% 70%, 68% 100%);
-  transform-origin: bottom center;
-  opacity: 0.9;
-  animation: sway 4.8s ease-in-out infinite;
-}
-
-.kelp.left {
-  left: 4px;
-}
-
-.kelp.right {
-  right: 8px;
-  animation-delay: -1.8s;
-  transform: scaleX(-1);
 }
 
 .drift {
@@ -849,68 +829,89 @@ onUnmounted(() => {
   width: 100%;
   height: 100%;
   position: relative;
+  overflow: hidden;
 }
 
 .frame img {
-  width: 64%;
-  height: 64%;
-  object-fit: contain;
+  width: 76%;
+  height: 76%;
+  object-fit: cover;
+  border-radius: 50%;
   position: relative;
   z-index: 1;
-  filter: drop-shadow(0 2px 2px rgba(20, 40, 40, 0.2));
+  box-shadow:
+    0 2px 6px rgba(14, 34, 42, 0.22),
+    inset 0 0 0 1.5px rgba(255, 255, 255, 0.85);
 }
 
 .treasure.bubble .frame {
   border-radius: 50%;
-  background: radial-gradient(circle at 32% 28%, rgba(255, 255, 255, 0.96), rgba(190, 230, 245, 0.42) 46%, rgba(120, 190, 210, 0.28) 74%);
-  border: 3px solid rgba(255, 255, 255, 0.9);
+  background: radial-gradient(circle at 32% 28%, rgba(255, 255, 255, 0.96), rgba(190, 230, 245, 0.46) 46%, rgba(120, 190, 210, 0.34) 74%);
+  border: 3px solid rgba(255, 255, 255, 0.92);
   box-shadow:
-    inset 0 -8px 12px rgba(40, 110, 140, 0.2),
-    0 8px 12px rgba(10, 40, 50, 0.2);
+    inset 0 -8px 12px rgba(40, 110, 140, 0.22),
+    0 8px 14px rgba(10, 40, 50, 0.24);
 }
 
 .treasure.bubble .frame::after {
   content: '';
   position: absolute;
-  left: 18%;
-  top: 14%;
-  width: 28%;
+  z-index: 2;
+  left: 16%;
+  top: 10%;
+  width: 32%;
   height: 16%;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.82);
-  transform: rotate(-28deg);
+  transform: rotate(-26deg);
+  pointer-events: none;
 }
 
 .treasure.shell .frame {
   background:
-    repeating-conic-gradient(from -80deg at 50% 78%, rgba(255, 248, 230, 0.55) 0 10deg, rgba(224, 164, 80, 0.15) 10deg 18deg),
+    repeating-conic-gradient(from -80deg at 50% 78%, rgba(255, 248, 230, 0.58) 0 10deg, rgba(224, 164, 80, 0.18) 10deg 18deg),
     radial-gradient(circle at 50% 72%, #fff6e4, #f0c98a 58%, #e0a45a);
   border-radius: 50% 50% 46% 46%;
-  border: 3px solid #d4a054;
+  border: 3px solid #9e651c;
   box-shadow:
-    inset 0 -8px 0 rgba(170, 100, 30, 0.2),
-    0 8px 12px rgba(40, 30, 10, 0.18);
+    inset 0 2px 0 rgba(255, 250, 235, 0.8),
+    inset 0 -7px 0 rgba(160, 92, 24, 0.24),
+    0 8px 14px rgba(24, 30, 20, 0.24);
+}
+
+.treasure.shell .frame img {
+  width: 72%;
+  height: 72%;
+  border-radius: 50%;
+  border: 2px solid #fff7e2;
 }
 
 .treasure.chest .frame {
-  background: linear-gradient(180deg, #f6d56a 0%, #e0a030 42%, #a86b22 100%);
-  border-radius: 10px 10px 12px 12px;
-  border: 3px solid #8d5520;
+  background: linear-gradient(180deg, #f8da74 0%, #e0a030 42%, #9e621c 100%);
+  border-radius: 13px 13px 15px 15px;
+  border: 3px solid #6e4312;
   box-shadow:
-    inset 0 6px 0 rgba(255, 236, 170, 0.45),
-    0 8px 12px rgba(40, 24, 8, 0.22);
+    inset 0 5px 0 rgba(255, 240, 180, 0.55),
+    0 8px 14px rgba(24, 20, 8, 0.28);
+}
+
+.treasure.chest .frame img {
+  width: 78%;
+  height: 78%;
+  border-radius: 9px;
+  border: 2px solid #fff4d2;
 }
 
 .treasure.chest .frame::before {
   content: '';
   position: absolute;
-  left: 8%;
-  right: 8%;
+  left: 6%;
+  right: 6%;
   top: 46%;
   height: 4px;
   border-radius: 3px;
   background: #f6e2a8;
-  box-shadow: 0 0 0 2px #8d5520;
+  box-shadow: 0 0 0 2px #6e4312;
 }
 
 .bit {

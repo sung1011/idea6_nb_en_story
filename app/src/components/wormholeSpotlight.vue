@@ -43,7 +43,7 @@ const stageH = ref(240)
 const dragging = ref(false)
 
 const stageRef = ref<HTMLElement | null>(null)
-const speakerSrc = computed(() => mediaUrl('games/wormhole-orchard/img/btn-speaker.webp'))
+const stageBg = computed(() => mediaUrl('games/wormhole-spotlight/img/bg.webp'))
 
 let audio: HTMLAudioElement | null = null
 let shakeTimer: ReturnType<typeof setTimeout> | null = null
@@ -56,18 +56,25 @@ let startSpot = { x: 0.5, y: 0.42 }
 let moved = false
 
 const current = computed(() => questions.value[questionIndex.value] ?? null)
-const questionLabel = computed(() => `${questionIndex.value + 1} / ${questions.value.length || 6}`)
-const radius = computed(() => Math.round(Math.max(70, Math.min(stageW.value, stageH.value) * 0.22)))
+const total = computed(() => questions.value.length || 6)
+const questionLabel = computed(() => `${Math.min(total.value, questionIndex.value + 1)} / ${total.value}`)
+const radius = computed(() => Math.round(Math.max(76, Math.min(stageW.value, stageH.value) * 0.23)))
 
-const stageVars = computed(() => ({
-  '--spot-x': `${spot.value.x * 100}%`,
-  '--spot-y': `${spot.value.y * 100}%`,
-  '--spot-r': `${radius.value}px`,
-}))
+const stageVars = computed(() => {
+  const src = stageBg.value
+  return {
+    '--spot-x': `${spot.value.x * 100}%`,
+    '--spot-y': `${spot.value.y * 100}%`,
+    '--spot-r': `${radius.value}px`,
+    ...(src ? { backgroundImage: `url("${src}")` } : {}),
+  }
+})
 
 const veilStyle = computed(() => {
   const r = radius.value
-  const mask = `radial-gradient(circle ${r}px at ${spot.value.x * 100}% ${spot.value.y * 100}%, transparent ${Math.max(0, r - 3)}px, #000 ${r}px)`
+  const inner = Math.max(0, r - 12)
+  const outer = r + 20
+  const mask = `radial-gradient(circle at ${spot.value.x * 100}% ${spot.value.y * 100}%, transparent ${inner}px, rgba(0, 0, 0, 0.52) ${r}px, #000 ${outer}px)`
   return {
     WebkitMaskImage: mask,
     maskImage: mask,
@@ -328,26 +335,42 @@ onUnmounted(() => {
         <h1>Wormhole Spotlight</h1>
         <p class="zh">虫洞探照灯</p>
       </div>
-      <span class="spacer" aria-hidden="true" />
+      <span v-if="questions.length" class="progress" aria-live="polite">
+        <span class="tray" aria-hidden="true">
+          <span
+            v-for="idx in questions.length"
+            :key="idx"
+            class="pip"
+            :class="{ lit: phase === 'done' || idx <= questionIndex }"
+          />
+        </span>
+        <span class="count">{{ questionLabel }}</span>
+      </span>
+      <span v-else class="spacer" aria-hidden="true" />
     </header>
 
     <p v-if="error" class="status error">{{ error }}</p>
     <p v-else-if="loading" class="status">Loading…</p>
 
     <div v-else class="play">
-      <div class="meta">
-        <p v-if="storyTitle" class="story">{{ storyTitle }}</p>
-        <p class="count" aria-live="polite">{{ questionLabel }}</p>
+      <div class="prompt">
         <button
           type="button"
-          class="speaker tap"
+          class="listen tap"
           aria-label="Listen again"
           title="Listen again"
           :disabled="phase === 'done'"
           @click="replay"
         >
-          <img v-if="speakerSrc" :src="speakerSrc" alt="" draggable="false" />
-          <span v-else>Listen</span>
+          <span class="medallion" aria-hidden="true">
+            <svg viewBox="0 0 20 20" width="18" height="18">
+              <path
+                fill="currentColor"
+                d="M10.8 3.2a1 1 0 0 1 1 1v11.6a1 1 0 0 1-1.64.77L5.9 13H3.4A1.6 1.6 0 0 1 1.8 11.4V8.6A1.6 1.6 0 0 1 3.4 7h2.5l4.26-3.57a1 1 0 0 1 .64-.23Zm3.55 2.9a.9.9 0 0 1 1.27.1 6.4 6.4 0 0 1 0 7.6.9.9 0 1 1-1.38-1.15 4.6 4.6 0 0 0 0-5.3.9.9 0 0 1 .11-1.25Z"
+              />
+            </svg>
+          </span>
+          <span class="listen-label">Tap to listen</span>
         </button>
       </div>
 
@@ -377,7 +400,7 @@ onUnmounted(() => {
         <div class="beam" aria-hidden="true" />
         <CorrectBurst :tick="burstTick" :text="praise" />
       </div>
-      <p class="hint">Drag the light. Tap a picture inside it.</p>
+      <p class="hint">Drag the warm flashlight beam · tap the matching picture inside it</p>
       <GameWinBanner
         v-if="phase === 'done'"
         sub="Six pictures found in the light."
@@ -391,12 +414,17 @@ onUnmounted(() => {
 
 <style scoped>
 .spotlight {
-  max-width: 720px;
+  max-width: 740px;
   margin: 0 auto;
-  background: var(--paper);
+  background: linear-gradient(168deg, #182536 0%, #1e3046 56%, #142030 100%);
+  border: 3px solid rgba(244, 198, 104, 0.48);
   border-radius: 28px;
-  box-shadow: var(--shadow);
-  padding: 22px 22px 28px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 244, 210, 0.25),
+    0 6px 0 #0e1824,
+    0 20px 44px rgba(8, 14, 24, 0.42);
+  padding: 20px 22px 26px;
+  color: #fff8e6;
 }
 
 .bar {
@@ -414,24 +442,34 @@ onUnmounted(() => {
 
 .titles h1 {
   margin: 0;
-  font-size: 1.35rem;
+  font-size: 1.36rem;
+  color: #fff8e6;
+  text-shadow: 0 1px 0 rgba(255, 214, 128, 0.35), 0 6px 14px rgba(255, 196, 86, 0.18);
 }
 
 .zh {
   margin: 2px 0 0;
-  color: var(--muted);
+  color: #b7c8df;
   font-size: 0.92rem;
+  font-weight: 600;
 }
 
 .back {
   min-height: 44px;
-  padding: 0 14px;
-  border: 2px solid var(--outline);
+  padding: 0 15px;
+  border: 2px solid rgba(244, 198, 104, 0.5);
   border-radius: 999px;
-  background: rgba(31, 138, 128, 0.14);
-  color: var(--teal-dark);
+  background: rgba(255, 255, 255, 0.11);
+  backdrop-filter: blur(8px);
+  color: #fff8e6;
   font: inherit;
-  font-weight: 700;
+  font-weight: 800;
+  box-shadow: 0 3px 0 rgba(8, 14, 24, 0.5);
+}
+
+.back:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 rgba(8, 14, 24, 0.5);
 }
 
 .back.idle {
@@ -447,62 +485,119 @@ onUnmounted(() => {
   width: 72px;
 }
 
+.progress {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  min-width: 0;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.tray {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(12, 20, 32, 0.55);
+  border: 1.5px solid rgba(244, 198, 104, 0.42);
+}
+
+.pip {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(183, 200, 223, 0.25);
+}
+
+.pip.lit {
+  background: radial-gradient(circle at 35% 32%, #fffef4 0%, #ffe078 46%, #eba020 100%);
+  box-shadow: 0 0 8px rgba(255, 214, 96, 0.92);
+}
+
+.count {
+  margin: 0;
+  font-size: 0.68rem;
+  color: #d6e2f2;
+  font-variant-numeric: tabular-nums;
+}
+
 .status {
   text-align: center;
-  color: var(--muted);
+  color: #d6e2f2;
   padding: 28px 8px;
 }
 
 .error {
-  color: var(--coral);
+  color: #ff9b9b;
 }
 
-.meta {
-  display: grid;
-  grid-template-columns: 1fr auto auto;
+.prompt {
+  display: flex;
+  justify-content: center;
+  margin: 2px 0 12px;
+}
+
+.listen {
+  display: inline-flex;
   align-items: center;
   gap: 10px;
-  margin-bottom: 10px;
+  min-height: 52px;
+  padding: 6px 20px 6px 8px;
+  border: 3px solid #d9942a;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #fffdf5 0%, #ffedc0 100%);
+  color: #5c3b12;
+  font: inherit;
+  font-weight: 800;
+  font-size: 1.08rem;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 5px 0 #9c6214,
+    0 8px 18px rgba(8, 14, 24, 0.4);
+  user-select: none;
 }
 
-.story,
-.count {
-  margin: 0;
-  color: var(--muted);
-  font-size: 0.95rem;
+.listen:active:not(:disabled) {
+  transform: translateY(4px);
+  box-shadow:
+    0 1px 0 #9c6214,
+    0 3px 8px rgba(8, 14, 24, 0.35);
 }
 
-.count {
-  font-weight: 700;
-  color: var(--teal-dark);
+.listen:disabled {
+  opacity: 0.55;
 }
 
-.speaker {
-  width: 48px;
-  height: 48px;
-  padding: 0;
-  border: 0;
-  background: transparent;
-}
-
-.speaker img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  pointer-events: none;
+.medallion {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff8dc 0%, #ffd56a 48%, #dc941c 100%);
+  color: #6b3f0e;
+  box-shadow:
+    0 2px 0 #a86a12,
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
 }
 
 .stage {
   position: relative;
   overflow: hidden;
-  height: min(62vh, 520px);
+  height: min(62vh, 500px);
   min-height: 280px;
   border-radius: 22px;
-  background:
-    radial-gradient(circle at 20% 18%, rgba(70, 90, 110, 0.35), transparent 36%),
-    linear-gradient(#1a2430, #0b1016 62%, #07090d);
-  box-shadow: inset 0 0 0 3px rgba(47, 63, 59, 0.16);
+  border: 3px solid rgba(244, 198, 104, 0.45);
+  background-color: #101b2a;
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  box-shadow:
+    inset 0 0 28px rgba(6, 10, 18, 0.5),
+    0 10px 26px rgba(6, 10, 18, 0.42);
   touch-action: none;
   user-select: none;
   cursor: grab;
@@ -514,14 +609,17 @@ onUnmounted(() => {
 
 .pic {
   position: absolute;
-  width: 34%;
+  width: 31%;
+  max-width: 168px;
   aspect-ratio: 1;
-  padding: 0;
-  border: 3px solid #fffdf7;
-  border-radius: 18px;
+  padding: 5px;
+  border: 3px solid #f5deb0;
+  border-radius: 22px;
   overflow: hidden;
-  background: #fffdf7;
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+  background: linear-gradient(180deg, #fffefb 0%, #f9ebd0 100%);
+  box-shadow:
+    0 10px 24px rgba(0, 0, 0, 0.48),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
   pointer-events: none;
 }
 
@@ -530,6 +628,7 @@ onUnmounted(() => {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  border-radius: 15px;
   pointer-events: none;
 }
 
@@ -544,15 +643,15 @@ onUnmounted(() => {
   border-color: #ffd166;
   animation: pic-glow 0.55s ease;
   box-shadow:
-    0 0 0 3px rgba(46, 196, 182, 0.9),
-    0 0 16px 4px rgba(255, 209, 102, 0.75);
+    0 0 0 3px rgba(46, 196, 182, 0.92),
+    0 0 22px 6px rgba(255, 209, 102, 0.8);
 }
 
 .veil {
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: rgba(3, 6, 10, 0.9);
+  background: rgba(6, 11, 20, 0.84);
 }
 
 .beam {
@@ -563,18 +662,21 @@ onUnmounted(() => {
   top: var(--spot-y);
   transform: translate(-50%, -50%);
   border-radius: 50%;
-  border: 3px solid rgba(255, 236, 176, 0.88);
+  background: radial-gradient(circle, rgba(255, 246, 204, 0.14) 0%, rgba(255, 224, 130, 0.06) 62%, transparent 74%);
+  border: 3px solid rgba(255, 232, 162, 0.92);
   box-shadow:
-    0 0 18px rgba(255, 236, 176, 0.35),
-    inset 0 0 22px rgba(255, 252, 230, 0.18);
+    0 0 0 2px rgba(217, 148, 42, 0.42),
+    0 0 28px rgba(255, 226, 144, 0.42),
+    inset 0 0 26px rgba(255, 248, 218, 0.24);
   pointer-events: none;
 }
 
 .hint {
   margin: 12px 0 0;
   text-align: center;
-  color: var(--muted);
+  color: #b7c8df;
   font-size: 0.9rem;
+  font-weight: 600;
 }
 
 .tap {
@@ -623,21 +725,18 @@ onUnmounted(() => {
   }
 
   .stage {
-    height: min(58vh, 460px);
+    height: min(58vh, 450px);
     min-height: 260px;
     border-radius: 18px;
   }
 
   .pic {
-    width: 38%;
+    width: 36%;
+    border-radius: 18px;
   }
 
-  .meta {
-    grid-template-columns: 1fr auto auto;
-  }
-
-  .story {
-    font-size: 0.85rem;
+  .pic img {
+    border-radius: 12px;
   }
 }
 

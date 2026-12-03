@@ -1,14 +1,32 @@
 :root {
-  --sand: #f3ead8;
-  --paper: #fffdf7;
-  --ink: #243330;
-  --muted: #5c6f6a;
-  --teal: #1f8a80;
-  --teal-dark: #146860;
-  --coral: #e06a4e;
-  --fog: #d5e0e2;
-  --outline: #2f3f3b;
-  --shadow: 0 18px 50px rgba(36, 51, 48, 0.12);
+  --sand: #f4ebda;
+  --sand-deep: #e6d8bc;
+  --paper: #fffdf8;
+  --paper-warm: #fbf4e4;
+  --cream: #f7edd6;
+  --ink: #23332f;
+  --muted: #5a6e69;
+  --teal: #1d8a7f;
+  --teal-bright: #259e92;
+  --teal-light: #e3f4f1;
+  --teal-dark: #13665e;
+  --teal-lip: #10554e;
+  --coral: #e2684b;
+  --coral-bright: #ee795c;
+  --coral-light: #fdece6;
+  --coral-dark: #b44329;
+  --coral-lip: #9b3720;
+  --gold: #f4b740;
+  --gold-light: #fff5d6;
+  --gold-dark: #9c6412;
+  --fog: #d8e4e5;
+  --outline: #2b3c38;
+  --outline-soft: rgba(43, 60, 56, 0.16);
+  --shadow: 0 20px 48px rgba(35, 51, 47, 0.13), 0 4px 12px rgba(35, 51, 47, 0.06);
+  --book-stack:
+    0 5px 0 #efe3ca,
+    0 8px 0 var(--outline),
+    0 22px 48px rgba(35, 51, 47, 0.15);
   color: var(--ink);
   font-family: 'Fredoka', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
   font-synthesis: none;
@@ -33,9 +51,10 @@ body,
 body {
   min-height: 100vh;
   background:
-    radial-gradient(900px 420px at 10% -10%, rgba(31, 138, 128, 0.16), transparent 60%),
-    radial-gradient(700px 380px at 110% 10%, rgba(224, 106, 78, 0.12), transparent 55%),
-    var(--sand);
+    radial-gradient(960px 480px at 8% -6%, rgba(29, 138, 127, 0.15), transparent 62%),
+    radial-gradient(820px 440px at 96% 6%, rgba(244, 183, 64, 0.16), transparent 58%),
+    radial-gradient(760px 460px at 85% 102%, rgba(226, 104, 75, 0.11), transparent 60%),
+    linear-gradient(180deg, #f7efe0 0%, var(--sand) 52%, #efe3cc 100%);
 }
 
 button,
@@ -46,4 +65,5 @@ input {
 button {
   cursor: pointer;
   touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }

@@ -4,7 +4,7 @@
       "id": "wormhole-orchard",
       "title": "Worm Hole Orchard",
       "titleZh": "虫洞果园",
-      "cover": "games/wormhole-orchard/img/sample-ui.webp",
+      "cover": "games/wormhole-orchard/img/cover.webp",
       "openStoryIds": [
         "flag-in-the-fog",
         "spot-the-cub",
@@ -18,7 +18,7 @@
       "id": "word-match-garden",
       "title": "Word Match Garden",
       "titleZh": "词卡小园",
-      "cover": "games/word-match-garden/img/sample-ui.webp",
+      "cover": "games/word-match-garden/img/cover.webp",
       "openStoryIds": [
         "flag-in-the-fog",
         "spot-the-cub",
@@ -32,7 +32,7 @@
       "id": "wormhole-spotlight",
       "title": "Wormhole Spotlight",
       "titleZh": "虫洞探照灯",
-      "cover": "games/wormhole-spotlight/img/sample-ui.webp",
+      "cover": "games/wormhole-spotlight/img/cover.webp",
       "openStoryIds": [
         "flag-in-the-fog",
         "spot-the-cub",

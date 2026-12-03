@@ -442,7 +442,14 @@ onUnmounted(() => {
           :aria-label="targetWord ? `Replay ${targetWord}` : 'Replay'"
           @click="replay"
         >
-          <span class="emoji" aria-hidden="true">🔊</span>
+          <span class="emoji" aria-hidden="true">
+            <svg viewBox="0 0 20 20" width="18" height="18">
+              <path
+                fill="currentColor"
+                d="M10.8 3.2a1 1 0 0 1 1 1v11.6a1 1 0 0 1-1.64.77L5.9 13H3.4A1.6 1.6 0 0 1 1.8 11.4V8.6A1.6 1.6 0 0 1 3.4 7h2.5l4.26-3.57a1 1 0 0 1 .64-.23Zm3.55 2.9a.9.9 0 0 1 1.27.1 6.4 6.4 0 0 1 0 7.6.9.9 0 1 1-1.38-1.15 4.6 4.6 0 0 0 0-5.3.9.9 0 0 1 .11-1.25Z"
+              />
+            </svg>
+          </span>
           <span class="word">{{ targetWord }}</span>
         </button>
       </div>
@@ -968,23 +975,25 @@ onUnmounted(() => {
   width: var(--badge);
   height: var(--badge);
   flex: 0 0 auto;
+  padding: 3px;
   display: grid;
   place-items: center;
-  border: 3px solid #e7c48a;
-  border-radius: 14px;
+  border: 2.5px solid #e2b874;
+  border-radius: 15px;
   background: linear-gradient(180deg, #fffefb 0%, #fff4dc 100%);
   box-shadow:
-    inset 0 0 0 2px #fff,
-    0 0 0 1.5px var(--accent, #c9813d),
-    0 4px 0 rgba(169, 103, 42, 0.28),
-    0 8px 14px rgba(110, 68, 22, 0.16);
+    inset 0 0 0 1.5px #fff,
+    0 0 0 2px var(--accent, #c9813d),
+    0 4px 0 rgba(140, 82, 28, 0.32),
+    0 8px 16px rgba(110, 68, 22, 0.18);
   overflow: hidden;
 }
 
 .badge img {
-  width: 84%;
-  height: 84%;
-  object-fit: contain;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
   pointer-events: none;
   user-select: none;
   -webkit-user-drag: none;

@@ -86,8 +86,26 @@ onUnmounted(() => {
       aria-label="Choose story"
       @click="toggle"
     >
+      <span class="book-icon" aria-hidden="true">
+        <svg viewBox="0 0 20 20" width="16" height="16">
+          <path
+            fill="currentColor"
+            d="M3.5 3.5A2 2 0 0 1 5.5 1.5h9.8a1.2 1.2 0 0 1 1.2 1.2v13.1a1.2 1.2 0 0 1-1.2 1.2H5.8a2.3 2.3 0 0 0-2.3 2.3V3.5Zm2.3 11.5h8.7v-2H5.8a1 1 0 1 0 0 2Z"
+          />
+        </svg>
+      </span>
       <span class="label">{{ currentLabel }}</span>
       <span v-if="currentTag" class="tag">{{ currentTag }}</span>
+      <svg class="chevron" :class="{ flip: open }" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+        <path
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.4"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="M4 6.2 8 10.2 12 6.2"
+        />
+      </svg>
     </button>
     <ul
       v-if="open"
@@ -105,7 +123,11 @@ onUnmounted(() => {
           :class="{ on: item.id === currentId }"
           @click="pick(item.id)"
         >
-          <span class="label">{{ index + 1 }}. {{ item.title }}</span>
+          <span class="num">{{ index + 1 }}</span>
+          <span class="opt-body">
+            <span class="label">{{ item.title }}</span>
+            <span v-if="item.titleZh" class="opt-zh">{{ item.titleZh }}</span>
+          </span>
           <span v-if="item.tag" class="tag">{{ item.tag }}</span>
         </button>
       </li>
@@ -117,7 +139,7 @@ onUnmounted(() => {
 .switcher {
   position: relative;
   z-index: 8;
-  margin: 0 0 4px;
+  margin: 0 0 8px;
   max-width: 100%;
 }
 
@@ -134,52 +156,121 @@ onUnmounted(() => {
 .current {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
   max-width: 100%;
-  padding: 6px 12px;
-  border: 3px solid #2f3f3b;
+  padding: 6px 13px 6px 11px;
+  border: 2.5px solid var(--outline);
   border-radius: 999px;
-  background: rgba(31, 138, 128, 0.12);
-  box-shadow: 0 2px 0 rgba(47, 63, 59, 0.16);
-  font-size: 0.92rem;
+  background: linear-gradient(180deg, #effaf8 0%, #d8f0ec 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 3px 0 var(--outline);
+  font-size: 0.93rem;
   line-height: 1.2;
+  transition: transform 90ms ease, box-shadow 90ms ease, background 120ms ease;
+}
+
+.current:hover {
+  background: linear-gradient(180deg, #f4fcfb 0%, #cdebe6 100%);
+}
+
+.current:active {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    0 1px 0 var(--outline);
+}
+
+.book-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--teal);
+  flex-shrink: 0;
+}
+
+.chevron {
+  flex-shrink: 0;
+  opacity: 0.78;
+  transition: transform 160ms ease;
+}
+
+.chevron.flip {
+  transform: rotate(180deg);
 }
 
 .menu {
   position: absolute;
-  top: calc(100% + 6px);
+  top: calc(100% + 8px);
   left: 0;
   z-index: 12;
-  min-width: min(280px, calc(100vw - 48px));
+  min-width: min(310px, calc(100vw - 48px));
   margin: 0;
   padding: 8px;
   list-style: none;
-  border: 3px solid #2f3f3b;
-  border-radius: 18px;
+  border: 3px solid var(--outline);
+  border-radius: 22px;
   background: var(--paper);
-  box-shadow: var(--shadow);
+  box-shadow: var(--book-stack);
+  display: grid;
+  gap: 4px;
 }
 
 .option {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   width: 100%;
   padding: 8px 12px;
   border: 0;
   border-radius: 14px;
-  font-size: 1rem;
+  font-size: 0.98rem;
+  color: var(--ink);
+  transition: background-color 120ms ease;
+}
+
+.option:hover {
+  background: var(--cream);
+}
+
+.num {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--cream);
+  border: 1.5px solid rgba(43, 60, 56, 0.22);
+  color: var(--teal-dark);
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.opt-body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
 }
 
 .label {
   min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.opt-zh {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--muted);
 }
 
 .tag {
   display: inline-flex;
   align-items: center;
   flex-shrink: 0;
-  padding: 1px 7px;
+  padding: 2px 8px;
   border-radius: 999px;
   background: rgba(20, 104, 96, 0.12);
   color: var(--muted);
@@ -191,7 +282,22 @@ onUnmounted(() => {
 }
 
 .option.on {
-  background: rgba(31, 138, 128, 0.2);
-  box-shadow: 0 0 0 3px rgba(31, 138, 128, 0.28);
+  background: var(--teal-light);
+  color: var(--teal-dark);
+  box-shadow: inset 0 0 0 2px rgba(29, 138, 127, 0.35);
+}
+
+.option.on .num {
+  background: var(--teal);
+  border-color: var(--teal-dark);
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .current,
+  .chevron,
+  .option {
+    transition: none;
+  }
 }
 </style>

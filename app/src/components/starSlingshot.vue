@@ -571,7 +571,14 @@ onUnmounted(() => {
           :aria-label="targetWord ? `Replay ${targetWord}` : 'Replay'"
           @click="replay"
         >
-          <span class="emoji" aria-hidden="true">🔊</span>
+          <span class="emoji" aria-hidden="true">
+            <svg viewBox="0 0 20 20" width="18" height="18">
+              <path
+                fill="currentColor"
+                d="M10.8 3.2a1 1 0 0 1 1 1v11.6a1 1 0 0 1-1.64.77L5.9 13H3.4A1.6 1.6 0 0 1 1.8 11.4V8.6A1.6 1.6 0 0 1 3.4 7h2.5l4.26-3.57a1 1 0 0 1 .64-.23Zm3.55 2.9a.9.9 0 0 1 1.27.1 6.4 6.4 0 0 1 0 7.6.9.9 0 1 1-1.38-1.15 4.6 4.6 0 0 0 0-5.3.9.9 0 0 1 .11-1.25Z"
+              />
+            </svg>
+          </span>
           <span class="word">{{ targetWord }}</span>
         </button>
       </div>
@@ -956,9 +963,11 @@ onUnmounted(() => {
   height: 36px;
   border-radius: 50%;
   background: radial-gradient(circle at 35% 30%, #fff8dc 0%, #ffd56a 46%, #e09a22 100%);
+  color: #6b3f0e;
   box-shadow:
-    0 0 12px rgba(255, 196, 70, 0.75),
-    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    0 2px 0 #a86a12,
+    0 0 12px rgba(255, 196, 70, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
   font-size: 1.15rem;
   line-height: 1;
 }
@@ -1028,15 +1037,16 @@ onUnmounted(() => {
   border-radius: 50%;
   transform: translate(-50%, -50%);
   background:
-    radial-gradient(circle at 32% 26%, rgba(255, 255, 255, 0.55), transparent 34%),
-    radial-gradient(circle at 72% 78%, rgba(120, 220, 255, 0.28), transparent 42%),
-    radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.14), rgba(88, 64, 160, 0.16) 72%, rgba(16, 12, 40, 0.22));
-  border: 2.5px solid rgba(255, 245, 215, 0.65);
+    radial-gradient(circle at 32% 26%, rgba(255, 255, 255, 0.58), transparent 34%),
+    radial-gradient(circle at 72% 78%, rgba(120, 220, 255, 0.34), transparent 44%),
+    radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.16), rgba(88, 64, 160, 0.2) 72%, rgba(16, 12, 40, 0.28));
+  border: 2.5px solid rgba(255, 245, 215, 0.78);
   box-shadow:
-    0 0 0 1px rgba(130, 220, 255, 0.38),
-    0 0 0 3px rgba(176, 120, 255, 0.2),
-    inset 0 0 16px rgba(190, 240, 255, 0.42),
-    inset 0 -10px 16px rgba(90, 40, 140, 0.16),
+    0 0 0 1.5px rgba(130, 220, 255, 0.42),
+    0 0 0 3.5px rgba(176, 120, 255, 0.22),
+    inset 0 0 16px rgba(190, 240, 255, 0.46),
+    inset 0 -10px 16px rgba(90, 40, 140, 0.18),
+    0 8px 20px rgba(8, 8, 28, 0.35),
     0 0 18px rgba(255, 214, 140, 0.28);
   overflow: hidden;
   pointer-events: none;
@@ -1045,20 +1055,22 @@ onUnmounted(() => {
 .bubble::before {
   content: '';
   position: absolute;
-  inset: 13%;
+  inset: 10%;
   border-radius: 50%;
   background: radial-gradient(circle at 50% 46%, #fffdf8 0%, #fff4dd 76%, #ffe7c2 100%);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.8);
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, 0.9);
 }
 
 .bubble img {
   position: absolute;
   z-index: 1;
-  left: 15%;
-  top: 16%;
-  width: 70%;
-  height: 70%;
-  object-fit: contain;
+  left: 11%;
+  top: 11%;
+  width: 78%;
+  height: 78%;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: inset 0 0 10px rgba(48, 28, 86, 0.14);
   pointer-events: none;
   user-select: none;
 }
@@ -1066,12 +1078,12 @@ onUnmounted(() => {
 .gloss {
   position: absolute;
   z-index: 2;
-  left: 16%;
-  top: 9%;
+  left: 15%;
+  top: 8%;
   width: 44%;
-  height: 26%;
+  height: 24%;
   border-radius: 50%;
-  background: linear-gradient(160deg, rgba(255, 255, 255, 0.95), rgba(255, 255, 255, 0.08) 72%);
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.05) 72%);
   transform: rotate(-20deg);
 }
 

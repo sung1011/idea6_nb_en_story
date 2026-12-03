@@ -1,5 +1,11 @@
 [
   {
+    "id": "v0.6.82",
+    "version": "0.6.82",
+    "date": "2026-12-03",
+    "summary": "Deep UI and soft-clay art upgrade across Reader, Summary, Settings, Games Toybox Hub, and all 6 practice games: unified 3D clay diorama covers, Garden flowerbed & Spotlight firefly hollow backdrops, fixed Orchard checkerboard HUD and apple-hole alignment, and circular/fitted word-art framing."
+  },
+  {
     "id": "v0.6.81",
     "version": "0.6.81",
     "date": "2026-12-02",

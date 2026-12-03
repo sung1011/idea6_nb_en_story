@@ -61,18 +61,23 @@ const starSlots = computed(() => Array.from({ length: props.maxStars }, (_, inde
   align-items: flex-start;
   justify-content: center;
   padding: 9% 14px 16px;
-  background: rgba(12, 24, 22, 0.4);
+  background: rgba(12, 24, 22, 0.42);
+  backdrop-filter: blur(2px);
+  border-radius: inherit;
   pointer-events: auto;
 }
 
 .banner {
   width: min(92%, 440px);
   text-align: center;
-  padding: 14px 16px 16px;
+  padding: 18px 20px 20px;
   border: 3px solid var(--outline);
-  border-radius: 22px;
-  background: rgba(255, 253, 247, 0.96);
-  box-shadow: var(--shadow);
+  border-radius: 26px;
+  background: linear-gradient(180deg, #fffef9 0%, #fdf2da 100%);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.92),
+    0 6px 0 var(--outline),
+    0 22px 44px rgba(12, 24, 22, 0.34);
   animation: banner-in 0.42s ease both;
 }
 
@@ -85,27 +90,32 @@ const starSlots = computed(() => Array.from({ length: props.maxStars }, (_, inde
 }
 
 .star {
-  font-size: 1.35rem;
+  font-size: 1.5rem;
   color: #d7d0c4;
 }
 
 .star.on {
-  color: #e4b43a;
-  text-shadow: 0 1px 0 rgba(110, 70, 10, 0.2);
+  color: #f4b740;
+  text-shadow: 0 2px 0 rgba(140, 84, 12, 0.28);
   animation: star-pop 0.55s ease both;
   animation-delay: calc(var(--i) * 0.08s);
 }
 
 .count {
-  margin: 0 0 4px;
-  color: var(--teal-dark);
+  display: inline-block;
+  margin: 0 0 6px;
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: var(--gold-light);
+  border: 1.5px solid rgba(156, 100, 18, 0.28);
+  color: var(--gold-dark);
   font-weight: 800;
-  font-size: 0.95rem;
+  font-size: 0.88rem;
 }
 
 .title {
   margin: 0;
-  font-size: clamp(1.45rem, 4vw, 1.85rem);
+  font-size: clamp(1.5rem, 4.2vw, 1.9rem);
   font-weight: 800;
   color: var(--teal-dark);
   line-height: 1.15;
@@ -114,35 +124,40 @@ const starSlots = computed(() => Array.from({ length: props.maxStars }, (_, inde
 .sub {
   margin: 6px 0 0;
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: 0.96rem;
+  font-weight: 600;
 }
 
 .actions {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 8px;
-  margin-top: 14px;
+  gap: 10px;
+  margin-top: 16px;
 }
 
 .primary,
 .ghost {
-  min-height: 44px;
-  min-width: 132px;
-  padding: 0 16px;
-  border: 2px solid var(--outline);
+  min-height: 46px;
+  min-width: 138px;
+  padding: 0 18px;
+  border: 2.5px solid var(--outline);
   border-radius: 999px;
   font: inherit;
-  font-weight: 700;
+  font-weight: 800;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.4),
+    0 3px 0 var(--outline);
 }
 
 .primary {
-  background: rgba(31, 138, 128, 0.18);
-  color: var(--teal-dark);
+  background: linear-gradient(180deg, #27a497 0%, var(--teal) 100%);
+  color: #fff;
+  text-shadow: 0 1px 0 rgba(10, 56, 51, 0.35);
 }
 
 .ghost {
-  background: #fff;
+  background: linear-gradient(180deg, #ffffff 0%, #f1e5ca 100%);
   color: var(--ink);
 }
 
@@ -152,7 +167,8 @@ const starSlots = computed(() => Array.from({ length: props.maxStars }, (_, inde
 
 .primary:active,
 .ghost:active {
-  transform: scale(0.97);
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--outline);
 }
 
 @keyframes banner-in {
