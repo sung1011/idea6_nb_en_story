@@ -71,6 +71,7 @@ const current = computed(() => questions.value[questionIndex.value] ?? null)
 const total = computed(() => questions.value.length)
 const targetWord = computed(() => current.value?.word ?? '')
 const stageBg = computed(() => mediaUrl('games/sub-treasure-claw/img/bg.webp'))
+const subSrc = computed(() => mediaUrl('games/sub-treasure-claw/img/sub.webp'))
 const stageStyle = computed(() => {
   const src = stageBg.value
   return src ? { backgroundImage: `url("${src}")` } : {}
@@ -457,68 +458,37 @@ onUnmounted(() => {
         ></span>
 
         <div v-if="box" class="boat" :style="subStyle" aria-hidden="true">
-          <svg class="boat-art" viewBox="0 0 220 128">
-            <defs>
-              <linearGradient id="claw-hull" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#fff09c" />
-                <stop offset="0.45" stop-color="#ffca3a" />
-                <stop offset="1" stop-color="#de8f14" />
-              </linearGradient>
-              <linearGradient id="claw-tower" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="#ffe78c" />
-                <stop offset="1" stop-color="#dc9818" />
-              </linearGradient>
-              <radialGradient id="claw-glass" cx="38%" cy="34%" r="68%">
-                <stop offset="0" stop-color="#f7fdff" />
-                <stop offset="0.48" stop-color="#89e0ec" />
-                <stop offset="1" stop-color="#186874" />
-              </radialGradient>
-            </defs>
-            <ellipse cx="108" cy="118" rx="64" ry="7" fill="rgba(10, 44, 54, 0.24)" />
-            <g transform="translate(188 83)">
-              <ellipse rx="14" ry="5" fill="#f6da8c" stroke="#6e4312" stroke-width="2.4" transform="rotate(-32)" />
-              <ellipse rx="14" ry="5" fill="#e6b652" stroke="#6e4312" stroke-width="2.4" transform="rotate(58)" />
-              <circle r="5.8" fill="#fff3c6" stroke="#6e4312" stroke-width="2.4" />
-            </g>
-            <path d="M84 56 C84 34 132 34 132 56 V66 H84 Z" fill="url(#claw-tower)" stroke="#6e4312" stroke-width="3.4" stroke-linejoin="round" />
-            <rect x="102" y="21" width="11" height="20" rx="5" fill="#e2a01e" stroke="#6e4312" stroke-width="2.6" />
-            <circle cx="107.5" cy="19" r="6.8" fill="#fff0a6" stroke="#6e4312" stroke-width="2.6" />
-            <ellipse cx="104" cy="82" rx="86" ry="34" fill="url(#claw-hull)" stroke="#6e4312" stroke-width="3.8" />
-            <ellipse cx="86" cy="69" rx="42" ry="12" fill="#fff9d2" opacity="0.78" />
-            <path d="M32 86 H168" stroke="#e2684b" stroke-width="7" stroke-linecap="round" />
-            <path d="M36 80 H150" stroke="#fff6d0" stroke-width="2.4" stroke-linecap="round" opacity="0.65" />
-            <circle cx="72" cy="80" r="17.5" fill="#d99426" stroke="#6e4312" stroke-width="3" />
-            <circle cx="72" cy="80" r="12.5" fill="url(#claw-glass)" stroke="#144e5a" stroke-width="2" />
-            <ellipse cx="67" cy="75" rx="4.4" ry="2.6" fill="#ffffff" opacity="0.9" transform="rotate(-24 67 75)" />
-            <circle cx="118" cy="74" r="2.8" fill="#7a4812" />
-            <circle cx="132" cy="78" r="2.8" fill="#7a4812" />
-            <circle cx="146" cy="82" r="2.8" fill="#7a4812" />
-            <rect x="99" y="108" width="22" height="12" rx="5" fill="#e0aa4e" stroke="#6e4312" stroke-width="2.6" />
-            <circle cx="110" cy="120" r="4.6" fill="#fff0b8" stroke="#6e4312" stroke-width="2.4" />
-          </svg>
+          <img class="boat-art" :src="subSrc" alt="" draggable="false" />
         </div>
 
         <div v-if="box" class="rig" :style="rigStyle" aria-hidden="true">
           <span class="rope"></span>
           <svg class="claw" :class="{ shut: holding }" viewBox="0 0 70 54">
-            <rect x="30.5" y="0" width="9" height="12" rx="4" fill="#f4d88c" stroke="#6e4312" stroke-width="2.2" />
-            <circle cx="35" cy="14" r="7.5" fill="#ffeba8" stroke="#6e4312" stroke-width="2.5" />
-            <circle cx="33" cy="12" r="2.2" fill="#fff" opacity="0.88" />
+            <defs>
+              <linearGradient id="claw-pin-gold" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ffe78c" />
+                <stop offset="0.5" stop-color="#f0b63a" />
+                <stop offset="1" stop-color="#c98218" />
+              </linearGradient>
+            </defs>
+            <rect x="30" y="0" width="10" height="12" rx="4.5" fill="url(#claw-pin-gold)" stroke="#532d14" stroke-width="2.6" />
+            <circle cx="35" cy="14" r="8" fill="url(#claw-pin-gold)" stroke="#532d14" stroke-width="2.8" />
+            <circle cx="32.8" cy="11.8" r="2.3" fill="#fff8dc" opacity="0.88" />
             <g class="pin left">
               <path
                 d="M28 16 C10 18 6 34 14 48 C20 40 22 30 32 26 Z"
-                fill="#f6cc68"
-                stroke="#6e4312"
-                stroke-width="2.6"
+                fill="url(#claw-pin-gold)"
+                stroke="#532d14"
+                stroke-width="2.8"
                 stroke-linejoin="round"
               />
             </g>
             <g class="pin right">
               <path
                 d="M42 16 C60 18 64 34 56 48 C50 40 48 30 38 26 Z"
-                fill="#eab846"
-                stroke="#6e4312"
-                stroke-width="2.6"
+                fill="url(#claw-pin-gold)"
+                stroke="#532d14"
+                stroke-width="2.8"
                 stroke-linejoin="round"
               />
             </g>
@@ -936,6 +906,9 @@ onUnmounted(() => {
   display: block;
   width: 100%;
   height: 100%;
+  object-fit: contain;
+  user-select: none;
+  -webkit-user-drag: none;
 }
 
 .rig {
@@ -951,11 +924,11 @@ onUnmounted(() => {
   left: 50%;
   top: 0;
   bottom: 18px;
-  width: 3px;
+  width: 3.5px;
   transform: translateX(-50%);
   border-radius: 2px;
-  background: linear-gradient(#f6e2a8, #b8863a);
-  box-shadow: 0 0 0 1px rgba(120, 70, 20, 0.25);
+  background: linear-gradient(90deg, #ffe796, #c98218);
+  box-shadow: 0 0 0 1.3px #532d14;
 }
 
 .claw {

@@ -332,28 +332,28 @@ onUnmounted(() => {
 <template>
   <article v-if="page" class="reader">
     <header class="top">
-      <div class="titles">
+      <div class="top-row">
         <StorySwitcher
           :stories="stories"
           :current-id="story.id"
           @select="emit('select', $event)"
         />
-        <h1>
-          {{ story.title }}<span v-if="story.titleZh" class="title-zh"> · {{ story.titleZh }}</span>
-        </h1>
+        <div class="top-actions">
+          <button type="button" class="practice-btn tap" aria-label="Games" @click="openPractice">
+            <svg class="game-icon" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M10 1.6 12.3 6.5l5.4.7-3.9 3.8.9 5.4L10 13.8l-4.7 2.6.9-5.4-3.9-3.8 5.4-.7L10 1.6Z"
+              />
+            </svg>
+            <span>Games</span>
+          </button>
+          <AppSettings :cache-label="cacheLabel" :cache-fade="cacheFade" />
+        </div>
       </div>
-      <div class="top-actions">
-        <button type="button" class="practice-btn tap" aria-label="Games" @click="openPractice">
-          <svg class="game-icon" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
-            <path
-              fill="currentColor"
-              d="M10 1.6 12.3 6.5l5.4.7-3.9 3.8.9 5.4L10 13.8l-4.7 2.6.9-5.4-3.9-3.8 5.4-.7L10 1.6Z"
-            />
-          </svg>
-          <span>Games</span>
-        </button>
-        <AppSettings :cache-label="cacheLabel" :cache-fade="cacheFade" />
-      </div>
+      <h1>
+        {{ story.title }}<span v-if="story.titleZh" class="title-zh"> · {{ story.titleZh }}</span>
+      </h1>
     </header>
 
     <template v-if="!onSummary">
@@ -530,15 +530,16 @@ onUnmounted(() => {
 
 .top {
   display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 12px;
+  flex-direction: column;
+  gap: 8px;
   margin-bottom: 16px;
 }
 
-.titles {
-  min-width: 0;
-  flex: 1;
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
 }
 
 .top-actions {
