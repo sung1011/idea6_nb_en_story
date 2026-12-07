@@ -37,6 +37,7 @@ function mediaManifestPlugin(): Plugin {
   const publicDir = fileURLToPath(new URL('./public', import.meta.url))
   const imagesDir = path.join(publicDir, 'images')
   const audioDir = path.join(publicDir, 'audio')
+  const gamesDir = path.join(publicDir, 'games')
   let hashes: Record<string, string> = {}
 
   function refresh() {
@@ -52,8 +53,15 @@ function mediaManifestPlugin(): Plugin {
       refresh()
       server.watcher.add(imagesDir)
       server.watcher.add(audioDir)
+      server.watcher.add(gamesDir)
       server.watcher.on('all', (_event, file) => {
-        if (!file.startsWith(imagesDir) && !file.startsWith(audioDir)) return
+        if (
+          !file.startsWith(imagesDir) &&
+          !file.startsWith(audioDir) &&
+          !file.startsWith(gamesDir)
+        ) {
+          return
+        }
         refresh()
         const mod = server.moduleGraph.getModuleById(MEDIA_RESOLVED)
         if (mod) void server.reloadModule(mod)
@@ -85,7 +93,7 @@ export default defineConfig({
         id: APP_BASE,
         name: 'Star Word Island',
         short_name: 'Star Words',
-        description: 'Star Word Island English picture-book reader: page through Flag in the Fog',
+        description: 'Interactive soft-clay English picture books and phonics practice games for kids.',
         lang: 'en',
         start_url: APP_BASE,
         scope: APP_BASE,

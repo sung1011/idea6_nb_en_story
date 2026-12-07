@@ -16,6 +16,7 @@ const force = process.argv.includes('--force')
 
 const written = parseAndWriteStories()
 const clips = []
+const seenWords = new Set()
 
 for (const item of written) {
   const story = JSON.parse(fs.readFileSync(path.join(STORIES_DIR, `${item.slug}.json`), 'utf8'))
@@ -29,10 +30,21 @@ for (const item of written) {
         rate: EN_RATE,
       })
     }
+    for (const learn of page.learnItems ?? []) {
+      const word = String(learn.word || '').trim().toLowerCase()
+      if (!word || seenWords.has(word)) continue
+      seenWords.add(word)
+      clips.push({
+        file: `games/wormhole-orchard/audio/${word}.mp3`,
+        text: word,
+        voice: EN_VOICE,
+        rate: EN_RATE,
+      })
+    }
   }
 }
 
-console.log(`story clips ${clips.length} (force=${force})`)
+console.log(`story + word clips ${clips.length} (${seenWords.size} words, force=${force})`)
 
 const python = spawn('python3', [PYTHON, PUBLIC_DIR, force ? '--force' : '--skip-existing'], {
   stdio: ['pipe', 'inherit', 'inherit'],

@@ -4,7 +4,8 @@ import hashes from 'virtual:media-manifest'
 import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
 import type { LearnItem, Story } from '@/types/story'
-import { playCorrectChime } from '@/utils/correctChime'
+import { playCorrectChime, playWrongWood } from '@/utils/correctChime'
+import { recordGameWin, recordWordHit, recordWordMiss } from '@/utils/mastery'
 import { mediaUrl } from '@/utils/mediaUrl'
 import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
 import { pickPraiseLine } from '@/utils/praiseLine'
@@ -41,6 +42,9 @@ const spot = ref({ x: 0.5, y: 0.42 })
 const stageW = ref(320)
 const stageH = ref(240)
 const dragging = ref(false)
+const itemMisses = ref(0)
+const mistakes = ref(0)
+const earnedStars = ref(3)
 
 const stageRef = ref<HTMLElement | null>(null)
 const stageBg = computed(() => mediaUrl('games/wormhole-spotlight/img/bg.webp'))
@@ -154,6 +158,7 @@ function resetSpot() {
 function enterQuestion() {
   resetSpot()
   shakingWord.value = ''
+  itemMisses.value = 0
   burstTick.value = 0
   const word = current.value?.target
   if (word) playWordAudio(word)
@@ -163,6 +168,9 @@ function dealRound() {
   clearTimers()
   stopAudio()
   shakingWord.value = ''
+  itemMisses.value = 0
+  mistakes.value = 0
+  earnedStars.value = 3
   burstTick.value = 0
   praise.value = ''
   questions.value = makeSpotlightRound(pool.value)
@@ -187,6 +195,8 @@ function goNext() {
     enterQuestion()
     return
   }
+  earnedStars.value = mistakes.value <= 1 ? 3 : mistakes.value <= 3 ? 2 : 1
+  recordGameWin(props.storyId, 'wormhole-spotlight', earnedStars.value)
   phase.value = 'done'
 }
 
@@ -194,6 +204,7 @@ function pickCard(word: string) {
   if (phase.value !== 'play' || !current.value) return
   if (word.toLowerCase() === current.value.target.toLowerCase()) {
     shakingWord.value = ''
+    recordWordHit(current.value.target)
     phase.value = 'correct'
     praise.value = pickPraiseLine()
     burstTick.value += 1
@@ -201,6 +212,11 @@ function pickCard(word: string) {
     advanceTimer = setTimeout(() => goNext(), 720)
     return
   }
+  recordWordMiss(current.value.target)
+  itemMisses.value += 1
+  mistakes.value += 1
+  playWrongWood()
+  if (itemMisses.value >= 2) playWordAudio(current.value.target)
   shakingWord.value = word
   if (shakeTimer) clearTimeout(shakeTimer)
   shakeTimer = setTimeout(() => {
@@ -390,7 +406,11 @@ onUnmounted(() => {
           v-for="card in current?.cards || []"
           :key="`${questionIndex}-${card.word}`"
           class="pic"
-          :class="{ shake: shakingWord === card.word, correct: phase === 'correct' && card.word === current?.target }"
+          :class="{
+            shake: shakingWord === card.word,
+            correct: phase === 'correct' && card.word === current?.target,
+            'hint-glow': itemMisses >= 2 && card.word === current?.target,
+          }"
           :data-word="card.word"
           :style="{ left: `${card.left}%`, top: `${card.top}%` }"
         >
@@ -404,6 +424,7 @@ onUnmounted(() => {
       <GameWinBanner
         v-if="phase === 'done'"
         sub="Six pictures found in the light."
+        :stars="earnedStars"
         :count="questions.length ? `${questions.length} pictures` : ''"
         @play-again="dealRound"
         @back="emit('back')"
@@ -645,6 +666,13 @@ onUnmounted(() => {
   box-shadow:
     0 0 0 3px rgba(46, 196, 182, 0.92),
     0 0 22px 6px rgba(255, 209, 102, 0.8);
+}
+
+.pic.hint-glow {
+  border-color: #ffe285;
+  box-shadow:
+    0 0 0 3px rgba(255, 224, 120, 0.95),
+    0 0 20px 5px rgba(255, 209, 102, 0.72);
 }
 
 .veil {

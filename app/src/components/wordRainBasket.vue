@@ -4,7 +4,8 @@ import hashes from 'virtual:media-manifest'
 import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
 import type { LearnItem, Story } from '@/types/story'
-import { playCorrectChime, warmCorrectChime } from '@/utils/correctChime'
+import { playCorrectChime, playWrongWood, warmCorrectChime } from '@/utils/correctChime'
+import { recordGameWin, recordWordHit, recordWordMiss } from '@/utils/mastery'
 import { mediaUrl } from '@/utils/mediaUrl'
 import { pickPraiseLine } from '@/utils/praiseLine'
 import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
@@ -46,6 +47,8 @@ const phase = ref<Phase>('play')
 const drops = ref<RainDrop[]>([])
 const burstTick = ref(0)
 const praise = ref('')
+const mistakes = ref(0)
+const earnedStars = ref(3)
 const basketX = ref(0)
 const tilt = ref(0)
 const bob = ref(0)
@@ -189,6 +192,8 @@ function dealRound() {
   }
   questions.value = round
   questionIndex.value = 0
+  mistakes.value = 0
+  earnedStars.value = 3
   burstTick.value = 0
   praise.value = ''
   sim = createRainSim(
@@ -203,6 +208,8 @@ function goNext() {
     beginQuestion()
     return
   }
+  earnedStars.value = mistakes.value <= 1 ? 3 : mistakes.value <= 3 ? 2 : 1
+  recordGameWin(props.storyId, 'word-rain-basket', earnedStars.value)
   phase.value = 'done'
   stopAudio()
   publish()
@@ -216,6 +223,7 @@ function replay() {
 function onRainEvent(event: RainEvent) {
   if (!mounted) return
   if (event.type === 'correct') {
+    recordWordHit(event.word)
     praise.value = pickPraiseLine()
     burstTick.value += 1
     playCorrectChime()
@@ -224,6 +232,11 @@ function onRainEvent(event: RainEvent) {
       if (mounted) goNext()
     }, RAIN_ADVANCE_MS)
     return
+  }
+  if (event.type === 'wrong') {
+    mistakes.value += 1
+    if (targetWord.value) recordWordMiss(targetWord.value)
+    playWrongWood()
   }
   if (targetWord.value) playWordAudio(targetWord.value)
 }
@@ -657,6 +670,7 @@ onUnmounted(() => {
       <GameWinBanner
         v-if="phase === 'done'"
         sub="Basket full of words!"
+        :stars="earnedStars"
         :count="`${total} caught`"
         @play-again="dealRound"
         @back="emit('back')"

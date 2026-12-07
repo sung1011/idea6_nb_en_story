@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import { computed, nextTick, onMounted, ref, watch } from 'vue'
+import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { mediaUrl } from '@/utils/mediaUrl'
+import { segmentPhonics } from '@/utils/phonics'
 
 export type GlossAnchor = Pick<DOMRect, 'top' | 'left' | 'width' | 'height' | 'bottom' | 'right'>
 
@@ -16,12 +17,44 @@ const props = defineProps<{
 }>()
 
 const imageSrc = computed(() => mediaUrl(props.image))
+const graphemes = computed(() => (props.heading ? segmentPhonics(props.heading) : []))
+const activeGrapheme = ref(-1)
+let stepTimers: number[] = []
+
+function clearStepTimers() {
+  for (const id of stepTimers) window.clearTimeout(id)
+  stepTimers = []
+  activeGrapheme.value = -1
+}
+
+function animateGraphemes() {
+  clearStepTimers()
+  const count = graphemes.value.length
+  if (count <= 1) return
+  for (let idx = 0; idx < count; idx += 1) {
+    stepTimers.push(
+      window.setTimeout(() => {
+        activeGrapheme.value = idx
+      }, idx * 170),
+    )
+  }
+  stepTimers.push(
+    window.setTimeout(() => {
+      activeGrapheme.value = -1
+    }, count * 170 + 260),
+  )
+}
 
 const emit = defineEmits<{
   chinese: []
   speakEn: []
   close: []
 }>()
+
+function onSpeakWord() {
+  animateGraphemes()
+  emit('speakEn')
+}
 
 const panelRef = ref<HTMLElement | null>(null)
 const placement = ref<'above' | 'below'>('above')
@@ -83,9 +116,21 @@ watch(
   },
 )
 
+watch(
+  () => props.playingEn,
+  (playing) => {
+    if (playing) animateGraphemes()
+  },
+)
+
 onMounted(async () => {
   await nextTick()
   positionPanel()
+  if (props.heading) animateGraphemes()
+})
+
+onUnmounted(() => {
+  clearStepTimers()
 })
 </script>
 
@@ -112,7 +157,7 @@ onMounted(async () => {
         class="word"
         :aria-pressed="playingEn"
         :aria-label="`Play ${heading}`"
-        @click="emit('speakEn')"
+        @click="onSpeakWord"
       >
         <svg class="word-ico" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
           <path
@@ -122,6 +167,19 @@ onMounted(async () => {
         </svg>
         <span>{{ heading }}</span>
       </button>
+      <div
+        v-if="graphemes.length > 1"
+        class="phonics"
+        aria-label="Phonics breakdown"
+        @click="onSpeakWord"
+      >
+        <span
+          v-for="(part, idx) in graphemes"
+          :key="`${part}-${idx}`"
+          class="phoneme"
+          :class="{ lit: activeGrapheme === idx }"
+        >{{ part }}</span>
+      </div>
       <p class="meaning" :class="{ solo: !heading }">{{ body }}</p>
       <button
         v-if="showCn"
@@ -207,6 +265,38 @@ onMounted(async () => {
 .word[aria-pressed='true'] {
   background: #fbd6c8;
   box-shadow: 0 0 0 3px rgba(226, 104, 75, 0.28);
+}
+
+.phonics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 7px 0 0 2px;
+  cursor: pointer;
+}
+
+.phoneme {
+  display: inline-grid;
+  place-items: center;
+  min-width: 24px;
+  height: 24px;
+  padding: 0 6px;
+  border-radius: 8px;
+  border: 1.5px solid rgba(43, 60, 56, 0.22);
+  background: #fffdf7;
+  color: var(--teal-dark);
+  font-size: 0.86rem;
+  font-weight: 800;
+  line-height: 1;
+  box-shadow: 0 2px 0 rgba(43, 60, 56, 0.14);
+  transition: transform 110ms ease, background 110ms ease, border-color 110ms ease;
+}
+
+.phoneme.lit {
+  transform: translateY(-2px) scale(1.08);
+  background: #ffe89e;
+  border-color: var(--outline);
+  color: #5c3708;
 }
 
 .meaning {

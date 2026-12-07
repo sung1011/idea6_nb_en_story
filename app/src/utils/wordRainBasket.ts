@@ -1,4 +1,5 @@
 import type { LearnItem } from '@/types/story'
+import { pickWeightedWords } from '@/utils/mastery'
 import { shuffleList } from '@/utils/wordMatchGarden'
 
 export const RAIN_ROUND_SIZE = 6
@@ -108,9 +109,10 @@ export function rainLook(index: number): RainLook {
 export function makeRainRound(items: LearnItem[], count = RAIN_ROUND_SIZE): RainCard[] {
   if (!items.length) return []
   const total = Math.min(count, items.length)
-  return shuffleList(items)
-    .slice(0, total)
-    .map((item) => ({ word: item.word, image: item.image || '' }))
+  return shuffleList(pickWeightedWords(items, total)).map((item) => ({
+    word: item.word,
+    image: item.image || '',
+  }))
 }
 
 export function rainMetrics(width: number, height: number): RainMetrics {

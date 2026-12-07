@@ -5,6 +5,7 @@ import { mediaUrl } from '@/utils/mediaUrl'
 const props = defineProps<{
   words: LearnItem[]
   phrases: StoryPhrase[]
+  patterns?: string[]
   playingPhrase?: string | null
   openWord?: string | null
 }>()
@@ -45,6 +46,18 @@ function isOpen(word: string) {
         <span v-if="item.gloss" class="zh">{{ item.gloss }}</span>
       </button>
     </div>
+
+    <template v-if="patterns && patterns.length">
+      <div class="sec-head sentences-head">
+        <h2>Patterns · 核心句式</h2>
+        <span class="sec-badge">{{ patterns.length }}</span>
+      </div>
+      <ul class="patterns">
+        <li v-for="pat in patterns" :key="pat" class="pattern-pill">
+          {{ pat }}
+        </li>
+      </ul>
+    </template>
 
     <div class="sec-head sentences-head">
       <h2>Sentences</h2>
@@ -179,6 +192,26 @@ h2 {
   font-size: 0.85rem;
   font-weight: 600;
   line-height: 1.2;
+}
+
+.patterns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pattern-pill {
+  padding: 7px 14px;
+  border-radius: 14px;
+  border: 2px dashed rgba(156, 100, 18, 0.42);
+  background: linear-gradient(180deg, #fffdf6 0%, #faeccd 100%);
+  color: #6b420c;
+  font-size: 0.92rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
 }
 
 .phrases {

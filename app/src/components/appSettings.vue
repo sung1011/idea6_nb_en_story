@@ -4,6 +4,7 @@ import { hardReload, useAppVersions } from '@/composables/useAppVersions'
 import { useAutoReadSetting, useReadChineseSetting } from '@/composables/useAutoRead'
 import { VOICE_SPEED_MAX, VOICE_SPEED_MIN, VOICE_SPEED_STEP, useVoiceSpeed } from '@/composables/useVoiceSpeed'
 import { clearAppStorage } from '@/utils/appStorage'
+import { useSfxSetting } from '@/utils/correctChime'
 import {
   ADD_TO_HOME_COPY,
   addToHomeKind,
@@ -25,6 +26,7 @@ const { installed, history, pending, refresh, applyUpdate, clearCaches } = useAp
 const { percent: voicePercent, setPercent: setVoicePercent, slower, faster, canSlower, canFaster } = useVoiceSpeed()
 const { enabled: autoRead, toggle: toggleAutoRead, label: autoReadLabel } = useAutoReadSetting()
 const { enabled: readChinese, toggle: toggleReadChinese, label: readChineseLabel } = useReadChineseSetting()
+const { enabled: sfxEnabled, toggle: toggleSfx, label: sfxLabel } = useSfxSetting()
 const hideAddHome = ref(false)
 const addHomeKind = ref<AddToHomeKind>('inApp')
 const addHomeHint = ref<'ios' | 'inApp' | null>(null)
@@ -233,6 +235,19 @@ onUnmounted(() => {
             @click="toggleReadChinese"
           >
             {{ readChineseLabel }}
+          </button>
+        </div>
+        <div class="auto-read">
+          <p class="setting-label">Sound effects</p>
+          <button
+            type="button"
+            class="switch"
+            role="switch"
+            :aria-checked="sfxEnabled"
+            aria-label="Sound effects"
+            @click="toggleSfx"
+          >
+            {{ sfxLabel }}
           </button>
         </div>
         <div class="voice-speed">

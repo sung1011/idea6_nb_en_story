@@ -4,7 +4,8 @@ import hashes from 'virtual:media-manifest'
 import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
 import type { LearnItem, Story } from '@/types/story'
-import { playCorrectChime, warmCorrectChime } from '@/utils/correctChime'
+import { playCorrectChime, playWrongWood, warmCorrectChime } from '@/utils/correctChime'
+import { recordGameWin, recordWordHit, recordWordMiss } from '@/utils/mastery'
 import { mediaUrl } from '@/utils/mediaUrl'
 import { pickPraiseLine } from '@/utils/praiseLine'
 import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
@@ -48,6 +49,8 @@ const bits = ref<BubbleBit[]>([])
 const burstTick = ref(0)
 const praise = ref('')
 const caught = ref(0)
+const mistakes = ref(0)
+const earnedStars = ref(3)
 const angle = ref(0)
 const rope = ref(48)
 const holding = ref(false)
@@ -211,6 +214,8 @@ function dealRound() {
   questions.value = round
   questionIndex.value = 0
   caught.value = 0
+  mistakes.value = 0
+  earnedStars.value = 3
   burstTick.value = 0
   praise.value = ''
   phase.value = 'play'
@@ -224,6 +229,8 @@ function goNext() {
     beginQuestion()
     return
   }
+  earnedStars.value = mistakes.value <= 1 ? 3 : mistakes.value <= 3 ? 2 : 1
+  recordGameWin(props.storyId, 'sub-treasure-claw', earnedStars.value)
   phase.value = 'done'
   stopAudio()
   publish()
@@ -238,6 +245,7 @@ function onClawEvent(event: ClawEvent) {
   if (!mounted || phase.value === 'done') return
   if (event.type === 'correct') {
     caught.value += 1
+    recordWordHit(event.word)
     praise.value = pickPraiseLine()
     burstTick.value += 1
     playCorrectChime()
@@ -246,6 +254,11 @@ function onClawEvent(event: ClawEvent) {
       if (mounted) goNext()
     }, CLAW_ADVANCE_MS)
     return
+  }
+  if (event.type === 'wrong') {
+    mistakes.value += 1
+    if (targetWord.value) recordWordMiss(targetWord.value)
+    playWrongWood()
   }
   if (targetWord.value) playWordAudio(targetWord.value)
 }
@@ -501,6 +514,7 @@ onUnmounted(() => {
       <GameWinBanner
         v-if="phase === 'done'"
         sub="Treasure hauled aboard!"
+        :stars="earnedStars"
         :count="`${caught} found`"
         @play-again="dealRound"
         @back="emit('back')"

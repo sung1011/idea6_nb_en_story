@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, onMounted } from 'vue'
+import { playWinFanfare } from '@/utils/correctChime'
 import { pickPraiseLine } from '@/utils/praiseLine'
 
 const props = withDefaults(
@@ -24,6 +25,10 @@ const emit = defineEmits<{
 const title = pickPraiseLine()
 const showStars = computed(() => typeof props.stars === 'number' && props.maxStars > 0)
 const starSlots = computed(() => Array.from({ length: props.maxStars }, (_, index) => index + 1))
+
+onMounted(() => {
+  playWinFanfare()
+})
 </script>
 
 <template>

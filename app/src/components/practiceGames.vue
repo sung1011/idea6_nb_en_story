@@ -2,6 +2,7 @@
 import { computed, onMounted, ref } from 'vue'
 import type { StoryIndexEntry } from '@/types/storyIndex'
 import { parseGamesIndex, type GameIndexEntry } from '@/types/games'
+import { getGameStars, getStoryTotalStars } from '@/utils/mastery'
 import { mediaUrl } from '@/utils/mediaUrl'
 
 const props = defineProps<{
@@ -19,12 +20,22 @@ const error = ref('')
 
 const story = computed(() => props.stories.find((item) => item.id === props.storyId))
 
+const openGameIds = computed(() =>
+  games.value.filter((item) => isOpen(item)).map((item) => item.id),
+)
+
+const totalStars = computed(() => getStoryTotalStars(props.storyId, openGameIds.value))
+
 function gamesUrl(file: string) {
   return `${import.meta.env.BASE_URL}games/${file}`
 }
 
 function isOpen(game: GameIndexEntry) {
   return game.openStoryIds.includes(props.storyId)
+}
+
+function starsFor(gameId: string) {
+  return getGameStars(props.storyId, gameId)
 }
 
 onMounted(async () => {
@@ -50,7 +61,11 @@ onMounted(async () => {
           {{ story.title }}<span v-if="story.titleZh" class="sub-zh"> · {{ story.titleZh }}</span>
         </p>
       </div>
-      <span class="spacer" aria-hidden="true" />
+      <div v-if="totalStars.max > 0" class="star-tally" :aria-label="`${totalStars.earned} of ${totalStars.max} stars earned`">
+        <span class="tally-ico" aria-hidden="true">★</span>
+        <span>{{ totalStars.earned }}/{{ totalStars.max }}</span>
+      </div>
+      <span v-else class="spacer" aria-hidden="true" />
     </header>
 
     <p v-if="error" class="status error">{{ error }}</p>
@@ -67,6 +82,13 @@ onMounted(async () => {
         >
           <span class="cover-wrap">
             <img class="cover" :src="mediaUrl(game.cover)" :alt="game.title" loading="lazy" />
+            <span
+              v-if="isOpen(game) && starsFor(game.id) > 0"
+              class="card-stars"
+              :aria-label="`${starsFor(game.id)} of 3 stars`"
+            >
+              <span v-for="n in 3" :key="n" class="cs" :class="{ lit: n <= starsFor(game.id) }">★</span>
+            </span>
           </span>
           <span class="meta">
             <span class="meta-text">
@@ -152,6 +174,32 @@ onMounted(async () => {
   width: 84px;
 }
 
+.star-tally {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 82px;
+  min-height: 38px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 2px solid var(--outline);
+  background: linear-gradient(180deg, #fffdf4 0%, #fae6b6 100%);
+  color: #6b420c;
+  font-size: 0.88rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 2.5px 0 var(--outline);
+}
+
+.tally-ico {
+  color: #e69d18;
+  font-size: 1rem;
+  line-height: 1;
+}
+
 .status {
   text-align: center;
   color: var(--muted);
@@ -211,6 +259,7 @@ onMounted(async () => {
 }
 
 .cover-wrap {
+  position: relative;
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
@@ -231,6 +280,31 @@ onMounted(async () => {
 
 .card:not(:disabled):hover .cover {
   transform: scale(1.03);
+}
+
+.card-stars {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(255, 253, 245, 0.94);
+  border: 2px solid var(--outline);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  line-height: 1;
+}
+
+.cs {
+  font-size: 0.85rem;
+  color: #d7d0c2;
+}
+
+.cs.lit {
+  color: #f4b740;
+  text-shadow: 0 1px 0 rgba(140, 84, 12, 0.35);
 }
 
 .meta {

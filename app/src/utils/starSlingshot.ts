@@ -1,4 +1,5 @@
 import type { LearnItem } from '@/types/story'
+import { pickWeightedWords } from '@/utils/mastery'
 import { shuffleList } from '@/utils/wordMatchGarden'
 
 export const SLINGSHOT_QUESTION_COUNT = 6
@@ -89,7 +90,7 @@ export function makeSlingshotRound(
 ): SlingshotQuestion[] {
   if (items.length < SLINGSHOT_MIN_WORDS) return []
   const total = Math.min(count, items.length)
-  const targets = shuffleList(items).slice(0, total)
+  const targets = shuffleList(pickWeightedWords(items, total))
   const questions: SlingshotQuestion[] = []
   for (const target of targets) {
     const key = target.word.toLowerCase()

@@ -1,4 +1,5 @@
 import { computed, nextTick, onMounted, onUnmounted, ref, watch, type Ref } from 'vue'
+import hashes from 'virtual:media-manifest'
 import type { Story, StoryPage } from '@/types/story'
 import { mediaUrl } from '@/utils/mediaUrl'
 
@@ -25,9 +26,29 @@ function uniqueUrls(urls: Array<string | null | undefined>): string[] {
   return list
 }
 
+function timingsRelFromAudio(audioEn: string | null | undefined): string {
+  const clean = String(audioEn || '').trim().replace(/^\//, '')
+  const slash = clean.lastIndexOf('/')
+  if (slash <= 0) return ''
+  const rel = `${clean.slice(0, slash)}/timings.json`
+  return hashes[rel] ? rel : ''
+}
+
 export function pageWarmUrls(page: StoryPage): string[] {
-  const urls = [mediaUrl(page.image), mediaUrl(page.audioEn)]
-  for (const item of page.learnItems ?? []) urls.push(mediaUrl(item.image))
+  const timingsRel = timingsRelFromAudio(page.audioEn)
+  const urls = [
+    mediaUrl(page.image),
+    mediaUrl(page.audioEn),
+    timingsRel ? mediaUrl(timingsRel) : '',
+  ]
+  for (const item of page.learnItems ?? []) {
+    urls.push(mediaUrl(item.image))
+    const wordKey = String(item.word || '').trim().toLowerCase()
+    const wordAudioRel = wordKey ? `games/wormhole-orchard/audio/${wordKey}.mp3` : ''
+    if (wordAudioRel && hashes[wordAudioRel]) {
+      urls.push(mediaUrl(wordAudioRel))
+    }
+  }
   return uniqueUrls(urls)
 }
 

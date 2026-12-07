@@ -4,7 +4,8 @@ import hashes from 'virtual:media-manifest'
 import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
 import type { LearnItem, Story } from '@/types/story'
-import { playCorrectChime, warmCorrectChime } from '@/utils/correctChime'
+import { playCorrectChime, playWrongWood, warmCorrectChime } from '@/utils/correctChime'
+import { recordGameWin, recordWordHit, recordWordMiss } from '@/utils/mastery'
 import { mediaUrl } from '@/utils/mediaUrl'
 import { pickPraiseLine } from '@/utils/praiseLine'
 import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
@@ -53,6 +54,8 @@ const shakingWord = ref('')
 const poppedWord = ref('')
 const burstTick = ref(0)
 const praise = ref('')
+const mistakes = ref(0)
+const earnedStars = ref(3)
 const stageW = ref(0)
 const stageH = ref(0)
 const aiming = ref(false)
@@ -251,6 +254,8 @@ function dealRound() {
   }
   questions.value = round
   questionIndex.value = 0
+  mistakes.value = 0
+  earnedStars.value = 3
   burstTick.value = 0
   praise.value = ''
   beginQuestion()
@@ -262,6 +267,8 @@ function goNext() {
     beginQuestion()
     return
   }
+  earnedStars.value = mistakes.value <= 1 ? 3 : mistakes.value <= 4 ? 2 : 1
+  recordGameWin(props.storyId, 'star-slingshot', earnedStars.value)
   phase.value = 'done'
   poppedWord.value = ''
   shakingWord.value = ''
@@ -285,6 +292,7 @@ function resolveHit(word: string) {
   if (word.toLowerCase() === target.toLowerCase()) {
     poppedWord.value = word
     shakingWord.value = ''
+    recordWordHit(target)
     phase.value = 'correct'
     praise.value = pickPraiseLine()
     burstTick.value += 1
@@ -294,6 +302,9 @@ function resolveHit(word: string) {
     }, 700)
     return
   }
+  mistakes.value += 1
+  if (target) recordWordMiss(target)
+  playWrongWood()
   shakingWord.value = word
   phase.value = 'aim'
   parkStar()
@@ -794,6 +805,7 @@ onUnmounted(() => {
       <GameWinBanner
         v-if="phase === 'done'"
         sub="Every bubble popped!"
+        :stars="earnedStars"
         :count="`${total} stars`"
         @play-again="dealRound"
         @back="emit('back')"

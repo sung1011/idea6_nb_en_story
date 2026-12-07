@@ -541,11 +541,12 @@ function writeStoriesIndex(stories) {
   const index = ordered.map((id) => {
     const story = byId.get(id)
     const tag = String(STORY_TAGS[id] ?? '').trim()
-    /** @type {{ id: string, title: string, titleZh: string, tag?: string }} */
+    /** @type {{ id: string, title: string, titleZh: string, pageCount: number, tag?: string }} */
     const entry = {
       id: story.id,
       title: story.title,
       titleZh: story.titleZh || '',
+      pageCount: story.pageCount,
     }
     if (tag) entry.tag = tag
     return entry

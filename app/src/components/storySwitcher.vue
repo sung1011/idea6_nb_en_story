@@ -2,6 +2,7 @@
 import { computed, onMounted, onUnmounted, ref } from 'vue'
 import hashes from 'virtual:media-manifest'
 import type { StoryIndexEntry } from '@/types/storyIndex'
+import { getStoryProgress } from '@/utils/mastery'
 import { mediaUrl } from '@/utils/mediaUrl'
 
 const props = defineProps<{
@@ -15,6 +16,21 @@ const emit = defineEmits<{
 
 const open = ref(false)
 const rootRef = ref<HTMLElement | null>(null)
+const shelfLeftPx = ref(0)
+
+function updateShelfOffset() {
+  const el = rootRef.value
+  if (!el || typeof window === 'undefined') {
+    shelfLeftPx.value = 0
+    return
+  }
+  const vw = window.innerWidth
+  const margin = vw <= 520 ? 28 : 24
+  const shelfW = vw <= 520 ? vw - 56 : Math.min(530, vw - 56)
+  const rect = el.getBoundingClientRect()
+  const maxLeft = vw - margin - shelfW
+  shelfLeftPx.value = Math.round(Math.min(0, Math.max(margin - rect.left, maxLeft - rect.left)))
+}
 
 const currentIndex = computed(() => {
   const idx = props.stories.findIndex((item) => item.id === props.currentId)
@@ -35,15 +51,23 @@ const currentTag = computed(() => {
 })
 
 function coverSrc(id: string): string {
+  const thumb = `images/${id}/cover-sm.webp`
+  if (hashes[thumb]) return mediaUrl(thumb)
   const rel = `images/${id}/p01.webp`
   if (!hashes[rel]) return ''
   return mediaUrl(rel)
 }
 
+function progressFor(item: StoryIndexEntry) {
+  return getStoryProgress(item.id, item.pageCount)
+}
+
 const currentCover = computed(() => (currentStory.value ? coverSrc(currentStory.value.id) : ''))
 
 function toggle() {
-  open.value = !open.value
+  const next = !open.value
+  if (next) updateShelfOffset()
+  open.value = next
 }
 
 function close() {
@@ -70,14 +94,20 @@ function onKey(event: KeyboardEvent) {
   }
 }
 
+function onResize() {
+  if (open.value) updateShelfOffset()
+}
+
 onMounted(() => {
   window.addEventListener('pointerdown', onPointerDown)
   window.addEventListener('keydown', onKey)
+  window.addEventListener('resize', onResize)
 })
 
 onUnmounted(() => {
   window.removeEventListener('pointerdown', onPointerDown)
   window.removeEventListener('keydown', onKey)
+  window.removeEventListener('resize', onResize)
 })
 </script>
 
@@ -127,7 +157,7 @@ onUnmounted(() => {
 
     <div v-if="open" class="shelf-backdrop" aria-hidden="true" @click="close" />
 
-    <div v-if="open" class="shelf-wrap">
+    <div v-if="open" class="shelf-wrap" :style="{ left: `${shelfLeftPx}px` }">
       <div class="shelf-head">
         <span class="shelf-title">Storybook Shelf · 故事书架</span>
         <span class="shelf-count">{{ stories.length }} books</span>
@@ -157,14 +187,25 @@ onUnmounted(() => {
                 draggable="false"
               />
               <span class="num">{{ index + 1 }}</span>
+              <span v-if="progressFor(item).completed" class="done-pill" aria-label="Completed">★ Done</span>
               <span v-if="item.id === currentId" class="reading-pill">Reading</span>
+              <span
+                v-if="progressFor(item).percent > 0 && !progressFor(item).completed"
+                class="read-bar"
+                aria-hidden="true"
+              >
+                <span class="read-fill" :style="{ width: `${progressFor(item).percent}%` }" />
+              </span>
             </span>
             <span class="opt-body">
               <span class="opt-title-row">
                 <span class="label">{{ item.title }}</span>
                 <span v-if="item.tag" class="tag">{{ item.tag }}</span>
               </span>
-              <span v-if="item.titleZh" class="opt-zh">{{ item.titleZh }}</span>
+              <span class="opt-sub-row">
+                <span v-if="item.titleZh" class="opt-zh">{{ item.titleZh }}</span>
+                <span v-if="item.pageCount" class="opt-pages">{{ item.pageCount }}p</span>
+              </span>
             </span>
           </button>
         </li>
@@ -379,6 +420,21 @@ onUnmounted(() => {
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.16);
 }
 
+.done-pill {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ffe28a 0%, #eca527 100%);
+  border: 1.5px solid #532d14;
+  color: #4a280a;
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
 .reading-pill {
   position: absolute;
   bottom: 6px;
@@ -392,6 +448,22 @@ onUnmounted(() => {
   font-weight: 800;
   letter-spacing: 0.02em;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.24);
+}
+
+.read-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.65);
+}
+
+.read-fill {
+  display: block;
+  height: 100%;
+  border-radius: 0 999px 999px 0;
+  background: linear-gradient(90deg, #27a497, var(--teal-dark));
 }
 
 .opt-body {
@@ -418,10 +490,25 @@ onUnmounted(() => {
   text-overflow: ellipsis;
 }
 
+.opt-sub-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
 .opt-zh {
   font-size: 0.78rem;
   font-weight: 600;
   color: var(--muted);
+}
+
+.opt-pages {
+  flex-shrink: 0;
+  font-size: 0.68rem;
+  font-weight: 700;
+  color: rgba(43, 60, 56, 0.55);
+  font-variant-numeric: tabular-nums;
 }
 
 .tag {

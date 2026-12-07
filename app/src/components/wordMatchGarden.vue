@@ -4,7 +4,8 @@ import hashes from 'virtual:media-manifest'
 import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
 import type { LearnItem, Story } from '@/types/story'
-import { playCorrectChime } from '@/utils/correctChime'
+import { playCorrectChime, playWrongWood } from '@/utils/correctChime'
+import { recordGameWin, recordWordHit, recordWordMiss } from '@/utils/mastery'
 import { mediaUrl } from '@/utils/mediaUrl'
 import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
 import { pickPraiseLine } from '@/utils/praiseLine'
@@ -38,6 +39,8 @@ const matchingIds = ref<string[]>([])
 const phase = ref<Phase>('play')
 const burstTick = ref(0)
 const praise = ref('')
+const mistakes = ref(0)
+const earnedStars = ref(3)
 
 let audio: HTMLAudioElement | null = null
 let shakeTimer: ReturnType<typeof setTimeout> | null = null
@@ -116,6 +119,8 @@ function dealRound() {
   matchingIds.value = []
   burstTick.value = 0
   praise.value = ''
+  mistakes.value = 0
+  earnedStars.value = 3
   const picked = pickWordCards(pool.value)
   tiles.value = makeGardenTiles(picked)
   cleared.value = new Set()
@@ -146,6 +151,7 @@ function tileById(id: string | null) {
 function finishMatch(first: GardenTile, second: GardenTile) {
   selectedId.value = null
   matchingIds.value = [first.id, second.id]
+  recordWordHit(first.word)
   praise.value = pickPraiseLine()
   burstTick.value += 1
   playCorrectChime()
@@ -156,12 +162,19 @@ function finishMatch(first: GardenTile, second: GardenTile) {
     cleared.value = next
     matchingIds.value = []
     selectedId.value = null
-    if (next.size >= tiles.value.length) phase.value = 'done'
+    if (next.size >= tiles.value.length) {
+      earnedStars.value = mistakes.value <= 2 ? 3 : mistakes.value <= 5 ? 2 : 1
+      recordGameWin(props.storyId, 'word-match-garden', earnedStars.value)
+      phase.value = 'done'
+    }
   }, 480)
 }
 
 function mismatch(first: GardenTile, second: GardenTile) {
   selectedId.value = null
+  mistakes.value += 1
+  recordWordMiss(first.word)
+  playWrongWood()
   shakingIds.value = [first.id, second.id]
   shakeTimer = setTimeout(() => {
     shakingIds.value = []
@@ -295,6 +308,7 @@ onUnmounted(() => {
       <GameWinBanner
         v-if="phase === 'done'"
         sub="Every word found its picture."
+        :stars="earnedStars"
         :count="pairCount ? `${pairCount} pairs` : ''"
         @play-again="dealRound"
         @back="emit('back')"

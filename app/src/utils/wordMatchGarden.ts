@@ -1,4 +1,5 @@
 import type { LearnItem, Story } from '@/types/story'
+import { pickWeightedWords } from '@/utils/mastery'
 
 export const WORD_MATCH_PAIR_LIMIT = 6
 export const WORD_MATCH_MIN_PAIRS = 2
@@ -43,7 +44,7 @@ export function shuffleList<T>(list: T[]): T[] {
 }
 
 export function pickWordCards(items: LearnItem[], limit = WORD_MATCH_PAIR_LIMIT): LearnItem[] {
-  return shuffleList(items).slice(0, Math.min(limit, items.length))
+  return shuffleList(pickWeightedWords(items, Math.min(limit, items.length)))
 }
 
 export function makeGardenTiles(items: LearnItem[]): GardenTile[] {

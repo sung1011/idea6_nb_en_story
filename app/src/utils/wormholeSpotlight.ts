@@ -1,4 +1,5 @@
 import type { LearnItem } from '@/types/story'
+import { pickWeightedWords } from '@/utils/mastery'
 import { collectWordCards, shuffleList } from '@/utils/wordMatchGarden'
 
 export const SPOTLIGHT_QUESTION_COUNT = 6
@@ -36,7 +37,7 @@ export function makeSpotlightRound(
   count = SPOTLIGHT_QUESTION_COUNT,
 ): SpotlightQuestion[] {
   if (items.length < SPOTLIGHT_MIN_WORDS) return []
-  const targets = shuffleList(items)
+  const targets = shuffleList(pickWeightedWords(items, Math.min(count, items.length)))
   const questions: SpotlightQuestion[] = []
   for (let i = 0; i < count; i += 1) {
     const target = targets[i % targets.length]

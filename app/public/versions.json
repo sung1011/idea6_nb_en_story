@@ -1,5 +1,11 @@
 [
   {
+    "id": "v0.6.84",
+    "version": "0.6.84",
+    "date": "2026-12-06",
+    "summary": "Full-dimension upgrade: 82/82 neural word MP3s across reader and games, phonics sound-it-out tiles, persistent reading bars & game star badges with adaptive review weighting, swipe page-turning, iPad landscape two-page spread, URL History back stack, async game code-splitting, complete offline warmup, and automated story-doctor + Vitest CI checks."
+  },
+  {
     "id": "v0.6.83",
     "version": "0.6.83",
     "date": "2026-12-03",

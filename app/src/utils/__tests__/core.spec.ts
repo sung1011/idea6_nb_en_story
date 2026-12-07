@@ -1,0 +1,144 @@
+import { beforeEach, describe, expect, it } from 'vitest'
+import { asWordCues, followWordAt } from '@/utils/followCue'
+import {
+  getGameStars,
+  getStoryProgress,
+  markStoryCompleted,
+  pickWeightedWords,
+  recordGameWin,
+  recordStoryVisit,
+  recordWordGloss,
+  recordWordHit,
+  recordWordMiss,
+  resetMasteryForTests,
+  wordPracticeWeight,
+} from '@/utils/mastery'
+import { parseEnSegments } from '@/utils/parseEn'
+import { segmentPhonics } from '@/utils/phonics'
+import { clawMetrics, makeClawRound } from '@/utils/subTreasureClaw'
+import { collectWordCards, makeGardenTiles } from '@/utils/wordMatchGarden'
+
+describe('segmentPhonics', () => {
+  it('segments CVC, blends, digraphs, and doubled endings cleanly', () => {
+    expect(segmentPhonics('map')).toEqual(['m', 'a', 'p'])
+    expect(segmentPhonics('flag')).toEqual(['f', 'l', 'a', 'g'])
+    expect(segmentPhonics('fish')).toEqual(['f', 'i', 'sh'])
+    expect(segmentPhonics('deck')).toEqual(['d', 'e', 'ck'])
+    expect(segmentPhonics('hill')).toEqual(['h', 'i', 'll'])
+    expect(segmentPhonics('cook')).toEqual(['c', 'oo', 'k'])
+    expect(segmentPhonics('fence')).toEqual(['f', 'e', 'n', 'ce'])
+  })
+})
+
+describe('mastery & adaptive weighting', () => {
+  beforeEach(() => {
+    resetMasteryForTests()
+  })
+
+  it('tracks story reading progress and completion', () => {
+    expect(getStoryProgress('flag-in-the-fog', 22).completed).toBe(false)
+    recordStoryVisit('flag-in-the-fog', 11, 22)
+    expect(getStoryProgress('flag-in-the-fog', 22).percent).toBe(50)
+    markStoryCompleted('flag-in-the-fog', 22)
+    const done = getStoryProgress('flag-in-the-fog', 22)
+    expect(done.completed).toBe(true)
+    expect(done.percent).toBe(100)
+  })
+
+  it('retains highest earned game stars per story', () => {
+    expect(getGameStars('spot-the-cub', 'wormhole-orchard')).toBe(0)
+    recordGameWin('spot-the-cub', 'wormhole-orchard', 2)
+    expect(getGameStars('spot-the-cub', 'wormhole-orchard')).toBe(2)
+    recordGameWin('spot-the-cub', 'wormhole-orchard', 1)
+    expect(getGameStars('spot-the-cub', 'wormhole-orchard')).toBe(2)
+    recordGameWin('spot-the-cub', 'wormhole-orchard', 3)
+    expect(getGameStars('spot-the-cub', 'wormhole-orchard')).toBe(3)
+  })
+
+  it('boosts practice weight for missed or newly-glossed words and lowers mastered words', () => {
+    const base = wordPracticeWeight('sand')
+    recordWordGloss('flag')
+    expect(wordPracticeWeight('flag')).toBeGreaterThan(base)
+
+    recordWordMiss('sack')
+    recordWordMiss('sack')
+    expect(wordPracticeWeight('sack')).toBeGreaterThan(wordPracticeWeight('flag'))
+
+    recordWordHit('map')
+    recordWordHit('map')
+    recordWordHit('map')
+    expect(wordPracticeWeight('map')).toBeLessThan(base)
+
+    const items = [{ word: 'map' }, { word: 'sack' }, { word: 'sand' }]
+    const picked = pickWeightedWords(items, 2, () => 0.45)
+    expect(picked).toHaveLength(2)
+    expect(new Set(picked.map((x) => x.word)).size).toBe(2)
+  })
+})
+
+describe('followCue & parseEnSegments', () => {
+  it('matches spoken word indices at audio timestamps', () => {
+    const cues = asWordCues([
+      [0, 300, 0],
+      [320, 620, 1],
+      [650, 1000, 2],
+    ])
+    expect(cues).toHaveLength(3)
+    expect(followWordAt(cues, 150)).toBe(0)
+    expect(followWordAt(cues, 450)).toBe(1)
+    expect(followWordAt(cues, 800)).toBe(2)
+  })
+
+  it('highlights bolded target words and assigns word indices', () => {
+    const segs = parseEnSegments('An old **map** is by the **sand**.', ['map', 'sand'])
+    const highlighted = segs.filter((s) => s.highlight).map((s) => s.text)
+    expect(highlighted).toEqual(['map', 'sand'])
+  })
+})
+
+describe('game round & geometry helpers', () => {
+  it('builds balanced word/picture pairs and submarine pivot geometry', () => {
+    const cards = collectWordCards({
+      id: 'test',
+      title: 'Test',
+      titleZh: '',
+      version: 'v1',
+      label: '',
+      scene: '',
+      structure: '',
+      notes: '',
+      source: '',
+      pageCount: 1,
+      pages: [
+        {
+          id: 'P01',
+          index: 1,
+          en: 'A **map** and **flag**.',
+          zh: '',
+          pattern: 'There is a ___ .',
+          focusWord: 'map',
+          focusNote: '',
+          focusRaw: '',
+          knowledge: '',
+          gloss: '地图',
+          highlights: ['map', 'flag'],
+          learnItems: [
+            { word: 'map', gloss: '地图', image: 'images/flag-in-the-fog/words/map.webp' },
+            { word: 'flag', gloss: '旗子', image: 'images/flag-in-the-fog/words/flag.webp' },
+          ],
+          image: null,
+          audioEn: null,
+          phrase: 'a map',
+          phraseZh: '',
+        },
+      ],
+    })
+    expect(cards).toHaveLength(2)
+    expect(makeGardenTiles(cards)).toHaveLength(4)
+    expect(makeClawRound(cards, 6)).toHaveLength(2)
+
+    const m = clawMetrics(400, 480)
+    expect(m.pivotX).toBe(200)
+    expect(m.pivotY).toBeGreaterThan(m.subTop)
+  })
+})

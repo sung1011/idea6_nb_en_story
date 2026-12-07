@@ -1,4 +1,5 @@
 import { onMounted, onUnmounted, ref, watch, type Ref } from 'vue'
+import hashes from 'virtual:media-manifest'
 import type { StoryPage } from '@/types/story'
 import { asWordCues, followWordAt, type WordCue } from '@/utils/followCue'
 import { mediaUrl } from '@/utils/mediaUrl'
@@ -352,8 +353,29 @@ export function usePageSpeech(page: Ref<StoryPage | undefined>) {
     systemSpeak(text, lang, token, done, speed)
   }
 
+  function wordAudioSrc(word: string): string {
+    const key = word.trim().toLowerCase()
+    if (!key) return ''
+    const rel = `games/wormhole-orchard/audio/${key}.mp3`
+    return hashes[rel] ? mediaUrl(rel) : ''
+  }
+
   function playWord(word: string) {
-    playDevice(word, 'en')
+    const spokenEn = plainSpeakText(word)
+    if (!spokenEn) return
+    const src = wordAudioSrc(spokenEn)
+    if (!src) {
+      playDevice(spokenEn, 'en')
+      return
+    }
+    stopShared()
+    clearNarrateLock()
+    const token = seq
+    playingLang.value = null
+    playingWord.value = spokenEn
+    followIndex.value = null
+    playingPhrase.value = null
+    playFile(src, spokenEn, 'en', token, () => clearPlaying(token), voiceRate.value)
   }
 
   function playWordThenZh(word: string, zh?: string | null) {
@@ -380,6 +402,11 @@ export function usePageSpeech(page: Ref<StoryPage | undefined>) {
         playingLang.value = 'zh'
         systemSpeak(spokenZh, 'zh', token, done, 1, true)
       }, PHRASE_GAP_MS)
+    }
+    const src = wordAudioSrc(spokenEn)
+    if (src) {
+      playFile(src, spokenEn, 'en', token, afterEn, voiceRate.value)
+      return
     }
     systemSpeak(spokenEn, 'en', token, afterEn, 1, true)
   }

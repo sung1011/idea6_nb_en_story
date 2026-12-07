@@ -2,6 +2,8 @@
 import { computed, onMounted, onUnmounted, ref, toRef, watch } from 'vue'
 import type { LearnItem, Story, StoryPhrase } from '@/types/story'
 import type { StoryIndexEntry } from '@/types/storyIndex'
+import { playPageFlip } from '@/utils/correctChime'
+import { markStoryCompleted, recordStoryVisit, recordWordGloss } from '@/utils/mastery'
 import { parseEnSegments } from '@/utils/parseEn'
 import { useStoryProgress } from '@/composables/useStoryProgress'
 import { usePageSpeech } from '@/composables/usePageSpeech'
@@ -26,6 +28,7 @@ const emit = defineEmits<{
 const pageCount = computed(() => props.story.pageCount || props.story.pages.length)
 const { pageIndex, ready, next, prev, restart } = useStoryProgress(props.story.id, pageCount.value)
 const onSummary = ref(false)
+const turnDir = ref<'next' | 'prev'>('next')
 const { cacheLabel, cacheFade, nextPageLoading } = useStoryPreload(toRef(props, 'story'), pageIndex)
 
 const page = computed(() => {
@@ -87,6 +90,24 @@ const summaryPhrases = computed(() => {
   }
   return items
 })
+const summaryPatterns = computed(() => {
+  const seen = new Set<string>()
+  const list: string[] = []
+  for (const storyPage of props.story.pages) {
+    const raw = String(storyPage.pattern || '').trim()
+    if (!raw || raw === '—' || raw === '-') continue
+    for (const part of raw.split(/\s*\/\s*/)) {
+      const clean = part.trim()
+      if (!clean || !clean.includes('_')) continue
+      const key = clean.toLowerCase()
+      if (seen.has(key)) continue
+      seen.add(key)
+      list.push(clean)
+      if (list.length >= 8) return list
+    }
+  }
+  return list
+})
 const canPrev = computed(() => onSummary.value || pageIndex.value > 1)
 const canNext = computed(() => !onSummary.value)
 const prevEnabled = computed(() => canPrev.value && !pageNarrating.value)
@@ -109,6 +130,7 @@ function openGloss(word: string, event: Event) {
   const target = event.currentTarget as HTMLElement | null
   if (target) glossAnchor.value = target.getBoundingClientRect()
   openLearn.value = item
+  recordWordGloss(item.word)
   playWordThenZh(item.word, item.gloss)
 }
 
@@ -227,9 +249,12 @@ function onKey(event: KeyboardEvent) {
 
 function goNext() {
   if (pageNarrating.value || onSummary.value) return
+  turnDir.value = 'next'
+  playPageFlip()
   if (pageIndex.value >= pageCount.value) {
     closePanels()
     onSummary.value = true
+    markStoryCompleted(props.story.id, pageCount.value)
     return
   }
   next()
@@ -237,16 +262,21 @@ function goNext() {
 
 function goPrev() {
   if (pageNarrating.value) return
+  turnDir.value = 'prev'
   if (onSummary.value) {
+    playPageFlip()
     closePanels()
     onSummary.value = false
     return
   }
+  if (pageIndex.value > 1) playPageFlip()
   prev()
 }
 
 function goRestart() {
   if (pageNarrating.value) return
+  turnDir.value = 'prev'
+  playPageFlip()
   closePanels()
   onSummary.value = false
   restart()
@@ -254,9 +284,45 @@ function goRestart() {
 
 function goLast() {
   if (pageNarrating.value) return
+  turnDir.value = 'next'
+  playPageFlip()
   closePanels()
   onSummary.value = false
   pageIndex.value = pageCount.value
+}
+
+const SWIPE_MIN_X = 48
+const SWIPE_MAX_MS = 700
+let swipeStart: { id: number; x: number; y: number; t: number } | null = null
+
+function onSwipeStart(event: PointerEvent) {
+  if (!event.isPrimary) return
+  if (event.pointerType === 'mouse' && event.button !== 0) return
+  const target = event.target as HTMLElement | null
+  if (target?.closest('button, a, input, [data-gloss-panel]')) return
+  swipeStart = {
+    id: event.pointerId,
+    x: event.clientX,
+    y: event.clientY,
+    t: performance.now(),
+  }
+}
+
+function onSwipeCancel() {
+  swipeStart = null
+}
+
+function onSwipeEnd(event: PointerEvent) {
+  if (!swipeStart || event.pointerId !== swipeStart.id) return
+  const dx = event.clientX - swipeStart.x
+  const dy = event.clientY - swipeStart.y
+  const dt = performance.now() - swipeStart.t
+  swipeStart = null
+  if (dt > SWIPE_MAX_MS) return
+  if (Math.abs(dx) < SWIPE_MIN_X || Math.abs(dx) < Math.abs(dy) * 1.8) return
+  if (pageNarrating.value) return
+  if (dx < 0) goNext()
+  else goPrev()
 }
 
 const NAV_HOLD_MS = 500
@@ -312,6 +378,16 @@ watch(
   },
 )
 
+watch(
+  () => [ready.value, pageIndex.value, onSummary.value] as const,
+  ([isReady, idx, summary]) => {
+    if (!isReady) return
+    recordStoryVisit(props.story.id, idx, pageCount.value)
+    if (summary) markStoryCompleted(props.story.id, pageCount.value)
+  },
+  { immediate: true },
+)
+
 onMounted(() => {
   window.addEventListener('keydown', onKey)
   window.addEventListener('pointerdown', onPointerDown)
@@ -330,7 +406,14 @@ onUnmounted(() => {
 </script>
 
 <template>
-  <article v-if="page" class="reader">
+  <article
+    v-if="page"
+    class="reader"
+    :class="{ 'is-summary': onSummary }"
+    @pointerdown="onSwipeStart"
+    @pointerup="onSwipeEnd"
+    @pointercancel="onSwipeCancel"
+  >
     <header class="top">
       <div class="top-row">
         <StorySwitcher
@@ -357,12 +440,14 @@ onUnmounted(() => {
     </header>
 
     <template v-if="!onSummary">
-      <PagePlaceholder
-        :page-index="page.index"
-        :image="page.image"
-      />
+      <div :key="page.id" class="art-pane" :class="`turn-${turnDir}`">
+        <PagePlaceholder
+          :page-index="page.index"
+          :image="page.image"
+        />
+      </div>
 
-      <section class="copy">
+      <section :key="`copy-${page.id}`" class="copy" :class="`turn-${turnDir}`">
         <div class="line en" :class="{ playing: playingLang === 'en' }">
           <button
             v-if="showChinese"
@@ -436,6 +521,7 @@ onUnmounted(() => {
       v-else
       :words="summaryWords"
       :phrases="summaryPhrases"
+      :patterns="summaryPatterns"
       :playing-phrase="playingPhrase"
       :open-word="openLearn?.word"
       @open-word="openSummaryWord"
@@ -1043,6 +1129,111 @@ h1 {
     min-height: 62px;
     min-width: 148px;
     font-size: 1.15rem;
+  }
+}
+
+/* iPad / Tablet & Laptop Landscape Open-Book Two-Page Spread */
+@media (min-width: 1080px) and (max-height: 840px) {
+  .reader:not(.is-summary) {
+    max-width: 1120px;
+    padding: 20px 28px 22px;
+    display: grid;
+    grid-template-columns: minmax(0, 1.16fr) minmax(0, 1fr);
+    grid-template-rows: auto 1fr auto;
+    column-gap: 32px;
+    row-gap: 0;
+    background:
+      linear-gradient(
+        90deg,
+        transparent calc(53.7% - 14px),
+        rgba(120, 96, 62, 0.08) calc(53.7% - 1px),
+        rgba(43, 60, 56, 0.16) 53.7%,
+        rgba(255, 255, 255, 0.7) calc(53.7% + 2px),
+        transparent calc(53.7% + 16px)
+      ),
+      linear-gradient(180deg, #fffefb 0%, var(--paper) 64%, #fcf6e8 100%);
+  }
+
+  .reader:not(.is-summary) .top {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 14px;
+  }
+
+  .reader:not(.is-summary) .top-row {
+    order: 2;
+  }
+
+  .reader:not(.is-summary) .top h1 {
+    order: 1;
+    font-size: 1.65rem;
+  }
+
+  .reader:not(.is-summary) .art-pane {
+    grid-column: 1;
+    grid-row: 2 / 4;
+    align-self: center;
+  }
+
+  .reader:not(.is-summary) .copy {
+    grid-column: 2;
+    grid-row: 2;
+    padding: 6px 0 12px;
+    align-self: center;
+  }
+
+  .reader:not(.is-summary) .line.en {
+    font-size: 1.62rem;
+  }
+
+  .reader:not(.is-summary) .nav {
+    grid-column: 2;
+    grid-row: 3;
+    align-self: end;
+    margin-top: 8px;
+  }
+}
+
+.art-pane.turn-next,
+.copy.turn-next {
+  animation: page-in-next 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.art-pane.turn-prev,
+.copy.turn-prev {
+  animation: page-in-prev 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes page-in-next {
+  0% {
+    opacity: 0.72;
+    transform: translateX(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes page-in-prev {
+  0% {
+    opacity: 0.72;
+    transform: translateX(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .art-pane.turn-next,
+  .copy.turn-next,
+  .art-pane.turn-prev,
+  .copy.turn-prev {
+    animation: none;
   }
 }
 </style>

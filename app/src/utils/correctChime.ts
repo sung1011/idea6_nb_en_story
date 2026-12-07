@@ -1,6 +1,40 @@
+import { computed, ref } from 'vue'
+import { SFX_ENABLED_KEY } from '@/utils/appStorage'
+
 let ctx: AudioContext | null = null
 
 type AudioContextCtor = typeof AudioContext
+
+const sfxEnabled = ref(readStoredSfx())
+
+function readStoredSfx(): boolean {
+  if (typeof localStorage === 'undefined') return true
+  const raw = localStorage.getItem(SFX_ENABLED_KEY)
+  if (raw === '0' || raw === 'false') return false
+  return true
+}
+
+function persistSfx(value: boolean) {
+  if (typeof localStorage === 'undefined') return
+  try {
+    localStorage.setItem(SFX_ENABLED_KEY, value ? '1' : '0')
+  } catch {
+    /* ignore quota */
+  }
+}
+
+export function useSfxSetting() {
+  function setEnabled(next: boolean) {
+    sfxEnabled.value = next
+    persistSfx(next)
+  }
+  return {
+    enabled: sfxEnabled,
+    setEnabled,
+    toggle: () => setEnabled(!sfxEnabled.value),
+    label: computed(() => (sfxEnabled.value ? 'On' : 'Off')),
+  }
+}
 
 function sharedContext(): AudioContext | null {
   if (typeof window === 'undefined') return null
@@ -16,13 +50,20 @@ function sharedContext(): AudioContext | null {
   return ctx
 }
 
-function strike(audio: AudioContext, freq: number, when: number, dur: number) {
+function strike(
+  audio: AudioContext,
+  freq: number,
+  when: number,
+  dur: number,
+  wave: OscillatorType = 'triangle',
+  peak = 0.12,
+) {
   const osc = audio.createOscillator()
   const gain = audio.createGain()
-  osc.type = 'triangle'
+  osc.type = wave
   osc.frequency.setValueAtTime(freq, when)
   gain.gain.setValueAtTime(0.0001, when)
-  gain.gain.exponentialRampToValueAtTime(0.12, when + 0.012)
+  gain.gain.exponentialRampToValueAtTime(peak, when + 0.012)
   gain.gain.exponentialRampToValueAtTime(0.0001, when + dur)
   osc.connect(gain)
   gain.connect(audio.destination)
@@ -34,27 +75,14 @@ function strike(audio: AudioContext, freq: number, when: number, dur: number) {
   }
 }
 
-/** Resume the shared context during a pointer gesture so a later chime is allowed to play. */
-export function warmCorrectChime(): void {
-  try {
-    const audio = sharedContext()
-    if (!audio || audio.state === 'running') return
-    void audio.resume().catch(() => {})
-  } catch {
-    /* autoplay or unsupported */
-  }
-}
-
-/** Soft two-note chime (C6 → E6). Swallows autoplay and unsupported errors. */
-export function playCorrectChime(): void {
+function withRunningAudio(run: (audio: AudioContext) => void) {
+  if (!sfxEnabled.value) return
   try {
     const audio = sharedContext()
     if (!audio) return
     const fire = () => {
       try {
-        const now = audio.currentTime + 0.01
-        strike(audio, 1046.5, now, 0.09)
-        strike(audio, 1318.51, now + 0.09, 0.09)
+        run(audio)
       } catch {
         /* ignore */
       }
@@ -67,4 +95,53 @@ export function playCorrectChime(): void {
   } catch {
     /* autoplay or unsupported */
   }
+}
+
+/** Resume the shared context during a pointer gesture so a later chime is allowed to play. */
+export function warmCorrectChime(): void {
+  if (!sfxEnabled.value) return
+  try {
+    const audio = sharedContext()
+    if (!audio || audio.state === 'running') return
+    void audio.resume().catch(() => {})
+  } catch {
+    /* autoplay or unsupported */
+  }
+}
+
+/** Soft two-note chime (C6 → E6). Swallows autoplay and unsupported errors. */
+export function playCorrectChime(): void {
+  withRunningAudio((audio) => {
+    const now = audio.currentTime + 0.01
+    strike(audio, 1046.5, now, 0.09, 'triangle', 0.12)
+    strike(audio, 1318.51, now + 0.09, 0.1, 'triangle', 0.12)
+  })
+}
+
+/** Gentle marimba low double-tap (E4 → C4) for wrong picks without harsh buzzer stress. */
+export function playWrongWood(): void {
+  withRunningAudio((audio) => {
+    const now = audio.currentTime + 0.01
+    strike(audio, 329.63, now, 0.075, 'sine', 0.09)
+    strike(audio, 261.63, now + 0.07, 0.095, 'sine', 0.08)
+  })
+}
+
+/** Celebratory warm 4-note pentatonic arpeggio (C5 → E5 → G5 → C6) on round victory. */
+export function playWinFanfare(): void {
+  withRunningAudio((audio) => {
+    const now = audio.currentTime + 0.015
+    const notes = [523.25, 659.25, 783.99, 1046.5]
+    notes.forEach((freq, idx) => {
+      strike(audio, freq, now + idx * 0.085, idx === 3 ? 0.24 : 0.11, 'triangle', 0.11)
+    })
+  })
+}
+
+/** Whisper-soft paper tick when turning story pages via swipe or button. */
+export function playPageFlip(): void {
+  withRunningAudio((audio) => {
+    const now = audio.currentTime + 0.005
+    strike(audio, 587.33, now, 0.04, 'sine', 0.04)
+  })
 }

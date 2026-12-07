@@ -2,31 +2,37 @@
   {
     "id": "flag-in-the-fog",
     "title": "Flag in the Fog",
-    "titleZh": "雾里的旗"
+    "titleZh": "雾里的旗",
+    "pageCount": 22
   },
   {
     "id": "spot-the-cub",
     "title": "Spot the Cub",
-    "titleZh": "找小豹"
+    "titleZh": "找小豹",
+    "pageCount": 23
   },
   {
     "id": "a-lot-of-dots",
     "title": "A Lot of Dots!",
-    "titleZh": "点点大乱画"
+    "titleZh": "点点大乱画",
+    "pageCount": 24
   },
   {
     "id": "the-big-tug",
     "title": "The Big Tug!",
-    "titleZh": "沙漠大拔河"
+    "titleZh": "沙漠大拔河",
+    "pageCount": 25
   },
   {
     "id": "one-hundred-steps",
     "title": "One Hundred Steps!",
-    "titleZh": "一百级台阶！"
+    "titleZh": "一百级台阶！",
+    "pageCount": 24
   },
   {
     "id": "mia-can-cook",
     "title": "Mia Can Cook!",
-    "titleZh": "Mia 会做饭了！"
+    "titleZh": "Mia 会做饭了！",
+    "pageCount": 24
   }
 ]

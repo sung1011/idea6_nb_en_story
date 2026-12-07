@@ -3,7 +3,8 @@ import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
 import type { OrchardChapter, OrchardItem } from '@/types/games'
-import { playCorrectChime } from '@/utils/correctChime'
+import { playCorrectChime, playWrongWood } from '@/utils/correctChime'
+import { recordGameWin, recordWordHit, recordWordMiss } from '@/utils/mastery'
 import { mediaUrl } from '@/utils/mediaUrl'
 import { pickPraiseLine } from '@/utils/praiseLine'
 
@@ -30,6 +31,9 @@ const pickedChoice = ref<string | null>(null)
 const pulseStar = ref(0)
 const praise = ref('')
 const burstTick = ref(0)
+const itemMisses = ref(0)
+const totalMistakes = ref(0)
+const earnedStars = ref(3)
 
 let audio: HTMLAudioElement | null = null
 let advanceTimer: ReturnType<typeof setTimeout> | null = null
@@ -68,7 +72,7 @@ function shuffleChoices(choices: string[]) {
   const next = [...choices]
   for (let i = next.length - 1; i > 0; i -= 1) {
     const j = Math.floor(Math.random() * (i + 1))
-    ;[next[i], next[j]] = [next[j], next[i]]
+    ;[next[i], next[j]] = [next[j]!, next[i]!]
   }
   return next
 }
@@ -90,6 +94,7 @@ function enterItem(next: OrchardItem) {
   bloom.value = false
   pickedChoice.value = null
   pulseStar.value = 0
+  itemMisses.value = 0
   shuffled.value = shuffleChoices(next.choices)
   phase.value = 'listen'
   playHear(next.hear)
@@ -109,6 +114,8 @@ function playAgain() {
   roundIndex.value = 0
   itemIndex.value = 0
   stars.value = 0
+  totalMistakes.value = 0
+  earnedStars.value = 3
   praise.value = ''
   burstTick.value = 0
   enterItem(first)
@@ -140,6 +147,8 @@ function goNext() {
   }
   pickedChoice.value = null
   pulseStar.value = 0
+  earnedStars.value = totalMistakes.value <= 1 ? 3 : totalMistakes.value <= 3 ? 2 : 1
+  recordGameWin(props.storyId, 'wormhole-orchard', earnedStars.value)
   phase.value = 'done'
 }
 
@@ -147,6 +156,7 @@ function choose(choice: string) {
   if (phase.value !== 'choose' || !item.value) return
   if (choice === item.value.answer) {
     pickedChoice.value = choice
+    recordWordHit(item.value.hear)
     if (stars.value < 3) {
       stars.value += 1
       pulseStar.value = stars.value
@@ -160,6 +170,11 @@ function choose(choice: string) {
     advanceTimer = setTimeout(() => goNext(), 650)
     return
   }
+  recordWordMiss(item.value.hear)
+  itemMisses.value += 1
+  totalMistakes.value += 1
+  playWrongWood()
+  if (itemMisses.value >= 2) playHear(item.value.hear)
   phase.value = 'wrong'
   shaking.value = true
   shakeTimer = setTimeout(() => {
@@ -258,7 +273,11 @@ onUnmounted(() => {
             :key="`${round?.id}-${itemIndex}-${choice}`"
             type="button"
             class="leaf tap"
-            :class="{ whole: isWhole, 'leaf-correct': phase === 'correct' && pickedChoice === choice }"
+            :class="{
+              whole: isWhole,
+              'leaf-correct': phase === 'correct' && pickedChoice === choice,
+              'leaf-hint': itemMisses >= 2 && choice === item?.answer,
+            }"
             :style="{ backgroundImage: `url(${leafBg})` }"
             :disabled="phase === 'done' || (phase !== 'choose' && phase !== 'wrong')"
             :aria-label="`Choose ${choice}`"
@@ -275,7 +294,7 @@ onUnmounted(() => {
         <GameWinBanner
           v-if="phase === 'done'"
           sub="All three fruit rounds are complete."
-          :stars="stars"
+          :stars="earnedStars"
           @play-again="playAgain"
           @back="emit('back')"
         />
@@ -536,6 +555,23 @@ onUnmounted(() => {
 
 .leaf.leaf-correct {
   animation: leaf-bounce 0.45s ease;
+}
+
+.leaf.leaf-hint {
+  filter:
+    drop-shadow(0 0 10px rgba(255, 224, 112, 0.95))
+    drop-shadow(0 5px 5px rgba(22, 46, 16, 0.34));
+  animation: leaf-hint-pulse 1.1s ease-in-out infinite;
+}
+
+@keyframes leaf-hint-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: translateY(-3px) scale(1.06);
+  }
 }
 
 .leaf-text {

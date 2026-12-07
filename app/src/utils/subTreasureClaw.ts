@@ -1,4 +1,5 @@
 import type { LearnItem } from '@/types/story'
+import { pickWeightedWords } from '@/utils/mastery'
 import { shuffleList } from '@/utils/wordMatchGarden'
 
 export const CLAW_ROUND_SIZE = 6
@@ -101,9 +102,10 @@ function sameWord(a: string, b: string) {
 export function makeClawRound(items: LearnItem[], count = CLAW_ROUND_SIZE): ClawCard[] {
   if (!items.length) return []
   const total = Math.min(count, items.length)
-  return shuffleList(items)
-    .slice(0, total)
-    .map((item) => ({ word: item.word, image: item.image || '' }))
+  return shuffleList(pickWeightedWords(items, total)).map((item) => ({
+    word: item.word,
+    image: item.image || '',
+  }))
 }
 
 export function clawMetrics(width: number, height: number): ClawMetrics {
