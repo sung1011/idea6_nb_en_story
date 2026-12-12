@@ -1,201 +1,216 @@
-# 故事 6 · Mia Can Cook!（Mia 会做饭了！）· 第 6 章 · v1 正文
+# 故事 6 · Mia Can Cook!（Mia 会做饭了！）· 第 6 章 · v2
 
-> 场景：日间厨房（果酱罐、大 jug、吐司、果汁）→ 袋破 jam 洒 → 朋友各加一点救场 → 小宴 → jog 送 Nan  
-> 角色：Mia（主角）；新角色：帽帽 Cap（芥末黄软檐帽、青绿 T 恤、奶油围裙、青绿靴）；Nan（接第5章）  
-> 结构：第一次做饭请朋友吃果酱吐司 → Cap 教 tap 计时 → 袋 rip、sad → 石头汤式每人加一点 → jam jet 揭盖 → clap glad → jog 送 Nan  
-> 篇幅：24 页 · 每页英文 ≤ 11 词 · 一般现在时 · 画面不写字  
+> 场景：明亮日间厨房（水槽洗莓果 → 湿纸袋破 → 小狗帕普叼新鲜莓果救场 → 熬红果酱冒泡、蒸汽小喷柱 → 热吐司配果汁小宴）→ 阳光山坡小路 → 奶奶山顶木屋门廊
+> 角色：Mia（主角，固定穿搭）；Ben（好友，接第1–2章）；新角色：帽帽 Cap（芥末黄软檐帽、青绿 T 恤、奶油围裙、青绿靴）；小狗 Pup（白色、一只棕耳朵、蓝项圈，米娅自己的小狗，接第3章）；奶奶 Nan（接第5章）
+> 结构：立目标给奶奶做红果酱 → Ben 带莓果、Cap 来帮忙 → 洗湿装回纸袋、受潮撕破、米娅难过 → Pup 探头、Cap 设无害小篮子陷阱 → 反转：Pup 蹦过陷阱叼来新鲜莓果救场 → 众人加果熬酱、敲节拍、热气喷柱揭盖 → 热吐司蘸果酱、大水壶倒果汁、鼓掌欢呼 → 打包慢跑上山坡送奶奶
+> 篇幅：24 页 · 每页英文 ≤ 9 词 · 一般现在时 · 画面不写字
 
 ---
 
 ### P01
-正文: Mia cooks for the first time!（米娅第一次做饭啦。）
-主练句式: ___ cooks for the first time!
-辅词: —
-知识点: 开场：第一次下厨
+正文: Mia wants to cook red **jam** for Nan!（米娅想给奶奶做红果酱！）
+主练句式: Mia wants to cook ___ for Nan!
+辅词: jam（第6章 第3课）
+知识点: 开篇立目标：亲手给奶奶做红果酱
+释义: 果酱
 
 ---
 
 ### P02
-正文: Friends come for **jam** toast.（朋友们来吃果酱吐司。）
-主练句式: Friends come for ___ toast.
-辅词: jam（第6章 第3课）
-知识点: 立目标：请朋友吃 jam toast
+正文: Ben brings sweet red berries in a bag.（本用纸袋拎来甜甜的红莓果。）
+主练句式: Ben brings ___ in a bag.
+辅词: —
+知识点: 伏笔：装满红莓果的牛皮纸袋
 
 ---
 
 ### P03
-正文: Mia gets a red **jam** jar.（米娅拿出红色果酱罐。）
-主练句式: Mia gets a red ___ jar.
-辅词: jam（第6章 第3课）
-知识点: 道具：红 jam 罐
+正文: A little cook in a **cap** comes to help.（戴帽子的小厨师帽帽来帮忙。）
+主练句式: A little cook in a ___ comes to help.
+辅词: cap（第6章 第2课）
+知识点: 新角色 Cap 出场
+释义: 帽子
 
 ---
 
 ### P04
-正文: A big **jug** sits by the cups.（大罐子摆在杯子旁。）
-主练句式: A big ___ sits by the cups.
-辅词: jug（第6章 第3课）
-知识点: 道具：jug
+正文: "Wash the berries first!" says **Cap**.（“先把莓果洗干净！”帽帽说。）
+主练句式: Wash the ___ first!
+辅词: cap（第6章 第2课）
+知识点: 因果铺垫：洗莓果导致变湿
 
 ---
 
 ### P05
-正文: **Dip**, dip! Mia dips in the **jam**.（蘸一蘸！米娅蘸果酱。）
-主练句式: Dip, dip!
-辅词: dip（第6章 第1课）；jam（第6章 第3课）
-知识点: Can you dip it?
+正文: The berries are **wet**. Mia puts them back.（莓果湿漉漉的。米娅把它们放回袋子。）
+主练句式: The berries are ___.
+辅词: wet（第6章 第4课）
+知识点: wet；湿莓果放回纸袋，袋底悄悄洇湿
+释义: 湿的
 
 ---
 
 ### P06
-正文: **Tip** the **jug**. **Sip**, sip!（倾斜罐子。啜一口！）
-主练句式: Tip the ___. Sip, sip!
-辅词: tip · sip（第6章 第1课）；jug（第6章 第3课）
-知识点: tip / sip
+正文: Oh no! The **wet** bag **rip**s. **Rip**!（糟了！湿纸袋破了。嘶啦！）
+主练句式: The wet bag ___.
+辅词: wet（第6章 第4课）；rip（第6章 第1课）
+知识点: 真实物理因果：湿纸袋受潮撕破
+释义: 撕破
 
 ---
 
 ### P07
-正文: A little cook in a **cap** helps.（戴帽子的小厨师来帮忙。）
-主练句式: A little cook in a ___.
-辅词: cap（第6章 第2课）
-知识点: 新角色 Cap 出场
+正文: Red berries roll all over the floor!（红莓果滚得满地都是！）
+主练句式: Red berries roll all over the ___!
+辅词: —
+知识点: 挫折落地：莓果滚落地板不能入锅
 
 ---
 
 ### P08
-正文: "**Tap**, tap for time," says **Cap**.（“点点计时。”帽帽说。）
-主练句式: Tap, tap for time.
-辅词: tap · cap（第6章 第2课）
-知识点: Cap 教计时
+正文: Mia is **sad**. "No **jam** for Nan?"（米娅好难过。“奶奶没果酱吃了吗？”）
+主练句式: Mia is ___.
+辅词: sad（第6章 第4课）；jam（第6章 第3课）
+知识点: sad；情感低点回扣给奶奶的承诺
+释义: 难过
 
 ---
 
 ### P09
-正文: **Tap**! The toast is **hot**.（点！吐司热乎乎。）
-主练句式: The toast is ___.
-辅词: tap（第6章 第2课）；hot（第6章 第4课）
-知识点: hot toast
+正文: Look! Pup peeks in at the berries.（快看！小狗帕普探头看着莓果。）
+主练句式: Look! Pup peeks in at the ___.
+辅词: —
+知识点: 米娅自己的宠物小狗 Pup 登场（接第3章）
 
 ---
 
 ### P10
-正文: Oh no! The bag **rip**s. **Rip**!（糟了！袋子破了。撕裂！）
-主练句式: The bag rips.
-辅词: rip（第6章 第1课）
-知识点: 软挫折：袋破
+正文: **Cap** sets a soft basket **trap**.（帽帽支起一个软软的小篮子陷阱。）
+主练句式: Cap sets a soft ___ trap.
+辅词: cap · trap（第6章 第2课）
+知识点: 喜剧误会：Cap 设无伤害卡通小篮子陷阱防小狗添乱
+释义: 小陷阱
 
 ---
 
 ### P11
-正文: **Jam** drops. Mia is **sad**.（果酱掉了。米娅好难过。）
-主练句式: Mia is ___.
-辅词: jam（第6章 第3课）；sad（第6章 第4课）
-知识点: sad
+正文: Pup hops past the **trap** with fresh berries!（帕普蹦过小陷阱，叼来一篮新鲜莓果！）
+主练句式: Pup hops past the ___!
+辅词: trap（第6章 第2课）
+知识点: 喜剧反转：小狗不仅没捣乱，反而叼来干净新鲜莓果救场
 
 ---
 
 ### P12
-正文: **Wet** **jam** on the floor. Oh!（地上湿湿的果酱。哎呀！）
-主练句式: Wet ___ on the floor.
-辅词: wet（第6章 第4课）；jam（第6章 第3课）
-知识点: wet jam
+正文: Mia smiles. Ben and **Cap** add sweet berries too.（米娅笑了。本和帽帽也添了甜甜的莓果。）
+主练句式: Ben and Cap add ___ too.
+辅词: cap（第6章 第2课）
+知识点: 破涕为笑，大家一起添上新鲜莓果
 
 ---
 
 ### P13
-正文: A mouse peeks near a **trap**.（小老鼠在捕鼠器旁偷看。）
-主练句式: A mouse peeks near a ___.
-辅词: trap（第6章 第2课）
-知识点: 软惊吓：trap（不伤）
+正文: **Tip** the berries in the pot. **Tip**, tip!（把莓果倒进锅里。倒呀倒！）
+主练句式: Tip the ___ in the pot.
+辅词: tip（第6章 第1课）
+知识点: tip；正式开始下厨熬果酱
+释义: 倾斜
 
 ---
 
 ### P14
-正文: Each friend adds a little!（每人加一点！）
-主练句式: Each friend adds a little!
-辅词: —
-知识点: 石头汤呼喊：救场
+正文: **Tap**, tap! **Cap** **tap**s a beat to stir.（哒哒哒！帽帽敲着节拍一起搅拌。）
+主练句式: Tap, tap!
+辅词: tap · cap（第6章 第2课）
+知识点: tap；敲木勺打节奏欢乐搅拌
+释义: 轻敲
 
 ---
 
 ### P15
-正文: Friends **tip** in **jam** and bread.（朋友们倒进果酱和面包。）
-主练句式: Friends tip in ___.
-辅词: tip（第6章 第1课）；jam（第6章 第3课）
-知识点: 众人加法
+正文: The pot is **hot**. The red **jam** bubbles!（锅热乎乎的。红果酱咕嘟咕嘟冒泡啦！）
+主练句式: The pot is ___.
+辅词: hot（第6章 第4课）；jam（第6章 第3课）
+知识点: hot；真正熬煮果酱的过程
+释义: 热
 
 ---
 
 ### P16
-正文: **Cap** **tap**s. **Dip** the toast!（帽帽点点。蘸吐司！）
-主练句式: Dip the toast!
-辅词: cap · tap（第6章 第2课）；dip（第6章 第1课）
-知识点: 重来：dip toast
+正文: Puff! A sweet steam **jet** lifts the lid!（噗嗤！一股香甜的蒸汽小喷柱顶起锅盖！）
+主练句式: A sweet steam ___ lifts the lid!
+辅词: jet（第6章 第3课）
+知识点: jet＝蒸汽小喷柱，香甜安全又充满魔法感
+释义: 喷柱
 
 ---
 
 ### P17
-正文: Lift the lid. A **jam** **jet**!（揭开盖子。果酱香气小喷！）
-主练句式: A jam jet!
-辅词: jam · jet（第6章 第3课）
-知识点: jet＝揭盖香气小喷
+正文: Red **jam**! Mia spoons it on **hot** toast.（红果酱做好啦！米娅把它舀在热吐司上。）
+主练句式: Mia spoons it on ___ toast.
+辅词: jam（第6章 第3课）；hot（第6章 第4课）
+知识点: 成果呈现：自制红果酱涂热吐司
 
 ---
 
 ### P18
-正文: **Hot** toast. **Sip** the juice!（热吐司。啜一口果汁！）
-主练句式: Sip the juice!
-辅词: hot（第6章 第4课）；sip（第6章 第1课）
-知识点: hot / sip
+正文: **Dip**, dip! Ben and **Cap** **dip** in the **jam**.（蘸一蘸！本和帽帽蘸着果酱吃。）
+主练句式: Dip, dip!
+辅词: dip（第6章 第1课）；jam（第6章 第3课）
+知识点: dip；一起品尝
+释义: 蘸
 
 ---
 
 ### P19
-正文: The feast is ready. Yum!（宴席好了。好吃！）
-主练句式: The feast is ready.
-辅词: —
-知识点: 小宴就绪
+正文: **Tip** the big **jug**. **Sip**, sip cool juice!（倾斜大水壶。啜一口凉爽果汁！）
+主练句式: Tip the big ___. Sip, sip!
+辅词: tip · sip（第6章 第1课）；jug（第6章 第3课）
+知识点: tip / jug / sip；搭配热吐司喝果汁
+释义: 大水壶
 
 ---
 
 ### P20
-正文: **Clap**, clap! Friends clap for Mia.（拍手拍手！朋友们为米娅鼓掌。）
+正文: **Clap**, clap! Ben and **Cap** **clap**. Pup hops!（拍手拍手！本和帽帽鼓起掌，帕普蹦蹦跳！）
 主练句式: Clap, clap!
-辅词: clap（第6章 第2课）
-知识点: clap
+辅词: clap · cap（第6章 第2课）
+知识点: clap；全员欢呼庆祝
+释义: 拍手
 
 ---
 
 ### P21
-正文: Mia is **glad**. She can cook!（米娅好开心。她会做饭了！）
-主练句式: Mia is glad.
+正文: Mia is **glad**. "I can cook!" she cheers.（米娅好开心。“我会做饭啦！”她欢呼道。）
+主练句式: Mia is ___.
 辅词: glad（第6章 第4课）
-知识点: glad；点题 can cook
+知识点: glad；点题 Mia Can Cook!
+释义: 开心
 
 ---
 
 ### P22
-正文: Mia packs a share for Nan.（米娅给奶奶打包一份。）
-主练句式: Mia packs a share for ___.
-辅词: —（Nan 第5章）
-知识点: 打包给 Nan
+正文: Mia packs a red **jam** jar for Nan.（米娅给奶奶装好一罐红果酱。）
+主练句式: Mia packs a ___ for Nan.
+辅词: jam（第6章 第3课）
+知识点: 打包带红丝带的果酱罐礼篮，回扣 P01
 
 ---
 
 ### P23
-正文: **Jog**, jog! Mia jogs to Nan.（跑跑跑！米娅慢跑去奶奶家。）
+正文: **Jog**, jog! Mia **jog**s up the sunny hill.（跑呀跑！米娅慢跑上阳光小山坡。）
 主练句式: Jog, jog!
 辅词: jog（第6章 第3课）
-知识点: jog
+知识点: jog；拎着礼篮跑去第5章山顶小屋
+释义: 慢跑
 
 ---
 
 ### P24
-正文: Nan is **glad**. Share the **jam**!（奶奶好开心。一起分果酱！）
-主练句式: Share the jam!
+正文: Nan is **glad**. They share the red **jam**!（奶奶好开心。祖孙俩一起分享红果酱！）
+主练句式: They share the ___!
 辅词: glad（第6章 第4课）；jam（第6章 第3课）
-知识点: 收束：分享
+知识点: 首尾圆满收束：与奶奶分享亲手熬的红果酱
 
 ---
 
@@ -203,26 +218,15 @@
 
 | 课 | 词 | 出现页 | 句式 | 出现页 |
 |---|---|---|---|---|
-| 第6章 第1课「词块工坊 -ip」L89–90 | dip · sip · tip · rip | dip P05,P16；sip P06,P18；tip P06,P15；rip P10 | Dip/Sip/Tip/Rip | P05–P06,P10,P15–P16,P18 |
-| 第6章 第2课「词族肖像 -ap」L91–92 | cap · tap · trap · clap | cap P07,P08,P16；tap P08,P09,P16；trap P13；clap P20 | Tap, tap / Clap, clap | P08–P09,P20 |
-| 第6章 第3课「字母 J · red」L93–94 | jam · jet · jug · jog | jam 多页；jet P17；jug P04,P06；jog P23 | The jam is red. | P02–P03 |
-| 第6章 第4课「情绪与触感」L95–96 | sad · glad · hot · wet | sad P11；glad P21,P24；hot P09,P18；wet P12 | Mia is ___ / The toast is ___ | P09,P11,P12,P21 |
+| 第6章 第1课「词块工坊 -ip」L89–90 | dip · sip · tip · rip | dip P18；sip P19；tip P13,P19；rip P06 | Dip / Sip / Tip / Rip | P06,P13,P18–P19 |
+| 第6章 第2课「词族肖像 -ap」L91–92 | cap · tap · trap · clap | cap P03,P04,P10,P12,P14,P20；tap P14；trap P10,P11；clap P20 | Tap, tap / Clap, clap | P10–P11,P14,P20 |
+| 第6章 第3课「字母 J · red」L93–94 | jam · jet · jug · jog | jam P01,P08,P15,P17,P18,P22,P24；jet P16；jug P19；jog P23 | red jam / Tip the big jug | P01,P15–P19,P22–P24 |
+| 第6章 第4课「情绪与触感」L95–96 | sad · glad · hot · wet | sad P08；glad P21,P24；hot P15,P17；wet P05,P06 | Mia is ___ / The pot is ___ | P05–P06,P08,P15,P21,P24 |
 
 ## 词表（16 个，按首次出现）
-jam · jug · dip · tip · sip · cap · tap · hot · rip · sad · wet · trap · jet · clap · glad · jog
+jam · cap · wet · rip · sad · trap · tip · tap · hot · jet · dip · jug · sip · clap · glad · jog
 
 另：glad、wet 在故事2已出词卡，总结页自动跳过。
 
 ## 看图词（不在课纲里）
-Cap（名字）· Nan（名字）· toast · juice · bag · mouse · feast · bread · lid
-
-## 句式总表（总结页用）
-- Friends come for ___ toast.
-- Dip, dip!
-- Tip the ___. Sip, sip!
-- Tap, tap for time.
-- The toast is ___.
-- Mia is ___.
-- Clap, clap!
-- Jog, jog!
-- Share the jam!
+Ben（名字）· Cap（名字）· Pup（名字）· Nan（名字）· berries · bag · pot · lid · toast · juice · hill

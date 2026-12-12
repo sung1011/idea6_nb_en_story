@@ -2,186 +2,64 @@
   "id": "mia-can-cook",
   "title": "Mia Can Cook!",
   "titleZh": "Mia 会做饭了！",
-  "version": "",
+  "version": "v2",
   "label": "故事 6",
-  "scene": "日间厨房（果酱罐、大 jug、吐司、果汁）→ 袋破 jam 洒 → 朋友各加一点救场 → 小宴 → jog 送 Nan",
-  "structure": "第一次做饭请朋友吃果酱吐司 → Cap 教 tap 计时 → 袋 rip、sad → 石头汤式每人加一点 → jam jet 揭盖 → clap glad → jog 送 Nan",
-  "notes": "篇幅：24 页 · 每页英文 ≤ 11 词 · 一般现在时 · 画面不写字",
+  "scene": "明亮日间厨房（水槽洗莓果 → 湿纸袋破 → 小狗帕普叼新鲜莓果救场 → 熬红果酱冒泡、蒸汽小喷柱 → 热吐司配果汁小宴）→ 阳光山坡小路 → 奶奶山顶木屋门廊",
+  "structure": "立目标给奶奶做红果酱 → Ben 带莓果、Cap 来帮忙 → 洗湿装回纸袋、受潮撕破、米娅难过 → Pup 探头、Cap 设无害小篮子陷阱 → 反转：Pup 蹦过陷阱叼来新鲜莓果救场 → 众人加果熬酱、敲节拍、热气喷柱揭盖 → 热吐司蘸果酱、大水壶倒果汁、鼓掌欢呼 → 打包慢跑上山坡送奶奶",
+  "notes": "篇幅：24 页 · 每页英文 ≤ 9 词 · 一般现在时 · 画面不写字",
   "source": "stories/mia-can-cook.md",
   "pageCount": 24,
   "pages": [
     {
       "id": "P01",
       "index": 1,
-      "en": "Mia cooks for the first time!",
-      "zh": "米娅第一次做饭啦。",
-      "pattern": "___ cooks for the first time!",
-      "focusWord": "",
-      "focusNote": "",
-      "focusRaw": "—",
-      "knowledge": "开场：第一次下厨",
-      "gloss": "",
-      "highlights": [],
-      "learnItems": [],
+      "en": "Mia wants to cook red **jam** for Nan!",
+      "zh": "米娅想给奶奶做红果酱！",
+      "pattern": "Mia wants to cook ___ for Nan!",
+      "focusWord": "jam",
+      "focusNote": "第6章 第3课",
+      "focusRaw": "jam（第6章 第3课）",
+      "knowledge": "开篇立目标：亲手给奶奶做红果酱",
+      "gloss": "果酱",
+      "highlights": [
+        "jam"
+      ],
+      "learnItems": [
+        {
+          "word": "jam",
+          "gloss": "果酱",
+          "image": "images/mia-can-cook/words/jam.webp"
+        }
+      ],
       "image": "images/mia-can-cook/p01.webp",
       "audioEn": "audio/mia-can-cook/p01-en.mp3",
-      "phrase": "Mia cooks for the first time!",
-      "phraseZh": "米娅第一次做饭啦"
+      "phrase": "Mia wants to cook red jam for Nan!",
+      "phraseZh": "米娅想给奶奶做红果酱！"
     },
     {
       "id": "P02",
       "index": 2,
-      "en": "Friends come for **jam** toast.",
-      "zh": "朋友们来吃果酱吐司。",
-      "pattern": "Friends come for ___ toast.",
-      "focusWord": "jam",
-      "focusNote": "第6章 第3课",
-      "focusRaw": "jam（第6章 第3课）",
-      "knowledge": "立目标：请朋友吃 jam toast",
-      "gloss": "果酱",
-      "highlights": [
-        "jam"
-      ],
-      "learnItems": [
-        {
-          "word": "jam",
-          "gloss": "果酱",
-          "image": "images/mia-can-cook/words/jam.webp"
-        }
-      ],
+      "en": "Ben brings sweet red berries in a bag.",
+      "zh": "本用纸袋拎来甜甜的红莓果。",
+      "pattern": "Ben brings ___ in a bag.",
+      "focusWord": "",
+      "focusNote": "",
+      "focusRaw": "—",
+      "knowledge": "伏笔：装满红莓果的牛皮纸袋",
+      "gloss": "",
+      "highlights": [],
+      "learnItems": [],
       "image": "images/mia-can-cook/p02.webp",
       "audioEn": "audio/mia-can-cook/p02-en.mp3",
-      "phrase": "Friends come for jam toast.",
-      "phraseZh": "朋友们来吃果酱吐司"
+      "phrase": "Ben brings sweet red berries in a bag.",
+      "phraseZh": "本用纸袋拎来甜甜的红莓果。"
     },
     {
       "id": "P03",
       "index": 3,
-      "en": "Mia gets a red **jam** jar.",
-      "zh": "米娅拿出红色果酱罐。",
-      "pattern": "Mia gets a red ___ jar.",
-      "focusWord": "jam",
-      "focusNote": "第6章 第3课",
-      "focusRaw": "jam（第6章 第3课）",
-      "knowledge": "道具：红 jam 罐",
-      "gloss": "果酱",
-      "highlights": [
-        "jam"
-      ],
-      "learnItems": [
-        {
-          "word": "jam",
-          "gloss": "果酱",
-          "image": "images/mia-can-cook/words/jam.webp"
-        }
-      ],
-      "image": "images/mia-can-cook/p03.webp",
-      "audioEn": "audio/mia-can-cook/p03-en.mp3",
-      "phrase": "Mia gets a red jam jar.",
-      "phraseZh": "米娅拿出红色果酱罐"
-    },
-    {
-      "id": "P04",
-      "index": 4,
-      "en": "A big **jug** sits by the cups.",
-      "zh": "大罐子摆在杯子旁。",
-      "pattern": "A big ___ sits by the cups.",
-      "focusWord": "jug",
-      "focusNote": "第6章 第3课",
-      "focusRaw": "jug（第6章 第3课）",
-      "knowledge": "道具：jug",
-      "gloss": "罐子",
-      "highlights": [
-        "jug"
-      ],
-      "learnItems": [
-        {
-          "word": "jug",
-          "gloss": "罐子",
-          "image": "images/mia-can-cook/words/jug.webp"
-        }
-      ],
-      "image": "images/mia-can-cook/p04.webp",
-      "audioEn": "audio/mia-can-cook/p04-en.mp3",
-      "phrase": "A big jug sits by the cups.",
-      "phraseZh": "大罐子摆在杯子旁"
-    },
-    {
-      "id": "P05",
-      "index": 5,
-      "en": "**Dip**, dip! Mia dips in the **jam**.",
-      "zh": "蘸一蘸！米娅蘸果酱。",
-      "pattern": "Dip, dip!",
-      "focusWord": "dip / jam",
-      "focusNote": "第6章 第1课；第6章 第3课",
-      "focusRaw": "dip（第6章 第1课）；jam（第6章 第3课）",
-      "knowledge": "Can you dip it?",
-      "gloss": "蘸",
-      "highlights": [
-        "Dip",
-        "jam"
-      ],
-      "learnItems": [
-        {
-          "word": "dip",
-          "gloss": "蘸",
-          "image": "images/mia-can-cook/words/dip.webp"
-        },
-        {
-          "word": "jam",
-          "gloss": "果酱",
-          "image": "images/mia-can-cook/words/jam.webp"
-        }
-      ],
-      "image": "images/mia-can-cook/p05.webp",
-      "audioEn": "audio/mia-can-cook/p05-en.mp3",
-      "phrase": "Dip, dip!",
-      "phraseZh": "蘸一蘸！"
-    },
-    {
-      "id": "P06",
-      "index": 6,
-      "en": "**Tip** the **jug**. **Sip**, sip!",
-      "zh": "倾斜罐子。啜一口！",
-      "pattern": "Tip the ___. Sip, sip!",
-      "focusWord": "tip · sip / jug",
-      "focusNote": "第6章 第1课；第6章 第3课",
-      "focusRaw": "tip · sip（第6章 第1课）；jug（第6章 第3课）",
-      "knowledge": "tip / sip",
-      "gloss": "倾斜",
-      "highlights": [
-        "Tip",
-        "jug",
-        "Sip"
-      ],
-      "learnItems": [
-        {
-          "word": "tip",
-          "gloss": "倾斜",
-          "image": "images/mia-can-cook/words/tip.webp"
-        },
-        {
-          "word": "jug",
-          "gloss": "罐子",
-          "image": "images/mia-can-cook/words/jug.webp"
-        },
-        {
-          "word": "sip",
-          "gloss": "啜",
-          "image": "images/mia-can-cook/words/sip.webp"
-        }
-      ],
-      "image": "images/mia-can-cook/p06.webp",
-      "audioEn": "audio/mia-can-cook/p06-en.mp3",
-      "phrase": "Tip the jug. Sip, sip!",
-      "phraseZh": "倾斜罐子。啜一口！"
-    },
-    {
-      "id": "P07",
-      "index": 7,
-      "en": "A little cook in a **cap** helps.",
-      "zh": "戴帽子的小厨师来帮忙。",
-      "pattern": "A little cook in a ___.",
+      "en": "A little cook in a **cap** comes to help.",
+      "zh": "戴帽子的小厨师帽帽来帮忙。",
+      "pattern": "A little cook in a ___ comes to help.",
       "focusWord": "cap",
       "focusNote": "第6章 第2课",
       "focusRaw": "cap（第6章 第2课）",
@@ -197,148 +75,78 @@
           "image": "images/mia-can-cook/words/cap.webp"
         }
       ],
-      "image": "images/mia-can-cook/p07.webp",
-      "audioEn": "audio/mia-can-cook/p07-en.mp3",
-      "phrase": "A little cook in a cap",
-      "phraseZh": "戴帽子的小厨师"
+      "image": "images/mia-can-cook/p03.webp",
+      "audioEn": "audio/mia-can-cook/p03-en.mp3",
+      "phrase": "A little cook in a cap comes to help.",
+      "phraseZh": "戴帽子的小厨师帽帽来帮忙。"
     },
     {
-      "id": "P08",
-      "index": 8,
-      "en": "\"**Tap**, tap for time,\" says **Cap**.",
-      "zh": "“点点计时。”帽帽说。",
-      "pattern": "Tap, tap for time.",
-      "focusWord": "tap · cap",
+      "id": "P04",
+      "index": 4,
+      "en": "\"Wash the berries first!\" says **Cap**.",
+      "zh": "“先把莓果洗干净！”帽帽说。",
+      "pattern": "Wash the ___ first!",
+      "focusWord": "cap",
       "focusNote": "第6章 第2课",
-      "focusRaw": "tap · cap（第6章 第2课）",
-      "knowledge": "Cap 教计时",
-      "gloss": "点",
+      "focusRaw": "cap（第6章 第2课）",
+      "knowledge": "因果铺垫：洗莓果导致变湿",
+      "gloss": "帽子",
       "highlights": [
-        "Tap",
         "Cap"
       ],
       "learnItems": [
-        {
-          "word": "tap",
-          "gloss": "点",
-          "image": "images/mia-can-cook/words/tap.webp"
-        },
         {
           "word": "cap",
           "gloss": "帽子",
           "image": "images/mia-can-cook/words/cap.webp"
         }
       ],
-      "image": "images/mia-can-cook/p08.webp",
-      "audioEn": "audio/mia-can-cook/p08-en.mp3",
-      "phrase": "Tap, tap for time.",
-      "phraseZh": "点点计时。"
+      "image": "images/mia-can-cook/p04.webp",
+      "audioEn": "audio/mia-can-cook/p04-en.mp3",
+      "phrase": "\"Wash the berries first!\" says Cap.",
+      "phraseZh": "“先把莓果洗干净！”帽帽说。"
     },
     {
-      "id": "P09",
-      "index": 9,
-      "en": "**Tap**! The toast is **hot**.",
-      "zh": "点！吐司热乎乎。",
-      "pattern": "The toast is ___.",
-      "focusWord": "tap / hot",
-      "focusNote": "第6章 第2课；第6章 第4课",
-      "focusRaw": "tap（第6章 第2课）；hot（第6章 第4课）",
-      "knowledge": "hot toast",
-      "gloss": "点",
-      "highlights": [
-        "Tap",
-        "hot"
-      ],
-      "learnItems": [
-        {
-          "word": "tap",
-          "gloss": "点",
-          "image": "images/mia-can-cook/words/tap.webp"
-        },
-        {
-          "word": "hot",
-          "gloss": "热",
-          "image": "images/mia-can-cook/words/hot.webp"
-        }
-      ],
-      "image": "images/mia-can-cook/p09.webp",
-      "audioEn": "audio/mia-can-cook/p09-en.mp3",
-      "phrase": "The toast is hot.",
-      "phraseZh": "吐司热乎乎。"
-    },
-    {
-      "id": "P10",
-      "index": 10,
-      "en": "Oh no! The bag **rip**s. **Rip**!",
-      "zh": "糟了！袋子破了。撕裂！",
-      "pattern": "The bag rips.",
-      "focusWord": "rip",
-      "focusNote": "第6章 第1课",
-      "focusRaw": "rip（第6章 第1课）",
-      "knowledge": "软挫折：袋破",
-      "gloss": "撕破",
-      "highlights": [
-        "rip",
-        "Rip"
-      ],
-      "learnItems": [
-        {
-          "word": "rip",
-          "gloss": "撕破",
-          "image": "images/mia-can-cook/words/rip.webp"
-        }
-      ],
-      "image": "images/mia-can-cook/p10.webp",
-      "audioEn": "audio/mia-can-cook/p10-en.mp3",
-      "phrase": "The bag rips.",
-      "phraseZh": "袋子破了。"
-    },
-    {
-      "id": "P11",
-      "index": 11,
-      "en": "**Jam** drops. Mia is **sad**.",
-      "zh": "果酱掉了。米娅好难过。",
-      "pattern": "Mia is ___.",
-      "focusWord": "jam / sad",
-      "focusNote": "第6章 第3课；第6章 第4课",
-      "focusRaw": "jam（第6章 第3课）；sad（第6章 第4课）",
-      "knowledge": "sad",
-      "gloss": "果酱",
-      "highlights": [
-        "Jam",
-        "sad"
-      ],
-      "learnItems": [
-        {
-          "word": "jam",
-          "gloss": "果酱",
-          "image": "images/mia-can-cook/words/jam.webp"
-        },
-        {
-          "word": "sad",
-          "gloss": "难过",
-          "image": "images/mia-can-cook/words/sad.webp"
-        }
-      ],
-      "image": "images/mia-can-cook/p11.webp",
-      "audioEn": "audio/mia-can-cook/p11-en.mp3",
-      "phrase": "Mia is sad.",
-      "phraseZh": "米娅好难过。"
-    },
-    {
-      "id": "P12",
-      "index": 12,
-      "en": "**Wet** **jam** on the floor. Oh!",
-      "zh": "地上湿湿的果酱。哎呀！",
-      "pattern": "Wet ___ on the floor.",
-      "focusWord": "wet / jam",
-      "focusNote": "第6章 第4课；第6章 第3课",
-      "focusRaw": "wet（第6章 第4课）；jam（第6章 第3课）",
-      "knowledge": "wet jam",
+      "id": "P05",
+      "index": 5,
+      "en": "The berries are **wet**. Mia puts them back.",
+      "zh": "莓果湿漉漉的。米娅把它们放回袋子。",
+      "pattern": "The berries are ___.",
+      "focusWord": "wet",
+      "focusNote": "第6章 第4课",
+      "focusRaw": "wet（第6章 第4课）",
+      "knowledge": "wet；湿莓果放回纸袋，袋底悄悄洇湿",
       "gloss": "湿的",
       "highlights": [
-        "Wet",
-        "jam"
+        "wet"
+      ],
+      "learnItems": [
+        {
+          "word": "wet",
+          "gloss": "湿的",
+          "image": "images/mia-can-cook/words/wet.webp"
+        }
+      ],
+      "image": "images/mia-can-cook/p05.webp",
+      "audioEn": "audio/mia-can-cook/p05-en.mp3",
+      "phrase": "The berries are wet. Mia puts them back.",
+      "phraseZh": "莓果湿漉漉的。米娅把它们放回袋子。"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "Oh no! The **wet** bag **rip**s. **Rip**!",
+      "zh": "糟了！湿纸袋破了。嘶啦！",
+      "pattern": "The wet bag ___.",
+      "focusWord": "wet / rip",
+      "focusNote": "第6章 第4课；第6章 第1课",
+      "focusRaw": "wet（第6章 第4课）；rip（第6章 第1课）",
+      "knowledge": "真实物理因果：湿纸袋受潮撕破",
+      "gloss": "湿的",
+      "highlights": [
+        "wet",
+        "rip",
+        "Rip"
       ],
       "learnItems": [
         {
@@ -347,80 +155,248 @@
           "image": "images/mia-can-cook/words/wet.webp"
         },
         {
+          "word": "rip",
+          "gloss": "撕破",
+          "image": "images/mia-can-cook/words/rip.webp"
+        }
+      ],
+      "image": "images/mia-can-cook/p06.webp",
+      "audioEn": "audio/mia-can-cook/p06-en.mp3",
+      "phrase": "Oh no! The wet bag rips. Rip!",
+      "phraseZh": "糟了！湿纸袋破了。嘶啦！"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "Red berries roll all over the floor!",
+      "zh": "红莓果滚得满地都是！",
+      "pattern": "Red berries roll all over the ___!",
+      "focusWord": "",
+      "focusNote": "",
+      "focusRaw": "—",
+      "knowledge": "挫折落地：莓果滚落地板不能入锅",
+      "gloss": "",
+      "highlights": [],
+      "learnItems": [],
+      "image": "images/mia-can-cook/p07.webp",
+      "audioEn": "audio/mia-can-cook/p07-en.mp3",
+      "phrase": "Red berries roll all over the floor!",
+      "phraseZh": "红莓果滚得满地都是！"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "Mia is **sad**. \"No **jam** for Nan?\"",
+      "zh": "米娅好难过。“奶奶没果酱吃了吗？”",
+      "pattern": "Mia is ___.",
+      "focusWord": "sad / jam",
+      "focusNote": "第6章 第4课；第6章 第3课",
+      "focusRaw": "sad（第6章 第4课）；jam（第6章 第3课）",
+      "knowledge": "sad；情感低点回扣给奶奶的承诺",
+      "gloss": "难过",
+      "highlights": [
+        "sad",
+        "jam"
+      ],
+      "learnItems": [
+        {
+          "word": "sad",
+          "gloss": "难过",
+          "image": "images/mia-can-cook/words/sad.webp"
+        },
+        {
           "word": "jam",
           "gloss": "果酱",
           "image": "images/mia-can-cook/words/jam.webp"
         }
       ],
-      "image": "images/mia-can-cook/p12.webp",
-      "audioEn": "audio/mia-can-cook/p12-en.mp3",
-      "phrase": "Wet jam on the floor.",
-      "phraseZh": "地上湿湿的果酱。"
+      "image": "images/mia-can-cook/p08.webp",
+      "audioEn": "audio/mia-can-cook/p08-en.mp3",
+      "phrase": "Mia is sad. \"No jam for Nan?\"",
+      "phraseZh": "米娅好难过。“奶奶没果酱吃了吗？”"
     },
     {
-      "id": "P13",
-      "index": 13,
-      "en": "A mouse peeks near a **trap**.",
-      "zh": "小老鼠在捕鼠器旁偷看。",
-      "pattern": "A mouse peeks near a ___.",
+      "id": "P09",
+      "index": 9,
+      "en": "Look! Pup peeks in at the berries.",
+      "zh": "快看！小狗帕普探头看着莓果。",
+      "pattern": "Look! Pup peeks in at the ___.",
+      "focusWord": "",
+      "focusNote": "",
+      "focusRaw": "—",
+      "knowledge": "米娅自己的宠物小狗 Pup 登场（接第3章）",
+      "gloss": "",
+      "highlights": [],
+      "learnItems": [],
+      "image": "images/mia-can-cook/p09.webp",
+      "audioEn": "audio/mia-can-cook/p09-en.mp3",
+      "phrase": "Look! Pup peeks in at the berries.",
+      "phraseZh": "快看！小狗帕普探头看着莓果。"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "**Cap** sets a soft basket **trap**.",
+      "zh": "帽帽支起一个软软的小篮子陷阱。",
+      "pattern": "Cap sets a soft ___ trap.",
+      "focusWord": "cap · trap",
+      "focusNote": "第6章 第2课",
+      "focusRaw": "cap · trap（第6章 第2课）",
+      "knowledge": "喜剧误会：Cap 设无伤害卡通小篮子陷阱防小狗添乱",
+      "gloss": "帽子",
+      "highlights": [
+        "Cap",
+        "trap"
+      ],
+      "learnItems": [
+        {
+          "word": "cap",
+          "gloss": "帽子",
+          "image": "images/mia-can-cook/words/cap.webp"
+        },
+        {
+          "word": "trap",
+          "gloss": "小陷阱",
+          "image": "images/mia-can-cook/words/trap.webp"
+        }
+      ],
+      "image": "images/mia-can-cook/p10.webp",
+      "audioEn": "audio/mia-can-cook/p10-en.mp3",
+      "phrase": "Cap sets a soft basket trap.",
+      "phraseZh": "帽帽支起一个软软的小篮子陷阱。"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "Pup hops past the **trap** with fresh berries!",
+      "zh": "帕普蹦过小陷阱，叼来一篮新鲜莓果！",
+      "pattern": "Pup hops past the ___!",
       "focusWord": "trap",
       "focusNote": "第6章 第2课",
       "focusRaw": "trap（第6章 第2课）",
-      "knowledge": "软惊吓：trap（不伤）",
-      "gloss": "捕鼠器",
+      "knowledge": "喜剧反转：小狗不仅没捣乱，反而叼来干净新鲜莓果救场",
+      "gloss": "小陷阱",
       "highlights": [
         "trap"
       ],
       "learnItems": [
         {
           "word": "trap",
-          "gloss": "捕鼠器",
+          "gloss": "小陷阱",
           "image": "images/mia-can-cook/words/trap.webp"
         }
       ],
-      "image": "images/mia-can-cook/p13.webp",
-      "audioEn": "audio/mia-can-cook/p13-en.mp3",
-      "phrase": "A mouse peeks near a trap.",
-      "phraseZh": "小老鼠在捕鼠器旁偷看。"
+      "image": "images/mia-can-cook/p11.webp",
+      "audioEn": "audio/mia-can-cook/p11-en.mp3",
+      "phrase": "Pup hops past the trap with fresh berries!",
+      "phraseZh": "帕普蹦过小陷阱，叼来一篮新鲜莓果！"
     },
     {
-      "id": "P14",
-      "index": 14,
-      "en": "Each friend adds a little!",
-      "zh": "每人加一点！",
-      "pattern": "Each friend adds a little!",
-      "focusWord": "",
-      "focusNote": "",
-      "focusRaw": "—",
-      "knowledge": "石头汤呼喊：救场",
-      "gloss": "",
-      "highlights": [],
-      "learnItems": [],
-      "image": "images/mia-can-cook/p14.webp",
-      "audioEn": "audio/mia-can-cook/p14-en.mp3",
-      "phrase": "Each friend adds a little!",
-      "phraseZh": "每人加一点！"
+      "id": "P12",
+      "index": 12,
+      "en": "Mia smiles. Ben and **Cap** add sweet berries too.",
+      "zh": "米娅笑了。本和帽帽也添了甜甜的莓果。",
+      "pattern": "Ben and Cap add ___ too.",
+      "focusWord": "cap",
+      "focusNote": "第6章 第2课",
+      "focusRaw": "cap（第6章 第2课）",
+      "knowledge": "破涕为笑，大家一起添上新鲜莓果",
+      "gloss": "帽子",
+      "highlights": [
+        "Cap"
+      ],
+      "learnItems": [
+        {
+          "word": "cap",
+          "gloss": "帽子",
+          "image": "images/mia-can-cook/words/cap.webp"
+        }
+      ],
+      "image": "images/mia-can-cook/p12.webp",
+      "audioEn": "audio/mia-can-cook/p12-en.mp3",
+      "phrase": "Mia smiles. Ben and Cap add sweet berries too.",
+      "phraseZh": "米娅笑了。本和帽帽也添了甜甜的莓果。"
     },
     {
-      "id": "P15",
-      "index": 15,
-      "en": "Friends **tip** in **jam** and bread.",
-      "zh": "朋友们倒进果酱和面包。",
-      "pattern": "Friends tip in ___.",
-      "focusWord": "tip / jam",
-      "focusNote": "第6章 第1课；第6章 第3课",
-      "focusRaw": "tip（第6章 第1课）；jam（第6章 第3课）",
-      "knowledge": "众人加法",
+      "id": "P13",
+      "index": 13,
+      "en": "**Tip** the berries in the pot. **Tip**, tip!",
+      "zh": "把莓果倒进锅里。倒呀倒！",
+      "pattern": "Tip the ___ in the pot.",
+      "focusWord": "tip",
+      "focusNote": "第6章 第1课",
+      "focusRaw": "tip（第6章 第1课）",
+      "knowledge": "tip；正式开始下厨熬果酱",
       "gloss": "倾斜",
       "highlights": [
-        "tip",
-        "jam"
+        "Tip",
+        "Tip"
       ],
       "learnItems": [
         {
           "word": "tip",
           "gloss": "倾斜",
           "image": "images/mia-can-cook/words/tip.webp"
+        }
+      ],
+      "image": "images/mia-can-cook/p13.webp",
+      "audioEn": "audio/mia-can-cook/p13-en.mp3",
+      "phrase": "Tip the berries in the pot. Tip, tip!",
+      "phraseZh": "把莓果倒进锅里。倒呀倒！"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "**Tap**, tap! **Cap** **tap**s a beat to stir.",
+      "zh": "哒哒哒！帽帽敲着节拍一起搅拌。",
+      "pattern": "Tap, tap!",
+      "focusWord": "tap · cap",
+      "focusNote": "第6章 第2课",
+      "focusRaw": "tap · cap（第6章 第2课）",
+      "knowledge": "tap；敲木勺打节奏欢乐搅拌",
+      "gloss": "轻敲",
+      "highlights": [
+        "Tap",
+        "Cap",
+        "tap"
+      ],
+      "learnItems": [
+        {
+          "word": "tap",
+          "gloss": "轻敲",
+          "image": "images/mia-can-cook/words/tap.webp"
+        },
+        {
+          "word": "cap",
+          "gloss": "帽子",
+          "image": "images/mia-can-cook/words/cap.webp"
+        }
+      ],
+      "image": "images/mia-can-cook/p14.webp",
+      "audioEn": "audio/mia-can-cook/p14-en.mp3",
+      "phrase": "Tap, tap! Cap taps a beat to stir.",
+      "phraseZh": "哒哒哒！帽帽敲着节拍一起搅拌。"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "The pot is **hot**. The red **jam** bubbles!",
+      "zh": "锅热乎乎的。红果酱咕嘟咕嘟冒泡啦！",
+      "pattern": "The pot is ___.",
+      "focusWord": "hot / jam",
+      "focusNote": "第6章 第4课；第6章 第3课",
+      "focusRaw": "hot（第6章 第4课）；jam（第6章 第3课）",
+      "knowledge": "hot；真正熬煮果酱的过程",
+      "gloss": "热",
+      "highlights": [
+        "hot",
+        "jam"
+      ],
+      "learnItems": [
+        {
+          "word": "hot",
+          "gloss": "热",
+          "image": "images/mia-can-cook/words/hot.webp"
         },
         {
           "word": "jam",
@@ -430,61 +406,49 @@
       ],
       "image": "images/mia-can-cook/p15.webp",
       "audioEn": "audio/mia-can-cook/p15-en.mp3",
-      "phrase": "Friends tip in jam and bread.",
-      "phraseZh": "朋友们倒进果酱和面包。"
+      "phrase": "The pot is hot. The red jam bubbles!",
+      "phraseZh": "锅热乎乎的。红果酱咕嘟咕嘟冒泡啦！"
     },
     {
       "id": "P16",
       "index": 16,
-      "en": "**Cap** **tap**s. **Dip** the toast!",
-      "zh": "帽帽点点。蘸吐司！",
-      "pattern": "Dip the toast!",
-      "focusWord": "cap · tap / dip",
-      "focusNote": "第6章 第2课；第6章 第1课",
-      "focusRaw": "cap · tap（第6章 第2课）；dip（第6章 第1课）",
-      "knowledge": "重来：dip toast",
-      "gloss": "帽子",
+      "en": "Puff! A sweet steam **jet** lifts the lid!",
+      "zh": "噗嗤！一股香甜的蒸汽小喷柱顶起锅盖！",
+      "pattern": "A sweet steam ___ lifts the lid!",
+      "focusWord": "jet",
+      "focusNote": "第6章 第3课",
+      "focusRaw": "jet（第6章 第3课）",
+      "knowledge": "jet＝蒸汽小喷柱，香甜安全又充满魔法感",
+      "gloss": "喷柱",
       "highlights": [
-        "Cap",
-        "tap",
-        "Dip"
+        "jet"
       ],
       "learnItems": [
         {
-          "word": "cap",
-          "gloss": "帽子",
-          "image": "images/mia-can-cook/words/cap.webp"
-        },
-        {
-          "word": "tap",
-          "gloss": "点",
-          "image": "images/mia-can-cook/words/tap.webp"
-        },
-        {
-          "word": "dip",
-          "gloss": "蘸",
-          "image": "images/mia-can-cook/words/dip.webp"
+          "word": "jet",
+          "gloss": "喷柱",
+          "image": "images/mia-can-cook/words/jet.webp"
         }
       ],
       "image": "images/mia-can-cook/p16.webp",
       "audioEn": "audio/mia-can-cook/p16-en.mp3",
-      "phrase": "Dip the toast!",
-      "phraseZh": "蘸吐司！"
+      "phrase": "Puff! A sweet steam jet lifts the lid!",
+      "phraseZh": "噗嗤！一股香甜的蒸汽小喷柱顶起锅盖！"
     },
     {
       "id": "P17",
       "index": 17,
-      "en": "Lift the lid. A **jam** **jet**!",
-      "zh": "揭开盖子。果酱香气小喷！",
-      "pattern": "A jam jet!",
-      "focusWord": "jam · jet",
-      "focusNote": "第6章 第3课",
-      "focusRaw": "jam · jet（第6章 第3课）",
-      "knowledge": "jet＝揭盖香气小喷",
+      "en": "Red **jam**! Mia spoons it on **hot** toast.",
+      "zh": "红果酱做好啦！米娅把它舀在热吐司上。",
+      "pattern": "Mia spoons it on ___ toast.",
+      "focusWord": "jam / hot",
+      "focusNote": "第6章 第3课；第6章 第4课",
+      "focusRaw": "jam（第6章 第3课）；hot（第6章 第4课）",
+      "knowledge": "成果呈现：自制红果酱涂热吐司",
       "gloss": "果酱",
       "highlights": [
         "jam",
-        "jet"
+        "hot"
       ],
       "learnItems": [
         {
@@ -493,102 +457,136 @@
           "image": "images/mia-can-cook/words/jam.webp"
         },
         {
-          "word": "jet",
-          "gloss": "喷射",
-          "image": "images/mia-can-cook/words/jet.webp"
+          "word": "hot",
+          "gloss": "热",
+          "image": "images/mia-can-cook/words/hot.webp"
         }
       ],
       "image": "images/mia-can-cook/p17.webp",
       "audioEn": "audio/mia-can-cook/p17-en.mp3",
-      "phrase": "A jam jet!",
-      "phraseZh": "果酱香气小喷！"
+      "phrase": "Red jam! Mia spoons it on hot toast.",
+      "phraseZh": "红果酱做好啦！米娅把它舀在热吐司上。"
     },
     {
       "id": "P18",
       "index": 18,
-      "en": "**Hot** toast. **Sip** the juice!",
-      "zh": "热吐司。啜一口果汁！",
-      "pattern": "Sip the juice!",
-      "focusWord": "hot / sip",
-      "focusNote": "第6章 第4课；第6章 第1课",
-      "focusRaw": "hot（第6章 第4课）；sip（第6章 第1课）",
-      "knowledge": "hot / sip",
-      "gloss": "热",
+      "en": "**Dip**, dip! Ben and **Cap** **dip** in the **jam**.",
+      "zh": "蘸一蘸！本和帽帽蘸着果酱吃。",
+      "pattern": "Dip, dip!",
+      "focusWord": "dip / jam",
+      "focusNote": "第6章 第1课；第6章 第3课",
+      "focusRaw": "dip（第6章 第1课）；jam（第6章 第3课）",
+      "knowledge": "dip；一起品尝",
+      "gloss": "蘸",
       "highlights": [
-        "Hot",
-        "Sip"
+        "Dip",
+        "Cap",
+        "dip",
+        "jam"
       ],
       "learnItems": [
         {
-          "word": "hot",
-          "gloss": "热",
-          "image": "images/mia-can-cook/words/hot.webp"
+          "word": "dip",
+          "gloss": "蘸",
+          "image": "images/mia-can-cook/words/dip.webp"
         },
         {
-          "word": "sip",
-          "gloss": "啜",
-          "image": "images/mia-can-cook/words/sip.webp"
+          "word": "cap",
+          "gloss": "帽子",
+          "image": "images/mia-can-cook/words/cap.webp"
+        },
+        {
+          "word": "jam",
+          "gloss": "果酱",
+          "image": "images/mia-can-cook/words/jam.webp"
         }
       ],
       "image": "images/mia-can-cook/p18.webp",
       "audioEn": "audio/mia-can-cook/p18-en.mp3",
-      "phrase": "Sip the juice!",
-      "phraseZh": "啜一口果汁！"
+      "phrase": "Dip, dip! Ben and Cap dip in the jam.",
+      "phraseZh": "蘸一蘸！本和帽帽蘸着果酱吃。"
     },
     {
       "id": "P19",
       "index": 19,
-      "en": "The feast is ready. Yum!",
-      "zh": "宴席好了。好吃！",
-      "pattern": "The feast is ready.",
-      "focusWord": "",
-      "focusNote": "",
-      "focusRaw": "—",
-      "knowledge": "小宴就绪",
-      "gloss": "",
-      "highlights": [],
-      "learnItems": [],
+      "en": "**Tip** the big **jug**. **Sip**, sip cool juice!",
+      "zh": "倾斜大水壶。啜一口凉爽果汁！",
+      "pattern": "Tip the big ___. Sip, sip!",
+      "focusWord": "tip · sip / jug",
+      "focusNote": "第6章 第1课；第6章 第3课",
+      "focusRaw": "tip · sip（第6章 第1课）；jug（第6章 第3课）",
+      "knowledge": "tip / jug / sip；搭配热吐司喝果汁",
+      "gloss": "倾斜",
+      "highlights": [
+        "Tip",
+        "jug",
+        "Sip"
+      ],
+      "learnItems": [
+        {
+          "word": "tip",
+          "gloss": "倾斜",
+          "image": "images/mia-can-cook/words/tip.webp"
+        },
+        {
+          "word": "jug",
+          "gloss": "大水壶",
+          "image": "images/mia-can-cook/words/jug.webp"
+        },
+        {
+          "word": "sip",
+          "gloss": "啜一口",
+          "image": "images/mia-can-cook/words/sip.webp"
+        }
+      ],
       "image": "images/mia-can-cook/p19.webp",
       "audioEn": "audio/mia-can-cook/p19-en.mp3",
-      "phrase": "The feast is ready.",
-      "phraseZh": "宴席好了。"
+      "phrase": "Tip the big jug. Sip, sip cool juice!",
+      "phraseZh": "倾斜大水壶。啜一口凉爽果汁！"
     },
     {
       "id": "P20",
       "index": 20,
-      "en": "**Clap**, clap! Friends clap for Mia.",
-      "zh": "拍手拍手！朋友们为米娅鼓掌。",
+      "en": "**Clap**, clap! Ben and **Cap** **clap**. Pup hops!",
+      "zh": "拍手拍手！本和帽帽鼓起掌，帕普蹦蹦跳！",
       "pattern": "Clap, clap!",
-      "focusWord": "clap",
+      "focusWord": "clap · cap",
       "focusNote": "第6章 第2课",
-      "focusRaw": "clap（第6章 第2课）",
-      "knowledge": "clap",
+      "focusRaw": "clap · cap（第6章 第2课）",
+      "knowledge": "clap；全员欢呼庆祝",
       "gloss": "拍手",
       "highlights": [
-        "Clap"
+        "Clap",
+        "Cap",
+        "clap"
       ],
       "learnItems": [
         {
           "word": "clap",
           "gloss": "拍手",
           "image": "images/mia-can-cook/words/clap.webp"
+        },
+        {
+          "word": "cap",
+          "gloss": "帽子",
+          "image": "images/mia-can-cook/words/cap.webp"
         }
       ],
       "image": "images/mia-can-cook/p20.webp",
       "audioEn": "audio/mia-can-cook/p20-en.mp3",
-      "phrase": "Clap, clap!",
-      "phraseZh": "拍手拍手！"
+      "phrase": "Clap, clap! Ben and Cap clap. Pup hops!",
+      "phraseZh": "拍手拍手！本和帽帽鼓起掌，帕普蹦蹦跳！"
     },
     {
       "id": "P21",
       "index": 21,
-      "en": "Mia is **glad**. She can cook!",
-      "zh": "米娅好开心。她会做饭了！",
-      "pattern": "Mia is glad.",
+      "en": "Mia is **glad**. \"I can cook!\" she cheers.",
+      "zh": "米娅好开心。“我会做饭啦！”她欢呼道。",
+      "pattern": "Mia is ___.",
       "focusWord": "glad",
       "focusNote": "第6章 第4课",
       "focusRaw": "glad（第6章 第4课）",
-      "knowledge": "glad；点题 can cook",
+      "knowledge": "glad；点题 Mia Can Cook!",
       "gloss": "开心",
       "highlights": [
         "glad"
@@ -602,40 +600,49 @@
       ],
       "image": "images/mia-can-cook/p21.webp",
       "audioEn": "audio/mia-can-cook/p21-en.mp3",
-      "phrase": "Mia is glad.",
-      "phraseZh": "米娅好开心。"
+      "phrase": "Mia is glad. \"I can cook!\" she cheers.",
+      "phraseZh": "米娅好开心。“我会做饭啦！”她欢呼道。"
     },
     {
       "id": "P22",
       "index": 22,
-      "en": "Mia packs a share for Nan.",
-      "zh": "米娅给奶奶打包一份。",
-      "pattern": "Mia packs a share for ___.",
-      "focusWord": "",
-      "focusNote": "Nan 第5章",
-      "focusRaw": "—（Nan 第5章）",
-      "knowledge": "打包给 Nan",
-      "gloss": "",
-      "highlights": [],
-      "learnItems": [],
+      "en": "Mia packs a red **jam** jar for Nan.",
+      "zh": "米娅给奶奶装好一罐红果酱。",
+      "pattern": "Mia packs a ___ for Nan.",
+      "focusWord": "jam",
+      "focusNote": "第6章 第3课",
+      "focusRaw": "jam（第6章 第3课）",
+      "knowledge": "打包带红丝带的果酱罐礼篮，回扣 P01",
+      "gloss": "果酱",
+      "highlights": [
+        "jam"
+      ],
+      "learnItems": [
+        {
+          "word": "jam",
+          "gloss": "果酱",
+          "image": "images/mia-can-cook/words/jam.webp"
+        }
+      ],
       "image": "images/mia-can-cook/p22.webp",
       "audioEn": "audio/mia-can-cook/p22-en.mp3",
-      "phrase": "Mia packs a share for Nan.",
-      "phraseZh": "米娅给奶奶打包一份。"
+      "phrase": "Mia packs a red jam jar for Nan.",
+      "phraseZh": "米娅给奶奶装好一罐红果酱。"
     },
     {
       "id": "P23",
       "index": 23,
-      "en": "**Jog**, jog! Mia jogs to Nan.",
-      "zh": "跑跑跑！米娅慢跑去奶奶家。",
+      "en": "**Jog**, jog! Mia **jog**s up the sunny hill.",
+      "zh": "跑呀跑！米娅慢跑上阳光小山坡。",
       "pattern": "Jog, jog!",
       "focusWord": "jog",
       "focusNote": "第6章 第3课",
       "focusRaw": "jog（第6章 第3课）",
-      "knowledge": "jog",
+      "knowledge": "jog；拎着礼篮跑去第5章山顶小屋",
       "gloss": "慢跑",
       "highlights": [
-        "Jog"
+        "Jog",
+        "jog"
       ],
       "learnItems": [
         {
@@ -646,19 +653,19 @@
       ],
       "image": "images/mia-can-cook/p23.webp",
       "audioEn": "audio/mia-can-cook/p23-en.mp3",
-      "phrase": "Jog, jog!",
-      "phraseZh": "跑跑跑！"
+      "phrase": "Jog, jog! Mia jogs up the sunny hill.",
+      "phraseZh": "跑呀跑！米娅慢跑上阳光小山坡。"
     },
     {
       "id": "P24",
       "index": 24,
-      "en": "Nan is **glad**. Share the **jam**!",
-      "zh": "奶奶好开心。一起分果酱！",
-      "pattern": "Share the jam!",
+      "en": "Nan is **glad**. They share the red **jam**!",
+      "zh": "奶奶好开心。祖孙俩一起分享红果酱！",
+      "pattern": "They share the ___!",
       "focusWord": "glad / jam",
       "focusNote": "第6章 第4课；第6章 第3课",
       "focusRaw": "glad（第6章 第4课）；jam（第6章 第3课）",
-      "knowledge": "收束：分享",
+      "knowledge": "首尾圆满收束：与奶奶分享亲手熬的红果酱",
       "gloss": "开心",
       "highlights": [
         "glad",
@@ -678,8 +685,8 @@
       ],
       "image": "images/mia-can-cook/p24.webp",
       "audioEn": "audio/mia-can-cook/p24-en.mp3",
-      "phrase": "Share the jam!",
-      "phraseZh": "一起分果酱！"
+      "phrase": "Nan is glad. They share the red jam!",
+      "phraseZh": "奶奶好开心。祖孙俩一起分享红果酱！"
     }
   ],
   "summarySkipWords": [
