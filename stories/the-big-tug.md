@@ -56,18 +56,18 @@
 ---
 
 ### P07
-正文: **Mom** wraps his **leg**. **Mom** stays with **Dad**.（妈妈包好爸爸的腿，留下来陪着他。）
-主练句式: ___ stays with ___.
+正文: **Mom** wraps his **leg**. "Walk slow, **Dad**!"（妈妈包好爸爸的腿。“爸爸，慢慢走！”）
+主练句式: ___ wraps his ___.
 辅词: mom（第4章 第4课「大胡萝卜」）；leg（第4章 第1课「六只母鸡会跳」）；dad（第4章 第4课「大胡萝卜」）
-知识点: 妈妈照顾爸爸；Mom / Dad 复现
+知识点: 妈妈包扎爸爸的腿，一家人不分开
 
 ---
 
 ### P08
-正文: "I can **help**!" Mia follows the tracks.（“我能帮忙！”米娅顺着脚印出发。）
+正文: "I can **help**!" Mia leads. Mom and Dad come slow.（“我来带路！”米娅走在前，爸妈慢慢跟在后。）
 主练句式: I can help!
 辅词: —
-知识点: 视觉词 help；米娅主动出发
+知识点: 视觉词 help；米娅勇敢带路，爸妈紧跟在后护航（安全逻辑闭环）
 
 ---
 
@@ -80,23 +80,23 @@
 ---
 
 ### P10
-正文: A pile by its den! A **bat**, a **mitt**, a **rag**!（洞口有一大堆东西！球棒、手套、旧布！）
+正文: Our things by its den! A **bat**, a **mitt**, a **rag**!（我们的东西在洞口！球棒、手套、旧布！）
 主练句式: A ___, a ___, a ___!
 辅词: bat（第4章 第3课「大力一击」）；mitt（第4章 第3课「大力一击」）；rag（第4章 第2课「字母 G」）
-知识点: 并列名词；杂物堆里的道具登场
+知识点: 并列名词；一家人包里滚落出来的野餐与运动道具
 
 ---
 
 ### P11
-正文: A **gift** box with a **tag**. The **tag** says G.（一个挂着标签的礼物盒。标签上写着 G。）
+正文: Our **gift** box with a **tag**! The **tag** says G.（还有我们带标签的礼物盒！标签上写着 G。）
 主练句式: A ___ with a ___.
 辅词: gift（第4章 第2课「字母 G」）；tag（第4章 第2课「字母 G」）
-知识点: 字母 G（第4章 第2课）：标签只印大写 G
+知识点: 字母 G（第4章 第2课）：一家人的野餐礼物盒，标签只印大写 G
 
 ---
 
 ### P12
-正文: Mia opens the **gift**. Big pink **gum**!（米娅打开礼物。一大块粉色口香糖！）
+正文: Mia opens the **gift**. Big pink **gum**!（米娅打开礼物。一大块粉色泡泡糖！）
 主练句式: Mia opens the ___.
 辅词: gift（第4章 第2课「字母 G」）；gum（第4章 第2课「字母 G」）
 知识点: 打开礼物；Big pink gum! 形容词叠用
@@ -104,23 +104,23 @@
 ---
 
 ### P13
-正文: Rumble! The lizard pops out. Its tongue zips!（轰隆隆！沙蜥冒出来了，舌头嗖地伸出来！）
+正文: Rumble! The lizard pops out and rolls a sand ball!（轰隆隆！沙蜥钻出来，滚出一颗大沙球！）
 主练句式: The ___ pops out.
 辅词: lizard（看图词）
-知识点: 拟声 Rumble! Zips!；悬念
+知识点: 拟声 Rumble!；沙蜥滚沙球护洞
 
 ---
 
 ### P14
-正文: Mia tosses the **gum**. A **hit**! Its teeth stick!（米娅把口香糖扔过去。正中！它的牙被粘住了！）
+正文: Mia tosses the **gum**. A **hit**! The sand ball sticks!（米娅把泡泡糖扔过去。正中！沙球粘住不动了！）
 主练句式: Mia tosses the ___.
 辅词: gum（第4章 第2课「字母 G」）；hit（第4章 第3课「大力一击」）
-知识点: A hit! 命中；口香糖粘住牙
+知识点: A hit! 命中；泡泡糖粘住沙球（趣味安全、不伤害动物）
 
 ---
 
 ### P15
-正文: The lizard kicks sand balls at Mia! Mia swings the **bat**. A big **hit**!（沙蜥把沙球踢向米娅！米娅挥棒，好一记大击球！）
+正文: More sand balls fly! Mia swings the **bat**. A big **hit**!（又飞来沙球！米娅挥棒，好一记大击球！）
 主练句式: A big ___!
 辅词: bat（第4章 第3课「大力一击」）；hit（第4章 第3课「大力一击」）；lizard（看图词）
 知识点: A big hit!（第4章 第3课句式）；挥棒打散沙球
@@ -128,7 +128,7 @@
 ---
 
 ### P16
-正文: Bonk! A bottle pops off the lizard's pile. Mia catches it in the **mitt**!（砰！一个水瓶从沙蜥的那堆东西上弹了起来。米娅用手套接住了！）
+正文: Bonk! A bottle pops off the pile. Mia catches it in the **mitt**!（砰！一个水瓶从杂物堆弹起来。米娅用手套接住了！）
 主练句式: Mia catches it in the ___!
 辅词: mitt（第4章 第3课「大力一击」）；lizard（看图词）
 知识点: in the mitt 介词 in；手套接水瓶
@@ -136,34 +136,34 @@
 ---
 
 ### P17
-正文: The lizard hides Hen! Mia makes a **rag** rope.（沙蜥把 Hen 藏起来了！米娅用旧布拧成绳子。）
-主练句式: Mia makes a ___ rope.
+正文: The lizard sits on the bags! Mia ties a **rag** rope.（沙蜥压着包不放！米娅把旧布系成绳子。）
+主练句式: Mia ties a ___ rope.
 辅词: rag（第4章 第2课「字母 G」）；lizard（看图词）
-知识点: 名词作修饰：rag rope；救 Hen
+知识点: 名词作修饰：rag rope；把布绳系在背包带上准备拔河
 
 ---
 
 ### P18
-正文: Mia **tugs**. The lizard sits tight. Oh no!（米娅拉呀拉，沙蜥坐得稳稳的。哎呀！）
+正文: Mia **tugs** the bag. The lizard sits tight. Oh no!（米娅使劲拉包。沙蜥坐得稳稳的。哎呀！）
 主练句式: Mia ___s.
 辅词: tug（第4章 第4课「大胡萝卜」）；lizard（看图词）
-知识点: tugs 第三人称单数；沙蜥坐得稳（悬念）
+知识点: tugs 第三人称单数；沙蜥压着包不动（悬念）
 
 ---
 
 ### P19
-正文: "**Dad** can **help**!" **Dad** hops. **Mom** comes too!（“爸爸来帮忙！”爸爸单脚跳过来，妈妈也来了！）
+正文: "**Dad** can **help**!" **Dad** limps up. **Mom** comes too!（“爸爸来帮忙！”爸爸一瘸一拐赶上来，妈妈也来了！）
 主练句式: Dad can help!
 辅词: dad（第4章 第4课「大胡萝卜」）；mom（第4章 第4课「大胡萝卜」）
-知识点: Dad can help.（第4章 第4课句式）；视觉词 help
+知识点: Dad can help.（第4章 第4课句式）；爸爸腿上仍裹着绷带，前后一致
 
 ---
 
 ### P20
-正文: "We **tug** and **tug**!" Pop! Out come bags and Hen!（“我们拉呀拉！”嘭！包和 Hen 都出来了！）
+正文: "We **tug** and **tug**!" Pop! Out come the bags and Hen!（“我们拉呀拉！”嘭！包和白母鸡都拉出来啦！）
 主练句式: We tug and tug!
 辅词: tug（第4章 第4课「大胡萝卜」）
-知识点: We tug and tug!（第4章 第4课原句）；合力拔河
+知识点: We tug and tug!（第4章 第4课原句）；合力拉出包和白母鸡 Hen
 
 ---
 

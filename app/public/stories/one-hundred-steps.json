@@ -269,13 +269,13 @@
     {
       "id": "P12",
       "index": 12,
-      "en": "The fur lands by the **well**. A **rat** pops up!",
-      "zh": "红毛落在水井边。一只小老鼠冒了出来！",
+      "en": "Wind blows the fur by the **well**. A **rat** peeks out!",
+      "zh": "风把红毛吹到了水井旁。一只小老鼠探出头！",
       "pattern": "Mia is at the ___.",
       "focusWord": "at / well",
       "focusNote": "第5章 第2课「字母 E · at」；第5章 第2课「字母 E · at」",
       "focusRaw": "at（第5章 第2课「字母 E · at」）；well（第5章 第2课「字母 E · at」）",
-      "knowledge": "Ben is at the well. 变体；打水",
+      "knowledge": "Ben is at the well. 变体；风吹红毛到井旁，小老鼠从井边探头（不钻水井）",
       "gloss": "水井",
       "highlights": [
         "well",
@@ -295,8 +295,8 @@
       ],
       "image": "images/one-hundred-steps/p12.webp",
       "audioEn": "audio/one-hundred-steps/p12-en.mp3",
-      "phrase": "A rat pops up!",
-      "phraseZh": "一只小老鼠冒了出来！"
+      "phrase": "Wind blows the fur by the well. A rat peeks out!",
+      "phraseZh": "风把红毛吹到了水井旁。一只小老鼠探出头！"
     },
     {
       "id": "P13",

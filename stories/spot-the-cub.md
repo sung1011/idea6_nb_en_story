@@ -130,7 +130,7 @@
 ---
 
 ### P16
-正文: Big spots by a **fence**! "Mom!" yells Mia.（篱笆旁有一大片斑点！“妈妈！”米娅大喊。）
+正文: Big spots by a **fence**! "Mom!" yells the cub.（篱笆旁有一大片斑点！“妈妈！”小豹大喊。）
 场景: 小木屋院子，篱笆后露出一大片斑点
 主练句式: ___ by a ___ !
 辅词: fence
@@ -156,10 +156,10 @@
 ---
 
 ### P19
-正文: Bug thinks. "I am small. I can not see far."（小瓢虫想了想：“我太小了，看不远。”）
+正文: Bug thinks. "The trees are tall. I can not see far."（小瓢虫想了想：“树太高了，我看不远。”）
 主练句式: I can not see far.
 辅词: —
-知识点: I am / I can not；Bug 想办法帮忙
+知识点: The trees are tall / I can not；为下页飞高过树梢做铺垫
 
 ---
 
@@ -195,8 +195,8 @@
 
 ---
 
-## 词表（15 个，按首次出现）
-cub · log · wet · rug · spot · nap · mom · bug · mug · dot · egg · fish · tub · hug · glad
+## 词表（16 个，按首次出现）
+cub · log · wet · rug · spot · nap · mom · bug · mug · dot · egg · fish · river · fence · hug · glad
 
 ## 句式总表（总结页用）
 - A ___ is on a ___ .

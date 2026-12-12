@@ -148,13 +148,13 @@
     {
       "id": "P06",
       "index": 6,
-      "en": "A little **tin** goes ding! Ding!",
-      "zh": "小铁盒叮咚！叮咚！",
+      "en": "A little **tin** is by the box. Ding! Ding!",
+      "zh": "箱子旁有个小铁盒。叮咚！叮咚！",
       "pattern": "There is a ___ .",
       "focusWord": "tin",
       "focusNote": "第2章 第2课「回收小书」",
       "focusRaw": "tin（第2章 第2课「回收小书」）",
-      "knowledge": "单拍聚焦响声（偷因之一）",
+      "knowledge": "单拍聚焦小铁盒来历与响声",
       "gloss": "铁盒",
       "highlights": [
         "tin"
@@ -168,34 +168,40 @@
       ],
       "image": "images/flag-in-the-fog/p06.webp",
       "audioEn": "audio/flag-in-the-fog/p06-en.mp3",
-      "phrase": "a little tin",
-      "phraseZh": "一个小铁盒"
+      "phrase": "A little tin is by the box. Ding! Ding!",
+      "phraseZh": "箱子旁有个小铁盒。叮咚！叮咚！"
     },
     {
       "id": "P07",
       "index": 7,
-      "en": "Yum! A **rat** sniffs. Who is that?",
-      "zh": "真香！一只小老鼠在闻。那是谁？",
+      "en": "Yum! A **rat** sniffs Ben's **bag**. Who is that?",
+      "zh": "真香！一只小老鼠闻着本的包。那是谁？",
       "pattern": "Who is that?",
-      "focusWord": "rat",
-      "focusNote": "第5章 第3课「谁住在小屋」",
-      "focusRaw": "rat（第5章 第3课「谁住在小屋」）",
-      "knowledge": "Who 疑问；闻味而来（屑用画面/中文，不写 crumbs）",
+      "focusWord": "rat / bag",
+      "focusNote": "第5章 第3课「谁住在小屋」；第2章 第2课",
+      "focusRaw": "rat（第5章 第3课「谁住在小屋」）；bag（第2章 第2课）",
+      "knowledge": "Who 疑问；老鼠闻到包里热小面包的香味而来（为后文换面包埋线）",
       "gloss": "老鼠",
       "highlights": [
-        "rat"
+        "rat",
+        "bag"
       ],
       "learnItems": [
         {
           "word": "rat",
           "gloss": "老鼠",
           "image": "images/flag-in-the-fog/words/rat.webp"
+        },
+        {
+          "word": "bag",
+          "gloss": "袋子",
+          "image": "images/flag-in-the-fog/words/bag.webp"
         }
       ],
       "image": "images/flag-in-the-fog/p07.webp",
       "audioEn": "audio/flag-in-the-fog/p07-en.mp3",
-      "phrase": "Who is that?",
-      "phraseZh": "那是谁？"
+      "phrase": "Yum! A rat sniffs Ben's bag. Who is that?",
+      "phraseZh": "真香！一只小老鼠闻着本的包。那是谁？"
     },
     {
       "id": "P08",

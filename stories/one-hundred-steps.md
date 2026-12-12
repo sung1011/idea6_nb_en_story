@@ -96,10 +96,10 @@
 ---
 
 ### P12
-正文: The fur lands by the **well**. A **rat** pops up!（红毛落在水井边。一只小老鼠冒了出来！）
+正文: Wind blows the fur by the **well**. A **rat** peeks out!（风把红毛吹到了水井旁。一只小老鼠探出头！）
 主练句式: Mia is at the ___.
 辅词: at（第5章 第2课「字母 E · at」）；well（第5章 第2课「字母 E · at」）
-知识点: Ben is at the well. 变体；打水
+知识点: Ben is at the well. 变体；风吹红毛到井旁，小老鼠从井边探头（不钻水井）
 
 ---
 
@@ -214,7 +214,7 @@ hut · ant · deck · web · well · rat · fox · wink · wag · desk · wok ·
 另：mom（故事4）、rat（故事B）为已出词卡，总结页自动跳过。
 
 ## 看图词（不在课纲里）
-Red Tip（名字）· Nan（名字）· Hen（名字）· fog · rock · noodles · steps
+Red Tip（名字）· Nan（名字）· fog · rock · noodles · steps
 
 ## 视觉词
 at（P05, P07, P11, P12, P14, P22, P24）· look（P02, P05, P10, P11, P18）；数字 fifty / seventy / ninety / one hundred；字母 E：desk / tent / deck / well；字母 W：web / wok / wag / wink

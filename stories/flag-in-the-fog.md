@@ -48,18 +48,18 @@
 ---
 
 ### P06
-正文: A little **tin** goes ding! Ding!（小铁盒叮咚！叮咚！）
+正文: A little **tin** is by the box. Ding! Ding!（箱子旁有个小铁盒。叮咚！叮咚！）
 主练句式: There is a ___ .
 辅词: tin（第2章 第2课「回收小书」）
-知识点: 单拍聚焦响声（偷因之一）
+知识点: 单拍聚焦小铁盒来历与响声
 
 ---
 
 ### P07
-正文: Yum! A **rat** sniffs. Who is that?（真香！一只小老鼠在闻。那是谁？）
+正文: Yum! A **rat** sniffs Ben's **bag**. Who is that?（真香！一只小老鼠闻着本的包。那是谁？）
 主练句式: Who is that?
-辅词: rat（第5章 第3课「谁住在小屋」）
-知识点: Who 疑问；闻味而来（屑用画面/中文，不写 crumbs）
+辅词: rat（第5章 第3课「谁住在小屋」）；bag（第2章 第2课）
+知识点: Who 疑问；老鼠闻到包里热小面包的香味而来（为后文换面包埋线）
 
 ---
 
