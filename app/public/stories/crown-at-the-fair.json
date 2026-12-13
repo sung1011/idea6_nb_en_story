@@ -1,0 +1,807 @@
+{
+  "id": "crown-at-the-fair",
+  "title": "Crown at the Fair!",
+  "titleZh": "丰收节的小皇冠！",
+  "version": "v1",
+  "label": "故事 18",
+  "scene": "星词岛晴朗小镇丰收节集市（白云蓝天、奶奶温馨鹅黄小屋、帽帽的热面包烘焙摊、温和黑白花奶牛与稻草围栏、软泥土花圃、木质玩具摊）→ 皇冠滚落泥土与羽毛飘走 → 小狗帕普与小老鼠帮忙找回并修补皇冠 → 小屋门前为奶奶戴上丰收小皇冠（白天 / 描边软陶）",
+  "structure": "星词岛丰收节开幕（立目标：逛集市并准备好丰收小皇冠）→ 各摊位互动：帽帽烤面包、本画集市招牌、米娅用硬币买玩具车、奶牛吃稻草、花圃泥土（综合运用一般现在时、现在进行时、There are、like doing）→ 突发事件：害羞小老鼠闻面包香不小心把皇冠碰进泥土，风把羽毛吹向白云飘落奶牛稻草旁 → 协作化解：帕普用爪子找到羽毛、小老鼠滚回硬币致歉、帽帽分面包、米娅和本清理泥土重编稻草装回羽毛 → 温暖收尾：拉着玩具车回奶奶小屋，把闪亮皇冠戴在奶奶头上，本画下全体好友，欢笑收官（because 与一般过去时收尾）",
+  "notes": "篇幅：24 页 · 每页英文 9–12 词、≤ 72 字符 · 综合时态与 because 复习（一般现在时 / 现在进行时 / can / There are / like doing / 一般过去时）· 画面不写字 · 新课标 UFLI L93–96 × Cambridge Pre A1 Starters → A1 Movers",
+  "source": "stories/crown-at-the-fair.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "White **cloud**s float above Nan's cozy **house**. Today is fair day!",
+      "zh": "朵朵白云飘在奶奶温馨的小屋上空。今天是丰收节！",
+      "pattern": "White ___ float above ___.",
+      "focusWord": "cloud · house",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "cloud · house（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "开篇定丰收节场景；一般现在时；双元音 ou",
+      "gloss": "云",
+      "highlights": [
+        "cloud",
+        "house"
+      ],
+      "learnItems": [
+        {
+          "word": "cloud",
+          "gloss": "云",
+          "image": "images/crown-at-the-fair/words/cloud.webp"
+        },
+        {
+          "word": "house",
+          "gloss": "房子",
+          "image": "images/crown-at-the-fair/words/house.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p01.webp",
+      "audioEn": "audio/crown-at-the-fair/p01-en.mp3",
+      "phrase": "White clouds float above Nan's cozy house. Today is fair day!",
+      "phraseZh": "朵朵白云飘在奶奶温馨的小屋上空。今天是丰收节！"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "There are sweet stalls and a shiny gold **crown** on display.",
+      "zh": "集市上有甜甜的小摊，还有一顶闪亮的金色皇冠在展示。",
+      "pattern": "There are ___ and a ___.",
+      "focusWord": "crown",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "crown（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "存在句 There are 复现；立核心道具皇冠；双元音 ow",
+      "gloss": "皇冠",
+      "highlights": [
+        "crown"
+      ],
+      "learnItems": [
+        {
+          "word": "crown",
+          "gloss": "皇冠",
+          "image": "images/crown-at-the-fair/words/crown.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p02.webp",
+      "audioEn": "audio/crown-at-the-fair/p02-en.mp3",
+      "phrase": "There are sweet stalls and a shiny gold crown on display.",
+      "phraseZh": "集市上有甜甜的小摊，还有一顶闪亮的金色皇冠在展示。"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "Cap is baking warm **bread**. Pup lifts one happy **paw**!",
+      "zh": "帽帽正在烤热腾腾的面包。帕普开心地举起一只小爪子！",
+      "pattern": "Cap is baking ___.",
+      "focusWord": "bread · paw",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "bread · paw（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "现在进行时 is baking；短音 ea（bread）/ aw（paw）",
+      "gloss": "面包",
+      "highlights": [
+        "bread",
+        "paw"
+      ],
+      "learnItems": [
+        {
+          "word": "bread",
+          "gloss": "面包",
+          "image": "images/crown-at-the-fair/words/bread.webp"
+        },
+        {
+          "word": "paw",
+          "gloss": "爪子",
+          "image": "images/crown-at-the-fair/words/paw.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p03.webp",
+      "audioEn": "audio/crown-at-the-fair/p03-en.mp3",
+      "phrase": "Cap is baking warm bread. Pup lifts one happy paw!",
+      "phraseZh": "帽帽正在烤热腾腾的面包。帕普开心地举起一只小爪子！"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "Ben is a cheerful **boy**. He likes to **draw** fair signs.",
+      "zh": "本是个爱笑的男孩。他喜欢画集市招牌。",
+      "pattern": "___ is a cheerful ___. He likes to ___.",
+      "focusWord": "boy · draw",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "boy · draw（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "表达喜好 likes to + V；双元音 oy / aw",
+      "gloss": "男孩",
+      "highlights": [
+        "boy",
+        "draw"
+      ],
+      "learnItems": [
+        {
+          "word": "boy",
+          "gloss": "男孩",
+          "image": "images/crown-at-the-fair/words/boy.webp"
+        },
+        {
+          "word": "draw",
+          "gloss": "画画",
+          "image": "images/crown-at-the-fair/words/draw.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p04.webp",
+      "audioEn": "audio/crown-at-the-fair/p04-en.mp3",
+      "phrase": "Ben is a cheerful boy. He likes to draw fair signs.",
+      "phraseZh": "本是个爱笑的男孩。他喜欢画集市招牌。"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "Mia has a shiny **coin**. She buys a small wooden **toy**.",
+      "zh": "米娅有一枚闪亮的硬币。她买了一辆小木头玩具车。",
+      "pattern": "Mia has a ___. She buys a ___.",
+      "focusWord": "coin · toy",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "coin · toy（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "集市购物场景；双元音 oi（coin）对比 oy（toy）",
+      "gloss": "硬币",
+      "highlights": [
+        "coin",
+        "toy"
+      ],
+      "learnItems": [
+        {
+          "word": "coin",
+          "gloss": "硬币",
+          "image": "images/crown-at-the-fair/words/coin.webp"
+        },
+        {
+          "word": "toy",
+          "gloss": "玩具",
+          "image": "images/crown-at-the-fair/words/toy.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p05.webp",
+      "audioEn": "audio/crown-at-the-fair/p05-en.mp3",
+      "phrase": "Mia has a shiny coin. She buys a small wooden toy.",
+      "phraseZh": "米娅有一枚闪亮的硬币。她买了一辆小木头玩具车。"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "Next to the **house**, a gentle **cow** munches golden **straw**.",
+      "zh": "小屋旁边，一头温和的奶牛正嚼着金黄的稻草。",
+      "pattern": "Next to the ___, a ___ munches ___.",
+      "focusWord": "house · cow · straw",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "house · cow · straw（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "伏笔：小屋旁的奶牛与稻草；ou / ow / aw",
+      "gloss": "房子",
+      "highlights": [
+        "house",
+        "cow",
+        "straw"
+      ],
+      "learnItems": [
+        {
+          "word": "house",
+          "gloss": "房子",
+          "image": "images/crown-at-the-fair/words/house.webp"
+        },
+        {
+          "word": "cow",
+          "gloss": "奶牛",
+          "image": "images/crown-at-the-fair/words/cow.webp"
+        },
+        {
+          "word": "straw",
+          "gloss": "吸管",
+          "image": "images/crown-at-the-fair/words/straw.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p06.webp",
+      "audioEn": "audio/crown-at-the-fair/p06-en.mp3",
+      "phrase": "Next to the house, a gentle cow munches golden straw.",
+      "phraseZh": "小屋旁边，一头温和的奶牛正嚼着金黄的稻草。"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "There are bright flowers growing in the soft brown **soil**.",
+      "zh": "松软的棕色泥土里盛开着鲜艳的花朵。",
+      "pattern": "There are ___ growing in the ___.",
+      "focusWord": "soil",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "soil（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "伏笔：皇冠展示台旁的松软泥土花圃；There are；双元音 oi",
+      "gloss": "泥土",
+      "highlights": [
+        "soil"
+      ],
+      "learnItems": [
+        {
+          "word": "soil",
+          "gloss": "泥土",
+          "image": "images/crown-at-the-fair/words/soil.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p07.webp",
+      "audioEn": "audio/crown-at-the-fair/p07-en.mp3",
+      "phrase": "There are bright flowers growing in the soft brown soil.",
+      "phraseZh": "松软的棕色泥土里盛开着鲜艳的花朵。"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "Nan smiles because Mia wears a bright **feather** on her **head**.",
+      "zh": "奶奶笑了，因为米娅头上插着一根漂亮的羽毛。",
+      "pattern": "___ smiles because ___ wears a ___ on her ___.",
+      "focusWord": "feather · head",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "feather · head（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "核心连词 because；短音 ea 组合（feather / head）",
+      "gloss": "羽毛",
+      "highlights": [
+        "feather",
+        "head"
+      ],
+      "learnItems": [
+        {
+          "word": "feather",
+          "gloss": "羽毛",
+          "image": "images/crown-at-the-fair/words/feather.webp"
+        },
+        {
+          "word": "head",
+          "gloss": "头",
+          "image": "images/crown-at-the-fair/words/head.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p08.webp",
+      "audioEn": "audio/crown-at-the-fair/p08-en.mp3",
+      "phrase": "Nan smiles because Mia wears a bright feather on her head.",
+      "phraseZh": "奶奶笑了，因为米娅头上插着一根漂亮的羽毛。"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "Suddenly, a tiny **mouse** peeks out of the golden **straw**!",
+      "zh": "突然，一只小小老鼠从金黄的稻草堆里探出头来！",
+      "pattern": "Suddenly, a tiny ___ peeks out of the ___!",
+      "focusWord": "mouse · straw",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "mouse · straw（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "新小角色小老鼠登场；ou / aw",
+      "gloss": "老鼠",
+      "highlights": [
+        "mouse",
+        "straw"
+      ],
+      "learnItems": [
+        {
+          "word": "mouse",
+          "gloss": "老鼠",
+          "image": "images/crown-at-the-fair/words/mouse.webp"
+        },
+        {
+          "word": "straw",
+          "gloss": "吸管",
+          "image": "images/crown-at-the-fair/words/straw.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p09.webp",
+      "audioEn": "audio/crown-at-the-fair/p09-en.mp3",
+      "phrase": "Suddenly, a tiny mouse peeks out of the golden straw!",
+      "phraseZh": "突然，一只小小老鼠从金黄的稻草堆里探出头来！"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "The **mouse** is sniffing Cap's warm **bread** on the table.",
+      "zh": "小老鼠正在桌上嗅着帽帽刚烤好的热面包。",
+      "pattern": "The ___ is sniffing ___.",
+      "focusWord": "mouse · bread",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "mouse · bread（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "现在进行时 is sniffing；ou / 短音 ea",
+      "gloss": "老鼠",
+      "highlights": [
+        "mouse",
+        "bread"
+      ],
+      "learnItems": [
+        {
+          "word": "mouse",
+          "gloss": "老鼠",
+          "image": "images/crown-at-the-fair/words/mouse.webp"
+        },
+        {
+          "word": "bread",
+          "gloss": "面包",
+          "image": "images/crown-at-the-fair/words/bread.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p10.webp",
+      "audioEn": "audio/crown-at-the-fair/p10-en.mp3",
+      "phrase": "The mouse is sniffing Cap's warm bread on the table.",
+      "phraseZh": "小老鼠正在桌上嗅着帽帽刚烤好的热面包。"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "Oops! The **mouse** bumps the gold **crown** into the **soil**!",
+      "zh": "哎呀！小老鼠不小心把金色皇冠碰进了泥土里！",
+      "pattern": "Oops! The ___ bumps the ___ into the ___!",
+      "focusWord": "mouse · crown · soil",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "mouse · crown · soil（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "突发事件：皇冠滚进泥土；ou / ow / oi",
+      "gloss": "老鼠",
+      "highlights": [
+        "mouse",
+        "crown",
+        "soil"
+      ],
+      "learnItems": [
+        {
+          "word": "mouse",
+          "gloss": "老鼠",
+          "image": "images/crown-at-the-fair/words/mouse.webp"
+        },
+        {
+          "word": "crown",
+          "gloss": "皇冠",
+          "image": "images/crown-at-the-fair/words/crown.webp"
+        },
+        {
+          "word": "soil",
+          "gloss": "泥土",
+          "image": "images/crown-at-the-fair/words/soil.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p11.webp",
+      "audioEn": "audio/crown-at-the-fair/p11-en.mp3",
+      "phrase": "Oops! The mouse bumps the gold crown into the soil!",
+      "phraseZh": "哎呀！小老鼠不小心把金色皇冠碰进了泥土里！"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "A breeze lifts the **crown**'s **feather** up toward a white **cloud**!",
+      "zh": "一阵微风吹起皇冠上的羽毛，飘向了天上的白云！",
+      "pattern": "A breeze lifts the ___ up toward a ___!",
+      "focusWord": "crown · feather · cloud",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "crown · feather · cloud（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "危机升级：羽毛被吹飞；ow / 短音 ea / ou",
+      "gloss": "皇冠",
+      "highlights": [
+        "crown",
+        "feather",
+        "cloud"
+      ],
+      "learnItems": [
+        {
+          "word": "crown",
+          "gloss": "皇冠",
+          "image": "images/crown-at-the-fair/words/crown.webp"
+        },
+        {
+          "word": "feather",
+          "gloss": "羽毛",
+          "image": "images/crown-at-the-fair/words/feather.webp"
+        },
+        {
+          "word": "cloud",
+          "gloss": "云",
+          "image": "images/crown-at-the-fair/words/cloud.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p12.webp",
+      "audioEn": "audio/crown-at-the-fair/p12-en.mp3",
+      "phrase": "A breeze lifts the crown's feather up toward a white cloud!",
+      "phraseZh": "一阵微风吹起皇冠上的羽毛，飘向了天上的白云！"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "\"Oh no!\" says Mia. \"The **crown** has **soil** on it now!\"",
+      "zh": "“糟了！”米娅说。“皇冠上现在沾满泥土了！”",
+      "pattern": "The ___ has ___ on it now!",
+      "focusWord": "crown · soil",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "crown · soil（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "确认难题，引出伙伴齐心帮忙",
+      "gloss": "皇冠",
+      "highlights": [
+        "crown",
+        "soil"
+      ],
+      "learnItems": [
+        {
+          "word": "crown",
+          "gloss": "皇冠",
+          "image": "images/crown-at-the-fair/words/crown.webp"
+        },
+        {
+          "word": "soil",
+          "gloss": "泥土",
+          "image": "images/crown-at-the-fair/words/soil.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p13.webp",
+      "audioEn": "audio/crown-at-the-fair/p13-en.mp3",
+      "phrase": "\"Oh no!\" says Mia. \"The crown has soil on it now!\"",
+      "phraseZh": "“糟了！”米娅说。“皇冠上现在沾满泥土了！”"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "\"We can fix it!\" says the **boy**. \"Where is the **feather**?\"",
+      "zh": "“我们能修好它！”男孩说。“羽毛去哪儿了？”",
+      "pattern": "We can fix it! Where is the ___?",
+      "focusWord": "boy · feather",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "boy · feather（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "情态动词 can 表达信心与特殊疑问句 Where is...?",
+      "gloss": "男孩",
+      "highlights": [
+        "boy",
+        "feather"
+      ],
+      "learnItems": [
+        {
+          "word": "boy",
+          "gloss": "男孩",
+          "image": "images/crown-at-the-fair/words/boy.webp"
+        },
+        {
+          "word": "feather",
+          "gloss": "羽毛",
+          "image": "images/crown-at-the-fair/words/feather.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p14.webp",
+      "audioEn": "audio/crown-at-the-fair/p14-en.mp3",
+      "phrase": "\"We can fix it!\" says the boy. \"Where is the feather?\"",
+      "phraseZh": "“我们能修好它！”男孩说。“羽毛去哪儿了？”"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "Pup taps the **cow**'s **straw** with his **paw**. Look right there!",
+      "zh": "帕普用爪子轻轻拍了拍奶牛的稻草。快看就在那儿！",
+      "pattern": "Pup taps the ___ with his ___.",
+      "focusWord": "cow · straw · paw",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "cow · straw · paw（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "帕普立功发现羽毛线索；ow / aw",
+      "gloss": "奶牛",
+      "highlights": [
+        "cow",
+        "straw",
+        "paw"
+      ],
+      "learnItems": [
+        {
+          "word": "cow",
+          "gloss": "奶牛",
+          "image": "images/crown-at-the-fair/words/cow.webp"
+        },
+        {
+          "word": "straw",
+          "gloss": "吸管",
+          "image": "images/crown-at-the-fair/words/straw.webp"
+        },
+        {
+          "word": "paw",
+          "gloss": "爪子",
+          "image": "images/crown-at-the-fair/words/paw.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p15.webp",
+      "audioEn": "audio/crown-at-the-fair/p15-en.mp3",
+      "phrase": "Pup taps the cow's straw with his paw. Look right there!",
+      "phraseZh": "帕普用爪子轻轻拍了拍奶牛的稻草。快看就在那儿！"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "The bright **feather** landed safely beside the gentle **cow**!",
+      "zh": "那根漂亮的羽毛安稳地落在了温和的奶牛旁边！",
+      "pattern": "The ___ landed safely beside the ___!",
+      "focusWord": "feather · cow",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "feather · cow（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "一般过去时 landed；化解第一重难题",
+      "gloss": "羽毛",
+      "highlights": [
+        "feather",
+        "cow"
+      ],
+      "learnItems": [
+        {
+          "word": "feather",
+          "gloss": "羽毛",
+          "image": "images/crown-at-the-fair/words/feather.webp"
+        },
+        {
+          "word": "cow",
+          "gloss": "奶牛",
+          "image": "images/crown-at-the-fair/words/cow.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p16.webp",
+      "audioEn": "audio/crown-at-the-fair/p16-en.mp3",
+      "phrase": "The bright feather landed safely beside the gentle cow!",
+      "phraseZh": "那根漂亮的羽毛安稳地落在了温和的奶牛旁边！"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "The shy **mouse** rolled a shiny **coin** to Pup's little **toy**.",
+      "zh": "害羞的小老鼠把一枚亮晶晶的硬币滚到帕普的小玩具车旁。",
+      "pattern": "The ___ rolled a ___ to ___.",
+      "focusWord": "mouse · coin · toy",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "mouse · coin · toy（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "一般过去时 rolled；温暖反转：小老鼠想道歉帮忙",
+      "gloss": "老鼠",
+      "highlights": [
+        "mouse",
+        "coin",
+        "toy"
+      ],
+      "learnItems": [
+        {
+          "word": "mouse",
+          "gloss": "老鼠",
+          "image": "images/crown-at-the-fair/words/mouse.webp"
+        },
+        {
+          "word": "coin",
+          "gloss": "硬币",
+          "image": "images/crown-at-the-fair/words/coin.webp"
+        },
+        {
+          "word": "toy",
+          "gloss": "玩具",
+          "image": "images/crown-at-the-fair/words/toy.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p17.webp",
+      "audioEn": "audio/crown-at-the-fair/p17-en.mp3",
+      "phrase": "The shy mouse rolled a shiny coin to Pup's little toy.",
+      "phraseZh": "害羞的小老鼠把一枚亮晶晶的硬币滚到帕普的小玩具车旁。"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "Cap gave the **mouse** some **bread** because it wanted to help.",
+      "zh": "帽帽给了小老鼠一小块面包，因为它也想帮上忙。",
+      "pattern": "Cap gave ___ some ___ because ___.",
+      "focusWord": "mouse · bread",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "mouse · bread（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "过去时 gave / wanted 与原因状语 because 综合运用",
+      "gloss": "老鼠",
+      "highlights": [
+        "mouse",
+        "bread"
+      ],
+      "learnItems": [
+        {
+          "word": "mouse",
+          "gloss": "老鼠",
+          "image": "images/crown-at-the-fair/words/mouse.webp"
+        },
+        {
+          "word": "bread",
+          "gloss": "面包",
+          "image": "images/crown-at-the-fair/words/bread.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p18.webp",
+      "audioEn": "audio/crown-at-the-fair/p18-en.mp3",
+      "phrase": "Cap gave the mouse some bread because it wanted to help.",
+      "phraseZh": "帽帽给了小老鼠一小块面包，因为它也想帮上忙。"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "Mia cleaned the **soil**, and Ben added fresh **straw** and the **feather**.",
+      "zh": "米娅擦净泥土，本添上新鲜稻草并插回漂亮羽毛。",
+      "pattern": "Mia cleaned the ___, and Ben added ___.",
+      "focusWord": "soil · straw · feather",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "soil · straw · feather（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "规则过去时 cleaned / added；协作修复皇冠高潮",
+      "gloss": "泥土",
+      "highlights": [
+        "soil",
+        "straw",
+        "feather"
+      ],
+      "learnItems": [
+        {
+          "word": "soil",
+          "gloss": "泥土",
+          "image": "images/crown-at-the-fair/words/soil.webp"
+        },
+        {
+          "word": "straw",
+          "gloss": "吸管",
+          "image": "images/crown-at-the-fair/words/straw.webp"
+        },
+        {
+          "word": "feather",
+          "gloss": "羽毛",
+          "image": "images/crown-at-the-fair/words/feather.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p19.webp",
+      "audioEn": "audio/crown-at-the-fair/p19-en.mp3",
+      "phrase": "Mia cleaned the soil, and Ben added fresh straw and the feather.",
+      "phraseZh": "米娅擦净泥土，本添上新鲜稻草并插回漂亮羽毛。"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Pup pulled the **toy** cart back to Nan's **house** with pride.",
+      "zh": "帕普骄傲地拉着小玩具车回到奶奶的小屋门前。",
+      "pattern": "Pup pulled the ___ back to ___.",
+      "focusWord": "toy · house",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "toy · house（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "规则过去时 pulled；首尾呼应 P05 玩具车与 P01 小屋",
+      "gloss": "玩具",
+      "highlights": [
+        "toy",
+        "house"
+      ],
+      "learnItems": [
+        {
+          "word": "toy",
+          "gloss": "玩具",
+          "image": "images/crown-at-the-fair/words/toy.webp"
+        },
+        {
+          "word": "house",
+          "gloss": "房子",
+          "image": "images/crown-at-the-fair/words/house.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p20.webp",
+      "audioEn": "audio/crown-at-the-fair/p20-en.mp3",
+      "phrase": "Pup pulled the toy cart back to Nan's house with pride.",
+      "phraseZh": "帕普骄傲地拉着小玩具车回到奶奶的小屋门前。"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "Mia placed the sparkling **crown** right on Nan's **head**!",
+      "zh": "米娅把闪亮的丰收皇冠稳稳戴在奶奶头上！",
+      "pattern": "Mia placed the ___ right on ___!",
+      "focusWord": "crown · head",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "crown · head（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "温馨高潮：奶奶戴上丰收小皇冠；过去时 placed",
+      "gloss": "皇冠",
+      "highlights": [
+        "crown",
+        "head"
+      ],
+      "learnItems": [
+        {
+          "word": "crown",
+          "gloss": "皇冠",
+          "image": "images/crown-at-the-fair/words/crown.webp"
+        },
+        {
+          "word": "head",
+          "gloss": "头",
+          "image": "images/crown-at-the-fair/words/head.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p21.webp",
+      "audioEn": "audio/crown-at-the-fair/p21-en.mp3",
+      "phrase": "Mia placed the sparkling crown right on Nan's head!",
+      "phraseZh": "米娅把闪亮的丰收皇冠稳稳戴在奶奶头上！"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "\"You are our queen because you love us!\" cheered the **boy**.",
+      "zh": "“你是我们的女王，因为你最爱我们啦！”男孩欢呼道。",
+      "pattern": "You are ___ because you ___!",
+      "focusWord": "boy",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "boy（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "because 情感收束；过去时 cheered",
+      "gloss": "男孩",
+      "highlights": [
+        "boy"
+      ],
+      "learnItems": [
+        {
+          "word": "boy",
+          "gloss": "男孩",
+          "image": "images/crown-at-the-fair/words/boy.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p22.webp",
+      "audioEn": "audio/crown-at-the-fair/p22-en.mp3",
+      "phrase": "\"You are our queen because you love us!\" cheered the boy.",
+      "phraseZh": "“你是我们的女王，因为你最爱我们啦！”男孩欢呼道。"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "Ben likes **draw**ing Nan, Cap, Pup, the **cow**, and the **mouse**.",
+      "zh": "本喜欢把奶奶、帽帽、帕普、奶牛和小老鼠都画下来。",
+      "pattern": "Ben likes drawing ___.",
+      "focusWord": "draw · cow · mouse",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "draw · cow · mouse（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "like + V-ing 复现；全员和谐同框",
+      "gloss": "画画",
+      "highlights": [
+        "draw",
+        "cow",
+        "mouse"
+      ],
+      "learnItems": [
+        {
+          "word": "draw",
+          "gloss": "画画",
+          "image": "images/crown-at-the-fair/words/draw.webp"
+        },
+        {
+          "word": "cow",
+          "gloss": "奶牛",
+          "image": "images/crown-at-the-fair/words/cow.webp"
+        },
+        {
+          "word": "mouse",
+          "gloss": "老鼠",
+          "image": "images/crown-at-the-fair/words/mouse.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p23.webp",
+      "audioEn": "audio/crown-at-the-fair/p23-en.mp3",
+      "phrase": "Ben likes drawing Nan, Cap, Pup, the cow, and the mouse.",
+      "phraseZh": "本喜欢把奶奶、帽帽、帕普、奶牛和小老鼠都画下来。"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "Everyone laughed under the sunny **cloud**s! Pup waved his **paw** goodbye.",
+      "zh": "大家在晴朗的白云下开怀大笑！帕普挥着小爪子说再见。",
+      "pattern": "Everyone laughed under the ___!",
+      "focusWord": "cloud · paw",
+      "focusNote": "UFLI L93–96 · Starters → Movers",
+      "focusRaw": "cloud · paw（UFLI L93–96 · Starters → Movers）",
+      "knowledge": "过去时 laughed / waved 圆满收尾；首尾呼应 cloud / paw",
+      "gloss": "云",
+      "highlights": [
+        "cloud",
+        "paw"
+      ],
+      "learnItems": [
+        {
+          "word": "cloud",
+          "gloss": "云",
+          "image": "images/crown-at-the-fair/words/cloud.webp"
+        },
+        {
+          "word": "paw",
+          "gloss": "爪子",
+          "image": "images/crown-at-the-fair/words/paw.webp"
+        }
+      ],
+      "image": "images/crown-at-the-fair/p24.webp",
+      "audioEn": "audio/crown-at-the-fair/p24-en.mp3",
+      "phrase": "Everyone laughed under the sunny clouds! Pup waved his paw goodbye.",
+      "phraseZh": "大家在晴朗的白云下开怀大笑！帕普挥着小爪子说再见。"
+    }
+  ],
+  "summarySkipWords": []
+}

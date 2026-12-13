@@ -1,0 +1,755 @@
+{
+  "id": "shop-by-the-ship",
+  "title": "Shop by the Ship!",
+  "titleZh": "大船边的小店！",
+  "version": "v1",
+  "label": "故事 8",
+  "scene": "晴天海边小镇石子小路与绿草地 → 码头大木船旁的蓝色海边玩具小店（墙上挂着黄圆钟、门口有金铃铛、货架上摆着红卡车、蓝球、粉裙玩偶、黄小鸭、粉贝壳）→ 小店外阳光泡泡木盆清洗区 → 热闹开张的海边小店（白天 / 描边软陶）",
+  "structure": "沿小路草地散步发现大船旁老鼠开的海边小店（引出 this / that 远近指代）→ 进店清点玩具货架（自然操练 There are + 复数、How many ___ are there?）→ 突发事件：墙上时钟催促开张，老鼠抱玩具箱冲出门绊倒，玩具滚进泥草地弄脏 → 协作解决：米娅提议泡泡温水澡，本搬盆、大家用软刷子把鸭子、卡车、球和玩偶粉裙子刷得干干净净 → 温暖收尾：时钟准点、摇响金铃铛迎客，大船边的小店闪亮开张",
+  "notes": "篇幅：24 页 · 每页英文 7–11 词、≤ 58 字符 · 一般现在时 · 画面不写字 · 新课标 UFLI L42–47 × Cambridge Pre A1 Starters",
+  "source": "stories/shop-by-the-ship.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "Mia and Ben walk on a sunny **path** by green **grass**.",
+      "zh": "米娅和本走在绿草地旁的阳光小路上。",
+      "pattern": "___ and ___ walk on a ___ by ___.",
+      "focusWord": "path · grass",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "path · grass（UFLI L42–47 · Starters）",
+      "knowledge": "开篇定场景；二合辅音 th（path）/ FLSZ 双写 ss（grass）",
+      "gloss": "小路",
+      "highlights": [
+        "path",
+        "grass"
+      ],
+      "learnItems": [
+        {
+          "word": "path",
+          "gloss": "小路",
+          "image": "images/shop-by-the-ship/words/path.webp"
+        },
+        {
+          "word": "grass",
+          "gloss": "草地",
+          "image": "images/shop-by-the-ship/words/grass.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p01.webp",
+      "audioEn": "audio/shop-by-the-ship/p01-en.mp3",
+      "phrase": "Mia and Ben walk on a sunny path by green grass.",
+      "phraseZh": "米娅和本走在绿草地旁的阳光小路上。"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "\"Look! That is a big **ship**!\" says Ben.",
+      "zh": "“快看！那是一艘大船！”本说。",
+      "pattern": "That is a ___!",
+      "focusWord": "ship",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "ship（UFLI L42–47 · Starters）",
+      "knowledge": "远指句型 That is a ___；视觉词 that；二合辅音 sh",
+      "gloss": "大船",
+      "highlights": [
+        "ship"
+      ],
+      "learnItems": [
+        {
+          "word": "ship",
+          "gloss": "大船",
+          "image": "images/shop-by-the-ship/words/ship.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p02.webp",
+      "audioEn": "audio/shop-by-the-ship/p02-en.mp3",
+      "phrase": "\"Look! That is a big ship!\" says Ben.",
+      "phraseZh": "“快看！那是一艘大船！”本说。"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "Next to the **ship**, Rat has a cozy **shop**!",
+      "zh": "大船旁边，老鼠开了一间温馨的小店！",
+      "pattern": "Next to the ___, ___ has a ___.",
+      "focusWord": "ship · shop",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "ship · shop（UFLI L42–47 · Starters）",
+      "knowledge": "老朋友 Rat 友善回归开店；sh 词群对比 ship / shop",
+      "gloss": "大船",
+      "highlights": [
+        "ship",
+        "shop"
+      ],
+      "learnItems": [
+        {
+          "word": "ship",
+          "gloss": "大船",
+          "image": "images/shop-by-the-ship/words/ship.webp"
+        },
+        {
+          "word": "shop",
+          "gloss": "商店",
+          "image": "images/shop-by-the-ship/words/shop.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p03.webp",
+      "audioEn": "audio/shop-by-the-ship/p03-en.mp3",
+      "phrase": "Next to the ship, Rat has a cozy shop!",
+      "phraseZh": "大船旁边，老鼠开了一间温馨的小店！"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "Ding! Mia rings a gold **bell** by the blue **wall**.",
+      "zh": "叮！米娅摇响蓝色墙壁旁的金色铃铛。",
+      "pattern": "Mia rings a ___ by the ___.",
+      "focusWord": "bell · wall",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "bell · wall（UFLI L42–47 · Starters）",
+      "knowledge": "FLSZ 双写 -ll（bell）与 -all（wall）音形对比",
+      "gloss": "铃铛",
+      "highlights": [
+        "bell",
+        "wall"
+      ],
+      "learnItems": [
+        {
+          "word": "bell",
+          "gloss": "铃铛",
+          "image": "images/shop-by-the-ship/words/bell.webp"
+        },
+        {
+          "word": "wall",
+          "gloss": "墙",
+          "image": "images/shop-by-the-ship/words/wall.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p04.webp",
+      "audioEn": "audio/shop-by-the-ship/p04-en.mp3",
+      "phrase": "Ding! Mia rings a gold bell by the blue wall.",
+      "phraseZh": "叮！米娅摇响蓝色墙壁旁的金色铃铛。"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "\"Welcome!\" says Rat. \"This is my toy **shop**!\"",
+      "zh": "“欢迎光临！”老鼠说。“这是我的玩具小店！”",
+      "pattern": "This is my ___!",
+      "focusWord": "shop",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "shop（UFLI L42–47 · Starters）",
+      "knowledge": "近指句型 This is ___；视觉词 this；立下小店开张场景",
+      "gloss": "商店",
+      "highlights": [
+        "shop"
+      ],
+      "learnItems": [
+        {
+          "word": "shop",
+          "gloss": "商店",
+          "image": "images/shop-by-the-ship/words/shop.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p05.webp",
+      "audioEn": "audio/shop-by-the-ship/p05-en.mp3",
+      "phrase": "\"Welcome!\" says Rat. \"This is my toy shop!\"",
+      "phraseZh": "“欢迎光临！”老鼠说。“这是我的玩具小店！”"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "There is a big round **clock** on the **wall**.",
+      "zh": "墙上挂着一个大大的圆时钟。",
+      "pattern": "There is a ___ on the ___.",
+      "focusWord": "clock · wall",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "clock · wall（UFLI L42–47 · Starters）",
+      "knowledge": "存在句单数 There is；伏笔：时钟指向快开张的时间；尾音 ck",
+      "gloss": "时钟",
+      "highlights": [
+        "clock",
+        "wall"
+      ],
+      "learnItems": [
+        {
+          "word": "clock",
+          "gloss": "时钟",
+          "image": "images/shop-by-the-ship/words/clock.webp"
+        },
+        {
+          "word": "wall",
+          "gloss": "墙",
+          "image": "images/shop-by-the-ship/words/wall.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p06.webp",
+      "audioEn": "audio/shop-by-the-ship/p06-en.mp3",
+      "phrase": "There is a big round clock on the wall.",
+      "phraseZh": "墙上挂着一个大大的圆时钟。"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "\"This is a red **truck**. That is a blue **ball**!\"",
+      "zh": "“这是一辆红卡车。那是一个蓝球！”",
+      "pattern": "This is a ___. That is a ___!",
+      "focusWord": "truck · ball",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "truck · ball（UFLI L42–47 · Starters）",
+      "knowledge": "核心句型 This is / That is 远近对比；ck（truck）与 -all（ball）",
+      "gloss": "卡车",
+      "highlights": [
+        "truck",
+        "ball"
+      ],
+      "learnItems": [
+        {
+          "word": "truck",
+          "gloss": "卡车",
+          "image": "images/shop-by-the-ship/words/truck.webp"
+        },
+        {
+          "word": "ball",
+          "gloss": "球",
+          "image": "images/shop-by-the-ship/words/ball.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p07.webp",
+      "audioEn": "audio/shop-by-the-ship/p07-en.mp3",
+      "phrase": "\"This is a red truck. That is a blue ball!\"",
+      "phraseZh": "“这是一辆红卡车。那是一个蓝球！”"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "Mia sees a cute **doll** in a pink **dress**.",
+      "zh": "米娅看见一个穿着粉色连衣裙的可爱玩偶。",
+      "pattern": "Mia sees a ___ in a ___.",
+      "focusWord": "doll · dress",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "doll · dress（UFLI L42–47 · Starters）",
+      "knowledge": "FLSZ 双写 -ll（doll）与 -ss（dress）；介词 in 表示穿着",
+      "gloss": "玩偶",
+      "highlights": [
+        "doll",
+        "dress"
+      ],
+      "learnItems": [
+        {
+          "word": "doll",
+          "gloss": "玩偶",
+          "image": "images/shop-by-the-ship/words/doll.webp"
+        },
+        {
+          "word": "dress",
+          "gloss": "连衣裙",
+          "image": "images/shop-by-the-ship/words/dress.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p08.webp",
+      "audioEn": "audio/shop-by-the-ship/p08-en.mp3",
+      "phrase": "Mia sees a cute doll in a pink dress.",
+      "phraseZh": "米娅看见一个穿着粉色连衣裙的可爱玩偶。"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "\"How many **duck**s are there?\" \"There are three **duck**s!\"",
+      "zh": "“那里有几只鸭子？”“有三只鸭子！”",
+      "pattern": "How many ___ are there? There are ___.",
+      "focusWord": "duck",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "duck（UFLI L42–47 · Starters）",
+      "knowledge": "核心问答 How many ___ are there? / There are + 复数；视觉词 many / there / are；尾音 ck",
+      "gloss": "鸭子",
+      "highlights": [
+        "duck",
+        "duck"
+      ],
+      "learnItems": [
+        {
+          "word": "duck",
+          "gloss": "鸭子",
+          "image": "images/shop-by-the-ship/words/duck.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p09.webp",
+      "audioEn": "audio/shop-by-the-ship/p09-en.mp3",
+      "phrase": "\"How many ducks are there?\" \"There are three ducks!\"",
+      "phraseZh": "“那里有几只鸭子？”“有三只鸭子！”"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "\"How many **shell**s are there?\" \"There are five **shell**s!\"",
+      "zh": "“那里有几个贝壳？”“有五个贝壳！”",
+      "pattern": "How many ___ are there? There are ___.",
+      "focusWord": "shell",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "shell（UFLI L42–47 · Starters）",
+      "knowledge": "复现核心数量问答；二合辅音 sh + 双写 ll（shell）",
+      "gloss": "贝壳",
+      "highlights": [
+        "shell",
+        "shell"
+      ],
+      "learnItems": [
+        {
+          "word": "shell",
+          "gloss": "贝壳",
+          "image": "images/shop-by-the-ship/words/shell.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p10.webp",
+      "audioEn": "audio/shop-by-the-ship/p10-en.mp3",
+      "phrase": "\"How many shells are there?\" \"There are five shells!\"",
+      "phraseZh": "“那里有几个贝壳？”“有五个贝壳！”"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "Tick-tock! Look at the **clock**. The **shop** opens soon!",
+      "zh": "滴答滴答！看看时钟，小店马上就要开张啦！",
+      "pattern": "Look at the ___.",
+      "focusWord": "clock · shop",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "clock · shop（UFLI L42–47 · Starters）",
+      "knowledge": "推动节奏：开张倒计时；复现 clock / shop",
+      "gloss": "时钟",
+      "highlights": [
+        "clock",
+        "shop"
+      ],
+      "learnItems": [
+        {
+          "word": "clock",
+          "gloss": "时钟",
+          "image": "images/shop-by-the-ship/words/clock.webp"
+        },
+        {
+          "word": "shop",
+          "gloss": "商店",
+          "image": "images/shop-by-the-ship/words/shop.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p11.webp",
+      "audioEn": "audio/shop-by-the-ship/p11-en.mp3",
+      "phrase": "Tick-tock! Look at the clock. The shop opens soon!",
+      "phraseZh": "滴答滴答！看看时钟，小店马上就要开张啦！"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "Rat runs out on the **path** with a toy box.",
+      "zh": "老鼠抱着一箱玩具跑出小路。",
+      "pattern": "Rat runs out on the ___ with a ___.",
+      "focusWord": "path",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "path（UFLI L42–47 · Starters）",
+      "knowledge": "视觉词 with；伏笔转折：急着搬货出门；th（path）",
+      "gloss": "小路",
+      "highlights": [
+        "path"
+      ],
+      "learnItems": [
+        {
+          "word": "path",
+          "gloss": "小路",
+          "image": "images/shop-by-the-ship/words/path.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p12.webp",
+      "audioEn": "audio/shop-by-the-ship/p12-en.mp3",
+      "phrase": "Rat runs out on the path with a toy box.",
+      "phraseZh": "老鼠抱着一箱玩具跑出小路。"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "Oops! Rat trips! The **ball** and **truck** roll on **grass**!",
+      "zh": "哎呀！老鼠绊了一跤！蓝球和红卡车滚到了草地上！",
+      "pattern": "The ___ and ___ roll on ___!",
+      "focusWord": "ball · truck · grass",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "ball · truck · grass（UFLI L42–47 · Starters）",
+      "knowledge": "突发事件：玩具滚落湿泥草地；复现 ball / truck / grass",
+      "gloss": "球",
+      "highlights": [
+        "ball",
+        "truck",
+        "grass"
+      ],
+      "learnItems": [
+        {
+          "word": "ball",
+          "gloss": "球",
+          "image": "images/shop-by-the-ship/words/ball.webp"
+        },
+        {
+          "word": "truck",
+          "gloss": "卡车",
+          "image": "images/shop-by-the-ship/words/truck.webp"
+        },
+        {
+          "word": "grass",
+          "gloss": "草地",
+          "image": "images/shop-by-the-ship/words/grass.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p13.webp",
+      "audioEn": "audio/shop-by-the-ship/p13-en.mp3",
+      "phrase": "Oops! Rat trips! The ball and truck roll on grass!",
+      "phraseZh": "哎呀！老鼠绊了一跤！蓝球和红卡车滚到了草地上！"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "Oh no! Mud gets on the **doll** and her **dress**!",
+      "zh": "糟了！玩偶和她的粉裙子都沾上了泥点！",
+      "pattern": "Mud gets on the ___ and her ___!",
+      "focusWord": "doll · dress",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "doll · dress（UFLI L42–47 · Starters）",
+      "knowledge": "问题升级：最精致的玩偶和裙子弄脏了；复现 doll / dress",
+      "gloss": "玩偶",
+      "highlights": [
+        "doll",
+        "dress"
+      ],
+      "learnItems": [
+        {
+          "word": "doll",
+          "gloss": "玩偶",
+          "image": "images/shop-by-the-ship/words/doll.webp"
+        },
+        {
+          "word": "dress",
+          "gloss": "连衣裙",
+          "image": "images/shop-by-the-ship/words/dress.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p14.webp",
+      "audioEn": "audio/shop-by-the-ship/p14-en.mp3",
+      "phrase": "Oh no! Mud gets on the doll and her dress!",
+      "phraseZh": "糟了！玩偶和她的粉裙子都沾上了泥点！"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "The **duck**s have mud too. Rat feels so sad.",
+      "zh": "小鸭子们也沾了泥。老鼠难过极了。",
+      "pattern": "The ___ have mud too.",
+      "focusWord": "duck",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "duck（UFLI L42–47 · Starters）",
+      "knowledge": "情感共鸣：开张在即却一团糟，为协作救场铺垫",
+      "gloss": "鸭子",
+      "highlights": [
+        "duck"
+      ],
+      "learnItems": [
+        {
+          "word": "duck",
+          "gloss": "鸭子",
+          "image": "images/shop-by-the-ship/words/duck.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p15.webp",
+      "audioEn": "audio/shop-by-the-ship/p15-en.mp3",
+      "phrase": "The ducks have mud too. Rat feels so sad.",
+      "phraseZh": "小鸭子们也沾了泥。老鼠难过极了。"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "\"We can help!\" says Mia. \"Let's make a **bath**!\"",
+      "zh": "“我们来帮忙！”米娅说。“我们给它们洗个澡吧！”",
+      "pattern": "We can help! Let's make a ___!",
+      "focusWord": "bath",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "bath（UFLI L42–47 · Starters）",
+      "knowledge": "巧妙转折：提议温水泡泡澡；清辅音 th（bath）",
+      "gloss": "洗澡",
+      "highlights": [
+        "bath"
+      ],
+      "learnItems": [
+        {
+          "word": "bath",
+          "gloss": "洗澡",
+          "image": "images/shop-by-the-ship/words/bath.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p16.webp",
+      "audioEn": "audio/shop-by-the-ship/p16-en.mp3",
+      "phrase": "\"We can help!\" says Mia. \"Let's make a bath!\"",
+      "phraseZh": "“我们来帮忙！”米娅说。“我们给它们洗个澡吧！”"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "Ben puts the **duck**s and **truck** into the warm **bath**.",
+      "zh": "本把小鸭子和红卡车放进暖暖的泡泡澡盆里。",
+      "pattern": "Ben puts the ___ and ___ into the ___.",
+      "focusWord": "duck · truck · bath",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "duck · truck · bath（UFLI L42–47 · Starters）",
+      "knowledge": "视觉词 put（puts）；分工合作清洗玩具；复现 duck / truck / bath",
+      "gloss": "鸭子",
+      "highlights": [
+        "duck",
+        "truck",
+        "bath"
+      ],
+      "learnItems": [
+        {
+          "word": "duck",
+          "gloss": "鸭子",
+          "image": "images/shop-by-the-ship/words/duck.webp"
+        },
+        {
+          "word": "truck",
+          "gloss": "卡车",
+          "image": "images/shop-by-the-ship/words/truck.webp"
+        },
+        {
+          "word": "bath",
+          "gloss": "洗澡",
+          "image": "images/shop-by-the-ship/words/bath.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p17.webp",
+      "audioEn": "audio/shop-by-the-ship/p17-en.mp3",
+      "phrase": "Ben puts the ducks and truck into the warm bath.",
+      "phraseZh": "本把小鸭子和红卡车放进暖暖的泡泡澡盆里。"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "Mia scrubs the **ball** with a soft **brush**.",
+      "zh": "米娅用一把软刷子把蓝球刷干净。",
+      "pattern": "Mia scrubs the ___ with a ___.",
+      "focusWord": "ball · brush",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "ball · brush（UFLI L42–47 · Starters）",
+      "knowledge": "视觉词 with；二合辅音 sh 结尾（brush）",
+      "gloss": "球",
+      "highlights": [
+        "ball",
+        "brush"
+      ],
+      "learnItems": [
+        {
+          "word": "ball",
+          "gloss": "球",
+          "image": "images/shop-by-the-ship/words/ball.webp"
+        },
+        {
+          "word": "brush",
+          "gloss": "刷子",
+          "image": "images/shop-by-the-ship/words/brush.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p18.webp",
+      "audioEn": "audio/shop-by-the-ship/p18-en.mp3",
+      "phrase": "Mia scrubs the ball with a soft brush.",
+      "phraseZh": "米娅用一把软刷子把蓝球刷干净。"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "Rat uses a little **brush** to clean the pink **dress**.",
+      "zh": "老鼠用一把小刷子把粉连衣裙仔细刷干净。",
+      "pattern": "Rat uses a ___ to clean the ___.",
+      "focusWord": "brush · dress",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "brush · dress（UFLI L42–47 · Starters）",
+      "knowledge": "三人齐心协力；复现 brush / dress",
+      "gloss": "刷子",
+      "highlights": [
+        "brush",
+        "dress"
+      ],
+      "learnItems": [
+        {
+          "word": "brush",
+          "gloss": "刷子",
+          "image": "images/shop-by-the-ship/words/brush.webp"
+        },
+        {
+          "word": "dress",
+          "gloss": "连衣裙",
+          "image": "images/shop-by-the-ship/words/dress.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p19.webp",
+      "audioEn": "audio/shop-by-the-ship/p19-en.mp3",
+      "phrase": "Rat uses a little brush to clean the pink dress.",
+      "phraseZh": "老鼠用一把小刷子把粉连衣裙仔细刷干净。"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Now the **doll** is clean! They hang pretty **shell**s up.",
+      "zh": "现在玩偶干干净净啦！他们把漂亮的贝壳挂了起来。",
+      "pattern": "Now the ___ is clean! They hang ___ up.",
+      "focusWord": "doll · shell",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "doll · shell（UFLI L42–47 · Starters）",
+      "knowledge": "视觉词 they；问题解决并装饰小店；复现 doll / shell",
+      "gloss": "玩偶",
+      "highlights": [
+        "doll",
+        "shell"
+      ],
+      "learnItems": [
+        {
+          "word": "doll",
+          "gloss": "玩偶",
+          "image": "images/shop-by-the-ship/words/doll.webp"
+        },
+        {
+          "word": "shell",
+          "gloss": "贝壳",
+          "image": "images/shop-by-the-ship/words/shell.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p20.webp",
+      "audioEn": "audio/shop-by-the-ship/p20-en.mp3",
+      "phrase": "Now the doll is clean! They hang pretty shells up.",
+      "phraseZh": "现在玩偶干干净净啦！他们把漂亮的贝壳挂了起来。"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "Look at the **clock** on the **wall**. Right on time!",
+      "zh": "看看墙上的时钟。刚刚好准时！",
+      "pattern": "Look at the ___ on the ___.",
+      "focusWord": "clock · wall",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "clock · wall（UFLI L42–47 · Starters）",
+      "knowledge": "首尾呼应 P06/P11 时钟伏笔，紧张感圆满解除",
+      "gloss": "时钟",
+      "highlights": [
+        "clock",
+        "wall"
+      ],
+      "learnItems": [
+        {
+          "word": "clock",
+          "gloss": "时钟",
+          "image": "images/shop-by-the-ship/words/clock.webp"
+        },
+        {
+          "word": "wall",
+          "gloss": "墙",
+          "image": "images/shop-by-the-ship/words/wall.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p21.webp",
+      "audioEn": "audio/shop-by-the-ship/p21-en.mp3",
+      "phrase": "Look at the clock on the wall. Right on time!",
+      "phraseZh": "看看墙上的时钟。刚刚好准时！"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "Ding! Rat rings the gold **bell** by the **path**.",
+      "zh": "叮！老鼠摇响小路旁的金色铃铛。",
+      "pattern": "Rat rings the ___ by the ___.",
+      "focusWord": "bell · path",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "bell · path（UFLI L42–47 · Starters）",
+      "knowledge": "呼应 P04 铃铛与 P01 小路，宣告小店正式营业",
+      "gloss": "铃铛",
+      "highlights": [
+        "bell",
+        "path"
+      ],
+      "learnItems": [
+        {
+          "word": "bell",
+          "gloss": "铃铛",
+          "image": "images/shop-by-the-ship/words/bell.webp"
+        },
+        {
+          "word": "path",
+          "gloss": "小路",
+          "image": "images/shop-by-the-ship/words/path.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p22.webp",
+      "audioEn": "audio/shop-by-the-ship/p22-en.mp3",
+      "phrase": "Ding! Rat rings the gold bell by the path.",
+      "phraseZh": "叮！老鼠摇响小路旁的金色铃铛。"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "\"Look! There are shiny **truck**s and **doll**s!\" says Ben.",
+      "zh": "“快看！有亮晶晶的卡车和玩偶！”本说。",
+      "pattern": "There are ___ and ___!",
+      "focusWord": "truck · doll",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "truck · doll（UFLI L42–47 · Starters）",
+      "knowledge": "复现核心句型 There are + 复数；展示焕然一新的货架",
+      "gloss": "卡车",
+      "highlights": [
+        "truck",
+        "doll"
+      ],
+      "learnItems": [
+        {
+          "word": "truck",
+          "gloss": "卡车",
+          "image": "images/shop-by-the-ship/words/truck.webp"
+        },
+        {
+          "word": "doll",
+          "gloss": "玩偶",
+          "image": "images/shop-by-the-ship/words/doll.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p23.webp",
+      "audioEn": "audio/shop-by-the-ship/p23-en.mp3",
+      "phrase": "\"Look! There are shiny trucks and dolls!\" says Ben.",
+      "phraseZh": "“快看！有亮晶晶的卡车和玩偶！”本说。"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "\"That is a big **ship**, and this is our **shop**!\"",
+      "zh": "“那是一艘大船，这是我们的小店！”",
+      "pattern": "That is a ___, and this is our ___!",
+      "focusWord": "ship · shop",
+      "focusNote": "UFLI L42–47 · Starters",
+      "focusRaw": "ship · shop（UFLI L42–47 · Starters）",
+      "knowledge": "温暖收束：That is / This is 完整呼应书名 Shop by the Ship!",
+      "gloss": "大船",
+      "highlights": [
+        "ship",
+        "shop"
+      ],
+      "learnItems": [
+        {
+          "word": "ship",
+          "gloss": "大船",
+          "image": "images/shop-by-the-ship/words/ship.webp"
+        },
+        {
+          "word": "shop",
+          "gloss": "商店",
+          "image": "images/shop-by-the-ship/words/shop.webp"
+        }
+      ],
+      "image": "images/shop-by-the-ship/p24.webp",
+      "audioEn": "audio/shop-by-the-ship/p24-en.mp3",
+      "phrase": "\"That is a big ship, and this is our shop!\"",
+      "phraseZh": "“那是一艘大船，这是我们的小店！”"
+    }
+  ],
+  "summarySkipWords": []
+}

@@ -1,0 +1,832 @@
+{
+  "id": "moonlight-pie-camp",
+  "title": "Moonlight Pie Camp!",
+  "titleZh": "月光果派营地！",
+  "version": "v1",
+  "label": "故事 17",
+  "scene": "黄昏到月夜的森林动物园露营草地（圆月星空、清澈蓝小泳池、高木桩挂钩与暖黄露营灯、格子野餐垫、热腾腾水果派与图画故事书）→ 意外撞歪木桩与书页松脱 → 胶水修补与加固高木桩 → 温暖月光果派阅读夜（黄昏至温暖月夜 / 描边软陶）",
+  "structure": "动物园草地月光露营（立目标：在月光下吃水果派、读故事书）→ 搭木桩挂露营灯、摆食物水果、小豹穿大靴子玩闹（引出 wants to + V、比较级与 Let's + V!）→ 突发波折：小豹在泳池边踩水打滑撞到木桩，灯从挂钩滑落、果派滑向泳池边、故事书书页松脱 → 协作化解：豹妈妈接住果派保住食物，米娅用胶水黏好书页，本把挂钩固定到更高的木桩上 → 温暖收尾：灯光更亮、月光更圆，大家用勺子分吃热水果派，在月光下共读故事书",
+  "notes": "篇幅：24 页 · 每页英文 9–13 词、≤ 75 字符 · 一般现在时与祈使句（wants to + V / 比较级 / Let's + V!）· 画面不写字 · 新课标 UFLI L87–91 × Cambridge Pre A1 Starters → A1 Movers",
+  "source": "stories/moonlight-pie-camp.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "**Night** falls at the forest **zoo**. The round **moon** looks brighter now!",
+      "zh": "夜幕降临森林动物园。圆圆的月亮现在看起来更亮了！",
+      "pattern": "The ___ looks brighter now!",
+      "focusWord": "night · zoo · moon",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "night · zoo · moon（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "开篇定夜景与比较级 brighter；igh / 长 oo",
+      "gloss": "夜晚",
+      "highlights": [
+        "Night",
+        "zoo",
+        "moon"
+      ],
+      "learnItems": [
+        {
+          "word": "night",
+          "gloss": "夜晚",
+          "image": "images/moonlight-pie-camp/words/night.webp"
+        },
+        {
+          "word": "zoo",
+          "gloss": "动物园",
+          "image": "images/moonlight-pie-camp/words/zoo.webp"
+        },
+        {
+          "word": "moon",
+          "gloss": "月亮",
+          "image": "images/moonlight-pie-camp/words/moon.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p01.webp",
+      "audioEn": "audio/moonlight-pie-camp/p01-en.mp3",
+      "phrase": "Night falls at the forest zoo. The round moon looks brighter now!",
+      "phraseZh": "夜幕降临森林动物园。圆圆的月亮现在看起来更亮了！"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "Cub wants to camp at the **zoo** and share **food** with Mia.",
+      "zh": "小豹想在动物园露营，和米娅一起分享食物。",
+      "pattern": "___ wants to ___ and ___ with ___.",
+      "focusWord": "zoo · food",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "zoo · food（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "核心句型 wants to + V；长 oo 组合",
+      "gloss": "动物园",
+      "highlights": [
+        "zoo",
+        "food"
+      ],
+      "learnItems": [
+        {
+          "word": "zoo",
+          "gloss": "动物园",
+          "image": "images/moonlight-pie-camp/words/zoo.webp"
+        },
+        {
+          "word": "food",
+          "gloss": "食物",
+          "image": "images/moonlight-pie-camp/words/food.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p02.webp",
+      "audioEn": "audio/moonlight-pie-camp/p02-en.mp3",
+      "phrase": "Cub wants to camp at the zoo and share food with Mia.",
+      "phraseZh": "小豹想在动物园露营，和米娅一起分享食物。"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "\"Let's eat warm **fruit** **pie** under the **moon**!\" says Mia.",
+      "zh": "“我们在月亮下吃热腾腾的水果派吧！”米娅说。",
+      "pattern": "Let's ___ under the ___!",
+      "focusWord": "fruit · pie · moon",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "fruit · pie · moon（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "立目标；提议句型 Let's + V!；ui / ie / 长 oo",
+      "gloss": "水果",
+      "highlights": [
+        "fruit",
+        "pie",
+        "moon"
+      ],
+      "learnItems": [
+        {
+          "word": "fruit",
+          "gloss": "水果",
+          "image": "images/moonlight-pie-camp/words/fruit.webp"
+        },
+        {
+          "word": "pie",
+          "gloss": "馅饼",
+          "image": "images/moonlight-pie-camp/words/pie.webp"
+        },
+        {
+          "word": "moon",
+          "gloss": "月亮",
+          "image": "images/moonlight-pie-camp/words/moon.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p03.webp",
+      "audioEn": "audio/moonlight-pie-camp/p03-en.mp3",
+      "phrase": "\"Let's eat warm fruit pie under the moon!\" says Mia.",
+      "phraseZh": "“我们在月亮下吃热腾腾的水果派吧！”米娅说。"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "Cub holds a big story **book**. Cub wants to read tonight.",
+      "zh": "小豹抱着一本大故事书。小豹今晚想读故事。",
+      "pattern": "___ wants to ___ tonight.",
+      "focusWord": "book",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "book（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "第二目标：月光下读故事书；短 oo 组合",
+      "gloss": "书",
+      "highlights": [
+        "book"
+      ],
+      "learnItems": [
+        {
+          "word": "book",
+          "gloss": "书",
+          "image": "images/moonlight-pie-camp/words/book.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p04.webp",
+      "audioEn": "audio/moonlight-pie-camp/p04-en.mp3",
+      "phrase": "Cub holds a big story book. Cub wants to read tonight.",
+      "phraseZh": "小豹抱着一本大故事书。小豹今晚想读故事。"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "Ben sets up a tall **wood** pole beside the blue **pool**.",
+      "zh": "本在蓝色小泳池旁竖起一根高高的木桩。",
+      "pattern": "Ben sets up a ___ beside the ___.",
+      "focusWord": "wood · pool",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "wood · pool（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "布置营地与泳池伏笔；短 oo（wood）对比长 oo（pool）",
+      "gloss": "木头",
+      "highlights": [
+        "wood",
+        "pool"
+      ],
+      "learnItems": [
+        {
+          "word": "wood",
+          "gloss": "木头",
+          "image": "images/moonlight-pie-camp/words/wood.webp"
+        },
+        {
+          "word": "pool",
+          "gloss": "泳池",
+          "image": "images/moonlight-pie-camp/words/pool.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p05.webp",
+      "audioEn": "audio/moonlight-pie-camp/p05-en.mp3",
+      "phrase": "Ben sets up a tall wood pole beside the blue pool.",
+      "phraseZh": "本在蓝色小泳池旁竖起一根高高的木桩。"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "He hangs a bright **light** on a small **hook**.",
+      "zh": "他把一盏亮亮的露营灯挂在小挂钩上。",
+      "pattern": "He hangs a ___ on a ___.",
+      "focusWord": "light · hook",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "light · hook（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "伏笔：露营灯挂在木桩小挂钩上；igh / 短 oo",
+      "gloss": "灯光",
+      "highlights": [
+        "light",
+        "hook"
+      ],
+      "learnItems": [
+        {
+          "word": "light",
+          "gloss": "灯光",
+          "image": "images/moonlight-pie-camp/words/light.webp"
+        },
+        {
+          "word": "hook",
+          "gloss": "挂钩",
+          "image": "images/moonlight-pie-camp/words/hook.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p06.webp",
+      "audioEn": "audio/moonlight-pie-camp/p06-en.mp3",
+      "phrase": "He hangs a bright light on a small hook.",
+      "phraseZh": "他把一盏亮亮的露营灯挂在小挂钩上。"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "Mom Leopard brings sweet **food**, fresh **fruit**, and a shiny **spoon**.",
+      "zh": "豹妈妈端来香甜的食物、新鲜水果和一把亮闪闪的勺子。",
+      "pattern": "___ brings ___, ___, and a ___.",
+      "focusWord": "food · fruit · spoon",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "food · fruit · spoon（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "豹妈妈准备野餐美食；长 oo / ui",
+      "gloss": "食物",
+      "highlights": [
+        "food",
+        "fruit",
+        "spoon"
+      ],
+      "learnItems": [
+        {
+          "word": "food",
+          "gloss": "食物",
+          "image": "images/moonlight-pie-camp/words/food.webp"
+        },
+        {
+          "word": "fruit",
+          "gloss": "水果",
+          "image": "images/moonlight-pie-camp/words/fruit.webp"
+        },
+        {
+          "word": "spoon",
+          "gloss": "勺子",
+          "image": "images/moonlight-pie-camp/words/spoon.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p07.webp",
+      "audioEn": "audio/moonlight-pie-camp/p07-en.mp3",
+      "phrase": "Mom Leopard brings sweet food, fresh fruit, and a shiny spoon.",
+      "phraseZh": "豹妈妈端来香甜的食物、新鲜水果和一把亮闪闪的勺子。"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "Cub slips a big **boot** on one **foot**. \"My **boot** is bigger!\"",
+      "zh": "小豹往一只脚上套进大靴子。“我的靴子更大！”",
+      "pattern": "My ___ is bigger!",
+      "focusWord": "boot · foot",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "boot · foot（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "趣味互动与比较级 bigger；长 oo（boot）对比短 oo（foot）",
+      "gloss": "靴子",
+      "highlights": [
+        "boot",
+        "foot",
+        "boot"
+      ],
+      "learnItems": [
+        {
+          "word": "boot",
+          "gloss": "靴子",
+          "image": "images/moonlight-pie-camp/words/boot.webp"
+        },
+        {
+          "word": "foot",
+          "gloss": "脚",
+          "image": "images/moonlight-pie-camp/words/foot.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p08.webp",
+      "audioEn": "audio/moonlight-pie-camp/p08-en.mp3",
+      "phrase": "Cub slips a big boot on one foot. \"My boot is bigger!\"",
+      "phraseZh": "小豹往一只脚上套进大靴子。“我的靴子更大！”"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "\"Look! The **moon** is brighter, and the **wood** pole is taller!\"",
+      "zh": "“快看！月亮更亮了，木桩也更高了！”",
+      "pattern": "The ___ is brighter, and the ___ is taller!",
+      "focusWord": "moon · wood",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "moon · wood（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "比较级复现（brighter / taller）",
+      "gloss": "月亮",
+      "highlights": [
+        "moon",
+        "wood"
+      ],
+      "learnItems": [
+        {
+          "word": "moon",
+          "gloss": "月亮",
+          "image": "images/moonlight-pie-camp/words/moon.webp"
+        },
+        {
+          "word": "wood",
+          "gloss": "木头",
+          "image": "images/moonlight-pie-camp/words/wood.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p09.webp",
+      "audioEn": "audio/moonlight-pie-camp/p09-en.mp3",
+      "phrase": "\"Look! The moon is brighter, and the wood pole is taller!\"",
+      "phraseZh": "“快看！月亮更亮了，木桩也更高了！”"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "Splash! Cub hops near the **pool** with one muddy **foot**.",
+      "zh": "扑通！小豹一只泥脚在泳池边蹦来蹦去。",
+      "pattern": "Cub hops near the ___ with ___.",
+      "focusWord": "pool · foot",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "pool · foot（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "动作铺垫：小豹戏水打滑；长 oo / 短 oo",
+      "gloss": "泳池",
+      "highlights": [
+        "pool",
+        "foot"
+      ],
+      "learnItems": [
+        {
+          "word": "pool",
+          "gloss": "泳池",
+          "image": "images/moonlight-pie-camp/words/pool.webp"
+        },
+        {
+          "word": "foot",
+          "gloss": "脚",
+          "image": "images/moonlight-pie-camp/words/foot.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p10.webp",
+      "audioEn": "audio/moonlight-pie-camp/p10-en.mp3",
+      "phrase": "Splash! Cub hops near the pool with one muddy foot.",
+      "phraseZh": "扑通！小豹一只泥脚在泳池边蹦来蹦去。"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "Oh no! Cub bumps the **wood** pole and drops the **book**!",
+      "zh": "糟了！小豹撞到了木桩，故事书也掉在了地上！",
+      "pattern": "Oh no! ___ bumps the ___ and drops the ___!",
+      "focusWord": "wood · book",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "wood · book（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "突发小波折；短 oo 组合复现",
+      "gloss": "木头",
+      "highlights": [
+        "wood",
+        "book"
+      ],
+      "learnItems": [
+        {
+          "word": "wood",
+          "gloss": "木头",
+          "image": "images/moonlight-pie-camp/words/wood.webp"
+        },
+        {
+          "word": "book",
+          "gloss": "书",
+          "image": "images/moonlight-pie-camp/words/book.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p11.webp",
+      "audioEn": "audio/moonlight-pie-camp/p11-en.mp3",
+      "phrase": "Oh no! Cub bumps the wood pole and drops the book!",
+      "phraseZh": "糟了！小豹撞到了木桩，故事书也掉在了地上！"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "The **light** swings off the **hook**! The **pie** slides toward the **pool**!",
+      "zh": "露营灯从挂钩上晃了下来！果派滑向了泳池边！",
+      "pattern": "The ___ swings off the ___!",
+      "focusWord": "light · hook · pie · pool",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "light · hook · pie · pool（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "危机升级：灯光摇晃、果派差点落水",
+      "gloss": "灯光",
+      "highlights": [
+        "light",
+        "hook",
+        "pie",
+        "pool"
+      ],
+      "learnItems": [
+        {
+          "word": "light",
+          "gloss": "灯光",
+          "image": "images/moonlight-pie-camp/words/light.webp"
+        },
+        {
+          "word": "hook",
+          "gloss": "挂钩",
+          "image": "images/moonlight-pie-camp/words/hook.webp"
+        },
+        {
+          "word": "pie",
+          "gloss": "馅饼",
+          "image": "images/moonlight-pie-camp/words/pie.webp"
+        },
+        {
+          "word": "pool",
+          "gloss": "泳池",
+          "image": "images/moonlight-pie-camp/words/pool.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p12.webp",
+      "audioEn": "audio/moonlight-pie-camp/p12-en.mp3",
+      "phrase": "The light swings off the hook! The pie slides toward the pool!",
+      "phraseZh": "露营灯从挂钩上晃了下来！果派滑向了泳池边！"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "Mom Leopard catches the **pie** fast! All the **food** stays safe.",
+      "zh": "豹妈妈飞快接住果派！所有食物都安然无恙。",
+      "pattern": "___ catches the ___ fast!",
+      "focusWord": "pie · food",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "pie · food（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "豹妈妈稳稳护住果派与食物",
+      "gloss": "馅饼",
+      "highlights": [
+        "pie",
+        "food"
+      ],
+      "learnItems": [
+        {
+          "word": "pie",
+          "gloss": "馅饼",
+          "image": "images/moonlight-pie-camp/words/pie.webp"
+        },
+        {
+          "word": "food",
+          "gloss": "食物",
+          "image": "images/moonlight-pie-camp/words/food.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p13.webp",
+      "audioEn": "audio/moonlight-pie-camp/p13-en.mp3",
+      "phrase": "Mom Leopard catches the pie fast! All the food stays safe.",
+      "phraseZh": "豹妈妈飞快接住果派！所有食物都安然无恙。"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "Oh dear! The **hook** is loose, and the **book** page came off.",
+      "zh": "哎呀！挂钩松了，故事书的书页也松脱了一页。",
+      "pattern": "The ___ is loose, and the ___ came off.",
+      "focusWord": "hook · book",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "hook · book（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "明确需要解决的两个小问题：挂钩松了、书页掉了",
+      "gloss": "挂钩",
+      "highlights": [
+        "hook",
+        "book"
+      ],
+      "learnItems": [
+        {
+          "word": "hook",
+          "gloss": "挂钩",
+          "image": "images/moonlight-pie-camp/words/hook.webp"
+        },
+        {
+          "word": "book",
+          "gloss": "书",
+          "image": "images/moonlight-pie-camp/words/book.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p14.webp",
+      "audioEn": "audio/moonlight-pie-camp/p14-en.mp3",
+      "phrase": "Oh dear! The hook is loose, and the book page came off.",
+      "phraseZh": "哎呀！挂钩松了，故事书的书页也松脱了一页。"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "Cub looks sad. \"I want to read my **book** in bright **light**.\"",
+      "zh": "小豹有点难过。“我想在亮亮的灯光下读我的书。”",
+      "pattern": "I want to read my ___ in bright ___.",
+      "focusWord": "book · light",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "book · light（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "情感钩子与核心句型 want to + V 回调",
+      "gloss": "书",
+      "highlights": [
+        "book",
+        "light"
+      ],
+      "learnItems": [
+        {
+          "word": "book",
+          "gloss": "书",
+          "image": "images/moonlight-pie-camp/words/book.webp"
+        },
+        {
+          "word": "light",
+          "gloss": "灯光",
+          "image": "images/moonlight-pie-camp/words/light.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p15.webp",
+      "audioEn": "audio/moonlight-pie-camp/p15-en.mp3",
+      "phrase": "Cub looks sad. \"I want to read my book in bright light.\"",
+      "phraseZh": "小豹有点难过。“我想在亮亮的灯光下读我的书。”"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "\"Don't worry! Let's fix it!\" Ben finds craft **glue** in his bag.",
+      "zh": "“别担心！我们一起修好它！”本从包里找出手工胶水。",
+      "pattern": "Let's fix it!",
+      "focusWord": "glue",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "glue（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "团队协作启动；Let's + V! 复现；ue 组合（glue）",
+      "gloss": "胶水",
+      "highlights": [
+        "glue"
+      ],
+      "learnItems": [
+        {
+          "word": "glue",
+          "gloss": "胶水",
+          "image": "images/moonlight-pie-camp/words/glue.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p16.webp",
+      "audioEn": "audio/moonlight-pie-camp/p16-en.mp3",
+      "phrase": "\"Don't worry! Let's fix it!\" Ben finds craft glue in his bag.",
+      "phraseZh": "“别担心！我们一起修好它！”本从包里找出手工胶水。"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "Mia puts **glue** on the **book**. \"Press softly, Cub!\"",
+      "zh": "米娅往故事书上涂胶水。“轻轻按住，小豹！”",
+      "pattern": "Mia puts ___ on the ___.",
+      "focusWord": "glue · book",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "glue · book（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "修书协作；ue / 短 oo",
+      "gloss": "胶水",
+      "highlights": [
+        "glue",
+        "book"
+      ],
+      "learnItems": [
+        {
+          "word": "glue",
+          "gloss": "胶水",
+          "image": "images/moonlight-pie-camp/words/glue.webp"
+        },
+        {
+          "word": "book",
+          "gloss": "书",
+          "image": "images/moonlight-pie-camp/words/book.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p17.webp",
+      "audioEn": "audio/moonlight-pie-camp/p17-en.mp3",
+      "phrase": "Mia puts glue on the book. \"Press softly, Cub!\"",
+      "phraseZh": "米娅往故事书上涂胶水。“轻轻按住，小豹！”"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "Ben uses **glue** and ties the **hook** on a taller **wood** stick.",
+      "zh": "本涂上胶水，把挂钩稳稳绑在一根更高的木棍上。",
+      "pattern": "Ben ties the ___ on a taller ___.",
+      "focusWord": "glue · hook · wood",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "glue · hook · wood（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "比较级 taller 复现；巧妙加固挂钩",
+      "gloss": "胶水",
+      "highlights": [
+        "glue",
+        "hook",
+        "wood"
+      ],
+      "learnItems": [
+        {
+          "word": "glue",
+          "gloss": "胶水",
+          "image": "images/moonlight-pie-camp/words/glue.webp"
+        },
+        {
+          "word": "hook",
+          "gloss": "挂钩",
+          "image": "images/moonlight-pie-camp/words/hook.webp"
+        },
+        {
+          "word": "wood",
+          "gloss": "木头",
+          "image": "images/moonlight-pie-camp/words/wood.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p18.webp",
+      "audioEn": "audio/moonlight-pie-camp/p18-en.mp3",
+      "phrase": "Ben uses glue and ties the hook on a taller wood stick.",
+      "phraseZh": "本涂上胶水，把挂钩稳稳绑在一根更高的木棍上。"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "Cub dries his **foot**, puts on his **boot**, and carries the **spoon**.",
+      "zh": "小豹擦干小脚、穿好靴子，帮忙端起勺子。",
+      "pattern": "Cub dries his ___ and puts on his ___.",
+      "focusWord": "foot · boot · spoon",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "foot · boot · spoon（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "小豹成长与主动帮忙；短 oo 对比长 oo",
+      "gloss": "脚",
+      "highlights": [
+        "foot",
+        "boot",
+        "spoon"
+      ],
+      "learnItems": [
+        {
+          "word": "foot",
+          "gloss": "脚",
+          "image": "images/moonlight-pie-camp/words/foot.webp"
+        },
+        {
+          "word": "boot",
+          "gloss": "靴子",
+          "image": "images/moonlight-pie-camp/words/boot.webp"
+        },
+        {
+          "word": "spoon",
+          "gloss": "勺子",
+          "image": "images/moonlight-pie-camp/words/spoon.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p19.webp",
+      "audioEn": "audio/moonlight-pie-camp/p19-en.mp3",
+      "phrase": "Cub dries his foot, puts on his boot, and carries the spoon.",
+      "phraseZh": "小豹擦干小脚、穿好靴子，帮忙端起勺子。"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Click! The **light** on the **hook** shines even brighter than before!",
+      "zh": "咔哒！挂钩上的露营灯比刚才照得更亮啦！",
+      "pattern": "The ___ shines even brighter than before!",
+      "focusWord": "light · hook",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "light · hook（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "比较级进阶 even brighter than before；修补成功高潮",
+      "gloss": "灯光",
+      "highlights": [
+        "light",
+        "hook"
+      ],
+      "learnItems": [
+        {
+          "word": "light",
+          "gloss": "灯光",
+          "image": "images/moonlight-pie-camp/words/light.webp"
+        },
+        {
+          "word": "hook",
+          "gloss": "挂钩",
+          "image": "images/moonlight-pie-camp/words/hook.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p20.webp",
+      "audioEn": "audio/moonlight-pie-camp/p20-en.mp3",
+      "phrase": "Click! The light on the hook shines even brighter than before!",
+      "phraseZh": "咔哒！挂钩上的露营灯比刚才照得更亮啦！"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "\"Let's eat!\" Mia scoops warm **fruit** **pie** with a clean **spoon**.",
+      "zh": "“开吃吧！”米娅用干净的勺子舀起热腾腾的水果派。",
+      "pattern": "Let's eat! Mia scoops ___ with a ___.",
+      "focusWord": "fruit · pie · spoon",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "fruit · pie · spoon（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "回调 P03 果派目标；Let's + V!；ui / ie / 长 oo",
+      "gloss": "水果",
+      "highlights": [
+        "fruit",
+        "pie",
+        "spoon"
+      ],
+      "learnItems": [
+        {
+          "word": "fruit",
+          "gloss": "水果",
+          "image": "images/moonlight-pie-camp/words/fruit.webp"
+        },
+        {
+          "word": "pie",
+          "gloss": "馅饼",
+          "image": "images/moonlight-pie-camp/words/pie.webp"
+        },
+        {
+          "word": "spoon",
+          "gloss": "勺子",
+          "image": "images/moonlight-pie-camp/words/spoon.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p21.webp",
+      "audioEn": "audio/moonlight-pie-camp/p21-en.mp3",
+      "phrase": "\"Let's eat!\" Mia scoops warm fruit pie with a clean spoon.",
+      "phraseZh": "“开吃吧！”米娅用干净的勺子舀起热腾腾的水果派。"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "They share tasty **food** and sweet **fruit** beside the calm **pool**.",
+      "zh": "大家在平静的泳池边分享美味食物和香甜水果。",
+      "pattern": "They share ___ and ___ beside the ___.",
+      "focusWord": "food · fruit · pool",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "food · fruit · pool（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "温馨分享时刻；长 oo / ui",
+      "gloss": "食物",
+      "highlights": [
+        "food",
+        "fruit",
+        "pool"
+      ],
+      "learnItems": [
+        {
+          "word": "food",
+          "gloss": "食物",
+          "image": "images/moonlight-pie-camp/words/food.webp"
+        },
+        {
+          "word": "fruit",
+          "gloss": "水果",
+          "image": "images/moonlight-pie-camp/words/fruit.webp"
+        },
+        {
+          "word": "pool",
+          "gloss": "泳池",
+          "image": "images/moonlight-pie-camp/words/pool.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p22.webp",
+      "audioEn": "audio/moonlight-pie-camp/p22-en.mp3",
+      "phrase": "They share tasty food and sweet fruit beside the calm pool.",
+      "phraseZh": "大家在平静的泳池边分享美味食物和香甜水果。"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "Mom Leopard reads the fixed **book** under the bigger, brighter **moon**.",
+      "zh": "豹妈妈在更大、更亮的月亮下读起修好的故事书。",
+      "pattern": "___ reads the ___ under the bigger, brighter ___.",
+      "focusWord": "book · moon",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "book · moon（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "回调 P04 阅读目标与比较级 bigger, brighter",
+      "gloss": "书",
+      "highlights": [
+        "book",
+        "moon"
+      ],
+      "learnItems": [
+        {
+          "word": "book",
+          "gloss": "书",
+          "image": "images/moonlight-pie-camp/words/book.webp"
+        },
+        {
+          "word": "moon",
+          "gloss": "月亮",
+          "image": "images/moonlight-pie-camp/words/moon.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p23.webp",
+      "audioEn": "audio/moonlight-pie-camp/p23-en.mp3",
+      "phrase": "Mom Leopard reads the fixed book under the bigger, brighter moon.",
+      "phraseZh": "豹妈妈在更大、更亮的月亮下读起修好的故事书。"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "Everyone smiles under the **moon**. What a cozy **zoo** **night**!",
+      "zh": "大家在月亮下甜甜地笑了。多温馨的动物园之夜！",
+      "pattern": "What a cozy ___!",
+      "focusWord": "moon · zoo · night",
+      "focusNote": "UFLI L87–91 · Starters → Movers",
+      "focusRaw": "moon · zoo · night（UFLI L87–91 · Starters → Movers）",
+      "knowledge": "温暖收束；首尾呼应 night / zoo / moon",
+      "gloss": "月亮",
+      "highlights": [
+        "moon",
+        "zoo",
+        "night"
+      ],
+      "learnItems": [
+        {
+          "word": "moon",
+          "gloss": "月亮",
+          "image": "images/moonlight-pie-camp/words/moon.webp"
+        },
+        {
+          "word": "zoo",
+          "gloss": "动物园",
+          "image": "images/moonlight-pie-camp/words/zoo.webp"
+        },
+        {
+          "word": "night",
+          "gloss": "夜晚",
+          "image": "images/moonlight-pie-camp/words/night.webp"
+        }
+      ],
+      "image": "images/moonlight-pie-camp/p24.webp",
+      "audioEn": "audio/moonlight-pie-camp/p24-en.mp3",
+      "phrase": "Everyone smiles under the moon. What a cozy zoo night!",
+      "phraseZh": "大家在月亮下甜甜地笑了。多温馨的动物园之夜！"
+    }
+  ],
+  "summarySkipWords": []
+}

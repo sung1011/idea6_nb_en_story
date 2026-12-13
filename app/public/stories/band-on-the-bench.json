@@ -1,0 +1,802 @@
+{
+  "id": "band-on-the-bench",
+  "title": "Band on the Bench!",
+  "titleZh": "长椅小乐队！",
+  "version": "v1",
+  "label": "故事 9",
+  "scene": "阳光河畔绿地公园（清澈小河岸、暖木色公园长椅、户外公园洗手水槽、木架公园秋千、盛着薯条与粉红莓果气泡饮的野餐篮）→ 河岸草坡寻物 → 长椅小乐队温暖音乐会（白天 / 描边软陶）",
+  "structure": "河岸公园相聚准备长椅野餐与小乐队演出（自然引出 What is ___ doing? 与现在进行时）→ 帽帽在水槽洗杯打发粉色饮品、菲吉荡秋千喝饮品弄花下巴（操练 swinging / drinking 与 Which ___?）→ 结识爱吃薯条的小黄鸡 → 突发事件：菲吉挥手时金戒指滚下河岸草坡，大家着急寻找 → 温暖转折：小黄鸡拍打小翅膀冲下河岸找到金戒指并轻轻敲响提示 → 欢乐收尾：邀请小黄鸡加入长椅小乐队，帽帽敲打蛋器打节拍，米娅、菲吉和小黄鸡一起欢快歌唱",
+  "notes": "篇幅：24 页 · 每页英文 8–11 词、≤ 58 字符 · 现在进行时与一般现在时结合 · 画面不写字 · 新课标 UFLI L48–53 × Cambridge Pre A1 Starters",
+  "source": "stories/band-on-the-bench.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "Mia, Cap, and Figgy meet by the sunny river **bank**.",
+      "zh": "米娅、帽帽和菲吉在阳光明媚的河岸边相聚。",
+      "pattern": "___ meet by the ___.",
+      "focusWord": "bank",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "bank（UFLI L48–53 · Starters）",
+      "knowledge": "开篇定场景，第 3 章小猪 Figgy 与第 6 章帽帽 Cap 回归；尾鼻音 nk（bank）",
+      "gloss": "河岸",
+      "highlights": [
+        "bank"
+      ],
+      "learnItems": [
+        {
+          "word": "bank",
+          "gloss": "河岸",
+          "image": "images/band-on-the-bench/words/bank.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p01.webp",
+      "audioEn": "audio/band-on-the-bench/p01-en.mp3",
+      "phrase": "Mia, Cap, and Figgy meet by the sunny river bank.",
+      "phraseZh": "米娅、帽帽和菲吉在阳光明媚的河岸边相聚。"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "\"Come sit on the **bench**! Time for park **lunch**!\"",
+      "zh": "“快坐到长椅上吧！公园午餐时间到！”",
+      "pattern": "Come sit on the ___!",
+      "focusWord": "bench · lunch",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "bench · lunch（UFLI L48–53 · Starters）",
+      "knowledge": "视觉词 come；立下公园野餐与长椅小乐队目标；尾二合辅音 ch（bench / lunch）",
+      "gloss": "长椅",
+      "highlights": [
+        "bench",
+        "lunch"
+      ],
+      "learnItems": [
+        {
+          "word": "bench",
+          "gloss": "长椅",
+          "image": "images/band-on-the-bench/words/bench.webp"
+        },
+        {
+          "word": "lunch",
+          "gloss": "午餐",
+          "image": "images/band-on-the-bench/words/lunch.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p02.webp",
+      "audioEn": "audio/band-on-the-bench/p02-en.mp3",
+      "phrase": "\"Come sit on the bench! Time for park lunch!\"",
+      "phraseZh": "“快坐到长椅上吧！公园午餐时间到！”"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "Figgy wears a **king** crown and a shiny gold **ring**.",
+      "zh": "菲吉戴着国王小王冠和一枚闪亮的金戒指。",
+      "pattern": "___ wears a ___ and a ___.",
+      "focusWord": "king · ring",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "king · ring（UFLI L48–53 · Starters）",
+      "knowledge": "伏笔道具：闪亮的金戒指；鼻音 ng（king / ring）韵脚配对",
+      "gloss": "国王",
+      "highlights": [
+        "king",
+        "ring"
+      ],
+      "learnItems": [
+        {
+          "word": "king",
+          "gloss": "国王",
+          "image": "images/band-on-the-bench/words/king.webp"
+        },
+        {
+          "word": "ring",
+          "gloss": "戒指",
+          "image": "images/band-on-the-bench/words/ring.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p03.webp",
+      "audioEn": "audio/band-on-the-bench/p03-en.mp3",
+      "phrase": "Figgy wears a king crown and a shiny gold ring.",
+      "phraseZh": "菲吉戴着国王小王冠和一枚闪亮的金戒指。"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "\"What is Cap doing?\" Cap is by the park **sink**.",
+      "zh": "“帽帽在做什么？”帽帽在公园水槽旁边。",
+      "pattern": "What is ___ doing?",
+      "focusWord": "sink",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "sink（UFLI L48–53 · Starters）",
+      "knowledge": "核心现在进行时问句 What is ___ doing?；视觉词 what；尾鼻音 nk（sink）",
+      "gloss": "水槽",
+      "highlights": [
+        "sink"
+      ],
+      "learnItems": [
+        {
+          "word": "sink",
+          "gloss": "水槽",
+          "image": "images/band-on-the-bench/words/sink.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p04.webp",
+      "audioEn": "audio/band-on-the-bench/p04-en.mp3",
+      "phrase": "\"What is Cap doing?\" Cap is by the park sink.",
+      "phraseZh": "“帽帽在做什么？”帽帽在公园水槽旁边。"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "Cap washes cups at the **sink** with his silver **whisk**.",
+      "zh": "帽帽拿着银色打蛋器在水槽边洗杯子。",
+      "pattern": "Cap washes ___ at the ___ with his ___.",
+      "focusWord": "sink · whisk",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "sink · whisk（UFLI L48–53 · Starters）",
+      "knowledge": "二合辅音 wh（whisk）；贴合小厨师帽帽人设的专属道具",
+      "gloss": "水槽",
+      "highlights": [
+        "sink",
+        "whisk"
+      ],
+      "learnItems": [
+        {
+          "word": "sink",
+          "gloss": "水槽",
+          "image": "images/band-on-the-bench/words/sink.webp"
+        },
+        {
+          "word": "whisk",
+          "gloss": "打蛋器",
+          "image": "images/band-on-the-bench/words/whisk.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p05.webp",
+      "audioEn": "audio/band-on-the-bench/p05-en.mp3",
+      "phrase": "Cap washes cups at the sink with his silver whisk.",
+      "phraseZh": "帽帽拿着银色打蛋器在水槽边洗杯子。"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "\"What is Figgy doing?\" Figgy is **swing**ing on a **swing**!",
+      "zh": "“菲吉在做什么？”菲吉正在秋千上荡秋千呢！",
+      "pattern": "What is ___ doing? ___ is swinging on a ___.",
+      "focusWord": "swing",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "swing（UFLI L48–53 · Starters）",
+      "knowledge": "现在进行时肯定句 is swinging；一词兼动词与名词；尾鼻音 ng（swing）",
+      "gloss": "秋千",
+      "highlights": [
+        "swing",
+        "swing"
+      ],
+      "learnItems": [
+        {
+          "word": "swing",
+          "gloss": "秋千",
+          "image": "images/band-on-the-bench/words/swing.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p06.webp",
+      "audioEn": "audio/band-on-the-bench/p06-en.mp3",
+      "phrase": "\"What is Figgy doing?\" Figgy is swinging on a swing!",
+      "phraseZh": "“菲吉在做什么？”菲吉正在秋千上荡秋千呢！"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "Mia sets out **lunch** on the **bench**: crunchy **chip**s!",
+      "zh": "米娅把午餐摆在长椅上：香脆的薯条！",
+      "pattern": "Mia sets out ___ on the ___.",
+      "focusWord": "lunch · bench · chip",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "lunch · bench · chip（UFLI L48–53 · Starters）",
+      "knowledge": "首尾 ch 集中复现（chip / lunch / bench）",
+      "gloss": "午餐",
+      "highlights": [
+        "lunch",
+        "bench",
+        "chip"
+      ],
+      "learnItems": [
+        {
+          "word": "lunch",
+          "gloss": "午餐",
+          "image": "images/band-on-the-bench/words/lunch.webp"
+        },
+        {
+          "word": "bench",
+          "gloss": "长椅",
+          "image": "images/band-on-the-bench/words/bench.webp"
+        },
+        {
+          "word": "chip",
+          "gloss": "薯条",
+          "image": "images/band-on-the-bench/words/chip.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p07.webp",
+      "audioEn": "audio/band-on-the-bench/p07-en.mp3",
+      "phrase": "Mia sets out lunch on the bench: crunchy chips!",
+      "phraseZh": "米娅把午餐摆在长椅上：香脆的薯条！"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "Cap spins his **whisk** to make a frothy **pink** **drink**.",
+      "zh": "帽帽转起打蛋器，调出冒泡的粉色饮料。",
+      "pattern": "Cap spins his ___ to make a ___.",
+      "focusWord": "whisk · pink · drink",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "whisk · pink · drink（UFLI L48–53 · Starters）",
+      "knowledge": "wh（whisk）与 nk 词族（pink / drink）连贯呈现",
+      "gloss": "打蛋器",
+      "highlights": [
+        "whisk",
+        "pink",
+        "drink"
+      ],
+      "learnItems": [
+        {
+          "word": "whisk",
+          "gloss": "打蛋器",
+          "image": "images/band-on-the-bench/words/whisk.webp"
+        },
+        {
+          "word": "pink",
+          "gloss": "粉色",
+          "image": "images/band-on-the-bench/words/pink.webp"
+        },
+        {
+          "word": "drink",
+          "gloss": "饮料",
+          "image": "images/band-on-the-bench/words/drink.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p08.webp",
+      "audioEn": "audio/band-on-the-bench/p08-en.mp3",
+      "phrase": "Cap spins his whisk to make a frothy pink drink.",
+      "phraseZh": "帽帽转起打蛋器，调出冒泡的粉色饮料。"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "\"Which **drink** is yours?\" \"The **pink** one!\" says Figgy.",
+      "zh": "“哪一杯饮料是你的？”“粉色的那杯！”菲吉说。",
+      "pattern": "Which ___ is yours? The ___ one!",
+      "focusWord": "drink · pink",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "drink · pink（UFLI L48–53 · Starters）",
+      "knowledge": "核心选择疑问句 Which ___?；视觉词 which；复现 drink / pink",
+      "gloss": "饮料",
+      "highlights": [
+        "drink",
+        "pink"
+      ],
+      "learnItems": [
+        {
+          "word": "drink",
+          "gloss": "饮料",
+          "image": "images/band-on-the-bench/words/drink.webp"
+        },
+        {
+          "word": "pink",
+          "gloss": "粉色",
+          "image": "images/band-on-the-bench/words/pink.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p09.webp",
+      "audioEn": "audio/band-on-the-bench/p09-en.mp3",
+      "phrase": "\"Which drink is yours?\" \"The pink one!\" says Figgy.",
+      "phraseZh": "“哪一杯饮料是你的？”“粉色的那杯！”菲吉说。"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "Figgy is **drink**ing! A **pink** dot hits her **chin**!",
+      "zh": "菲吉正在大口喝饮料！一点粉色奶泡沾在了下巴上！",
+      "pattern": "___ is drinking!",
+      "focusWord": "drink · pink · chin",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "drink · pink · chin（UFLI L48–53 · Starters）",
+      "knowledge": "现在进行时 is drinking；生活幽默细节；首二合辅音 ch（chin）",
+      "gloss": "饮料",
+      "highlights": [
+        "drink",
+        "pink",
+        "chin"
+      ],
+      "learnItems": [
+        {
+          "word": "drink",
+          "gloss": "饮料",
+          "image": "images/band-on-the-bench/words/drink.webp"
+        },
+        {
+          "word": "pink",
+          "gloss": "粉色",
+          "image": "images/band-on-the-bench/words/pink.webp"
+        },
+        {
+          "word": "chin",
+          "gloss": "下巴",
+          "image": "images/band-on-the-bench/words/chin.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p10.webp",
+      "audioEn": "audio/band-on-the-bench/p10-en.mp3",
+      "phrase": "Figgy is drinking! A pink dot hits her chin!",
+      "phraseZh": "菲吉正在大口喝饮料！一点粉色奶泡沾在了下巴上！"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "\"Who is that?\" A tiny yellow **chick** hops near the **bench**!",
+      "zh": "“那是谁呀？”一只嫩黄小鸡蹦到了长椅旁！",
+      "pattern": "Who is that? A ___ hops near the ___!",
+      "focusWord": "chick · bench",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "chick · bench（UFLI L48–53 · Starters）",
+      "knowledge": "视觉词 who；可爱新朋友小黄鸡出场；首尾 ch + ck（chick）",
+      "gloss": "小鸡",
+      "highlights": [
+        "chick",
+        "bench"
+      ],
+      "learnItems": [
+        {
+          "word": "chick",
+          "gloss": "小鸡",
+          "image": "images/band-on-the-bench/words/chick.webp"
+        },
+        {
+          "word": "bench",
+          "gloss": "长椅",
+          "image": "images/band-on-the-bench/words/bench.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p11.webp",
+      "audioEn": "audio/band-on-the-bench/p11-en.mp3",
+      "phrase": "\"Who is that?\" A tiny yellow chick hops near the bench!",
+      "phraseZh": "“那是谁呀？”一只嫩黄小鸡蹦到了长椅旁！"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "Mia gives the little **chick** a tiny crunchy **chip**.",
+      "zh": "米娅递给小黄鸡一根小小的香脆薯条。",
+      "pattern": "Mia gives the ___ a ___.",
+      "focusWord": "chick · chip",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "chick · chip（UFLI L48–53 · Starters）",
+      "knowledge": "善意互动埋下回报伏笔；首二合辅音 ch（chick / chip）",
+      "gloss": "小鸡",
+      "highlights": [
+        "chick",
+        "chip"
+      ],
+      "learnItems": [
+        {
+          "word": "chick",
+          "gloss": "小鸡",
+          "image": "images/band-on-the-bench/words/chick.webp"
+        },
+        {
+          "word": "chip",
+          "gloss": "薯条",
+          "image": "images/band-on-the-bench/words/chip.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p12.webp",
+      "audioEn": "audio/band-on-the-bench/p12-en.mp3",
+      "phrase": "Mia gives the little chick a tiny crunchy chip.",
+      "phraseZh": "米娅递给小黄鸡一根小小的香脆薯条。"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "Oops! Figgy waves, and her gold **ring** rolls away!",
+      "zh": "哎呀！菲吉一挥手，金戒指咕噜噜滚走了！",
+      "pattern": "Her ___ rolls away!",
+      "focusWord": "ring",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "ring（UFLI L48–53 · Starters）",
+      "knowledge": "突发小波折：P03 伏笔金戒指滑落滚远；复现 ring",
+      "gloss": "戒指",
+      "highlights": [
+        "ring"
+      ],
+      "learnItems": [
+        {
+          "word": "ring",
+          "gloss": "戒指",
+          "image": "images/band-on-the-bench/words/ring.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p13.webp",
+      "audioEn": "audio/band-on-the-bench/p13-en.mp3",
+      "phrase": "Oops! Figgy waves, and her gold ring rolls away!",
+      "phraseZh": "哎呀！菲吉一挥手，金戒指咕噜噜滚走了！"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "\"Where is my **ring**?\" Figgy rubs her **chin** in worry.",
+      "zh": "“我的戒指在哪里？”菲吉摸着下巴发愁起来。",
+      "pattern": "Where is my ___?",
+      "focusWord": "ring · chin",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "ring · chin（UFLI L48–53 · Starters）",
+      "knowledge": "视觉词 where；人物表情动作呼应 P10 下巴（chin）",
+      "gloss": "戒指",
+      "highlights": [
+        "ring",
+        "chin"
+      ],
+      "learnItems": [
+        {
+          "word": "ring",
+          "gloss": "戒指",
+          "image": "images/band-on-the-bench/words/ring.webp"
+        },
+        {
+          "word": "chin",
+          "gloss": "下巴",
+          "image": "images/band-on-the-bench/words/chin.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p14.webp",
+      "audioEn": "audio/band-on-the-bench/p14-en.mp3",
+      "phrase": "\"Where is my ring?\" Figgy rubs her chin in worry.",
+      "phraseZh": "“我的戒指在哪里？”菲吉摸着下巴发愁起来。"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "\"Which way did it go?\" They look by the **swing**.",
+      "zh": "“它往哪边滚了？”大家跑到秋千旁四处找。",
+      "pattern": "Which way did it go?",
+      "focusWord": "swing",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "swing（UFLI L48–53 · Starters）",
+      "knowledge": "复现选择疑问词 Which 与场景道具秋千（swing）",
+      "gloss": "秋千",
+      "highlights": [
+        "swing"
+      ],
+      "learnItems": [
+        {
+          "word": "swing",
+          "gloss": "秋千",
+          "image": "images/band-on-the-bench/words/swing.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p15.webp",
+      "audioEn": "audio/band-on-the-bench/p15-en.mp3",
+      "phrase": "\"Which way did it go?\" They look by the swing.",
+      "phraseZh": "“它往哪边滚了？”大家跑到秋千旁四处找。"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "Look! The **chick** flaps each **wing** down the **bank**!",
+      "zh": "快看！小黄鸡扑闪着两只小翅膀冲下河岸！",
+      "pattern": "The ___ flaps each ___ down the ___!",
+      "focusWord": "chick · wing · bank",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "chick · wing · bank（UFLI L48–53 · Starters）",
+      "knowledge": "小英雄挺身而出；尾鼻音 ng（wing）与 nk（bank）对比",
+      "gloss": "小鸡",
+      "highlights": [
+        "chick",
+        "wing",
+        "bank"
+      ],
+      "learnItems": [
+        {
+          "word": "chick",
+          "gloss": "小鸡",
+          "image": "images/band-on-the-bench/words/chick.webp"
+        },
+        {
+          "word": "wing",
+          "gloss": "翅膀",
+          "image": "images/band-on-the-bench/words/wing.webp"
+        },
+        {
+          "word": "bank",
+          "gloss": "河岸",
+          "image": "images/band-on-the-bench/words/bank.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p16.webp",
+      "audioEn": "audio/band-on-the-bench/p16-en.mp3",
+      "phrase": "Look! The chick flaps each wing down the bank!",
+      "phraseZh": "快看！小黄鸡扑闪着两只小翅膀冲下河岸！"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "\"What is the **chick** doing?\" It spots the gold **ring**!",
+      "zh": "“小黄鸡在做什么？”它发现了那枚金戒指！",
+      "pattern": "What is the ___ doing?",
+      "focusWord": "chick · ring",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "chick · ring（UFLI L48–53 · Starters）",
+      "knowledge": "复现核心问句 What is ___ doing?；危机迎来转机",
+      "gloss": "小鸡",
+      "highlights": [
+        "chick",
+        "ring"
+      ],
+      "learnItems": [
+        {
+          "word": "chick",
+          "gloss": "小鸡",
+          "image": "images/band-on-the-bench/words/chick.webp"
+        },
+        {
+          "word": "ring",
+          "gloss": "戒指",
+          "image": "images/band-on-the-bench/words/ring.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p17.webp",
+      "audioEn": "audio/band-on-the-bench/p17-en.mp3",
+      "phrase": "\"What is the chick doing?\" It spots the gold ring!",
+      "phraseZh": "“小黄鸡在做什么？”它发现了那枚金戒指！"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "The **chick** taps the **ring** with one little **wing**.",
+      "zh": "小黄鸡用一只小翅膀轻轻拍了拍金戒指。",
+      "pattern": "The ___ taps the ___ with one ___.",
+      "focusWord": "chick · ring · wing",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "chick · ring · wing（UFLI L48–53 · Starters）",
+      "knowledge": "可爱视觉高光；ng 押韵呼应 ring / wing",
+      "gloss": "小鸡",
+      "highlights": [
+        "chick",
+        "ring",
+        "wing"
+      ],
+      "learnItems": [
+        {
+          "word": "chick",
+          "gloss": "小鸡",
+          "image": "images/band-on-the-bench/words/chick.webp"
+        },
+        {
+          "word": "ring",
+          "gloss": "戒指",
+          "image": "images/band-on-the-bench/words/ring.webp"
+        },
+        {
+          "word": "wing",
+          "gloss": "翅膀",
+          "image": "images/band-on-the-bench/words/wing.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p18.webp",
+      "audioEn": "audio/band-on-the-bench/p18-en.mp3",
+      "phrase": "The chick taps the ring with one little wing.",
+      "phraseZh": "小黄鸡用一只小翅膀轻轻拍了拍金戒指。"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "Mia hands the **ring** to **king** Figgy. \"Thank you!\"",
+      "zh": "米娅把戒指还给国王菲吉。“谢谢你呀！”",
+      "pattern": "Mia hands the ___ to ___.",
+      "focusWord": "ring · king",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "ring · king（UFLI L48–53 · Starters）",
+      "knowledge": "温暖物归原主；ng 押韵复现 ring / king",
+      "gloss": "戒指",
+      "highlights": [
+        "ring",
+        "king"
+      ],
+      "learnItems": [
+        {
+          "word": "ring",
+          "gloss": "戒指",
+          "image": "images/band-on-the-bench/words/ring.webp"
+        },
+        {
+          "word": "king",
+          "gloss": "国王",
+          "image": "images/band-on-the-bench/words/king.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p19.webp",
+      "audioEn": "audio/band-on-the-bench/p19-en.mp3",
+      "phrase": "Mia hands the ring to king Figgy. \"Thank you!\"",
+      "phraseZh": "米娅把戒指还给国王菲吉。“谢谢你呀！”"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "\"Come **sing** in our band, little **chick**!\" says Cap.",
+      "zh": "“快来我们的小乐队一起唱歌吧，小黄鸡！”帽帽说。",
+      "pattern": "Come ___ in our band!",
+      "focusWord": "sing · chick",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "sing · chick（UFLI L48–53 · Starters）",
+      "knowledge": "视觉词 come；呼应书名长椅小乐队；尾鼻音 ng（sing）",
+      "gloss": "唱歌",
+      "highlights": [
+        "sing",
+        "chick"
+      ],
+      "learnItems": [
+        {
+          "word": "sing",
+          "gloss": "唱歌",
+          "image": "images/band-on-the-bench/words/sing.webp"
+        },
+        {
+          "word": "chick",
+          "gloss": "小鸡",
+          "image": "images/band-on-the-bench/words/chick.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p20.webp",
+      "audioEn": "audio/band-on-the-bench/p20-en.mp3",
+      "phrase": "\"Come sing in our band, little chick!\" says Cap.",
+      "phraseZh": "“快来我们的小乐队一起唱歌吧，小黄鸡！”帽帽说。"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "They have **chip**s and **pink** **drink**s for **lunch**!",
+      "zh": "大家开心地吃薯条、喝粉色饮料，享用公园午餐！",
+      "pattern": "They have ___ and ___ for ___!",
+      "focusWord": "chip · pink · drink · lunch",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "chip · pink · drink · lunch（UFLI L48–53 · Starters）",
+      "knowledge": "视觉词 have；野餐大团圆，复现 4 个食物核心词",
+      "gloss": "薯条",
+      "highlights": [
+        "chip",
+        "pink",
+        "drink",
+        "lunch"
+      ],
+      "learnItems": [
+        {
+          "word": "chip",
+          "gloss": "薯条",
+          "image": "images/band-on-the-bench/words/chip.webp"
+        },
+        {
+          "word": "pink",
+          "gloss": "粉色",
+          "image": "images/band-on-the-bench/words/pink.webp"
+        },
+        {
+          "word": "drink",
+          "gloss": "饮料",
+          "image": "images/band-on-the-bench/words/drink.webp"
+        },
+        {
+          "word": "lunch",
+          "gloss": "午餐",
+          "image": "images/band-on-the-bench/words/lunch.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p21.webp",
+      "audioEn": "audio/band-on-the-bench/p21-en.mp3",
+      "phrase": "They have chips and pink drinks for lunch!",
+      "phraseZh": "大家开心地吃薯条、喝粉色饮料，享用公园午餐！"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "\"What is Cap doing?\" Cap taps a **whisk** beat!",
+      "zh": "“帽帽在做什么？”帽帽用打蛋器敲出欢快节拍！",
+      "pattern": "What is ___ doing?",
+      "focusWord": "whisk",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "whisk（UFLI L48–53 · Starters）",
+      "knowledge": "创意巧思：厨具打蛋器变身乐器；复现 What is ___ doing? 与 whisk",
+      "gloss": "打蛋器",
+      "highlights": [
+        "whisk"
+      ],
+      "learnItems": [
+        {
+          "word": "whisk",
+          "gloss": "打蛋器",
+          "image": "images/band-on-the-bench/words/whisk.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p22.webp",
+      "audioEn": "audio/band-on-the-bench/p22-en.mp3",
+      "phrase": "\"What is Cap doing?\" Cap taps a whisk beat!",
+      "phraseZh": "“帽帽在做什么？”帽帽用打蛋器敲出欢快节拍！"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "Mia is **sing**ing! The **king** pig claps on the **bench**!",
+      "zh": "米娅正在唱歌！国王小猪在长椅上打拍子鼓掌！",
+      "pattern": "___ is singing!",
+      "focusWord": "sing · king · bench",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "sing · king · bench（UFLI L48–53 · Starters）",
+      "knowledge": "现在进行时 is singing；点题 Band on the Bench!",
+      "gloss": "唱歌",
+      "highlights": [
+        "sing",
+        "king",
+        "bench"
+      ],
+      "learnItems": [
+        {
+          "word": "sing",
+          "gloss": "唱歌",
+          "image": "images/band-on-the-bench/words/sing.webp"
+        },
+        {
+          "word": "king",
+          "gloss": "国王",
+          "image": "images/band-on-the-bench/words/king.webp"
+        },
+        {
+          "word": "bench",
+          "gloss": "长椅",
+          "image": "images/band-on-the-bench/words/bench.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p23.webp",
+      "audioEn": "audio/band-on-the-bench/p23-en.mp3",
+      "phrase": "Mia is singing! The king pig claps on the bench!",
+      "phraseZh": "米娅正在唱歌！国王小猪在长椅上打拍子鼓掌！"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "The **chick** is **sing**ing too! What a happy river **bank**!",
+      "zh": "小黄鸡也在欢快地唱歌呢！多快乐的河岸呀！",
+      "pattern": "The ___ is singing too!",
+      "focusWord": "chick · sing · bank",
+      "focusNote": "UFLI L48–53 · Starters",
+      "focusRaw": "chick · sing · bank（UFLI L48–53 · Starters）",
+      "knowledge": "首尾呼应 P01 河岸（bank），以全员音乐会温暖收官",
+      "gloss": "小鸡",
+      "highlights": [
+        "chick",
+        "sing",
+        "bank"
+      ],
+      "learnItems": [
+        {
+          "word": "chick",
+          "gloss": "小鸡",
+          "image": "images/band-on-the-bench/words/chick.webp"
+        },
+        {
+          "word": "sing",
+          "gloss": "唱歌",
+          "image": "images/band-on-the-bench/words/sing.webp"
+        },
+        {
+          "word": "bank",
+          "gloss": "河岸",
+          "image": "images/band-on-the-bench/words/bank.webp"
+        }
+      ],
+      "image": "images/band-on-the-bench/p24.webp",
+      "audioEn": "audio/band-on-the-bench/p24-en.mp3",
+      "phrase": "The chick is singing too! What a happy river bank!",
+      "phraseZh": "小黄鸡也在欢快地唱歌呢！多快乐的河岸呀！"
+    }
+  ],
+  "summarySkipWords": []
+}

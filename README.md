@@ -2,7 +2,7 @@
 
 story-first English learning stories for Star Words App
 
-Vue 3 绘本阅读器，用来翻页阅读 **Flag in the Fog**（雾里的旗，22 页）、**Spot the Cub**（找小豹，23 页）、**A Lot of Dots!**（点点大乱画，24 页）、**The Big Tug!**（沙漠大拔河，25 页）、**One Hundred Steps!**（一百级台阶！，24 页）和 **Mia Can Cook!**（Mia 会做饭了！，24 页）。
+Vue 3 绘本阅读器，包含 Season 1（Stories 1–6）与 Season 2（Stories 7–20 完整 14 章，衔接 UFLI Foundations × Cambridge Pre A1 Starters → A1 Movers 双轨课标），目前已收录 **Flag in the Fog**（22 页）、**Spot the Cub**（23 页）、**A Lot of Dots!**（24 页）、**The Big Tug!**（25 页）、**One Hundred Steps!**（24 页）、**Mia Can Cook!**（24 页）、**Camp by the Pond!**（池塘边露营！，24 页）、**Shop by the Ship!**（大船边的小店！，24 页）、**Band on the Bench!**（长椅小乐队！，24 页）、**Cake by the Lake!**（湖畔生日蛋糕！，24 页）、**Tune at Home!**（家里的音乐会！，24 页）、**Prince on Stage!**（舞台上的小王子！，24 页）、**Sunset Picnic!**（日落风车野餐！，24 页）、**Sunny Bridge Fair!**（晴天小桥园游会！，24 页）、**Stars at the Farm!**（农场星空夜！，24 页）、**Rain Train to the Beach!**（雨天海滩小火车！，24 页）、**Moonlight Pie Camp!**（月光果派营地！，24 页）、**Crown at the Fair!**（丰收节的小皇冠！，24 页）、**Castle on the Cliff!**（悬崖上的小城堡！，24 页）和 **Star Island Parade!**（星词岛大巡游！，24 页）。
 
 线上地址（启用 GitHub Pages 后）：
 
@@ -14,7 +14,21 @@ https://sung1011.github.io/idea6_nb_en_story/
 - Fourth story: [The Big Tug! / 沙漠大拔河](stories/the-big-tug.md)（25 pages）
 - Fifth story: [One Hundred Steps! / 一百级台阶！](stories/one-hundred-steps.md)（24 pages）
 - Sixth story: [Mia Can Cook! / Mia 会做饭了！](stories/mia-can-cook.md)（24 pages）
-- Character sheets: [角色设定](docs/characters.md)（Mia / Ben / Rat；Cub / Bug / Mom Leopard；Pup / Figgy / Cat；Cap / Nan）
+- Seventh story (S2): [Camp by the Pond! / 池塘边露营！](stories/camp-by-the-pond.md)（24 pages）
+- Eighth story (S2): [Shop by the Ship! / 大船边的小店！](stories/shop-by-the-ship.md)（24 pages）
+- Ninth story (S2): [Band on the Bench! / 长椅小乐队！](stories/band-on-the-bench.md)（24 pages）
+- Tenth story (S2): [Cake by the Lake! / 湖畔生日蛋糕！](stories/cake-by-the-lake.md)（24 pages）
+- Eleventh story (S2): [Tune at Home! / 家里的音乐会！](stories/tune-at-home.md)（24 pages）
+- Twelfth story (S2): [Prince on Stage! / 舞台上的小王子！](stories/prince-on-stage.md)（24 pages）
+- Thirteenth story (S2): [Sunset Picnic! / 日落风车野餐！](stories/sunset-picnic.md)（24 pages）
+- Fourteenth story (S2): [Sunny Bridge Fair! / 晴天小桥园游会！](stories/sunny-bridge-fair.md)（24 pages）
+- Fifteenth story (S2): [Stars at the Farm! / 农场星空夜！](stories/stars-at-the-farm.md)（24 pages）
+- Sixteenth story (S2): [Rain Train to the Beach! / 雨天海滩小火车！](stories/rain-train-to-the-beach.md)（24 pages）
+- Seventeenth story (S2): [Moonlight Pie Camp! / 月光果派营地！](stories/moonlight-pie-camp.md)（24 pages）
+- Eighteenth story (S2): [Crown at the Fair! / 丰收节的小皇冠！](stories/crown-at-the-fair.md)（24 pages）
+- Nineteenth story (S2): [Castle on the Cliff! / 悬崖上的小城堡！](stories/castle-on-the-cliff.md)（24 pages）
+- Twentieth story (S2 Finale): [Star Island Parade! / 星词岛大巡游！](stories/star-island-parade.md)（24 pages）
+- Character sheets: [角色设定](docs/characters.md)（Mia / Ben / Rat；Cub / Bug / Mom Leopard；Pup / Figgy / Cat；Cap / Nan；Frog / Crab / Chick；Mom & Dad；Cat & Market；Red Tip / Nurse Lily / Lamb）
 
 ## 本地开发
 
@@ -110,7 +124,7 @@ node scripts/genEnTimings.mjs
 - PWA：可安装到主屏幕（`standalone`）；预缓存阅读器壳 + 故事 JSON，游戏组件按路由异步分包。页级英文 mp3、插图 webp 和 `timings.json` 走运行时 Cache First，不进预缓存。地址带内容哈希 `?v=`，文件改了就会拉新资源，不必清缓存。翻页时后台预取后两页的图和英文 mp3；故事打开后在空闲时低并发把本章资源写入缓存（省流量模式跳过）。`versions.json` 用 Network First，以免挡住更新检测
 - Games：阅读器进入当前故事的游戏列表（带 URL History 栈与通关三星徽章统计，错词与查词自动加权优先抽查）。已开放 **Worm Hole Orchard / 虫洞果园**、**Word Match Garden / 词卡小园**、**Wormhole Spotlight / 虫洞探照灯**、**Star Slingshot / 星星弹弓**、**Word Rain Basket / 小篮子接词**、**Submarine Treasure / 海底寻宝潜艇**。探照灯听目标词、在可拖动圆形灯光里点 3 张词图之一（1 对 2 错），每轮 6 题；拖动只挪灯，点选才答题。星星弹弓听目标词，天空里飘着 3–4 个词图气泡；向下拉弹弓，或在天上点一下，沿金色虚线（可贴边反弹一次）把星星弹进对应气泡。打错轻轻晃一下并再读一遍，不扣命。每轮最多 6 题。小篮子接词听目标词，左右滑动篮子接住降落伞或气球上飘下的对应词图；接错或漏过都不扣命，目标词会再飘下来，每轮最多 6 个词。海底寻宝潜艇听目标词，黄色潜艇的爪子左右摆动，点一下沿当前方向放下爪子，抓住海底对应的词图宝贝；抓错或落空都不扣命，每轮最多 6 个词。六款游戏答对时从画面中心爆开暖金、珊瑚和薄荷色小星星与纸屑，金色光环扩开淡出，弹性表扬胶囊弹出随机英文短句（短词与短句混合），并响一声很轻的双音提示，不盖过单词朗读。整局结束后场景仍留在下面，上面叠一条庆祝条（随机表扬作标题、得星动画、Play again、Back to Games），不再换成整页纸卡
 
-进度按本故事写入 `localStorage`。每次有意义的发布请在 `app/public/versions.json` 顶部追加 `{ id, version, date, summary }`（新条目用英文）。当前版本 **0.6.86**。
+进度按本故事写入 `localStorage`。每次有意义的发布请在 `app/public/versions.json` 顶部追加 `{ id, version, date, summary }`（新条目用英文）。当前版本 **0.6.100**。
 
 ## 安装到主屏幕（PWA）
 

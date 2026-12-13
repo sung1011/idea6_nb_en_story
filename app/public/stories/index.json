@@ -34,5 +34,103 @@
     "title": "Mia Can Cook!",
     "titleZh": "Mia 会做饭了！",
     "pageCount": 24
+  },
+  {
+    "id": "camp-by-the-pond",
+    "title": "Camp by the Pond!",
+    "titleZh": "池塘边露营！",
+    "pageCount": 24,
+    "tag": "S2 · Blends"
+  },
+  {
+    "id": "shop-by-the-ship",
+    "title": "Shop by the Ship!",
+    "titleZh": "大船边的小店！",
+    "pageCount": 24,
+    "tag": "S2 · Digraphs"
+  },
+  {
+    "id": "band-on-the-bench",
+    "title": "Band on the Bench!",
+    "titleZh": "长椅小乐队！",
+    "pageCount": 24,
+    "tag": "S2 · Digraphs"
+  },
+  {
+    "id": "cake-by-the-lake",
+    "title": "Cake by the Lake!",
+    "titleZh": "湖畔蛋糕派对！",
+    "pageCount": 24,
+    "tag": "S2 · Magic E"
+  },
+  {
+    "id": "tune-at-home",
+    "title": "Tune at Home!",
+    "titleZh": "家里的音乐角！",
+    "pageCount": 24,
+    "tag": "S2 · Magic E"
+  },
+  {
+    "id": "prince-on-stage",
+    "title": "Prince on Stage!",
+    "titleZh": "舞台上的小王子！",
+    "pageCount": 24,
+    "tag": "S2 · Soft C/G"
+  },
+  {
+    "id": "sunset-picnic",
+    "title": "Sunset Picnic!",
+    "titleZh": "日落风车野餐！",
+    "pageCount": 24,
+    "tag": "S2 · Syllables"
+  },
+  {
+    "id": "sunny-bridge-fair",
+    "title": "Sunny Bridge Fair!",
+    "titleZh": "晴天小桥园游会！",
+    "pageCount": 24,
+    "tag": "S2 · Endings"
+  },
+  {
+    "id": "stars-at-the-farm",
+    "title": "Stars at the Farm!",
+    "titleZh": "农场星空夜！",
+    "pageCount": 24,
+    "tag": "S2 · Bossy R"
+  },
+  {
+    "id": "rain-train-to-the-beach",
+    "title": "Rain Train to the Beach!",
+    "titleZh": "雨天海滩小火车！",
+    "pageCount": 24,
+    "tag": "S2 · Vowel Teams"
+  },
+  {
+    "id": "moonlight-pie-camp",
+    "title": "Moonlight Pie Camp!",
+    "titleZh": "月光果派营地！",
+    "pageCount": 24,
+    "tag": "S2 · Vowel Teams"
+  },
+  {
+    "id": "crown-at-the-fair",
+    "title": "Crown at the Fair!",
+    "titleZh": "丰收节的小皇冠！",
+    "pageCount": 24,
+    "tag": "S2 · Diphthongs"
+  },
+  {
+    "id": "castle-on-the-cliff",
+    "title": "Castle on the Cliff!",
+    "titleZh": "悬崖上的小城堡！",
+    "pageCount": 24,
+    "tag": "S2 · Silent"
+  },
+  {
+    "id": "star-island-parade",
+    "title": "Star Island Parade!",
+    "titleZh": "星词岛大巡游！",
+    "pageCount": 24,
+    "tag": "S2 · Finale"
   }
 ]

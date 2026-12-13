@@ -1,0 +1,771 @@
+{
+  "id": "sunset-picnic",
+  "title": "Sunset Picnic!",
+  "titleZh": "日落风车野餐！",
+  "version": "v1",
+  "label": "故事 13",
+  "scene": "明媚阳光下的厨房准备 → 绿草如茵的风车山坡与木框沙坑 → 风车背后树荫寻回午餐盒 → 暖粉金黄日落下的山坡野餐（白天转日落 / 描边软陶）",
+  "structure": "阳光清晨相约风车山坡野餐（立目标）→ Cap 烘焙纸杯蛋糕、煎饼、热狗与奶昔，米娅和本分别装好午餐盒、双肩包与小手提包（高频铺垫规则过去式 -ed 与复合词）→ 登上山坡在木沙坑玩机器人和小老虎 → 突发小问题：肚子饿了打开双肩包，却找不到午餐盒，翻遍手提包和沙坑也没有（自然练习 but / or）→ 巧思线索：本抬头看到风车上的友善小蜘蛛垂下一根闪亮丝线，顺着丝线在风车背面的草丛里找到了紧闭干净的午餐盒 → 温暖分享与收尾：打开午餐盒喝柠檬奶昔、分吃美食，留一粒蛋糕碎给小蜘蛛，在粉金日落下抱紧玩具、背起书包挥手告别",
+  "notes": "篇幅：24 页 · 每页英文 10–12 词、≤ 68 字符 · 一般过去时启蒙（规则 -ed）· 画面不写字 · 新课标 UFLI L63–68 × Cambridge Pre A1 Starters → A1 Movers",
+  "source": "stories/sunset-picnic.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "Bright **sunshine**! Mia, Ben, and Cap planned a picnic by the **windmill**.",
+      "zh": "阳光明媚！米娅、本和帽帽计划在风车旁野餐。",
+      "pattern": "Mia, Ben, and Cap planned a picnic by the ___.",
+      "focusWord": "sunshine · windmill",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "sunshine · windmill（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "开篇立目标；复合词 sunshine / windmill；规则过去式 planned",
+      "gloss": "阳光",
+      "highlights": [
+        "sunshine",
+        "windmill"
+      ],
+      "learnItems": [
+        {
+          "word": "sunshine",
+          "gloss": "阳光",
+          "image": "images/sunset-picnic/words/sunshine.webp"
+        },
+        {
+          "word": "windmill",
+          "gloss": "风车",
+          "image": "images/sunset-picnic/words/windmill.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p01.webp",
+      "audioEn": "audio/sunset-picnic/p01-en.mp3",
+      "phrase": "Bright sunshine! Mia, Ben, and Cap planned a picnic by the windmill.",
+      "phraseZh": "阳光明媚！米娅、本和帽帽计划在风车旁野餐。"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "Cap baked a sweet **cupcake** and a warm **pancake** for everyone.",
+      "zh": "帽帽为大家烤了甜甜的纸杯蛋糕和暖暖的煎饼。",
+      "pattern": "Cap baked a ___ and a ___.",
+      "focusWord": "cupcake · pancake",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "cupcake · pancake（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "规则过去式 baked；并列连词 and；复合词 cupcake / pancake",
+      "gloss": "纸杯蛋糕",
+      "highlights": [
+        "cupcake",
+        "pancake"
+      ],
+      "learnItems": [
+        {
+          "word": "cupcake",
+          "gloss": "纸杯蛋糕",
+          "image": "images/sunset-picnic/words/cupcake.webp"
+        },
+        {
+          "word": "pancake",
+          "gloss": "煎饼",
+          "image": "images/sunset-picnic/words/pancake.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p02.webp",
+      "audioEn": "audio/sunset-picnic/p02-en.mp3",
+      "phrase": "Cap baked a sweet cupcake and a warm pancake for everyone.",
+      "phraseZh": "帽帽为大家烤了甜甜的纸杯蛋糕和暖暖的煎饼。"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "Cap also grilled a **hotdog** and mixed a cold **milkshake**.",
+      "zh": "帽帽还烤了热狗，调了一杯冰凉的奶昔。",
+      "pattern": "Cap grilled a ___ and mixed a ___.",
+      "focusWord": "hotdog · milkshake",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "hotdog · milkshake（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "规则过去式 grilled / mixed；复合词 hotdog / milkshake",
+      "gloss": "热狗",
+      "highlights": [
+        "hotdog",
+        "milkshake"
+      ],
+      "learnItems": [
+        {
+          "word": "hotdog",
+          "gloss": "热狗",
+          "image": "images/sunset-picnic/words/hotdog.webp"
+        },
+        {
+          "word": "milkshake",
+          "gloss": "奶昔",
+          "image": "images/sunset-picnic/words/milkshake.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p03.webp",
+      "audioEn": "audio/sunset-picnic/p03-en.mp3",
+      "phrase": "Cap also grilled a hotdog and mixed a cold milkshake.",
+      "phraseZh": "帽帽还烤了热狗，调了一杯冰凉的奶昔。"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "Mia packed a yellow **lemon** and two **cupcake**s in the **lunchbox**.",
+      "zh": "米娅把一颗黄柠檬和两个纸杯蛋糕装进午餐盒。",
+      "pattern": "Mia packed a ___ and ___ in the ___.",
+      "focusWord": "lemon · cupcake · lunchbox",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "lemon · cupcake · lunchbox（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "规则过去式 packed；双音节词 lemon；复合词 lunchbox；复数 cupcakes",
+      "gloss": "柠檬",
+      "highlights": [
+        "lemon",
+        "cupcake",
+        "lunchbox"
+      ],
+      "learnItems": [
+        {
+          "word": "lemon",
+          "gloss": "柠檬",
+          "image": "images/sunset-picnic/words/lemon.webp"
+        },
+        {
+          "word": "cupcake",
+          "gloss": "纸杯蛋糕",
+          "image": "images/sunset-picnic/words/cupcake.webp"
+        },
+        {
+          "word": "lunchbox",
+          "gloss": "午餐盒",
+          "image": "images/sunset-picnic/words/lunchbox.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p04.webp",
+      "audioEn": "audio/sunset-picnic/p04-en.mp3",
+      "phrase": "Mia packed a yellow lemon and two cupcakes in the lunchbox.",
+      "phraseZh": "米娅把一颗黄柠檬和两个纸杯蛋糕装进午餐盒。"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "Ben packed his toy **robot** inside his big green **backpack**.",
+      "zh": "本把他的玩具机器人装进大绿色双肩包里。",
+      "pattern": "Ben packed his ___ inside his ___.",
+      "focusWord": "robot · backpack",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "robot · backpack（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "开音节双音节词 robot；复合词 backpack；复现 packed",
+      "gloss": "机器人",
+      "highlights": [
+        "robot",
+        "backpack"
+      ],
+      "learnItems": [
+        {
+          "word": "robot",
+          "gloss": "机器人",
+          "image": "images/sunset-picnic/words/robot.webp"
+        },
+        {
+          "word": "backpack",
+          "gloss": "双肩包",
+          "image": "images/sunset-picnic/words/backpack.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p05.webp",
+      "audioEn": "audio/sunset-picnic/p05-en.mp3",
+      "phrase": "Ben packed his toy robot inside his big green backpack.",
+      "phraseZh": "本把他的玩具机器人装进大绿色双肩包里。"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "Mia tucked her plush **tiger** into her cute pink **handbag**.",
+      "zh": "米娅把毛绒小老虎放进可爱的粉色手提包里。",
+      "pattern": "Mia tucked her ___ into her ___.",
+      "focusWord": "tiger · handbag",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "tiger · handbag（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "开音节双音节词 tiger；复合词 handbag；规则过去式 tucked",
+      "gloss": "老虎",
+      "highlights": [
+        "tiger",
+        "handbag"
+      ],
+      "learnItems": [
+        {
+          "word": "tiger",
+          "gloss": "老虎",
+          "image": "images/sunset-picnic/words/tiger.webp"
+        },
+        {
+          "word": "handbag",
+          "gloss": "手提包",
+          "image": "images/sunset-picnic/words/handbag.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p06.webp",
+      "audioEn": "audio/sunset-picnic/p06-en.mp3",
+      "phrase": "Mia tucked her plush tiger into her cute pink handbag.",
+      "phraseZh": "米娅把毛绒小老虎放进可爱的粉色手提包里。"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "They went up the sunny hill and looked at the tall **windmill**.",
+      "zh": "他们走上阳光山坡，仰望高大的风车。",
+      "pattern": "They went up the hill and looked at the ___.",
+      "focusWord": "windmill",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "windmill（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "视觉词 went；规则过去式 looked；复现 windmill",
+      "gloss": "风车",
+      "highlights": [
+        "windmill"
+      ],
+      "learnItems": [
+        {
+          "word": "windmill",
+          "gloss": "风车",
+          "image": "images/sunset-picnic/words/windmill.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p07.webp",
+      "audioEn": "audio/sunset-picnic/p07-en.mp3",
+      "phrase": "They went up the sunny hill and looked at the tall windmill.",
+      "phraseZh": "他们走上阳光山坡，仰望高大的风车。"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "The **sunshine** was warm, and the friends laughed and chatted.",
+      "zh": "阳光暖洋洋的，好朋友们一路又笑又聊。",
+      "pattern": "The ___ was warm, and they laughed and chatted.",
+      "focusWord": "sunshine",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "sunshine（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "视觉词 was；规则过去式 laughed / chatted；并列连词 and",
+      "gloss": "阳光",
+      "highlights": [
+        "sunshine"
+      ],
+      "learnItems": [
+        {
+          "word": "sunshine",
+          "gloss": "阳光",
+          "image": "images/sunset-picnic/words/sunshine.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p08.webp",
+      "audioEn": "audio/sunset-picnic/p08-en.mp3",
+      "phrase": "The sunshine was warm, and the friends laughed and chatted.",
+      "phraseZh": "阳光暖洋洋的，好朋友们一路又笑又聊。"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "First, they stopped and played by a wooden **sandbox** on the hill.",
+      "zh": "他们先停下来，在山坡上的木沙坑旁玩耍。",
+      "pattern": "They stopped and played by a ___.",
+      "focusWord": "sandbox",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "sandbox（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "规则过去式 stopped / played；复合词 sandbox",
+      "gloss": "沙坑",
+      "highlights": [
+        "sandbox"
+      ],
+      "learnItems": [
+        {
+          "word": "sandbox",
+          "gloss": "沙坑",
+          "image": "images/sunset-picnic/words/sandbox.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p09.webp",
+      "audioEn": "audio/sunset-picnic/p09-en.mp3",
+      "phrase": "First, they stopped and played by a wooden sandbox on the hill.",
+      "phraseZh": "他们先停下来，在山坡上的木沙坑旁玩耍。"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "Ben's **robot** and Mia's **tiger** jumped right into the **sandbox**!",
+      "zh": "本的机器人和米娅的小老虎一头跳进沙坑里！",
+      "pattern": "___ and ___ jumped into the ___!",
+      "focusWord": "robot · tiger · sandbox",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "robot · tiger · sandbox（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "规则过去式 jumped；复现 robot / tiger / sandbox",
+      "gloss": "机器人",
+      "highlights": [
+        "robot",
+        "tiger",
+        "sandbox"
+      ],
+      "learnItems": [
+        {
+          "word": "robot",
+          "gloss": "机器人",
+          "image": "images/sunset-picnic/words/robot.webp"
+        },
+        {
+          "word": "tiger",
+          "gloss": "老虎",
+          "image": "images/sunset-picnic/words/tiger.webp"
+        },
+        {
+          "word": "sandbox",
+          "gloss": "沙坑",
+          "image": "images/sunset-picnic/words/sandbox.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p10.webp",
+      "audioEn": "audio/sunset-picnic/p10-en.mp3",
+      "phrase": "Ben's robot and Mia's tiger jumped right into the sandbox!",
+      "phraseZh": "本的机器人和米娅的小老虎一头跳进沙坑里！"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "Soon they were hungry! Mia wanted a **pancake** or a **hotdog**.",
+      "zh": "很快大家饿啦！米娅想吃煎饼或者热狗。",
+      "pattern": "Mia wanted a ___ or a ___.",
+      "focusWord": "pancake · hotdog",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "pancake · hotdog（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "视觉词 were；选择连词 or；规则过去式 wanted",
+      "gloss": "煎饼",
+      "highlights": [
+        "pancake",
+        "hotdog"
+      ],
+      "learnItems": [
+        {
+          "word": "pancake",
+          "gloss": "煎饼",
+          "image": "images/sunset-picnic/words/pancake.webp"
+        },
+        {
+          "word": "hotdog",
+          "gloss": "热狗",
+          "image": "images/sunset-picnic/words/hotdog.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p11.webp",
+      "audioEn": "audio/sunset-picnic/p11-en.mp3",
+      "phrase": "Soon they were hungry! Mia wanted a pancake or a hotdog.",
+      "phraseZh": "很快大家饿啦！米娅想吃煎饼或者热狗。"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "Cap looked in the **backpack**, but the **lunchbox** was not there!",
+      "zh": "帽帽往双肩包里一看，可是午餐盒不在里面！",
+      "pattern": "Cap looked in the ___, but the ___ was not there!",
+      "focusWord": "backpack · lunchbox",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "backpack · lunchbox（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "突发小问题：午餐盒不见了；转折连词 but；视觉词 was",
+      "gloss": "双肩包",
+      "highlights": [
+        "backpack",
+        "lunchbox"
+      ],
+      "learnItems": [
+        {
+          "word": "backpack",
+          "gloss": "双肩包",
+          "image": "images/sunset-picnic/words/backpack.webp"
+        },
+        {
+          "word": "lunchbox",
+          "gloss": "午餐盒",
+          "image": "images/sunset-picnic/words/lunchbox.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p12.webp",
+      "audioEn": "audio/sunset-picnic/p12-en.mp3",
+      "phrase": "Cap looked in the backpack, but the lunchbox was not there!",
+      "phraseZh": "帽帽往双肩包里一看，可是午餐盒不在里面！"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "\"Is it in the **handbag** or by the **sandbox**?\" asked Mia.",
+      "zh": "“它是在手提包里，还是在沙坑旁边呢？”米娅问。",
+      "pattern": "Is it in the ___ or by the ___?",
+      "focusWord": "handbag · sandbox",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "handbag · sandbox（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "选择疑问句与连词 or；规则过去式 asked",
+      "gloss": "手提包",
+      "highlights": [
+        "handbag",
+        "sandbox"
+      ],
+      "learnItems": [
+        {
+          "word": "handbag",
+          "gloss": "手提包",
+          "image": "images/sunset-picnic/words/handbag.webp"
+        },
+        {
+          "word": "sandbox",
+          "gloss": "沙坑",
+          "image": "images/sunset-picnic/words/sandbox.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p13.webp",
+      "audioEn": "audio/sunset-picnic/p13-en.mp3",
+      "phrase": "\"Is it in the handbag or by the sandbox?\" asked Mia.",
+      "phraseZh": "“它是在手提包里，还是在沙坑旁边呢？”米娅问。"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "They checked the **handbag** and the **sandbox**, but they saw nothing!",
+      "zh": "他们找了手提包和沙坑，可什么也没看见！",
+      "pattern": "They checked ___ and ___, but they saw nothing!",
+      "focusWord": "handbag · sandbox",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "handbag · sandbox（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "视觉词 saw；规则过去式 checked；连词 and 与 but 同句对照",
+      "gloss": "手提包",
+      "highlights": [
+        "handbag",
+        "sandbox"
+      ],
+      "learnItems": [
+        {
+          "word": "handbag",
+          "gloss": "手提包",
+          "image": "images/sunset-picnic/words/handbag.webp"
+        },
+        {
+          "word": "sandbox",
+          "gloss": "沙坑",
+          "image": "images/sunset-picnic/words/sandbox.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p14.webp",
+      "audioEn": "audio/sunset-picnic/p14-en.mp3",
+      "phrase": "They checked the handbag and the sandbox, but they saw nothing!",
+      "phraseZh": "他们找了手提包和沙坑，可什么也没看见！"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "Then Ben looked up and saw a tiny **spider** on the **windmill**!",
+      "zh": "这时本抬起头，看见风车上有一只小小蜘蛛！",
+      "pattern": "Ben looked up and saw a ___ on the ___!",
+      "focusWord": "spider · windmill",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "spider · windmill（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "线索出现；开音节双音节词 spider；复现 looked / saw",
+      "gloss": "蜘蛛",
+      "highlights": [
+        "spider",
+        "windmill"
+      ],
+      "learnItems": [
+        {
+          "word": "spider",
+          "gloss": "蜘蛛",
+          "image": "images/sunset-picnic/words/spider.webp"
+        },
+        {
+          "word": "windmill",
+          "gloss": "风车",
+          "image": "images/sunset-picnic/words/windmill.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p15.webp",
+      "audioEn": "audio/sunset-picnic/p15-en.mp3",
+      "phrase": "Then Ben looked up and saw a tiny spider on the windmill!",
+      "phraseZh": "这时本抬起头，看见风车上有一只小小蜘蛛！"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "The friendly **spider** dropped a shiny silk line down to the grass.",
+      "zh": "友善的小蜘蛛向草地垂下一根闪亮的丝线。",
+      "pattern": "The friendly ___ dropped a line to the grass.",
+      "focusWord": "spider",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "spider（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "规则过去式 dropped；小蜘蛛充当自然小向导",
+      "gloss": "蜘蛛",
+      "highlights": [
+        "spider"
+      ],
+      "learnItems": [
+        {
+          "word": "spider",
+          "gloss": "蜘蛛",
+          "image": "images/sunset-picnic/words/spider.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p16.webp",
+      "audioEn": "audio/sunset-picnic/p16-en.mp3",
+      "phrase": "The friendly spider dropped a shiny silk line down to the grass.",
+      "phraseZh": "友善的小蜘蛛向草地垂下一根闪亮的丝线。"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "They followed it behind the **windmill** and spotted the **lunchbox**!",
+      "zh": "他们顺着丝线绕到风车后面，发现了午餐盒！",
+      "pattern": "They followed it and spotted the ___!",
+      "focusWord": "windmill · lunchbox",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "windmill · lunchbox（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "巧妙破案：原来帽帽早先放在风车阴凉处了；规则过去式 followed / spotted",
+      "gloss": "风车",
+      "highlights": [
+        "windmill",
+        "lunchbox"
+      ],
+      "learnItems": [
+        {
+          "word": "windmill",
+          "gloss": "风车",
+          "image": "images/sunset-picnic/words/windmill.webp"
+        },
+        {
+          "word": "lunchbox",
+          "gloss": "午餐盒",
+          "image": "images/sunset-picnic/words/lunchbox.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p17.webp",
+      "audioEn": "audio/sunset-picnic/p17-en.mp3",
+      "phrase": "They followed it behind the windmill and spotted the lunchbox!",
+      "phraseZh": "他们顺着丝线绕到风车后面，发现了午餐盒！"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "The **lunchbox** was closed tight, so every treat stayed clean and safe!",
+      "zh": "午餐盒盖得严严实实的，每样点心都干干净净、完好无损！",
+      "pattern": "The ___ was closed tight!",
+      "focusWord": "lunchbox",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "lunchbox（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "视觉词 closed / was；规则过去式 stayed",
+      "gloss": "午餐盒",
+      "highlights": [
+        "lunchbox"
+      ],
+      "learnItems": [
+        {
+          "word": "lunchbox",
+          "gloss": "午餐盒",
+          "image": "images/sunset-picnic/words/lunchbox.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p18.webp",
+      "audioEn": "audio/sunset-picnic/p18-en.mp3",
+      "phrase": "The lunchbox was closed tight, so every treat stayed clean and safe!",
+      "phraseZh": "午餐盒盖得严严实实的，每样点心都干干净净、完好无损！"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "Cap popped it open and poured a cool **lemon** **milkshake**!",
+      "zh": "帽帽啪地打开盒盖，倒出冰爽的柠檬奶昔！",
+      "pattern": "Cap popped it open and poured a ___ ___!",
+      "focusWord": "lemon · milkshake",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "lemon · milkshake（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "视觉词 open 呼应 P18 closed；规则过去式 popped / poured",
+      "gloss": "柠檬",
+      "highlights": [
+        "lemon",
+        "milkshake"
+      ],
+      "learnItems": [
+        {
+          "word": "lemon",
+          "gloss": "柠檬",
+          "image": "images/sunset-picnic/words/lemon.webp"
+        },
+        {
+          "word": "milkshake",
+          "gloss": "奶昔",
+          "image": "images/sunset-picnic/words/milkshake.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p19.webp",
+      "audioEn": "audio/sunset-picnic/p19-en.mp3",
+      "phrase": "Cap popped it open and poured a cool lemon milkshake!",
+      "phraseZh": "帽帽啪地打开盒盖，倒出冰爽的柠檬奶昔！"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Ben munched a **hotdog**, and Mia shared a **cupcake** and a **pancake**!",
+      "zh": "本大口嚼着热狗，米娅分享了纸杯蛋糕和煎饼！",
+      "pattern": "Ben munched a ___, and Mia shared a ___ and a ___!",
+      "focusWord": "hotdog · cupcake · pancake",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "hotdog · cupcake · pancake（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "快乐野餐高潮；规则过去式 munched / shared",
+      "gloss": "热狗",
+      "highlights": [
+        "hotdog",
+        "cupcake",
+        "pancake"
+      ],
+      "learnItems": [
+        {
+          "word": "hotdog",
+          "gloss": "热狗",
+          "image": "images/sunset-picnic/words/hotdog.webp"
+        },
+        {
+          "word": "cupcake",
+          "gloss": "纸杯蛋糕",
+          "image": "images/sunset-picnic/words/cupcake.webp"
+        },
+        {
+          "word": "pancake",
+          "gloss": "煎饼",
+          "image": "images/sunset-picnic/words/pancake.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p20.webp",
+      "audioEn": "audio/sunset-picnic/p20-en.mp3",
+      "phrase": "Ben munched a hotdog, and Mia shared a cupcake and a pancake!",
+      "phraseZh": "本大口嚼着热狗，米娅分享了纸杯蛋糕和煎饼！"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "Mia placed a tiny **cupcake** crumb near the helpful **spider**.",
+      "zh": "米娅在乐于助人的小蜘蛛旁边放了一小粒纸杯蛋糕碎。",
+      "pattern": "Mia placed a crumb near the helpful ___.",
+      "focusWord": "cupcake · spider",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "cupcake · spider（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "温暖致谢自然小帮手；规则过去式 placed",
+      "gloss": "纸杯蛋糕",
+      "highlights": [
+        "cupcake",
+        "spider"
+      ],
+      "learnItems": [
+        {
+          "word": "cupcake",
+          "gloss": "纸杯蛋糕",
+          "image": "images/sunset-picnic/words/cupcake.webp"
+        },
+        {
+          "word": "spider",
+          "gloss": "蜘蛛",
+          "image": "images/sunset-picnic/words/spider.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p21.webp",
+      "audioEn": "audio/sunset-picnic/p21-en.mp3",
+      "phrase": "Mia placed a tiny cupcake crumb near the helpful spider.",
+      "phraseZh": "米娅在乐于助人的小蜘蛛旁边放了一小粒纸杯蛋糕碎。"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "Soon the golden **sunset** glowed soft pink behind the **windmill**.",
+      "zh": "不久，金色的日落在风车背后泛起柔和的粉光。",
+      "pattern": "The golden ___ glowed behind the ___.",
+      "focusWord": "sunset · windmill",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "sunset · windmill（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "复合词 sunset 呼应开篇 sunshine；规则过去式 glowed",
+      "gloss": "日落",
+      "highlights": [
+        "sunset",
+        "windmill"
+      ],
+      "learnItems": [
+        {
+          "word": "sunset",
+          "gloss": "日落",
+          "image": "images/sunset-picnic/words/sunset.webp"
+        },
+        {
+          "word": "windmill",
+          "gloss": "风车",
+          "image": "images/sunset-picnic/words/windmill.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p22.webp",
+      "audioEn": "audio/sunset-picnic/p22-en.mp3",
+      "phrase": "Soon the golden sunset glowed soft pink behind the windmill.",
+      "phraseZh": "不久，金色的日落在风车背后泛起柔和的粉光。"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "Mia hugged her **tiger**, Ben held his **robot**, and everyone smiled.",
+      "zh": "米娅抱紧小老虎，本拿着机器人，大家都甜甜地笑了。",
+      "pattern": "Mia hugged her ___, Ben held his ___, and everyone smiled.",
+      "focusWord": "tiger · robot",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "tiger · robot（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "规则过去式 hugged / smiled；温馨慢镜头定格",
+      "gloss": "老虎",
+      "highlights": [
+        "tiger",
+        "robot"
+      ],
+      "learnItems": [
+        {
+          "word": "tiger",
+          "gloss": "老虎",
+          "image": "images/sunset-picnic/words/tiger.webp"
+        },
+        {
+          "word": "robot",
+          "gloss": "机器人",
+          "image": "images/sunset-picnic/words/robot.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p23.webp",
+      "audioEn": "audio/sunset-picnic/p23-en.mp3",
+      "phrase": "Mia hugged her tiger, Ben held his robot, and everyone smiled.",
+      "phraseZh": "米娅抱紧小老虎，本拿着机器人，大家都甜甜地笑了。"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "They packed the **backpack** and waved goodbye to the warm **sunset**!",
+      "zh": "他们收拾好双肩包，向温暖的日落挥手说再见！",
+      "pattern": "They packed the ___ and waved goodbye to the ___!",
+      "focusWord": "backpack · sunset",
+      "focusNote": "UFLI L63–68 · Starters → Movers",
+      "focusRaw": "backpack · sunset（UFLI L63–68 · Starters → Movers）",
+      "knowledge": "规则过去式 packed / waved；圆满收尾一日野餐回忆录",
+      "gloss": "双肩包",
+      "highlights": [
+        "backpack",
+        "sunset"
+      ],
+      "learnItems": [
+        {
+          "word": "backpack",
+          "gloss": "双肩包",
+          "image": "images/sunset-picnic/words/backpack.webp"
+        },
+        {
+          "word": "sunset",
+          "gloss": "日落",
+          "image": "images/sunset-picnic/words/sunset.webp"
+        }
+      ],
+      "image": "images/sunset-picnic/p24.webp",
+      "audioEn": "audio/sunset-picnic/p24-en.mp3",
+      "phrase": "They packed the backpack and waved goodbye to the warm sunset!",
+      "phraseZh": "他们收拾好双肩包，向温暖的日落挥手说再见！"
+    }
+  ],
+  "summarySkipWords": []
+}

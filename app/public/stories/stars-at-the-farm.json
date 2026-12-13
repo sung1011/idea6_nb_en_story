@@ -1,0 +1,833 @@
+{
+  "id": "stars-at-the-farm",
+  "title": "Stars at the Farm!",
+  "titleZh": "农场星空夜！",
+  "version": "v1",
+  "label": "故事 15",
+  "scene": "黄昏前的小镇公园与街边商店小路 → 山脚暖色乡村农场与大红谷仓（木围栏、玉米田、荷叶小池塘）→ 傍晚草坪小救助 → 深蓝繁星满天的农场星空野餐（傍晚到晴朗星空夜 / 描边软陶）",
+  "structure": "米娅坐奶奶的黄色小车路过公园和商店去农场看星空（立目标：红谷仓旁星空野餐、重逢红尾狐）→ 逛农场认识动物并互动问答（自然练 Where do ___ live?：马住谷仓、鸟住树上、龟住水边、玩偶鲨鱼住深海）→ 突发事件：六点快看星星时发现公园门边草丛有只翅膀受伤的小蓝鸟，而且野餐叉子还忘在车里 → 协作高潮：红尾狐飞奔去镇上商店叫来动物护士妹妹，护士开白车赶到给小鸟包扎好放进暖暖谷仓，米娅拍拍衬衫和短裙去车里取来叉子 → 温暖收尾：八点繁星亮满夜空，大家在谷仓旁用叉子共享热玉米，与马、乌龟、小鸟和红尾狐共度难忘的农场星空夜",
+  "notes": "篇幅：24 页 · 每页英文 10–14 词、≤ 78 字符 · 一般现在时与问答句 · 画面不写字 · 新课标 UFLI L77–83 × Cambridge Pre A1 Starters",
+  "source": "stories/stars-at-the-farm.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "Today Mia rides in Nan's **car** to see **star**s at the **farm**!",
+      "zh": "今天米娅坐奶奶的汽车去农场看星星！",
+      "pattern": "Today Mia rides in ___ to see ___ at the ___!",
+      "focusWord": "car · star · farm",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "car · star · farm（UFLI L77–83 · Starters）",
+      "knowledge": "时间副词 today 开篇立目标；ar 组合；car 汽车；star 星星；farm 农场",
+      "gloss": "汽车",
+      "highlights": [
+        "car",
+        "star",
+        "farm"
+      ],
+      "learnItems": [
+        {
+          "word": "car",
+          "gloss": "汽车",
+          "image": "images/stars-at-the-farm/words/car.webp"
+        },
+        {
+          "word": "star",
+          "gloss": "星星",
+          "image": "images/stars-at-the-farm/words/star.webp"
+        },
+        {
+          "word": "farm",
+          "gloss": "农场",
+          "image": "images/stars-at-the-farm/words/farm.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p01.webp",
+      "audioEn": "audio/stars-at-the-farm/p01-en.mp3",
+      "phrase": "Today Mia rides in Nan's car to see stars at the farm!",
+      "phraseZh": "今天米娅坐奶奶的汽车去农场看星星！"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "The little **car** drives past a green **park** and a bright town **store**.",
+      "zh": "小汽车开过绿油油的公园和明亮的小镇商店。",
+      "pattern": "The little ___ drives past a ___ and a ___.",
+      "focusWord": "car · park · store",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "car · park · store（UFLI L77–83 · Starters）",
+      "knowledge": "沿途场景伏笔公园与商店；ar 与 ore 组合；car 汽车；park 公园；store 商店",
+      "gloss": "汽车",
+      "highlights": [
+        "car",
+        "park",
+        "store"
+      ],
+      "learnItems": [
+        {
+          "word": "car",
+          "gloss": "汽车",
+          "image": "images/stars-at-the-farm/words/car.webp"
+        },
+        {
+          "word": "park",
+          "gloss": "公园",
+          "image": "images/stars-at-the-farm/words/park.webp"
+        },
+        {
+          "word": "store",
+          "gloss": "商店",
+          "image": "images/stars-at-the-farm/words/store.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p02.webp",
+      "audioEn": "audio/stars-at-the-farm/p02-en.mp3",
+      "phrase": "The little car drives past a green park and a bright town store.",
+      "phraseZh": "小汽车开过绿油油的公园和明亮的小镇商店。"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "Mia wears her clean white **shirt** and purple **skirt** for **farm** night!",
+      "zh": "米娅穿着干净的白衬衫和紫短裙迎接农场之夜！",
+      "pattern": "Mia wears her ___ and ___ for ___!",
+      "focusWord": "shirt · skirt · farm",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "shirt · skirt · farm（UFLI L77–83 · Starters）",
+      "knowledge": "服装词汇；ir 组合发 /ɜːr/；shirt 衬衫；skirt 短裙；farm 农场",
+      "gloss": "衬衫",
+      "highlights": [
+        "shirt",
+        "skirt",
+        "farm"
+      ],
+      "learnItems": [
+        {
+          "word": "shirt",
+          "gloss": "衬衫",
+          "image": "images/stars-at-the-farm/words/shirt.webp"
+        },
+        {
+          "word": "skirt",
+          "gloss": "短裙",
+          "image": "images/stars-at-the-farm/words/skirt.webp"
+        },
+        {
+          "word": "farm",
+          "gloss": "农场",
+          "image": "images/stars-at-the-farm/words/farm.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p03.webp",
+      "audioEn": "audio/stars-at-the-farm/p03-en.mp3",
+      "phrase": "Mia wears her clean white shirt and purple skirt for farm night!",
+      "phraseZh": "米娅穿着干净的白衬衫和紫短裙迎接农场之夜！"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "They reach the hillside **farm**. Look at that big red **barn**!",
+      "zh": "他们到达山脚农场。快看那座大红谷仓！",
+      "pattern": "Look at that big red ___!",
+      "focusWord": "farm · barn",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "farm · barn（UFLI L77–83 · Starters）",
+      "knowledge": "抵达核心场景；ar 组合；farm 农场；barn 谷仓",
+      "gloss": "农场",
+      "highlights": [
+        "farm",
+        "barn"
+      ],
+      "learnItems": [
+        {
+          "word": "farm",
+          "gloss": "农场",
+          "image": "images/stars-at-the-farm/words/farm.webp"
+        },
+        {
+          "word": "barn",
+          "gloss": "谷仓",
+          "image": "images/stars-at-the-farm/words/barn.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p04.webp",
+      "audioEn": "audio/stars-at-the-farm/p04-en.mp3",
+      "phrase": "They reach the hillside farm. Look at that big red barn!",
+      "phraseZh": "他们到达山脚农场。快看那座大红谷仓！"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "Red Tip trots by the **barn**! Mia meets her fox friend again today!",
+      "zh": "红尾狐从谷仓旁小跑出来！米娅今天又见到狐狸朋友啦！",
+      "pattern": "Mia meets her friend again today!",
+      "focusWord": "barn",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "barn（UFLI L77–83 · Starters）",
+      "knowledge": "老朋友红尾狐回归；视觉词与时间副词 again / today；barn 谷仓",
+      "gloss": "谷仓",
+      "highlights": [
+        "barn"
+      ],
+      "learnItems": [
+        {
+          "word": "barn",
+          "gloss": "谷仓",
+          "image": "images/stars-at-the-farm/words/barn.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p05.webp",
+      "audioEn": "audio/stars-at-the-farm/p05-en.mp3",
+      "phrase": "Red Tip trots by the barn! Mia meets her fox friend again today!",
+      "phraseZh": "红尾狐从谷仓旁小跑出来！米娅今天又见到狐狸朋友啦！"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "\"Where do **horse**s live, Nan?\" \"Our brown **horse** lives in this **barn**!\"",
+      "zh": "“奶奶，马住在哪里呀？”“我们的棕马就住在这座谷仓里！”",
+      "pattern": "Where do ___ live?",
+      "focusWord": "horse · barn",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "horse · barn（UFLI L77–83 · Starters）",
+      "knowledge": "核心交际句型 Where do ___ live?；or 组合；horse 马；barn 谷仓",
+      "gloss": "马",
+      "highlights": [
+        "horse",
+        "horse",
+        "barn"
+      ],
+      "learnItems": [
+        {
+          "word": "horse",
+          "gloss": "马",
+          "image": "images/stars-at-the-farm/words/horse.webp"
+        },
+        {
+          "word": "barn",
+          "gloss": "谷仓",
+          "image": "images/stars-at-the-farm/words/barn.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p06.webp",
+      "audioEn": "audio/stars-at-the-farm/p06-en.mp3",
+      "phrase": "\"Where do horses live, Nan?\" \"Our brown horse lives in this barn!\"",
+      "phraseZh": "“奶奶，马住在哪里呀？”“我们的棕马就住在这座谷仓里！”"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "Mia feeds the gentle **horse** sweet yellow **corn**. Munch, munch!",
+      "zh": "米娅喂温柔的小马吃甜甜的黄玉米。咔嚓，咔嚓！",
+      "pattern": "Mia feeds the ___ sweet yellow ___.",
+      "focusWord": "horse · corn",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "horse · corn（UFLI L77–83 · Starters）",
+      "knowledge": "农场喂食互动；or 组合；horse 马；corn 玉米",
+      "gloss": "马",
+      "highlights": [
+        "horse",
+        "corn"
+      ],
+      "learnItems": [
+        {
+          "word": "horse",
+          "gloss": "马",
+          "image": "images/stars-at-the-farm/words/horse.webp"
+        },
+        {
+          "word": "corn",
+          "gloss": "玉米",
+          "image": "images/stars-at-the-farm/words/corn.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p07.webp",
+      "audioEn": "audio/stars-at-the-farm/p07-en.mp3",
+      "phrase": "Mia feeds the gentle horse sweet yellow corn. Munch, munch!",
+      "phraseZh": "米娅喂温柔的小马吃甜甜的黄玉米。咔嚓，咔嚓！"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "By the pond, a green **turtle** rests and a blue **bird** sings.",
+      "zh": "小池塘边，一只绿乌龟在歇息，一只蓝小鸟在唱歌。",
+      "pattern": "A green ___ rests and a blue ___ sings.",
+      "focusWord": "turtle · bird",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "turtle · bird（UFLI L77–83 · Starters）",
+      "knowledge": "池塘边观察动物；ur 与 ir 组合；turtle 乌龟；bird 小鸟",
+      "gloss": "乌龟",
+      "highlights": [
+        "turtle",
+        "bird"
+      ],
+      "learnItems": [
+        {
+          "word": "turtle",
+          "gloss": "乌龟",
+          "image": "images/stars-at-the-farm/words/turtle.webp"
+        },
+        {
+          "word": "bird",
+          "gloss": "小鸟",
+          "image": "images/stars-at-the-farm/words/bird.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p08.webp",
+      "audioEn": "audio/stars-at-the-farm/p08-en.mp3",
+      "phrase": "By the pond, a green turtle rests and a blue bird sings.",
+      "phraseZh": "小池塘边，一只绿乌龟在歇息，一只蓝小鸟在唱歌。"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "\"Where do **turtle**s and **bird**s live?\" \"By clean water and in tall trees!\"",
+      "zh": "“乌龟和小鸟住在哪里？”“住在干净的水边和高高的树上！”",
+      "pattern": "Where do ___ and ___ live?",
+      "focusWord": "turtle · bird",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "turtle · bird（UFLI L77–83 · Starters）",
+      "knowledge": "复现核心问答 Where do ___ live?；视觉词 water；turtle 乌龟；bird 小鸟",
+      "gloss": "乌龟",
+      "highlights": [
+        "turtle",
+        "bird"
+      ],
+      "learnItems": [
+        {
+          "word": "turtle",
+          "gloss": "乌龟",
+          "image": "images/stars-at-the-farm/words/turtle.webp"
+        },
+        {
+          "word": "bird",
+          "gloss": "小鸟",
+          "image": "images/stars-at-the-farm/words/bird.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p09.webp",
+      "audioEn": "audio/stars-at-the-farm/p09-en.mp3",
+      "phrase": "\"Where do turtles and birds live?\" \"By clean water and in tall trees!\"",
+      "phraseZh": "“乌龟和小鸟住在哪里？”“住在干净的水边和高高的树上！”"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "Mia hugs a plush **shark** from the **store**. \"Where do **shark**s live?\"",
+      "zh": "米娅抱着商店买的毛绒鲨鱼问：“那鲨鱼住在哪里呢？”",
+      "pattern": "Where do ___ live?",
+      "focusWord": "shark · store",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "shark · store（UFLI L77–83 · Starters）",
+      "knowledge": "趣味追问巩固句型；ar 与 ore 组合；shark 鲨鱼；store 商店",
+      "gloss": "鲨鱼",
+      "highlights": [
+        "shark",
+        "store",
+        "shark"
+      ],
+      "learnItems": [
+        {
+          "word": "shark",
+          "gloss": "鲨鱼",
+          "image": "images/stars-at-the-farm/words/shark.webp"
+        },
+        {
+          "word": "store",
+          "gloss": "商店",
+          "image": "images/stars-at-the-farm/words/store.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p10.webp",
+      "audioEn": "audio/stars-at-the-farm/p10-en.mp3",
+      "phrase": "Mia hugs a plush shark from the store. \"Where do sharks live?\"",
+      "phraseZh": "米娅抱着商店买的毛绒鲨鱼问：“那鲨鱼住在哪里呢？”"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "Nan laughs. \"**Shark**s live in the deep sea, not on my **farm**!\"",
+      "zh": "奶奶哈哈笑：“鲨鱼住在深海里，可不住在我的农场上！”",
+      "pattern": "___ live in the deep sea, not on my ___!",
+      "focusWord": "shark · farm",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "shark · farm（UFLI L77–83 · Starters）",
+      "knowledge": "幽默互动对比栖息地；shark 鲨鱼；farm 农场",
+      "gloss": "鲨鱼",
+      "highlights": [
+        "Shark",
+        "farm"
+      ],
+      "learnItems": [
+        {
+          "word": "shark",
+          "gloss": "鲨鱼",
+          "image": "images/stars-at-the-farm/words/shark.webp"
+        },
+        {
+          "word": "farm",
+          "gloss": "农场",
+          "image": "images/stars-at-the-farm/words/farm.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p11.webp",
+      "audioEn": "audio/stars-at-the-farm/p11-en.mp3",
+      "phrase": "Nan laughs. \"Sharks live in the deep sea, not on my farm!\"",
+      "phraseZh": "奶奶哈哈笑：“鲨鱼住在深海里，可不住在我的农场上！”"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "\"What time is it now?\" asks Mia. \"Six! Almost **star** time!\"",
+      "zh": "“现在几点了？”米娅问。“六点了！快到看星星的时间啦！”",
+      "pattern": "What time is it now?",
+      "focusWord": "star",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "star（UFLI L77–83 · Starters）",
+      "knowledge": "核心时间问句 What time is it now?；时间副词 now；star 星星",
+      "gloss": "星星",
+      "highlights": [
+        "star"
+      ],
+      "learnItems": [
+        {
+          "word": "star",
+          "gloss": "星星",
+          "image": "images/stars-at-the-farm/words/star.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p12.webp",
+      "audioEn": "audio/stars-at-the-farm/p12-en.mp3",
+      "phrase": "\"What time is it now?\" asks Mia. \"Six! Almost star time!\"",
+      "phraseZh": "“现在几点了？”米娅问。“六点了！快到看星星的时间啦！”"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "They set warm **corn** on plates by the **barn**. Wait—where is each **fork**?",
+      "zh": "他们在谷仓旁把热玉米摆上盘子。等等——叉子去哪儿了？",
+      "pattern": "Wait—where is each ___?",
+      "focusWord": "corn · barn · fork",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "corn · barn · fork（UFLI L77–83 · Starters）",
+      "knowledge": "小波折伏笔；or 组合；corn 玉米；barn 谷仓；fork 叉子",
+      "gloss": "玉米",
+      "highlights": [
+        "corn",
+        "barn",
+        "fork"
+      ],
+      "learnItems": [
+        {
+          "word": "corn",
+          "gloss": "玉米",
+          "image": "images/stars-at-the-farm/words/corn.webp"
+        },
+        {
+          "word": "barn",
+          "gloss": "谷仓",
+          "image": "images/stars-at-the-farm/words/barn.webp"
+        },
+        {
+          "word": "fork",
+          "gloss": "叉子",
+          "image": "images/stars-at-the-farm/words/fork.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p13.webp",
+      "audioEn": "audio/stars-at-the-farm/p13-en.mp3",
+      "phrase": "They set warm corn on plates by the barn. Wait—where is each fork?",
+      "phraseZh": "他们在谷仓旁把热玉米摆上盘子。等等——叉子去哪儿了？"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "Peep, peep! Near the **park** gate, a little **bird** has a sore wing!",
+      "zh": "啾，啾！靠近公园小门旁，一只小鸟的翅膀受伤了！",
+      "pattern": "Near the ___ gate, a little ___ has a sore wing!",
+      "focusWord": "park · bird",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "park · bird（UFLI L77–83 · Starters）",
+      "knowledge": "突发事件：发现受伤小鸟；park 公园；bird 小鸟",
+      "gloss": "公园",
+      "highlights": [
+        "park",
+        "bird"
+      ],
+      "learnItems": [
+        {
+          "word": "park",
+          "gloss": "公园",
+          "image": "images/stars-at-the-farm/words/park.webp"
+        },
+        {
+          "word": "bird",
+          "gloss": "小鸟",
+          "image": "images/stars-at-the-farm/words/bird.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p14.webp",
+      "audioEn": "audio/stars-at-the-farm/p14-en.mp3",
+      "phrase": "Peep, peep! Near the park gate, a little bird has a sore wing!",
+      "phraseZh": "啾，啾！靠近公园小门旁，一只小鸟的翅膀受伤了！"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "Oh no! The **bird** cannot fly, and the picnic **fork**s are in the **car**!",
+      "zh": "糟了！小鸟飞不起来，野餐叉子也还落在汽车里！",
+      "pattern": "The ___ cannot fly, and the ___ are in the ___!",
+      "focusWord": "bird · fork · car",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "bird · fork · car（UFLI L77–83 · Starters）",
+      "knowledge": "双重小困难推进剧情；bird 小鸟；fork 叉子；car 汽车",
+      "gloss": "小鸟",
+      "highlights": [
+        "bird",
+        "fork",
+        "car"
+      ],
+      "learnItems": [
+        {
+          "word": "bird",
+          "gloss": "小鸟",
+          "image": "images/stars-at-the-farm/words/bird.webp"
+        },
+        {
+          "word": "fork",
+          "gloss": "叉子",
+          "image": "images/stars-at-the-farm/words/fork.webp"
+        },
+        {
+          "word": "car",
+          "gloss": "汽车",
+          "image": "images/stars-at-the-farm/words/car.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p15.webp",
+      "audioEn": "audio/stars-at-the-farm/p15-en.mp3",
+      "phrase": "Oh no! The bird cannot fly, and the picnic forks are in the car!",
+      "phraseZh": "糟了！小鸟飞不起来，野餐叉子也还落在汽车里！"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "The **horse** nudges the fence softly. Mia holds the **bird** with care.",
+      "zh": "小马轻轻蹭了蹭围栏。米娅小心翼翼地捧起小鸟。",
+      "pattern": "Mia holds the ___ with care.",
+      "focusWord": "horse · bird",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "horse · bird（UFLI L77–83 · Starters）",
+      "knowledge": "温柔关爱动物；horse 马；bird 小鸟",
+      "gloss": "马",
+      "highlights": [
+        "horse",
+        "bird"
+      ],
+      "learnItems": [
+        {
+          "word": "horse",
+          "gloss": "马",
+          "image": "images/stars-at-the-farm/words/horse.webp"
+        },
+        {
+          "word": "bird",
+          "gloss": "小鸟",
+          "image": "images/stars-at-the-farm/words/bird.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p16.webp",
+      "audioEn": "audio/stars-at-the-farm/p16-en.mp3",
+      "phrase": "The horse nudges the fence softly. Mia holds the bird with care.",
+      "phraseZh": "小马轻轻蹭了蹭围栏。米娅小心翼翼地捧起小鸟。"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "Red Tip runs fast to the **store** where Nan's sister works as a **nurse**!",
+      "zh": "红尾狐飞快跑向镇上商店，奶奶的妹妹在那里当动物护士！",
+      "pattern": "Red Tip runs fast to the ___!",
+      "focusWord": "store · nurse",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "store · nurse（UFLI L77–83 · Starters）",
+      "knowledge": "动物伙伴挺身求援；视觉词 sister / work；store 商店；nurse 护士；ur 组合",
+      "gloss": "商店",
+      "highlights": [
+        "store",
+        "nurse"
+      ],
+      "learnItems": [
+        {
+          "word": "store",
+          "gloss": "商店",
+          "image": "images/stars-at-the-farm/words/store.webp"
+        },
+        {
+          "word": "nurse",
+          "gloss": "护士",
+          "image": "images/stars-at-the-farm/words/nurse.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p17.webp",
+      "audioEn": "audio/stars-at-the-farm/p17-en.mp3",
+      "phrase": "Red Tip runs fast to the store where Nan's sister works as a nurse!",
+      "phraseZh": "红尾狐飞快跑向镇上商店，奶奶的妹妹在那里当动物护士！"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "The kind animal **nurse** drives up in a white **car** right away!",
+      "zh": "温柔的动物护士立刻开着白色汽车赶来了！",
+      "pattern": "The kind ___ drives up in a ___ right away!",
+      "focusWord": "nurse · car",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "nurse · car（UFLI L77–83 · Starters）",
+      "knowledge": "援手及时到达；nurse 护士；car 汽车",
+      "gloss": "护士",
+      "highlights": [
+        "nurse",
+        "car"
+      ],
+      "learnItems": [
+        {
+          "word": "nurse",
+          "gloss": "护士",
+          "image": "images/stars-at-the-farm/words/nurse.webp"
+        },
+        {
+          "word": "car",
+          "gloss": "汽车",
+          "image": "images/stars-at-the-farm/words/car.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p18.webp",
+      "audioEn": "audio/stars-at-the-farm/p18-en.mp3",
+      "phrase": "The kind animal nurse drives up in a white car right away!",
+      "phraseZh": "温柔的动物护士立刻开着白色汽车赶来了！"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "The **nurse** wraps the **bird**'s wing and gives it fresh water in the **barn**.",
+      "zh": "护士轻柔包好小鸟的翅膀，并在谷仓里喂它喝清水。",
+      "pattern": "The ___ wraps the ___'s wing and gives it fresh water.",
+      "focusWord": "nurse · bird · barn",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "nurse · bird · barn（UFLI L77–83 · Starters）",
+      "knowledge": "救治成功；视觉词 water；nurse 护士；bird 小鸟；barn 谷仓",
+      "gloss": "护士",
+      "highlights": [
+        "nurse",
+        "bird",
+        "barn"
+      ],
+      "learnItems": [
+        {
+          "word": "nurse",
+          "gloss": "护士",
+          "image": "images/stars-at-the-farm/words/nurse.webp"
+        },
+        {
+          "word": "bird",
+          "gloss": "小鸟",
+          "image": "images/stars-at-the-farm/words/bird.webp"
+        },
+        {
+          "word": "barn",
+          "gloss": "谷仓",
+          "image": "images/stars-at-the-farm/words/barn.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p19.webp",
+      "audioEn": "audio/stars-at-the-farm/p19-en.mp3",
+      "phrase": "The nurse wraps the bird's wing and gives it fresh water in the barn.",
+      "phraseZh": "护士轻柔包好小鸟的翅膀，并在谷仓里喂它喝清水。"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Mia brushes her **shirt** and **skirt**, then gets the **fork**s from the **car**.",
+      "zh": "米娅拍拍衬衫和短裙上的草屑，再从汽车里拿来叉子。",
+      "pattern": "Mia gets the ___ from the ___.",
+      "focusWord": "shirt · skirt · fork · car",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "shirt · skirt · fork · car（UFLI L77–83 · Starters）",
+      "knowledge": "解决第二个小困难，呼应 P03 与 P15；shirt 衬衫；skirt 短裙；fork 叉子；car 汽车",
+      "gloss": "衬衫",
+      "highlights": [
+        "shirt",
+        "skirt",
+        "fork",
+        "car"
+      ],
+      "learnItems": [
+        {
+          "word": "shirt",
+          "gloss": "衬衫",
+          "image": "images/stars-at-the-farm/words/shirt.webp"
+        },
+        {
+          "word": "skirt",
+          "gloss": "短裙",
+          "image": "images/stars-at-the-farm/words/skirt.webp"
+        },
+        {
+          "word": "fork",
+          "gloss": "叉子",
+          "image": "images/stars-at-the-farm/words/fork.webp"
+        },
+        {
+          "word": "car",
+          "gloss": "汽车",
+          "image": "images/stars-at-the-farm/words/car.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p20.webp",
+      "audioEn": "audio/stars-at-the-farm/p20-en.mp3",
+      "phrase": "Mia brushes her shirt and skirt, then gets the forks from the car.",
+      "phraseZh": "米娅拍拍衬衫和短裙上的草屑，再从汽车里拿来叉子。"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "\"What time is it now?\" \"Eight! Look at the **star**s over the **farm**!\"",
+      "zh": "“现在几点了？”“八点了！快看农场上空的满天星星！”",
+      "pattern": "What time is it now? Look at the ___ over the ___!",
+      "focusWord": "star · farm",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "star · farm（UFLI L77–83 · Starters）",
+      "knowledge": "复现核心问句 What time is it now?；夜空高潮画面；star 星星；farm 农场",
+      "gloss": "星星",
+      "highlights": [
+        "star",
+        "farm"
+      ],
+      "learnItems": [
+        {
+          "word": "star",
+          "gloss": "星星",
+          "image": "images/stars-at-the-farm/words/star.webp"
+        },
+        {
+          "word": "farm",
+          "gloss": "农场",
+          "image": "images/stars-at-the-farm/words/farm.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p21.webp",
+      "audioEn": "audio/stars-at-the-farm/p21-en.mp3",
+      "phrase": "\"What time is it now?\" \"Eight! Look at the stars over the farm!\"",
+      "phraseZh": "“现在几点了？”“八点了！快看农场上空的满天星星！”"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "Mia, Nan, the **nurse**, and Red Tip eat warm **corn** with each **fork**.",
+      "zh": "米娅、奶奶、护士和红尾狐用叉子开心吃着热玉米。",
+      "pattern": "They eat warm ___ with each ___.",
+      "focusWord": "nurse · corn · fork",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "nurse · corn · fork（UFLI L77–83 · Starters）",
+      "knowledge": "温馨星空野餐；nurse 护士；corn 玉米；fork 叉子",
+      "gloss": "护士",
+      "highlights": [
+        "nurse",
+        "corn",
+        "fork"
+      ],
+      "learnItems": [
+        {
+          "word": "nurse",
+          "gloss": "护士",
+          "image": "images/stars-at-the-farm/words/nurse.webp"
+        },
+        {
+          "word": "corn",
+          "gloss": "玉米",
+          "image": "images/stars-at-the-farm/words/corn.webp"
+        },
+        {
+          "word": "fork",
+          "gloss": "叉子",
+          "image": "images/stars-at-the-farm/words/fork.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p22.webp",
+      "audioEn": "audio/stars-at-the-farm/p22-en.mp3",
+      "phrase": "Mia, Nan, the nurse, and Red Tip eat warm corn with each fork.",
+      "phraseZh": "米娅、奶奶、护士和红尾狐用叉子开心吃着热玉米。"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "The **horse** and **turtle** rest nearby. Mia hugs her toy **shark** happily!",
+      "zh": "小马和乌龟在旁边安稳歇着。米娅开心抱着她的鲨鱼玩偶！",
+      "pattern": "The ___ and ___ rest nearby.",
+      "focusWord": "horse · turtle · shark",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "horse · turtle · shark（UFLI L77–83 · Starters）",
+      "knowledge": "动物伙伴全员呼应；horse 马；turtle 乌龟；shark 鲨鱼",
+      "gloss": "马",
+      "highlights": [
+        "horse",
+        "turtle",
+        "shark"
+      ],
+      "learnItems": [
+        {
+          "word": "horse",
+          "gloss": "马",
+          "image": "images/stars-at-the-farm/words/horse.webp"
+        },
+        {
+          "word": "turtle",
+          "gloss": "乌龟",
+          "image": "images/stars-at-the-farm/words/turtle.webp"
+        },
+        {
+          "word": "shark",
+          "gloss": "鲨鱼",
+          "image": "images/stars-at-the-farm/words/shark.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p23.webp",
+      "audioEn": "audio/stars-at-the-farm/p23-en.mp3",
+      "phrase": "The horse and turtle rest nearby. Mia hugs her toy shark happily!",
+      "phraseZh": "小马和乌龟在旁边安稳歇着。米娅开心抱着她的鲨鱼玩偶！"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "Mother and father will love our **star** night! Let us visit the **farm** again!",
+      "zh": "爸爸妈妈一定会喜欢我们的星空夜！我们下次再来农场吧！",
+      "pattern": "Let us visit the ___ again!",
+      "focusWord": "star · farm",
+      "focusNote": "UFLI L77–83 · Starters",
+      "focusRaw": "star · farm（UFLI L77–83 · Starters）",
+      "knowledge": "温暖收尾；视觉词 mother / father / again；star 星星；farm 农场",
+      "gloss": "星星",
+      "highlights": [
+        "star",
+        "farm"
+      ],
+      "learnItems": [
+        {
+          "word": "star",
+          "gloss": "星星",
+          "image": "images/stars-at-the-farm/words/star.webp"
+        },
+        {
+          "word": "farm",
+          "gloss": "农场",
+          "image": "images/stars-at-the-farm/words/farm.webp"
+        }
+      ],
+      "image": "images/stars-at-the-farm/p24.webp",
+      "audioEn": "audio/stars-at-the-farm/p24-en.mp3",
+      "phrase": "Mother and father will love our star night! Let us visit the farm again!",
+      "phraseZh": "爸爸妈妈一定会喜欢我们的星空夜！我们下次再来农场吧！"
+    }
+  ],
+  "summarySkipWords": []
+}

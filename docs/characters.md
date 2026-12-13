@@ -119,3 +119,72 @@
 白天明亮厨房 → 阳光山坡小路 → 奶奶木屋门廊；画面里绝不出现文字。
 
 场景走向：明亮厨房（立目标给奶奶熬红果酱 → 洗莓果受潮袋破 → 小狗 Pup 绕过篮子陷阱叼来新鲜莓果 → 熬红莓果酱蒸汽小喷柱 → 热吐司蘸果酱、大水壶倒果汁、鼓掌庆祝）→ 拎同一只红丝带果酱礼篮慢跑上阳光山坡 → 奶奶山顶木屋门廊分享。
+
+---
+
+## Camp by the Pond!
+
+本故事固定角色为：米娅（Mia，接前 6 章）、本（Ben，接第 1–2、6 章）、小狗帕普（Pup，接第 3、6 章，白色毛绒小狗、一只棕耳朵、蓝项圈）以及本章新角色小青蛙（Frog）和小螃蟹（Crab）。
+
+### 小青蛙 Frog
+
+![Frog](characters/frog.webp)
+
+- 亮绿色圆润小青蛙，浅黄奶油色肚皮，大大的圆眼睛和温暖笑脸
+- 脖子上系一条亮鹅黄色小三角领巾（每页保持不变）
+- 活泼爱跳、擅长游泳
+
+### 小螃蟹 Crab
+
+![Crab](characters/crab.webp)
+
+- 珊瑚红色圆滚滚小螃蟹，亮晶晶圆眼睛长在短眼柄上，温和友善的表情
+- 一对圆润可爱的珊瑚红大钳子（不尖锐、不吓人），六条短短的红小腿
+- 擅长转圈和用大钳子拉起东西
+
+## 画图提示前缀（Camp by the Pond!）
+
+`Children's storybook full-bleed, outlined soft clay.`
+
+白天、阳光明媚、色彩温暖明快、画面里绝不出现任何文字。
+
+场景走向：晴天森林蓝池塘与草地营地（米色小帐篷、高大绿叶植物、野餐垫上的红鼓、紫李子与玻璃奶瓶、暖黄色防水圆露营灯）→ 芦苇边小鸟巢（一只嫩黄绒毛小鸟宝宝）→ 池塘岸边青蛙推灯、螃蟹拉灯接力救援 → 温暖草地野餐音乐会。
+
+---
+
+## Season 2（Story 8–20）延续与新增角色参考表
+
+- **延续角色**：Mia、Ben、Rat、Cub、Bug、Mom Leopard、Frog、Crab 均严格沿用上方既有造型与参考图，不换服装或脸型。
+- **各册详细逐页与词卡提示词**：统一维护于 `docs/drafts/<slug>-prompts.md`（全部 14 本 S7–S20 均已备齐）。
+
+### 小狗帕普 Pup
+![Pup](characters/pup.webp)
+
+### 小面包师帽帽 Cap
+![Cap](characters/cap.webp)
+
+### 奶奶 Nan
+![Nan](characters/nan.webp)
+
+### 小粉猪菲吉 Figgy
+![Figgy](characters/figgy.webp)
+
+### 小黄鸡 Chick
+![Chick](characters/chick.webp)
+
+### 妈妈与爸爸 Mom & Dad
+![Mom & Dad](characters/mom-dad.webp)
+
+### 集市猫猫 Cat & Market
+![Cat & Market](characters/cat-market.webp)
+
+### 红尾狐 Red Tip
+![Red Tip](characters/red-tip.webp)
+
+### 莉莉护士 Nurse Lily
+![Nurse Lily](characters/nurse-lily.webp)
+
+### 小羊羔 Lamb（Story 19 · Castle on the Cliff!）
+![Lamb](characters/lamb.webp)
+
+- 奶油白色蓬松卷毛小羊羔，浅粉小耳朵，脖子上系一条天蓝色丝带配一枚金色小圆铃铛，温顺活泼，爱跟着面包屑爬山坡。

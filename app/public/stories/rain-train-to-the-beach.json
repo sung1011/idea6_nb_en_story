@@ -1,0 +1,832 @@
+{
+  "id": "rain-train-to-the-beach",
+  "title": "Rain Train to the Beach!",
+  "titleZh": "雨天海滩小火车！",
+  "version": "v1",
+  "label": "故事 16",
+  "scene": "微雨清晨的小镇火车站 → 沿翠绿海崖行驶的亮红色观光小火车（窗外绵羊草坡与绿树）→ 雨后海湾小码头与木头摆渡船 → 雨过天晴的金色阳光海滩（柔和雨天过渡到雨后放晴的明亮日光 / 描边软陶）",
+  "structure": "下雨天仍怀抱期待出发（立目标：坐海边小火车去海滩玩，自然练 We go ... by train 与 Why...? Because...）→ 沿途欣赏绿树、雪白绵羊摇尾巴、树叶下躲雨的小蜗牛与小蜜蜂 → 突发事件：到达海湾时雨势变大、湿树枝树叶挡住去小船的路，一只淋湿翅膀的小蜜蜂停在树下水蜜桃旁，本失落发问“为什么雨天来海滩？” → 协作高潮：妈妈安慰雨后会天晴，米娅举起大绿叶替蜜蜂和蜗牛遮雨，本戴上外套兜帽和妈妈一起清理湿树叶，顺利乘上小船渡过海湾，恰好云散天晴 → 温暖收尾：在阳光海滩安顿好小蜜蜂和小蜗牛、共享甜水蜜桃尽情玩耍，挥手望向海崖上的绵羊与小火车，用 Why...? Because... 温暖点题",
+  "notes": "篇幅：24 页 · 每页英文 11–14 词、≤ 78 字符 · 一般现在时与因果问答 · 画面不写字 · 新课标 UFLI L84–86 × Cambridge Pre A1 Starters → A1 Movers 启蒙",
+  "source": "stories/rain-train-to-the-beach.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "Pitter-patter! Soft **rain** falls on this gray **day**, yet Mia smiles!",
+      "zh": "嘀嗒嘀嗒！灰蒙蒙的这一天下着绵绵细雨，可米娅笑得好开心！",
+      "pattern": "Soft ___ falls on this gray ___.",
+      "focusWord": "rain · day",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "rain · day（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "拟声词雨天开场；长元音组合 ai / ay；rain 雨；day 白天",
+      "gloss": "雨",
+      "highlights": [
+        "rain",
+        "day"
+      ],
+      "learnItems": [
+        {
+          "word": "rain",
+          "gloss": "雨",
+          "image": "images/rain-train-to-the-beach/words/rain.webp"
+        },
+        {
+          "word": "day",
+          "gloss": "白天",
+          "image": "images/rain-train-to-the-beach/words/day.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p01.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p01-en.mp3",
+      "phrase": "Pitter-patter! Soft rain falls on this gray day, yet Mia smiles!",
+      "phraseZh": "嘀嗒嘀嗒！灰蒙蒙的这一天下着绵绵细雨，可米娅笑得好开心！"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "\"We go to the **beach** by **train** today!\" says Mom with a grin.",
+      "zh": "“我们今天坐火车去海滩玩！”妈妈笑着说。",
+      "pattern": "We go to the ___ by ___ today!",
+      "focusWord": "beach · train",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "beach · train（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "核心交通方式句型 by train；ea 与 ai 组合；beach 海滩；train 火车",
+      "gloss": "海滩",
+      "highlights": [
+        "beach",
+        "train"
+      ],
+      "learnItems": [
+        {
+          "word": "beach",
+          "gloss": "海滩",
+          "image": "images/rain-train-to-the-beach/words/beach.webp"
+        },
+        {
+          "word": "train",
+          "gloss": "火车",
+          "image": "images/rain-train-to-the-beach/words/train.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p02.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p02-en.mp3",
+      "phrase": "\"We go to the beach by train today!\" says Mom with a grin.",
+      "phraseZh": "“我们今天坐火车去海滩玩！”妈妈笑着说。"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "\"Why do we wear a warm **coat**?\" asks Ben. \"Because of the **rain**!\"",
+      "zh": "“我们为什么要穿暖外套呀？”本问。“因为下雨了呀！”",
+      "pattern": "Why do we wear a ___? Because of the ___!",
+      "focusWord": "coat · rain",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "coat · rain（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "核心 Movers 桥梁因果句 Why...? Because...；视觉词 why / because；oa 组合；coat 外套；rain 雨",
+      "gloss": "外套",
+      "highlights": [
+        "coat",
+        "rain"
+      ],
+      "learnItems": [
+        {
+          "word": "coat",
+          "gloss": "外套",
+          "image": "images/rain-train-to-the-beach/words/coat.webp"
+        },
+        {
+          "word": "rain",
+          "gloss": "雨",
+          "image": "images/rain-train-to-the-beach/words/rain.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p03.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p03-en.mp3",
+      "phrase": "\"Why do we wear a warm coat?\" asks Ben. \"Because of the rain!\"",
+      "phraseZh": "“我们为什么要穿暖外套呀？”本问。“因为下雨了呀！”"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "Mom zips her **coat** and packs sweet pink **peach**es in a bag.",
+      "zh": "妈妈拉好外套拉链，往野餐袋里装满甜甜的粉水蜜桃。",
+      "pattern": "Mom packs sweet pink ___ in a bag.",
+      "focusWord": "coat · peach",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "coat · peach（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "出行准备伏笔水蜜桃；oa 与 ea 组合；coat 外套；peach 桃子",
+      "gloss": "外套",
+      "highlights": [
+        "coat",
+        "peach"
+      ],
+      "learnItems": [
+        {
+          "word": "coat",
+          "gloss": "外套",
+          "image": "images/rain-train-to-the-beach/words/coat.webp"
+        },
+        {
+          "word": "peach",
+          "gloss": "桃子",
+          "image": "images/rain-train-to-the-beach/words/peach.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p04.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p04-en.mp3",
+      "phrase": "Mom zips her coat and packs sweet pink peaches in a bag.",
+      "phraseZh": "妈妈拉好外套拉链，往野餐袋里装满甜甜的粉水蜜桃。"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "Choo-choo! Mia, Ben, and Mom step on the red **train** with happy people.",
+      "zh": "呜呜！米娅、本和妈妈跟开心的乘客们一起登上红火车。",
+      "pattern": "They step on the red ___ with happy people.",
+      "focusWord": "train",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "train（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "登车出发；视觉词 people；ai 组合；train 火车",
+      "gloss": "火车",
+      "highlights": [
+        "train"
+      ],
+      "learnItems": [
+        {
+          "word": "train",
+          "gloss": "火车",
+          "image": "images/rain-train-to-the-beach/words/train.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p05.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p05-en.mp3",
+      "phrase": "Choo-choo! Mia, Ben, and Mom step on the red train with happy people.",
+      "phraseZh": "呜呜！米娅、本和妈妈跟开心的乘客们一起登上红火车。"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "The **train** rolls past green hills and tall wet **tree**s by the sea.",
+      "zh": "小火车沿着海边驶过绿山坡和高高湿润的大树。",
+      "pattern": "The ___ rolls past green hills and tall ___.",
+      "focusWord": "train · tree",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "train · tree（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "沿途海景；ai 与 ee 组合；train 火车；tree 树",
+      "gloss": "火车",
+      "highlights": [
+        "train",
+        "tree"
+      ],
+      "learnItems": [
+        {
+          "word": "train",
+          "gloss": "火车",
+          "image": "images/rain-train-to-the-beach/words/train.webp"
+        },
+        {
+          "word": "tree",
+          "gloss": "树",
+          "image": "images/rain-train-to-the-beach/words/tree.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p06.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p06-en.mp3",
+      "phrase": "The train rolls past green hills and tall wet trees by the sea.",
+      "phraseZh": "小火车沿着海边驶过绿山坡和高高湿润的大树。"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "Out the window, white **sheep** eat grass and wag each fluffy **tail**!",
+      "zh": "窗外，白绵羊正吃着青草，摇着毛茸茸的小尾巴！",
+      "pattern": "White ___ eat grass and wag each fluffy ___!",
+      "focusWord": "sheep · tail",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "sheep · tail（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "车窗动物观察；ee 与 ai 组合；sheep 绵羊；tail 尾巴",
+      "gloss": "绵羊",
+      "highlights": [
+        "sheep",
+        "tail"
+      ],
+      "learnItems": [
+        {
+          "word": "sheep",
+          "gloss": "绵羊",
+          "image": "images/rain-train-to-the-beach/words/sheep.webp"
+        },
+        {
+          "word": "tail",
+          "gloss": "尾巴",
+          "image": "images/rain-train-to-the-beach/words/tail.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p07.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p07-en.mp3",
+      "phrase": "Out the window, white sheep eat grass and wag each fluffy tail!",
+      "phraseZh": "窗外，白绵羊正吃着青草，摇着毛茸茸的小尾巴！"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "\"Why are those **sheep** so bright?\" \"Because they look white like **snow**!\"",
+      "zh": "“那些绵羊为什么那么亮白？”“因为它们像雪一样白呀！”",
+      "pattern": "Why are those ___ so bright? Because they look like ___!",
+      "focusWord": "sheep · snow",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "sheep · snow（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "复现因果问答 Why...? Because...；ow 发长音 /oʊ/；sheep 绵羊；snow 雪",
+      "gloss": "绵羊",
+      "highlights": [
+        "sheep",
+        "snow"
+      ],
+      "learnItems": [
+        {
+          "word": "sheep",
+          "gloss": "绵羊",
+          "image": "images/rain-train-to-the-beach/words/sheep.webp"
+        },
+        {
+          "word": "snow",
+          "gloss": "雪",
+          "image": "images/rain-train-to-the-beach/words/snow.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p08.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p08-en.mp3",
+      "phrase": "\"Why are those sheep so bright?\" \"Because they look white like snow!\"",
+      "phraseZh": "“那些绵羊为什么那么亮白？”“因为它们像雪一样白呀！”"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "At a tiny stop, Mia spots a **snail** resting under one wide **leaf**.",
+      "zh": "在一个小站台，米娅发现一只蜗牛正躲在宽宽的树叶下歇息。",
+      "pattern": "Mia spots a ___ resting under one wide ___.",
+      "focusWord": "snail · leaf",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "snail · leaf（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "小站细节观察；ai 与 ea 组合；snail 蜗牛；leaf 树叶",
+      "gloss": "蜗牛",
+      "highlights": [
+        "snail",
+        "leaf"
+      ],
+      "learnItems": [
+        {
+          "word": "snail",
+          "gloss": "蜗牛",
+          "image": "images/rain-train-to-the-beach/words/snail.webp"
+        },
+        {
+          "word": "leaf",
+          "gloss": "树叶",
+          "image": "images/rain-train-to-the-beach/words/leaf.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p09.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p09-en.mp3",
+      "phrase": "At a tiny stop, Mia spots a snail resting under one wide leaf.",
+      "phraseZh": "在一个小站台，米娅发现一只蜗牛正躲在宽宽的树叶下歇息。"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "A fuzzy yellow **bee** hides under a **tree** **leaf** right next to it!",
+      "zh": "一只毛茸茸的黄蜜蜂也躲在旁边大树的树叶底下！",
+      "pattern": "A fuzzy yellow ___ hides under a ___!",
+      "focusWord": "bee · tree · leaf",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "bee · tree · leaf（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "同组长元音 ee 与 ea 对比；bee 蜜蜂；tree 树；leaf 树叶",
+      "gloss": "蜜蜂",
+      "highlights": [
+        "bee",
+        "tree",
+        "leaf"
+      ],
+      "learnItems": [
+        {
+          "word": "bee",
+          "gloss": "蜜蜂",
+          "image": "images/rain-train-to-the-beach/words/bee.webp"
+        },
+        {
+          "word": "tree",
+          "gloss": "树",
+          "image": "images/rain-train-to-the-beach/words/tree.webp"
+        },
+        {
+          "word": "leaf",
+          "gloss": "树叶",
+          "image": "images/rain-train-to-the-beach/words/leaf.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p10.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p10-en.mp3",
+      "phrase": "A fuzzy yellow bee hides under a tree leaf right next to it!",
+      "phraseZh": "一只毛茸茸的黄蜜蜂也躲在旁边大树的树叶底下！"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "\"Why do the **snail** and **bee** hide?\" \"Because **rain** makes them wet!\"",
+      "zh": "“蜗牛和蜜蜂为什么躲起来？”“因为雨水会把它们淋湿呀！”",
+      "pattern": "Why do the ___ and ___ hide? Because ___ makes them wet!",
+      "focusWord": "snail · bee · rain",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "snail · bee · rain（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "第三次练 Why...? Because... 因果句；snail 蜗牛；bee 蜜蜂；rain 雨",
+      "gloss": "蜗牛",
+      "highlights": [
+        "snail",
+        "bee",
+        "rain"
+      ],
+      "learnItems": [
+        {
+          "word": "snail",
+          "gloss": "蜗牛",
+          "image": "images/rain-train-to-the-beach/words/snail.webp"
+        },
+        {
+          "word": "bee",
+          "gloss": "蜜蜂",
+          "image": "images/rain-train-to-the-beach/words/bee.webp"
+        },
+        {
+          "word": "rain",
+          "gloss": "雨",
+          "image": "images/rain-train-to-the-beach/words/rain.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p11.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p11-en.mp3",
+      "phrase": "\"Why do the snail and bee hide?\" \"Because rain makes them wet!\"",
+      "phraseZh": "“蜗牛和蜜蜂为什么躲起来？”“因为雨水会把它们淋湿呀！”"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "Ding! They reach the bay near the **beach**, but hard **rain** pours down!",
+      "zh": "叮！他们到了靠近海滩的海湾，可大雨哗哗下起来了！",
+      "pattern": "They reach the bay near the ___, but hard ___ pours down!",
+      "focusWord": "beach · rain",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "beach · rain（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "突发状况：海湾下起大雨；beach 海滩；rain 雨",
+      "gloss": "海滩",
+      "highlights": [
+        "beach",
+        "rain"
+      ],
+      "learnItems": [
+        {
+          "word": "beach",
+          "gloss": "海滩",
+          "image": "images/rain-train-to-the-beach/words/beach.webp"
+        },
+        {
+          "word": "rain",
+          "gloss": "雨",
+          "image": "images/rain-train-to-the-beach/words/rain.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p12.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p12-en.mp3",
+      "phrase": "Ding! They reach the bay near the beach, but hard rain pours down!",
+      "phraseZh": "叮！他们到了靠近海滩的海湾，可大雨哗哗下起来了！"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "Wet twigs block the path to the **boat**. People cannot **play** yet.",
+      "zh": "湿树枝挡住了去小船的路。大家还不能去玩呢。",
+      "pattern": "Wet twigs block the path to the ___.",
+      "focusWord": "boat · play",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "boat · play（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "视觉词 people；oa 与 ay 组合；boat 小船；play 玩耍",
+      "gloss": "小船",
+      "highlights": [
+        "boat",
+        "play"
+      ],
+      "learnItems": [
+        {
+          "word": "boat",
+          "gloss": "小船",
+          "image": "images/rain-train-to-the-beach/words/boat.webp"
+        },
+        {
+          "word": "play",
+          "gloss": "玩耍",
+          "image": "images/rain-train-to-the-beach/words/play.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p13.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p13-en.mp3",
+      "phrase": "Wet twigs block the path to the boat. People cannot play yet.",
+      "phraseZh": "湿树枝挡住了去小船的路。大家还不能去玩呢。"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "A wet **bee** sits on a sweet **peach** under a **tree**, cold and tired.",
+      "zh": "一只淋湿的小蜜蜂停在树下的甜桃子上，又冷又累。",
+      "pattern": "A wet ___ sits on a sweet ___ under a ___.",
+      "focusWord": "bee · peach · tree",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "bee · peach · tree（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "温情小钩子：发现需要帮助的小蜜蜂；bee 蜜蜂；peach 桃子；tree 树",
+      "gloss": "蜜蜂",
+      "highlights": [
+        "bee",
+        "peach",
+        "tree"
+      ],
+      "learnItems": [
+        {
+          "word": "bee",
+          "gloss": "蜜蜂",
+          "image": "images/rain-train-to-the-beach/words/bee.webp"
+        },
+        {
+          "word": "peach",
+          "gloss": "桃子",
+          "image": "images/rain-train-to-the-beach/words/peach.webp"
+        },
+        {
+          "word": "tree",
+          "gloss": "树",
+          "image": "images/rain-train-to-the-beach/words/tree.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p14.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p14-en.mp3",
+      "phrase": "A wet bee sits on a sweet peach under a tree, cold and tired.",
+      "phraseZh": "一只淋湿的小蜜蜂停在树下的甜桃子上，又冷又累。"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "\"Why did we come on a **rain** **day**?\" asks Ben. \"I want to **play**!\"",
+      "zh": "“我们为什么挑下雨天来呀？”本问。“我想去玩呢！”",
+      "pattern": "Why did we come on a ___?",
+      "focusWord": "rain · day · play",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "rain · day · play（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "情绪低点与 Why 发问；rain 雨；day 白天；play 玩耍",
+      "gloss": "雨",
+      "highlights": [
+        "rain",
+        "day",
+        "play"
+      ],
+      "learnItems": [
+        {
+          "word": "rain",
+          "gloss": "雨",
+          "image": "images/rain-train-to-the-beach/words/rain.webp"
+        },
+        {
+          "word": "day",
+          "gloss": "白天",
+          "image": "images/rain-train-to-the-beach/words/day.webp"
+        },
+        {
+          "word": "play",
+          "gloss": "玩耍",
+          "image": "images/rain-train-to-the-beach/words/play.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p15.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p15-en.mp3",
+      "phrase": "\"Why did we come on a rain day?\" asks Ben. \"I want to play!\"",
+      "phraseZh": "“我们为什么挑下雨天来呀？”本问。“我想去玩呢！”"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "\"I know a trick!\" says Mom. \"Because after **rain**, sun shines again!\"",
+      "zh": "“我知道个小秘密！”妈妈说。“因为雨过之后，太阳就会再出来呀！”",
+      "pattern": "Because after ___, sun shines again!",
+      "focusWord": "rain",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "rain（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "视觉词 know / because；温暖鼓励带动转折；rain 雨",
+      "gloss": "雨",
+      "highlights": [
+        "rain"
+      ],
+      "learnItems": [
+        {
+          "word": "rain",
+          "gloss": "雨",
+          "image": "images/rain-train-to-the-beach/words/rain.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p16.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p16-en.mp3",
+      "phrase": "\"I know a trick!\" says Mom. \"Because after rain, sun shines again!\"",
+      "phraseZh": "“我知道个小秘密！”妈妈说。“因为雨过之后，太阳就会再出来呀！”"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "Mia holds a huge **leaf** over each tiny friend—the **bee** and **snail**!",
+      "zh": "米娅举起一片大树叶，替蜜蜂和蜗牛两位小朋友挡雨！",
+      "pattern": "Mia holds a huge ___ over each tiny friend!",
+      "focusWord": "leaf · bee · snail",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "leaf · bee · snail（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "视觉词 friend；善意行动；leaf 树叶；bee 蜜蜂；snail 蜗牛",
+      "gloss": "树叶",
+      "highlights": [
+        "leaf",
+        "bee",
+        "snail"
+      ],
+      "learnItems": [
+        {
+          "word": "leaf",
+          "gloss": "树叶",
+          "image": "images/rain-train-to-the-beach/words/leaf.webp"
+        },
+        {
+          "word": "bee",
+          "gloss": "蜜蜂",
+          "image": "images/rain-train-to-the-beach/words/bee.webp"
+        },
+        {
+          "word": "snail",
+          "gloss": "蜗牛",
+          "image": "images/rain-train-to-the-beach/words/snail.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p17.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p17-en.mp3",
+      "phrase": "Mia holds a huge leaf over each tiny friend—the bee and snail!",
+      "phraseZh": "米娅举起一片大树叶，替蜜蜂和蜗牛两位小朋友挡雨！"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "Ben pulls up his **coat** hood and helps Mom clear every wet **leaf**.",
+      "zh": "本拉起外套兜帽，帮妈妈把路上的湿树叶全清开。",
+      "pattern": "Ben helps Mom clear every wet ___.",
+      "focusWord": "coat · leaf",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "coat · leaf（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "动手合作疏通码头小路；coat 外套；leaf 树叶",
+      "gloss": "外套",
+      "highlights": [
+        "coat",
+        "leaf"
+      ],
+      "learnItems": [
+        {
+          "word": "coat",
+          "gloss": "外套",
+          "image": "images/rain-train-to-the-beach/words/coat.webp"
+        },
+        {
+          "word": "leaf",
+          "gloss": "树叶",
+          "image": "images/rain-train-to-the-beach/words/leaf.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p18.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p18-en.mp3",
+      "phrase": "Ben pulls up his coat hood and helps Mom clear every wet leaf.",
+      "phraseZh": "本拉起外套兜帽，帮妈妈把路上的湿树叶全清开。"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "\"Now we go by **boat**!\" cheers Ben. The little **boat** glides across!",
+      "zh": "“现在我们坐小船出发啦！”本欢呼。小船轻快地滑过海湾！",
+      "pattern": "Now we go by ___!",
+      "focusWord": "boat",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "boat（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "核心交通方式句型 by boat；oa 组合；boat 小船",
+      "gloss": "小船",
+      "highlights": [
+        "boat",
+        "boat"
+      ],
+      "learnItems": [
+        {
+          "word": "boat",
+          "gloss": "小船",
+          "image": "images/rain-train-to-the-beach/words/boat.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p19.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p19-en.mp3",
+      "phrase": "\"Now we go by boat!\" cheers Ben. The little boat glides across!",
+      "phraseZh": "“现在我们坐小船出发啦！”本欢呼。小船轻快地滑过海湾！"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Look! No **rain** and no **snow**! Bright golden sun warms the blue bay!",
+      "zh": "快看！没有雨也没有雪！灿烂的金太阳暖暖照亮蓝海湾！",
+      "pattern": "No ___ and no ___!",
+      "focusWord": "rain · snow",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "rain · snow（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "雨过天晴的惊喜画面；ai 与 ow 组合；rain 雨；snow 雪",
+      "gloss": "雨",
+      "highlights": [
+        "rain",
+        "snow"
+      ],
+      "learnItems": [
+        {
+          "word": "rain",
+          "gloss": "雨",
+          "image": "images/rain-train-to-the-beach/words/rain.webp"
+        },
+        {
+          "word": "snow",
+          "gloss": "雪",
+          "image": "images/rain-train-to-the-beach/words/snow.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p20.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p20-en.mp3",
+      "phrase": "Look! No rain and no snow! Bright golden sun warms the blue bay!",
+      "phraseZh": "快看！没有雨也没有雪！灿烂的金太阳暖暖照亮蓝海湾！"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "The **boat** reaches the **beach**! The **bee** and **snail** rest on a **tree**.",
+      "zh": "小船靠上海滩啦！小蜜蜂和小蜗牛安稳歇在岸边树上。",
+      "pattern": "The ___ reaches the ___!",
+      "focusWord": "boat · beach · bee · snail · tree",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "boat · beach · bee · snail · tree（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "顺利登滩，小动物安全安顿；boat 小船；beach 海滩；bee 蜜蜂；snail 蜗牛；tree 树",
+      "gloss": "小船",
+      "highlights": [
+        "boat",
+        "beach",
+        "bee",
+        "snail",
+        "tree"
+      ],
+      "learnItems": [
+        {
+          "word": "boat",
+          "gloss": "小船",
+          "image": "images/rain-train-to-the-beach/words/boat.webp"
+        },
+        {
+          "word": "beach",
+          "gloss": "海滩",
+          "image": "images/rain-train-to-the-beach/words/beach.webp"
+        },
+        {
+          "word": "bee",
+          "gloss": "蜜蜂",
+          "image": "images/rain-train-to-the-beach/words/bee.webp"
+        },
+        {
+          "word": "snail",
+          "gloss": "蜗牛",
+          "image": "images/rain-train-to-the-beach/words/snail.webp"
+        },
+        {
+          "word": "tree",
+          "gloss": "树",
+          "image": "images/rain-train-to-the-beach/words/tree.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p21.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p21-en.mp3",
+      "phrase": "The boat reaches the beach! The bee and snail rest on a tree.",
+      "phraseZh": "小船靠上海滩啦！小蜜蜂和小蜗牛安稳歇在岸边树上。"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "Mia, Ben, and Mom share sweet **peach**es and **play** on the warm **beach**!",
+      "zh": "米娅、本和妈妈分享甜甜的水蜜桃，在暖暖的海滩上开心玩耍！",
+      "pattern": "They share sweet ___ and ___ on the warm ___!",
+      "focusWord": "peach · play · beach",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "peach · play · beach（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "目标达成、温馨分享；peach 桃子；play 玩耍；beach 海滩",
+      "gloss": "桃子",
+      "highlights": [
+        "peach",
+        "play",
+        "beach"
+      ],
+      "learnItems": [
+        {
+          "word": "peach",
+          "gloss": "桃子",
+          "image": "images/rain-train-to-the-beach/words/peach.webp"
+        },
+        {
+          "word": "play",
+          "gloss": "玩耍",
+          "image": "images/rain-train-to-the-beach/words/play.webp"
+        },
+        {
+          "word": "beach",
+          "gloss": "海滩",
+          "image": "images/rain-train-to-the-beach/words/beach.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p22.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p22-en.mp3",
+      "phrase": "Mia, Ben, and Mom share sweet peaches and play on the warm beach!",
+      "phraseZh": "米娅、本和妈妈分享甜甜的水蜜桃，在暖暖的海滩上开心玩耍！"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "On the green cliff, fluffy **sheep** wag each white **tail** beside a **train**!",
+      "zh": "绿油油的海崖上，蓬松的白绵羊在小火车旁摇着白尾巴！",
+      "pattern": "Fluffy ___ wag each white ___ beside a ___!",
+      "focusWord": "sheep · tail · train",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "sheep · tail · train（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "首尾呼应旅途风景；sheep 绵羊；tail 尾巴；train 火车",
+      "gloss": "绵羊",
+      "highlights": [
+        "sheep",
+        "tail",
+        "train"
+      ],
+      "learnItems": [
+        {
+          "word": "sheep",
+          "gloss": "绵羊",
+          "image": "images/rain-train-to-the-beach/words/sheep.webp"
+        },
+        {
+          "word": "tail",
+          "gloss": "尾巴",
+          "image": "images/rain-train-to-the-beach/words/tail.webp"
+        },
+        {
+          "word": "train",
+          "gloss": "火车",
+          "image": "images/rain-train-to-the-beach/words/train.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p23.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p23-en.mp3",
+      "phrase": "On the green cliff, fluffy sheep wag each white tail beside a train!",
+      "phraseZh": "绿油油的海崖上，蓬松的白绵羊在小火车旁摇着白尾巴！"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "\"Why is this a great **day**?\" \"Because we go by **train** and **boat**!\"",
+      "zh": "“为什么今天是超棒的一天？”“因为我们坐了火车又坐了小船呀！”",
+      "pattern": "Why is this a great ___? Because we go by ___ and ___!",
+      "focusWord": "day · train · boat",
+      "focusNote": "UFLI L84–86 · Starters/Movers",
+      "focusRaw": "day · train · boat（UFLI L84–86 · Starters/Movers）",
+      "knowledge": "视觉词 great；完整复现 Why...? Because... 与 by train / by boat 圆满收尾；day 白天；train 火车；boat 小船",
+      "gloss": "白天",
+      "highlights": [
+        "day",
+        "train",
+        "boat"
+      ],
+      "learnItems": [
+        {
+          "word": "day",
+          "gloss": "白天",
+          "image": "images/rain-train-to-the-beach/words/day.webp"
+        },
+        {
+          "word": "train",
+          "gloss": "火车",
+          "image": "images/rain-train-to-the-beach/words/train.webp"
+        },
+        {
+          "word": "boat",
+          "gloss": "小船",
+          "image": "images/rain-train-to-the-beach/words/boat.webp"
+        }
+      ],
+      "image": "images/rain-train-to-the-beach/p24.webp",
+      "audioEn": "audio/rain-train-to-the-beach/p24-en.mp3",
+      "phrase": "\"Why is this a great day?\" \"Because we go by train and boat!\"",
+      "phraseZh": "“为什么今天是超棒的一天？”“因为我们坐了火车又坐了小船呀！”"
+    }
+  ],
+  "summarySkipWords": []
+}

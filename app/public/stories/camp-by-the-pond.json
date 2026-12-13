@@ -1,0 +1,807 @@
+{
+  "id": "camp-by-the-pond",
+  "title": "Camp by the Pond!",
+  "titleZh": "池塘边露营！",
+  "version": "v1",
+  "label": "故事 7",
+  "scene": "晴天森林池塘与草地营地（米色帐篷、高绿植物、木头野餐垫、芦苇小鸟巢、清澈池塘水面）→ 池塘岸边救援 → 温暖草地野餐音乐会（白天 / 描边软陶）",
+  "structure": "池塘边搭营地摆野餐（立目标开营地音乐会）→ 结识青蛙与螃蟹（自然引出 can / can't 各自特长）→ 突发事件：一阵大风把露营灯吹进池塘、飘向芦苇小鸟巢 → 挫折：米娅伸手够不到、本游不到、青蛙推到岸边却抬不上来 → 协作高潮：螃蟹转圈赶到用大钳子拉起灯、青蛙跳回、鸟巢安全 → 温暖收尾：在植物下分享李子和牛奶，打鼓、蹦跳、转圈开营地音乐会",
+  "notes": "篇幅：24 页 · 每页英文 7–11 词、≤ 55 字符 · 一般现在时 · 画面不写字 · 新课标 UFLI L35–41 × Cambridge Pre A1 Starters",
+  "source": "stories/camp-by-the-pond.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "Mia and Ben set up **camp** next to a blue **pond**.",
+      "zh": "米娅和本在蓝色池塘边搭起营地。",
+      "pattern": "___ and ___ set up camp next to a ___.",
+      "focusWord": "camp · pond",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "camp · pond（UFLI L35–41 · Starters）",
+      "knowledge": "开篇定场景；介词短语 next to；尾连缀 -mp / -nd",
+      "gloss": "营地",
+      "highlights": [
+        "camp",
+        "pond"
+      ],
+      "learnItems": [
+        {
+          "word": "camp",
+          "gloss": "营地",
+          "image": "images/camp-by-the-pond/words/camp.webp"
+        },
+        {
+          "word": "pond",
+          "gloss": "池塘",
+          "image": "images/camp-by-the-pond/words/pond.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p01.webp",
+      "audioEn": "audio/camp-by-the-pond/p01-en.mp3",
+      "phrase": "Mia and Ben set up camp next to a blue pond.",
+      "phraseZh": "米娅和本在蓝色池塘边搭起营地。"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "Mia sets out sweet **plum**s and cold **milk**.",
+      "zh": "米娅摆出甜甜的李子和冰凉的牛奶。",
+      "pattern": "Mia sets out ___ and ___.",
+      "focusWord": "plum · milk",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "plum · milk（UFLI L35–41 · Starters）",
+      "knowledge": "野餐准备；首连缀 pl- / 尾连缀 -lk",
+      "gloss": "李子",
+      "highlights": [
+        "plum",
+        "milk"
+      ],
+      "learnItems": [
+        {
+          "word": "plum",
+          "gloss": "李子",
+          "image": "images/camp-by-the-pond/words/plum.webp"
+        },
+        {
+          "word": "milk",
+          "gloss": "牛奶",
+          "image": "images/camp-by-the-pond/words/milk.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p02.webp",
+      "audioEn": "audio/camp-by-the-pond/p02-en.mp3",
+      "phrase": "Mia sets out sweet plums and cold milk.",
+      "phraseZh": "米娅摆出甜甜的李子和冰凉的牛奶。"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "Ben plays a red **drum**. \"Time for a **camp** song!\"",
+      "zh": "本敲响红小鼓。“营地音乐会时间到！”",
+      "pattern": "Ben plays a ___.",
+      "focusWord": "drum · camp",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "drum · camp（UFLI L35–41 · Starters）",
+      "knowledge": "立目标：开一场营地音乐会；首连缀 dr-",
+      "gloss": "鼓",
+      "highlights": [
+        "drum",
+        "camp"
+      ],
+      "learnItems": [
+        {
+          "word": "drum",
+          "gloss": "鼓",
+          "image": "images/camp-by-the-pond/words/drum.webp"
+        },
+        {
+          "word": "camp",
+          "gloss": "营地",
+          "image": "images/camp-by-the-pond/words/camp.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p03.webp",
+      "audioEn": "audio/camp-by-the-pond/p03-en.mp3",
+      "phrase": "Ben plays a red drum. \"Time for a camp song!\"",
+      "phraseZh": "本敲响红小鼓。“营地音乐会时间到！”"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "Mia sets a bright **lamp** next to a tall **plant**.",
+      "zh": "米娅把一盏亮亮的露营灯放在高高的植物旁。",
+      "pattern": "Mia sets a ___ next to a ___.",
+      "focusWord": "lamp · plant",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "lamp · plant（UFLI L35–41 · Starters）",
+      "knowledge": "伏笔：露营灯放在池塘边高植物旁；next to 复现；-mp / pl- + -nt",
+      "gloss": "露营灯",
+      "highlights": [
+        "lamp",
+        "plant"
+      ],
+      "learnItems": [
+        {
+          "word": "lamp",
+          "gloss": "露营灯",
+          "image": "images/camp-by-the-pond/words/lamp.webp"
+        },
+        {
+          "word": "plant",
+          "gloss": "植物",
+          "image": "images/camp-by-the-pond/words/plant.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p04.webp",
+      "audioEn": "audio/camp-by-the-pond/p04-en.mp3",
+      "phrase": "Mia sets a bright lamp next to a tall plant.",
+      "phraseZh": "米娅把一盏亮亮的露营灯放在高高的植物旁。"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "Plop! A green **frog** hops out of the **pond**.",
+      "zh": "扑通！一只绿青蛙从池塘里蹦了出来。",
+      "pattern": "A ___ hops out of the ___.",
+      "focusWord": "frog · pond",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "frog · pond（UFLI L35–41 · Starters）",
+      "knowledge": "新角色青蛙出场；首连缀 fr-",
+      "gloss": "青蛙",
+      "highlights": [
+        "frog",
+        "pond"
+      ],
+      "learnItems": [
+        {
+          "word": "frog",
+          "gloss": "青蛙",
+          "image": "images/camp-by-the-pond/words/frog.webp"
+        },
+        {
+          "word": "pond",
+          "gloss": "池塘",
+          "image": "images/camp-by-the-pond/words/pond.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p05.webp",
+      "audioEn": "audio/camp-by-the-pond/p05-en.mp3",
+      "phrase": "Plop! A green frog hops out of the pond.",
+      "phraseZh": "扑通！一只绿青蛙从池塘里蹦了出来。"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "\"I can **jump** and **swim**!\" says the **frog**.",
+      "zh": "“我会跳，也会游泳！”青蛙说。",
+      "pattern": "I can ___ and ___!",
+      "focusWord": "jump · swim · frog",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "jump · swim · frog（UFLI L35–41 · Starters）",
+      "knowledge": "核心句型 can 表达能力；尾连缀 -mp / 首连缀 sw-",
+      "gloss": "跳",
+      "highlights": [
+        "jump",
+        "swim",
+        "frog"
+      ],
+      "learnItems": [
+        {
+          "word": "jump",
+          "gloss": "跳",
+          "image": "images/camp-by-the-pond/words/jump.webp"
+        },
+        {
+          "word": "swim",
+          "gloss": "游泳",
+          "image": "images/camp-by-the-pond/words/swim.webp"
+        },
+        {
+          "word": "frog",
+          "gloss": "青蛙",
+          "image": "images/camp-by-the-pond/words/frog.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p06.webp",
+      "audioEn": "audio/camp-by-the-pond/p06-en.mp3",
+      "phrase": "\"I can jump and swim!\" says the frog.",
+      "phraseZh": "“我会跳，也会游泳！”青蛙说。"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "Click, clack! A red **crab** walks under the **plant**.",
+      "zh": "咔嗒咔嗒！一只红螃蟹从植物底下走过来。",
+      "pattern": "A ___ walks under the ___.",
+      "focusWord": "crab · plant",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "crab · plant（UFLI L35–41 · Starters）",
+      "knowledge": "新角色螃蟹出场；方位介词 under；首连缀 cr-",
+      "gloss": "螃蟹",
+      "highlights": [
+        "crab",
+        "plant"
+      ],
+      "learnItems": [
+        {
+          "word": "crab",
+          "gloss": "螃蟹",
+          "image": "images/camp-by-the-pond/words/crab.webp"
+        },
+        {
+          "word": "plant",
+          "gloss": "植物",
+          "image": "images/camp-by-the-pond/words/plant.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p07.webp",
+      "audioEn": "audio/camp-by-the-pond/p07-en.mp3",
+      "phrase": "Click, clack! A red crab walks under the plant.",
+      "phraseZh": "咔嗒咔嗒！一只红螃蟹从植物底下走过来。"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "\"I can't **jump** high, but I can **spin**!\" says the **crab**.",
+      "zh": "“我跳不高，但我会转圈！”螃蟹说。",
+      "pattern": "I can't ___, but I can ___!",
+      "focusWord": "jump · spin · crab",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "jump · spin · crab（UFLI L35–41 · Starters）",
+      "knowledge": "核心句型 can't ... but can ... 能力对比；视觉词 can't；首连缀 sp-",
+      "gloss": "跳",
+      "highlights": [
+        "jump",
+        "spin",
+        "crab"
+      ],
+      "learnItems": [
+        {
+          "word": "jump",
+          "gloss": "跳",
+          "image": "images/camp-by-the-pond/words/jump.webp"
+        },
+        {
+          "word": "spin",
+          "gloss": "旋转",
+          "image": "images/camp-by-the-pond/words/spin.webp"
+        },
+        {
+          "word": "crab",
+          "gloss": "螃蟹",
+          "image": "images/camp-by-the-pond/words/crab.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p08.webp",
+      "audioEn": "audio/camp-by-the-pond/p08-en.mp3",
+      "phrase": "\"I can't jump high, but I can spin!\" says the crab.",
+      "phraseZh": "“我跳不高，但我会转圈！”螃蟹说。"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "Pup wants to play! Pup can **skip** and **spin** too.",
+      "zh": "帕普也想玩！帕普也会蹦跳和转圈。",
+      "pattern": "___ can ___ and ___ too.",
+      "focusWord": "skip · spin",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "skip · spin（UFLI L35–41 · Starters）",
+      "knowledge": "小狗帕普加入互动；首连缀 sk- / sp-",
+      "gloss": "蹦跳",
+      "highlights": [
+        "skip",
+        "spin"
+      ],
+      "learnItems": [
+        {
+          "word": "skip",
+          "gloss": "蹦跳",
+          "image": "images/camp-by-the-pond/words/skip.webp"
+        },
+        {
+          "word": "spin",
+          "gloss": "旋转",
+          "image": "images/camp-by-the-pond/words/spin.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p09.webp",
+      "audioEn": "audio/camp-by-the-pond/p09-en.mp3",
+      "phrase": "Pup wants to play! Pup can skip and spin too.",
+      "phraseZh": "帕普也想玩！帕普也会蹦跳和转圈。"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "Whoosh! Wind tips the **lamp** into the **pond**!",
+      "zh": "呼——！一阵大风把露营灯吹进了池塘！",
+      "pattern": "Wind tips the ___ into the ___!",
+      "focusWord": "lamp · pond",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "lamp · pond（UFLI L35–41 · Starters）",
+      "knowledge": "突发事件：露营灯落水；视觉词 into",
+      "gloss": "露营灯",
+      "highlights": [
+        "lamp",
+        "pond"
+      ],
+      "learnItems": [
+        {
+          "word": "lamp",
+          "gloss": "露营灯",
+          "image": "images/camp-by-the-pond/words/lamp.webp"
+        },
+        {
+          "word": "pond",
+          "gloss": "池塘",
+          "image": "images/camp-by-the-pond/words/pond.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p10.webp",
+      "audioEn": "audio/camp-by-the-pond/p10-en.mp3",
+      "phrase": "Whoosh! Wind tips the lamp into the pond!",
+      "phraseZh": "呼——！一阵大风把露营灯吹进了池塘！"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "Oh no! The **lamp** floats next to a little **nest**!",
+      "zh": "糟了！露营灯飘到了一个小鸟巢旁边！",
+      "pattern": "The ___ floats next to a ___.",
+      "focusWord": "lamp · nest",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "lamp · nest（UFLI L35–41 · Starters）",
+      "knowledge": "危机升级：灯漂向芦苇边小鸟巢；尾连缀 -st",
+      "gloss": "露营灯",
+      "highlights": [
+        "lamp",
+        "nest"
+      ],
+      "learnItems": [
+        {
+          "word": "lamp",
+          "gloss": "露营灯",
+          "image": "images/camp-by-the-pond/words/lamp.webp"
+        },
+        {
+          "word": "nest",
+          "gloss": "鸟巢",
+          "image": "images/camp-by-the-pond/words/nest.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p11.webp",
+      "audioEn": "audio/camp-by-the-pond/p11-en.mp3",
+      "phrase": "Oh no! The lamp floats next to a little nest!",
+      "phraseZh": "糟了！露营灯飘到了一个小鸟巢旁边！"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "\"Look! A baby bird is in that **nest**!\" says Mia.",
+      "zh": "“快看！鸟巢里有一只小鸟宝宝！”米娅说。",
+      "pattern": "A baby bird is in that ___!",
+      "focusWord": "nest",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "nest（UFLI L35–41 · Starters）",
+      "knowledge": "情感钩子：保护小鸟宝宝，必须把灯捞回来",
+      "gloss": "鸟巢",
+      "highlights": [
+        "nest"
+      ],
+      "learnItems": [
+        {
+          "word": "nest",
+          "gloss": "鸟巢",
+          "image": "images/camp-by-the-pond/words/nest.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p12.webp",
+      "audioEn": "audio/camp-by-the-pond/p12-en.mp3",
+      "phrase": "\"Look! A baby bird is in that nest!\" says Mia.",
+      "phraseZh": "“快看！鸟巢里有一只小鸟宝宝！”米娅说。"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "Mia reaches out her **hand**, but she can't get it.",
+      "zh": "米娅伸长手，可是够不到它。",
+      "pattern": "Mia reaches out her ___, but she can't ___.",
+      "focusWord": "hand",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "hand（UFLI L35–41 · Starters）",
+      "knowledge": "第一次尝试受挫；can't 复现；尾连缀 -nd",
+      "gloss": "手",
+      "highlights": [
+        "hand"
+      ],
+      "learnItems": [
+        {
+          "word": "hand",
+          "gloss": "手",
+          "image": "images/camp-by-the-pond/words/hand.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p13.webp",
+      "audioEn": "audio/camp-by-the-pond/p13-en.mp3",
+      "phrase": "Mia reaches out her hand, but she can't get it.",
+      "phraseZh": "米娅伸长手，可是够不到它。"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "\"Ben can't **swim** far. Pup can't reach it!\"",
+      "zh": "“本游不到那么远，帕普也够不到！”",
+      "pattern": "___ can't ___.",
+      "focusWord": "swim",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "swim（UFLI L35–41 · Starters）",
+      "knowledge": "确认人类和小狗的局限，把高光交给动物新朋友",
+      "gloss": "游泳",
+      "highlights": [
+        "swim"
+      ],
+      "learnItems": [
+        {
+          "word": "swim",
+          "gloss": "游泳",
+          "image": "images/camp-by-the-pond/words/swim.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p14.webp",
+      "audioEn": "audio/camp-by-the-pond/p14-en.mp3",
+      "phrase": "\"Ben can't swim far. Pup can't reach it!\"",
+      "phraseZh": "“本游不到那么远，帕普也够不到！”"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "\"I can **swim**!\" says the **frog**. Splash into the **pond**!",
+      "zh": "“我会游泳！”青蛙说。扑通跳进池塘！",
+      "pattern": "I can ___!",
+      "focusWord": "swim · frog · pond",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "swim · frog · pond（UFLI L35–41 · Starters）",
+      "knowledge": "回调 P06 能力；青蛙主动挺身而出",
+      "gloss": "游泳",
+      "highlights": [
+        "swim",
+        "frog",
+        "pond"
+      ],
+      "learnItems": [
+        {
+          "word": "swim",
+          "gloss": "游泳",
+          "image": "images/camp-by-the-pond/words/swim.webp"
+        },
+        {
+          "word": "frog",
+          "gloss": "青蛙",
+          "image": "images/camp-by-the-pond/words/frog.webp"
+        },
+        {
+          "word": "pond",
+          "gloss": "池塘",
+          "image": "images/camp-by-the-pond/words/pond.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p15.webp",
+      "audioEn": "audio/camp-by-the-pond/p15-en.mp3",
+      "phrase": "\"I can swim!\" says the frog. Splash into the pond!",
+      "phraseZh": "“我会游泳！”青蛙说。扑通跳进池塘！"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "The **frog** pushes the **lamp**, but it can't lift it.",
+      "zh": "青蛙把灯推到了岸边，可是它抬不上去。",
+      "pattern": "The ___ pushes the ___, but it can't ___.",
+      "focusWord": "frog · lamp",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "frog · lamp（UFLI L35–41 · Starters）",
+      "knowledge": "二次小波折：单靠一个人不够，引出接力协作",
+      "gloss": "青蛙",
+      "highlights": [
+        "frog",
+        "lamp"
+      ],
+      "learnItems": [
+        {
+          "word": "frog",
+          "gloss": "青蛙",
+          "image": "images/camp-by-the-pond/words/frog.webp"
+        },
+        {
+          "word": "lamp",
+          "gloss": "露营灯",
+          "image": "images/camp-by-the-pond/words/lamp.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p16.webp",
+      "audioEn": "audio/camp-by-the-pond/p16-en.mp3",
+      "phrase": "The frog pushes the lamp, but it can't lift it.",
+      "phraseZh": "青蛙把灯推到了岸边，可是它抬不上去。"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "\"I can help!\" says the **crab**. It **spin**s over fast!",
+      "zh": "“我能帮忙！”螃蟹说。它飞快地转过来！",
+      "pattern": "I can help!",
+      "focusWord": "crab · spin",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "crab · spin（UFLI L35–41 · Starters）",
+      "knowledge": "回调 P08 螃蟹特长；动词第三人称单数 spins",
+      "gloss": "螃蟹",
+      "highlights": [
+        "crab",
+        "spin"
+      ],
+      "learnItems": [
+        {
+          "word": "crab",
+          "gloss": "螃蟹",
+          "image": "images/camp-by-the-pond/words/crab.webp"
+        },
+        {
+          "word": "spin",
+          "gloss": "旋转",
+          "image": "images/camp-by-the-pond/words/spin.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p17.webp",
+      "audioEn": "audio/camp-by-the-pond/p17-en.mp3",
+      "phrase": "\"I can help!\" says the crab. It spins over fast!",
+      "phraseZh": "“我能帮忙！”螃蟹说。它飞快地转过来！"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "The **crab** has big claws! It pulls the **lamp** up!",
+      "zh": "螃蟹有大钳子！它把露营灯拉了上来！",
+      "pattern": "The ___ has ___!",
+      "focusWord": "crab · lamp",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "crab · lamp（UFLI L35–41 · Starters）",
+      "knowledge": "Starters 句型 has 表达身体特征；协作成功高潮",
+      "gloss": "螃蟹",
+      "highlights": [
+        "crab",
+        "lamp"
+      ],
+      "learnItems": [
+        {
+          "word": "crab",
+          "gloss": "螃蟹",
+          "image": "images/camp-by-the-pond/words/crab.webp"
+        },
+        {
+          "word": "lamp",
+          "gloss": "露营灯",
+          "image": "images/camp-by-the-pond/words/lamp.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p18.webp",
+      "audioEn": "audio/camp-by-the-pond/p18-en.mp3",
+      "phrase": "The crab has big claws! It pulls the lamp up!",
+      "phraseZh": "螃蟹有大钳子！它把露营灯拉了上来！"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "The **frog** **jump**s back. The little **nest** is safe!",
+      "zh": "青蛙跳回岸边。小鸟巢安全啦！",
+      "pattern": "The ___ is safe!",
+      "focusWord": "frog · jump · nest",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "frog · jump · nest（UFLI L35–41 · Starters）",
+      "knowledge": "危机解除，小鸟宝宝安然无恙；第三人称单数 jumps",
+      "gloss": "青蛙",
+      "highlights": [
+        "frog",
+        "jump",
+        "nest"
+      ],
+      "learnItems": [
+        {
+          "word": "frog",
+          "gloss": "青蛙",
+          "image": "images/camp-by-the-pond/words/frog.webp"
+        },
+        {
+          "word": "jump",
+          "gloss": "跳",
+          "image": "images/camp-by-the-pond/words/jump.webp"
+        },
+        {
+          "word": "nest",
+          "gloss": "鸟巢",
+          "image": "images/camp-by-the-pond/words/nest.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p19.webp",
+      "audioEn": "audio/camp-by-the-pond/p19-en.mp3",
+      "phrase": "The frog jumps back. The little nest is safe!",
+      "phraseZh": "青蛙跳回岸边。小鸟巢安全啦！"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Mia holds the **lamp** in her **hand**. \"Thank you!\"",
+      "zh": "米娅手里捧着露营灯。“谢谢你们！”",
+      "pattern": "Mia holds the ___ in her ___.",
+      "focusWord": "lamp · hand",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "lamp · hand（UFLI L35–41 · Starters）",
+      "knowledge": "温暖致谢；hand 首尾呼应 P13",
+      "gloss": "露营灯",
+      "highlights": [
+        "lamp",
+        "hand"
+      ],
+      "learnItems": [
+        {
+          "word": "lamp",
+          "gloss": "露营灯",
+          "image": "images/camp-by-the-pond/words/lamp.webp"
+        },
+        {
+          "word": "hand",
+          "gloss": "手",
+          "image": "images/camp-by-the-pond/words/hand.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p20.webp",
+      "audioEn": "audio/camp-by-the-pond/p20-en.mp3",
+      "phrase": "Mia holds the lamp in her hand. \"Thank you!\"",
+      "phraseZh": "米娅手里捧着露营灯。“谢谢你们！”"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "They share sweet **plum**s and **milk** under the **plant**.",
+      "zh": "大家在植物下分享甜甜的李子和牛奶。",
+      "pattern": "They share ___ and ___ under the ___.",
+      "focusWord": "plum · milk · plant",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "plum · milk · plant（UFLI L35–41 · Starters）",
+      "knowledge": "回调 P02 野餐与 P07 方位介词 under",
+      "gloss": "李子",
+      "highlights": [
+        "plum",
+        "milk",
+        "plant"
+      ],
+      "learnItems": [
+        {
+          "word": "plum",
+          "gloss": "李子",
+          "image": "images/camp-by-the-pond/words/plum.webp"
+        },
+        {
+          "word": "milk",
+          "gloss": "牛奶",
+          "image": "images/camp-by-the-pond/words/milk.webp"
+        },
+        {
+          "word": "plant",
+          "gloss": "植物",
+          "image": "images/camp-by-the-pond/words/plant.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p21.webp",
+      "audioEn": "audio/camp-by-the-pond/p21-en.mp3",
+      "phrase": "They share sweet plums and milk under the plant.",
+      "phraseZh": "大家在植物下分享甜甜的李子和牛奶。"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "Boom, boom! Ben plays the **drum**. Pup **skip**s around!",
+      "zh": "咚咚！本敲起小鼓，帕普围着圈蹦蹦跳！",
+      "pattern": "Ben plays the ___.",
+      "focusWord": "drum · skip",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "drum · skip（UFLI L35–41 · Starters）",
+      "knowledge": "回调 P03 营地音乐会目标；第三人称单数 skips",
+      "gloss": "鼓",
+      "highlights": [
+        "drum",
+        "skip"
+      ],
+      "learnItems": [
+        {
+          "word": "drum",
+          "gloss": "鼓",
+          "image": "images/camp-by-the-pond/words/drum.webp"
+        },
+        {
+          "word": "skip",
+          "gloss": "蹦跳",
+          "image": "images/camp-by-the-pond/words/skip.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p22.webp",
+      "audioEn": "audio/camp-by-the-pond/p22-en.mp3",
+      "phrase": "Boom, boom! Ben plays the drum. Pup skips around!",
+      "phraseZh": "咚咚！本敲起小鼓，帕普围着圈蹦蹦跳！"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "The **frog** **jump**s high. The **crab** **spin**s fast!",
+      "zh": "青蛙跳得高高的，螃蟹转得飞快！",
+      "pattern": "The ___ jumps high. The ___ spins fast!",
+      "focusWord": "frog · jump · crab · spin",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "frog · jump · crab · spin（UFLI L35–41 · Starters）",
+      "knowledge": "两位动物英雄展示各自拿手绝活",
+      "gloss": "青蛙",
+      "highlights": [
+        "frog",
+        "jump",
+        "crab",
+        "spin"
+      ],
+      "learnItems": [
+        {
+          "word": "frog",
+          "gloss": "青蛙",
+          "image": "images/camp-by-the-pond/words/frog.webp"
+        },
+        {
+          "word": "jump",
+          "gloss": "跳",
+          "image": "images/camp-by-the-pond/words/jump.webp"
+        },
+        {
+          "word": "crab",
+          "gloss": "螃蟹",
+          "image": "images/camp-by-the-pond/words/crab.webp"
+        },
+        {
+          "word": "spin",
+          "gloss": "旋转",
+          "image": "images/camp-by-the-pond/words/spin.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p23.webp",
+      "audioEn": "audio/camp-by-the-pond/p23-en.mp3",
+      "phrase": "The frog jumps high. The crab spins fast!",
+      "phraseZh": "青蛙跳得高高的，螃蟹转得飞快！"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "Everyone can help at **camp**! What a happy **pond**!",
+      "zh": "营地里每个人都能帮上忙！多快乐的池塘！",
+      "pattern": "Everyone can help at ___!",
+      "focusWord": "camp · pond",
+      "focusNote": "UFLI L35–41 · Starters",
+      "focusRaw": "camp · pond（UFLI L35–41 · Starters）",
+      "knowledge": "主题自然收束：各有所长、分工合作；首尾呼应 camp / pond",
+      "gloss": "营地",
+      "highlights": [
+        "camp",
+        "pond"
+      ],
+      "learnItems": [
+        {
+          "word": "camp",
+          "gloss": "营地",
+          "image": "images/camp-by-the-pond/words/camp.webp"
+        },
+        {
+          "word": "pond",
+          "gloss": "池塘",
+          "image": "images/camp-by-the-pond/words/pond.webp"
+        }
+      ],
+      "image": "images/camp-by-the-pond/p24.webp",
+      "audioEn": "audio/camp-by-the-pond/p24-en.mp3",
+      "phrase": "Everyone can help at camp! What a happy pond!",
+      "phraseZh": "营地里每个人都能帮上忙！多快乐的池塘！"
+    }
+  ],
+  "summarySkipWords": []
+}

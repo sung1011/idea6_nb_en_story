@@ -1,0 +1,777 @@
+{
+  "id": "prince-on-stage",
+  "title": "Prince on Stage!",
+  "titleZh": "舞台上的小王子！",
+  "version": "v1",
+  "label": "故事 12",
+  "scene": "阳光明媚的小镇集市广场与露天木质偶剧小舞台（红黄幕布、大本故事书道具、市集点心摊上的热米饭碗、鲜橙片与冰块果汁壶、舞台一侧的木质玩具城堡道具笼）→ 集市追逐小插曲 → 舞台欢乐合演与点心共享（白天 / 描边软陶）",
+  "structure": "集市搭起露天舞台准备演《舞台上的小王子》（立目标）→ 橘猫摆出热米饭、橙子片与冰果汁，介绍两只观众小老鼠（自然习得 These are / Those are 与不规则复数 mouse → mice）→ 突发事件：躲在舞台后的老鼠 Rat 也想演王子，调皮抱走王子木偶展开追逐赛 → 喜剧小挫折：冰块掉到 Rat 脸上，他一头蹦进巨大的舞台玩具道具笼里没了空间 → 暖心转折：两只小老鼠穿过栏杆安抚他，米娅大方打开笼门邀请 Rat 一起上台 → 欢乐高潮与收尾：Rat 举着王子木偶在舞台上起舞，小老鼠们在米娅和橘猫之间伴舞，演出后大家共享米饭、果汁与橙子片",
+  "notes": "篇幅：24 页 · 每页英文 9–12 词、≤ 62 字符 · 一般现在时 · 画面不写字 · 新课标 UFLI L60–62 × Cambridge Pre A1 Starters",
+  "source": "stories/prince-on-stage.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "Mia and Ben set up a bright **stage** at the market.",
+      "zh": "米娅和本在集市上搭起了一座亮堂堂的小舞台。",
+      "pattern": "Mia and Ben set up a ___ at the market.",
+      "focusWord": "stage",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "stage（UFLI L60–62 · Starters）",
+      "knowledge": "开篇定场景立目标：开一场集市舞台秀；软音 ge（/dʒ/）",
+      "gloss": "舞台",
+      "highlights": [
+        "stage"
+      ],
+      "learnItems": [
+        {
+          "word": "stage",
+          "gloss": "舞台",
+          "image": "images/prince-on-stage/words/stage.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p01.webp",
+      "audioEn": "audio/prince-on-stage/p01-en.mp3",
+      "phrase": "Mia and Ben set up a bright stage at the market.",
+      "phraseZh": "米娅和本在集市上搭起了一座亮堂堂的小舞台。"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "\"These are snacks!\" says Cat. Warm **rice** and sweet **orange**!",
+      "zh": "“这些是点心！”橘猫说。热腾腾的米饭和甜甜的橙子！",
+      "pattern": "These are ___!",
+      "focusWord": "rice · orange",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "rice · orange（UFLI L60–62 · Starters）",
+      "knowledge": "核心指示句 These are；软音 ce（rice）与词尾 nge（orange）",
+      "gloss": "米饭",
+      "highlights": [
+        "rice",
+        "orange"
+      ],
+      "learnItems": [
+        {
+          "word": "rice",
+          "gloss": "米饭",
+          "image": "images/prince-on-stage/words/rice.webp"
+        },
+        {
+          "word": "orange",
+          "gloss": "橙子",
+          "image": "images/prince-on-stage/words/orange.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p02.webp",
+      "audioEn": "audio/prince-on-stage/p02-en.mp3",
+      "phrase": "\"These are snacks!\" says Cat. Warm rice and sweet orange!",
+      "phraseZh": "“这些是点心！”橘猫说。热腾腾的米饭和甜甜的橙子！"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "\"Those are cups of **juice** with cold **ice**!\" says Ben.",
+      "zh": "“那些是加了冰块的果汁杯！”本说。",
+      "pattern": "Those are ___!",
+      "focusWord": "juice · ice",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "juice · ice（UFLI L60–62 · Starters）",
+      "knowledge": "核心指示句 Those are 对比远近；软音 ce 词 juice / ice",
+      "gloss": "果汁",
+      "highlights": [
+        "juice",
+        "ice"
+      ],
+      "learnItems": [
+        {
+          "word": "juice",
+          "gloss": "果汁",
+          "image": "images/prince-on-stage/words/juice.webp"
+        },
+        {
+          "word": "ice",
+          "gloss": "冰",
+          "image": "images/prince-on-stage/words/ice.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p03.webp",
+      "audioEn": "audio/prince-on-stage/p03-en.mp3",
+      "phrase": "\"Those are cups of juice with cold ice!\" says Ben.",
+      "phraseZh": "“那些是加了冰块的果汁杯！”本说。"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "Mia cuts a bright **slice** of **orange** for the cast.",
+      "zh": "米娅为小演员们切了一片亮澄澄的橙子。",
+      "pattern": "Mia cuts a ___ of ___.",
+      "focusWord": "slice · orange",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "slice · orange（UFLI L60–62 · Starters）",
+      "knowledge": "首连缀 sl- + 软音 ce（slice）；复现 orange",
+      "gloss": "一片",
+      "highlights": [
+        "slice",
+        "orange"
+      ],
+      "learnItems": [
+        {
+          "word": "slice",
+          "gloss": "一片",
+          "image": "images/prince-on-stage/words/slice.webp"
+        },
+        {
+          "word": "orange",
+          "gloss": "橙子",
+          "image": "images/prince-on-stage/words/orange.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p04.webp",
+      "audioEn": "audio/prince-on-stage/p04-en.mp3",
+      "phrase": "Mia cuts a bright slice of orange for the cast.",
+      "phraseZh": "米娅为小演员们切了一片亮澄澄的橙子。"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "Mia opens a **huge** storybook **page**. \"Once upon a time...\"",
+      "zh": "米娅翻开一张巨大的故事书页。“很久很久以前……”",
+      "pattern": "Mia opens a ___ ___.",
+      "focusWord": "huge · page",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "huge · page（UFLI L60–62 · Starters）",
+      "knowledge": "故事开演；视觉词 once；软音 ge 词 huge / page",
+      "gloss": "巨大的",
+      "highlights": [
+        "huge",
+        "page"
+      ],
+      "learnItems": [
+        {
+          "word": "huge",
+          "gloss": "巨大的",
+          "image": "images/prince-on-stage/words/huge.webp"
+        },
+        {
+          "word": "page",
+          "gloss": "书页",
+          "image": "images/prince-on-stage/words/page.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p05.webp",
+      "audioEn": "audio/prince-on-stage/p05-en.mp3",
+      "phrase": "Mia opens a huge storybook page. \"Once upon a time...\"",
+      "phraseZh": "米娅翻开一张巨大的故事书页。“很久很久以前……”"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "Look in front of the **stage**! A toy **prince** bows!",
+      "zh": "快看舞台前面！一个小王子木偶鞠躬啦！",
+      "pattern": "Look in front of the ___!",
+      "focusWord": "stage · prince",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "stage · prince（UFLI L60–62 · Starters）",
+      "knowledge": "核心方位介词短语 in front of；软音 ce 词 prince",
+      "gloss": "舞台",
+      "highlights": [
+        "stage",
+        "prince"
+      ],
+      "learnItems": [
+        {
+          "word": "stage",
+          "gloss": "舞台",
+          "image": "images/prince-on-stage/words/stage.webp"
+        },
+        {
+          "word": "prince",
+          "gloss": "王子",
+          "image": "images/prince-on-stage/words/prince.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p06.webp",
+      "audioEn": "audio/prince-on-stage/p06-en.mp3",
+      "phrase": "Look in front of the stage! A toy prince bows!",
+      "phraseZh": "快看舞台前面！一个小王子木偶鞠躬啦！"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "\"One mouse? No, two **mice**!\" laughs Ben. Look at them!",
+      "zh": "“一只老鼠？不对，是两只小老鼠！”本笑着说。快看它们！",
+      "pattern": "One mouse? No, two ___!",
+      "focusWord": "mice",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "mice（UFLI L60–62 · Starters）",
+      "knowledge": "核心语法不规则复数 mouse → mice；软音 ce 词 mice",
+      "gloss": "老鼠们",
+      "highlights": [
+        "mice"
+      ],
+      "learnItems": [
+        {
+          "word": "mice",
+          "gloss": "老鼠们",
+          "image": "images/prince-on-stage/words/mice.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p07.webp",
+      "audioEn": "audio/prince-on-stage/p07-en.mp3",
+      "phrase": "\"One mouse? No, two mice!\" laughs Ben. Look at them!",
+      "phraseZh": "“一只老鼠？不对，是两只小老鼠！”本笑着说。快看它们！"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "\"These are tiny **mice**!\" They sit in front of Cat.",
+      "zh": "“这些是小小老鼠！”它们乖乖坐在橘猫前面。",
+      "pattern": "These are ___! They sit in front of ___.",
+      "focusWord": "mice",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "mice（UFLI L60–62 · Starters）",
+      "knowledge": "复现 These are 与方位短语 in front of",
+      "gloss": "老鼠们",
+      "highlights": [
+        "mice"
+      ],
+      "learnItems": [
+        {
+          "word": "mice",
+          "gloss": "老鼠们",
+          "image": "images/prince-on-stage/words/mice.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p08.webp",
+      "audioEn": "audio/prince-on-stage/p08-en.mp3",
+      "phrase": "\"These are tiny mice!\" They sit in front of Cat.",
+      "phraseZh": "“这些是小小老鼠！”它们乖乖坐在橘猫前面。"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "Rat peeks from behind the **stage**. His **face** looks eager!",
+      "zh": "老鼠拉特从舞台后面探出头，脸上满是期待！",
+      "pattern": "Rat peeks from behind the ___.",
+      "focusWord": "stage · face",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "stage · face（UFLI L60–62 · Starters）",
+      "knowledge": "核心方位介词 behind；软音 ce 词 face；拉特登场",
+      "gloss": "舞台",
+      "highlights": [
+        "stage",
+        "face"
+      ],
+      "learnItems": [
+        {
+          "word": "stage",
+          "gloss": "舞台",
+          "image": "images/prince-on-stage/words/stage.webp"
+        },
+        {
+          "word": "face",
+          "gloss": "脸",
+          "image": "images/prince-on-stage/words/face.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p09.webp",
+      "audioEn": "audio/prince-on-stage/p09-en.mp3",
+      "phrase": "Rat peeks from behind the stage. His face looks eager!",
+      "phraseZh": "老鼠拉特从舞台后面探出头，脸上满是期待！"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "Rat wants to be the **prince** and **dance** on **stage**!",
+      "zh": "拉特想当小王子，在舞台上跳舞！",
+      "pattern": "Rat wants to ___ and ___ on stage!",
+      "focusWord": "prince · dance · stage",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "prince · dance · stage（UFLI L60–62 · Starters）",
+      "knowledge": "揭示拉特心愿；软音 ce 词 dance（/dæns/）",
+      "gloss": "王子",
+      "highlights": [
+        "prince",
+        "dance",
+        "stage"
+      ],
+      "learnItems": [
+        {
+          "word": "prince",
+          "gloss": "王子",
+          "image": "images/prince-on-stage/words/prince.webp"
+        },
+        {
+          "word": "dance",
+          "gloss": "跳舞",
+          "image": "images/prince-on-stage/words/dance.webp"
+        },
+        {
+          "word": "stage",
+          "gloss": "舞台",
+          "image": "images/prince-on-stage/words/stage.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p10.webp",
+      "audioEn": "audio/prince-on-stage/p10-en.mp3",
+      "phrase": "Rat wants to be the prince and dance on stage!",
+      "phraseZh": "拉特想当小王子，在舞台上跳舞！"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "Oh no! Rat grabs the **prince** and starts a fast **race**!",
+      "zh": "糟了！拉特一把抱走王子木偶，跑起一场大追逐！",
+      "pattern": "Rat grabs the ___ and starts a ___.",
+      "focusWord": "prince · race",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "prince · race（UFLI L60–62 · Starters）",
+      "knowledge": "突发小插曲：调皮抢木偶引发追逐；软音 ce 词 race",
+      "gloss": "王子",
+      "highlights": [
+        "prince",
+        "race"
+      ],
+      "learnItems": [
+        {
+          "word": "prince",
+          "gloss": "王子",
+          "image": "images/prince-on-stage/words/prince.webp"
+        },
+        {
+          "word": "race",
+          "gloss": "赛跑",
+          "image": "images/prince-on-stage/words/race.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p11.webp",
+      "audioEn": "audio/prince-on-stage/p11-en.mp3",
+      "phrase": "Oh no! Rat grabs the prince and starts a fast race!",
+      "phraseZh": "糟了！拉特一把抱走王子木偶，跑起一场大追逐！"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "\"Give it back, Rat!\" shouts Ben. What a wild **race**!",
+      "zh": "“快还回来，拉特！”本大喊。好一场热闹的追逐赛！",
+      "pattern": "Give it back! What a ___!",
+      "focusWord": "race",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "race（UFLI L60–62 · Starters）",
+      "knowledge": "UFLI L62 VCe -ve 例外词 give；感叹句 What a ...",
+      "gloss": "赛跑",
+      "highlights": [
+        "race"
+      ],
+      "learnItems": [
+        {
+          "word": "race",
+          "gloss": "赛跑",
+          "image": "images/prince-on-stage/words/race.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p12.webp",
+      "audioEn": "audio/prince-on-stage/p12-en.mp3",
+      "phrase": "\"Give it back, Rat!\" shouts Ben. What a wild race!",
+      "phraseZh": "“快还回来，拉特！”本大喊。好一场热闹的追逐赛！"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "Rat runs between the **rice** bowl and the **juice** jug!",
+      "zh": "拉特从米饭碗和果汁壶之间飞快穿过！",
+      "pattern": "Rat runs between the ___ and the ___!",
+      "focusWord": "rice · juice",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "rice · juice（UFLI L60–62 · Starters）",
+      "knowledge": "核心方位介词 between A and B；复现 rice / juice",
+      "gloss": "米饭",
+      "highlights": [
+        "rice",
+        "juice"
+      ],
+      "learnItems": [
+        {
+          "word": "rice",
+          "gloss": "米饭",
+          "image": "images/prince-on-stage/words/rice.webp"
+        },
+        {
+          "word": "juice",
+          "gloss": "果汁",
+          "image": "images/prince-on-stage/words/juice.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p13.webp",
+      "audioEn": "audio/prince-on-stage/p13-en.mp3",
+      "phrase": "Rat runs between the rice bowl and the juice jug!",
+      "phraseZh": "拉特从米饭碗和果汁壶之间飞快穿过！"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "Plop! Cold **ice** drops right on Rat's funny **face**!",
+      "zh": "啪嗒！一块冰凉的小冰块正好掉在拉特滑稽的脸上！",
+      "pattern": "Cold ___ drops on Rat's ___!",
+      "focusWord": "ice · face",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "ice · face（UFLI L60–62 · Starters）",
+      "knowledge": "喜剧小意外；软音 ce 词 ice / face 复现",
+      "gloss": "冰",
+      "highlights": [
+        "ice",
+        "face"
+      ],
+      "learnItems": [
+        {
+          "word": "ice",
+          "gloss": "冰",
+          "image": "images/prince-on-stage/words/ice.webp"
+        },
+        {
+          "word": "face",
+          "gloss": "脸",
+          "image": "images/prince-on-stage/words/face.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p14.webp",
+      "audioEn": "audio/prince-on-stage/p14-en.mp3",
+      "phrase": "Plop! Cold ice drops right on Rat's funny face!",
+      "phraseZh": "啪嗒！一块冰凉的小冰块正好掉在拉特滑稽的脸上！"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "Brr! Rat hops straight into a **huge** prop **cage**!",
+      "zh": "好冷呀！拉特一跳直接蹦进了一个巨大的道具笼子里！",
+      "pattern": "Rat hops into a ___ ___!",
+      "focusWord": "huge · cage",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "huge · cage（UFLI L60–62 · Starters）",
+      "knowledge": "喜剧小困局：误入舞台道具笼；软音 ge 词 huge / cage",
+      "gloss": "巨大的",
+      "highlights": [
+        "huge",
+        "cage"
+      ],
+      "learnItems": [
+        {
+          "word": "huge",
+          "gloss": "巨大的",
+          "image": "images/prince-on-stage/words/huge.webp"
+        },
+        {
+          "word": "cage",
+          "gloss": "笼子",
+          "image": "images/prince-on-stage/words/cage.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p15.webp",
+      "audioEn": "audio/prince-on-stage/p15-en.mp3",
+      "phrase": "Brr! Rat hops straight into a huge prop cage!",
+      "phraseZh": "好冷呀！拉特一跳直接蹦进了一个巨大的道具笼子里！"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "\"Help! I have no **space** in this **cage**!\" squeaks Rat.",
+      "zh": "“救命呀！我在这笼子里没有空间啦！”拉特吱吱叫。",
+      "pattern": "I have no ___ in this ___!",
+      "focusWord": "space · cage",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "space · cage（UFLI L60–62 · Starters）",
+      "knowledge": "VCe -ve 例外词 have；首连缀 sp- + 软音 ce（space）",
+      "gloss": "太空",
+      "highlights": [
+        "space",
+        "cage"
+      ],
+      "learnItems": [
+        {
+          "word": "space",
+          "gloss": "太空",
+          "image": "images/prince-on-stage/words/space.webp"
+        },
+        {
+          "word": "cage",
+          "gloss": "笼子",
+          "image": "images/prince-on-stage/words/cage.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p16.webp",
+      "audioEn": "audio/prince-on-stage/p16-en.mp3",
+      "phrase": "\"Help! I have no space in this cage!\" squeaks Rat.",
+      "phraseZh": "“救命呀！我在这笼子里没有空间啦！”拉特吱吱叫。"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "The two **mice** squeeze between the bars of the **cage**!",
+      "zh": "两只小老鼠从笼子栏杆之间钻进去安慰他！",
+      "pattern": "The two ___ squeeze between the bars of the ___.",
+      "focusWord": "mice · cage",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "mice · cage（UFLI L60–62 · Starters）",
+      "knowledge": "善良小观众伸出援手；复现 between 与不规则复数 mice",
+      "gloss": "老鼠们",
+      "highlights": [
+        "mice",
+        "cage"
+      ],
+      "learnItems": [
+        {
+          "word": "mice",
+          "gloss": "老鼠们",
+          "image": "images/prince-on-stage/words/mice.webp"
+        },
+        {
+          "word": "cage",
+          "gloss": "笼子",
+          "image": "images/prince-on-stage/words/cage.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p17.webp",
+      "audioEn": "audio/prince-on-stage/p17-en.mp3",
+      "phrase": "The two mice squeeze between the bars of the cage!",
+      "phraseZh": "两只小老鼠从笼子栏杆之间钻进去安慰他！"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "Mia opens the **cage**. \"There is **space** for you, Rat!\"",
+      "zh": "米娅打开笼门。“舞台上有给你的空间哦，拉特！”",
+      "pattern": "There is ___ for you!",
+      "focusWord": "cage · space",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "cage · space（UFLI L60–62 · Starters）",
+      "knowledge": "温暖包容解开心结；space 一词双关呼应 P16",
+      "gloss": "笼子",
+      "highlights": [
+        "cage",
+        "space"
+      ],
+      "learnItems": [
+        {
+          "word": "cage",
+          "gloss": "笼子",
+          "image": "images/prince-on-stage/words/cage.webp"
+        },
+        {
+          "word": "space",
+          "gloss": "太空",
+          "image": "images/prince-on-stage/words/space.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p18.webp",
+      "audioEn": "audio/prince-on-stage/p18-en.mp3",
+      "phrase": "Mia opens the cage. \"There is space for you, Rat!\"",
+      "phraseZh": "米娅打开笼门。“舞台上有给你的空间哦，拉特！”"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "\"You can live in our story! Turn the **page**!\" smiles Mia.",
+      "zh": "“你可以住进我们的故事里！翻开下一页吧！”米娅笑着说。",
+      "pattern": "You can live in our story! Turn the ___!",
+      "focusWord": "page",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "page（UFLI L60–62 · Starters）",
+      "knowledge": "VCe -ve 例外词 live；邀请拉特加入演出；复现 page",
+      "gloss": "书页",
+      "highlights": [
+        "page"
+      ],
+      "learnItems": [
+        {
+          "word": "page",
+          "gloss": "书页",
+          "image": "images/prince-on-stage/words/page.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p19.webp",
+      "audioEn": "audio/prince-on-stage/p19-en.mp3",
+      "phrase": "\"You can live in our story! Turn the page!\" smiles Mia.",
+      "phraseZh": "“你可以住进我们的故事里！翻开下一页吧！”米娅笑着说。"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Rat grins! He holds the **prince** in front of the **page**.",
+      "zh": "拉特咧嘴大笑！他把小王子木偶举在故事书页前。",
+      "pattern": "He holds the ___ in front of the ___.",
+      "focusWord": "prince · page",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "prince · page（UFLI L60–62 · Starters）",
+      "knowledge": "复现 in front of；拉特心愿成真",
+      "gloss": "王子",
+      "highlights": [
+        "prince",
+        "page"
+      ],
+      "learnItems": [
+        {
+          "word": "prince",
+          "gloss": "王子",
+          "image": "images/prince-on-stage/words/prince.webp"
+        },
+        {
+          "word": "page",
+          "gloss": "书页",
+          "image": "images/prince-on-stage/words/page.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p20.webp",
+      "audioEn": "audio/prince-on-stage/p20-en.mp3",
+      "phrase": "Rat grins! He holds the prince in front of the page.",
+      "phraseZh": "拉特咧嘴大笑！他把小王子木偶举在故事书页前。"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "Behind the **stage**, Ben claps. Now the **prince** **dance**s!",
+      "zh": "本在舞台后面拍手打节拍。现在小王子跳起舞啦！",
+      "pattern": "Behind the ___, Ben claps. Now the ___ dances!",
+      "focusWord": "stage · prince · dance",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "stage · prince · dance（UFLI L60–62 · Starters）",
+      "knowledge": "演出高潮；复现 behind；动词第三人称单数 dances",
+      "gloss": "舞台",
+      "highlights": [
+        "stage",
+        "prince",
+        "dance"
+      ],
+      "learnItems": [
+        {
+          "word": "stage",
+          "gloss": "舞台",
+          "image": "images/prince-on-stage/words/stage.webp"
+        },
+        {
+          "word": "prince",
+          "gloss": "王子",
+          "image": "images/prince-on-stage/words/prince.webp"
+        },
+        {
+          "word": "dance",
+          "gloss": "跳舞",
+          "image": "images/prince-on-stage/words/dance.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p21.webp",
+      "audioEn": "audio/prince-on-stage/p21-en.mp3",
+      "phrase": "Behind the stage, Ben claps. Now the prince dances!",
+      "phraseZh": "本在舞台后面拍手打节拍。现在小王子跳起舞啦！"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "The two **mice** **dance** happily between Mia and Cat!",
+      "zh": "两只小老鼠在米娅和橘猫之间开心地跳起舞来！",
+      "pattern": "The two ___ ___ between ___ and ___!",
+      "focusWord": "mice · dance",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "mice · dance（UFLI L60–62 · Starters）",
+      "knowledge": "全场共舞；复现 between 与 mice",
+      "gloss": "老鼠们",
+      "highlights": [
+        "mice",
+        "dance"
+      ],
+      "learnItems": [
+        {
+          "word": "mice",
+          "gloss": "老鼠们",
+          "image": "images/prince-on-stage/words/mice.webp"
+        },
+        {
+          "word": "dance",
+          "gloss": "跳舞",
+          "image": "images/prince-on-stage/words/dance.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p22.webp",
+      "audioEn": "audio/prince-on-stage/p22-en.mp3",
+      "phrase": "The two mice dance happily between Mia and Cat!",
+      "phraseZh": "两只小老鼠在米娅和橘猫之间开心地跳起舞来！"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "They share warm **rice**, cold **juice**, and an **orange** **slice**!",
+      "zh": "大家一起分享热米饭、冰果汁还有甜甜的橙子片！",
+      "pattern": "They share ___, ___, and ___!",
+      "focusWord": "rice · juice · orange · slice",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "rice · juice · orange · slice（UFLI L60–62 · Starters）",
+      "knowledge": "演出庆功分享；回调 P02–P04 集市美食",
+      "gloss": "米饭",
+      "highlights": [
+        "rice",
+        "juice",
+        "orange",
+        "slice"
+      ],
+      "learnItems": [
+        {
+          "word": "rice",
+          "gloss": "米饭",
+          "image": "images/prince-on-stage/words/rice.webp"
+        },
+        {
+          "word": "juice",
+          "gloss": "果汁",
+          "image": "images/prince-on-stage/words/juice.webp"
+        },
+        {
+          "word": "orange",
+          "gloss": "橙子",
+          "image": "images/prince-on-stage/words/orange.webp"
+        },
+        {
+          "word": "slice",
+          "gloss": "一片",
+          "image": "images/prince-on-stage/words/slice.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p23.webp",
+      "audioEn": "audio/prince-on-stage/p23-en.mp3",
+      "phrase": "They share warm rice, cold juice, and an orange slice!",
+      "phraseZh": "大家一起分享热米饭、冰果汁还有甜甜的橙子片！"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "\"Those are our stars!\" cheers Cat. Every **face** has a **huge** smile!",
+      "zh": "“那些都是我们的大明星！”橘猫欢呼。每张脸上都挂着大大的笑容！",
+      "pattern": "Those are our stars! Every ___ has a ___ smile!",
+      "focusWord": "face · huge",
+      "focusNote": "UFLI L60–62 · Starters",
+      "focusRaw": "face · huge（UFLI L60–62 · Starters）",
+      "knowledge": "复现 Those are；首尾呼应快乐集市舞台秀",
+      "gloss": "脸",
+      "highlights": [
+        "face",
+        "huge"
+      ],
+      "learnItems": [
+        {
+          "word": "face",
+          "gloss": "脸",
+          "image": "images/prince-on-stage/words/face.webp"
+        },
+        {
+          "word": "huge",
+          "gloss": "巨大的",
+          "image": "images/prince-on-stage/words/huge.webp"
+        }
+      ],
+      "image": "images/prince-on-stage/p24.webp",
+      "audioEn": "audio/prince-on-stage/p24-en.mp3",
+      "phrase": "\"Those are our stars!\" cheers Cat. Every face has a huge smile!",
+      "phraseZh": "“那些都是我们的大明星！”橘猫欢呼。每张脸上都挂着大大的笑容！"
+    }
+  ],
+  "summarySkipWords": []
+}

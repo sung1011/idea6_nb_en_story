@@ -1,0 +1,789 @@
+{
+  "id": "castle-on-the-cliff",
+  "title": "Castle on the Cliff!",
+  "titleZh": "悬崖上的小城堡！",
+  "version": "v1",
+  "label": "故事 19",
+  "scene": "阳光海边绿草悬崖与蜿蜒小石路 → 半山岩石草坡 → 最高悬崖顶上的童话小石城堡（圆木大门与亮黄铜门把手、微笑木头小骑士、阳光花圃小羊窝）（白天 / 描边软陶）",
+  "structure": "阳光悬崖出发（立目标：和红尾狐 Red Tip 一起爬上最高悬崖的小城堡送礼物卡片）→ 包装点心、写卡片、系绳结、本戴上玩具骑士手环慢慢往上爬（自然引入比较级/最高级与方式副词）→ 突发事件：半路遇见迷路的小羊羔，一个鲜花花环死死打结缠在小羊的铃铛丝带上，小羊膝盖发软走不动 → 协作化解：米娅单膝跪下用大拇指慢慢解开紧绳结、用小梳子轻柔梳理羊毛、本分享点心面包屑，红尾狐勇敢带路，大家一起勇敢爬上最高悬崖 → 温暖收尾：本慢慢拧开黄铜门把手，见到城堡里微笑的木头小骑士，花环挂上门把手、小羊安稳回到花圃小窝，大家竖起大拇指欢呼",
+  "notes": "篇幅：24 页 · 每页英文 10–14 词、≤ 72 字符 · 比较级/最高级（taller / tallest / faster / fastest / bravest）与方式副词（slowly / softly / bravely / neatly）· 画面不写字 · 新课标 UFLI L98–102 × Cambridge A1 Movers",
+  "source": "stories/castle-on-the-cliff.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "High on the tallest **cliff** stands a sunny stone **castle**.",
+      "zh": "在最高的悬崖顶上，矗立着一座阳光小石城堡。",
+      "pattern": "High on the tallest ___ stands a ___.",
+      "focusWord": "cliff · castle",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "cliff · castle（UFLI L98–102 · A1 Movers）",
+      "knowledge": "开篇定场景与最高级 tallest；场景词 cliff / castle",
+      "gloss": "悬崖",
+      "highlights": [
+        "cliff",
+        "castle"
+      ],
+      "learnItems": [
+        {
+          "word": "cliff",
+          "gloss": "悬崖",
+          "image": "images/castle-on-the-cliff/words/cliff.webp"
+        },
+        {
+          "word": "castle",
+          "gloss": "城堡",
+          "image": "images/castle-on-the-cliff/words/castle.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p01.webp",
+      "audioEn": "audio/castle-on-the-cliff/p01-en.mp3",
+      "phrase": "High on the tallest cliff stands a sunny stone castle.",
+      "phraseZh": "在最高的悬崖顶上，矗立着一座阳光小石城堡。"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "Mia and Ben want to **climb** up with Red Tip today!",
+      "zh": "米娅和本今天想和红尾狐一起爬上去！",
+      "pattern": "___ want to climb up with ___.",
+      "focusWord": "climb",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "climb（UFLI L98–102 · A1 Movers）",
+      "knowledge": "立目标：爬上悬崖小城堡；静音字母组合 mb（climb）",
+      "gloss": "攀爬",
+      "highlights": [
+        "climb"
+      ],
+      "learnItems": [
+        {
+          "word": "climb",
+          "gloss": "攀爬",
+          "image": "images/castle-on-the-cliff/words/climb.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p02.webp",
+      "audioEn": "audio/castle-on-the-cliff/p02-en.mp3",
+      "phrase": "Mia and Ben want to climb up with Red Tip today!",
+      "phraseZh": "米娅和本今天想和红尾狐一起爬上去！"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "Mia uses paper to **wrap** a sweet snack and **write** a note.",
+      "zh": "米娅用彩纸包装香甜点心，还写了一张小卡片。",
+      "pattern": "Mia uses paper to ___ and ___.",
+      "focusWord": "wrap · write",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "wrap · write（UFLI L98–102 · A1 Movers）",
+      "knowledge": "出发前准备礼物；静音字母组合 wr（wrap / write）",
+      "gloss": "包装",
+      "highlights": [
+        "wrap",
+        "write"
+      ],
+      "learnItems": [
+        {
+          "word": "wrap",
+          "gloss": "包装",
+          "image": "images/castle-on-the-cliff/words/wrap.webp"
+        },
+        {
+          "word": "write",
+          "gloss": "写字",
+          "image": "images/castle-on-the-cliff/words/write.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p03.webp",
+      "audioEn": "audio/castle-on-the-cliff/p03-en.mp3",
+      "phrase": "Mia uses paper to wrap a sweet snack and write a note.",
+      "phraseZh": "米娅用彩纸包装香甜点心，还写了一张小卡片。"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "Ben ties a neat **knot** and wears a toy **knight** band on his **wrist**.",
+      "zh": "本系了一个整齐的绳结，手腕上戴着玩具骑士手环。",
+      "pattern": "Ben ties a ___ and wears a ___ on his ___.",
+      "focusWord": "knot · knight · wrist",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "knot · knight · wrist（UFLI L98–102 · A1 Movers）",
+      "knowledge": "静音字母组合 kn（knot / knight）与 wr（wrist）",
+      "gloss": "绳结",
+      "highlights": [
+        "knot",
+        "knight",
+        "wrist"
+      ],
+      "learnItems": [
+        {
+          "word": "knot",
+          "gloss": "绳结",
+          "image": "images/castle-on-the-cliff/words/knot.webp"
+        },
+        {
+          "word": "knight",
+          "gloss": "骑士",
+          "image": "images/castle-on-the-cliff/words/knight.webp"
+        },
+        {
+          "word": "wrist",
+          "gloss": "手腕",
+          "image": "images/castle-on-the-cliff/words/wrist.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p04.webp",
+      "audioEn": "audio/castle-on-the-cliff/p04-en.mp3",
+      "phrase": "Ben ties a neat knot and wears a toy knight band on his wrist.",
+      "phraseZh": "本系了一个整齐的绳结，手腕上戴着玩具骑士手环。"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "\"Let's **climb** slowly!\" says Mia. Red Tip runs faster ahead.",
+      "zh": "“我们慢慢往上爬吧！”米娅说。红尾狐在前面跑得更快。",
+      "pattern": "Let's ___ slowly! ___ runs faster ahead.",
+      "focusWord": "climb",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "climb（UFLI L98–102 · A1 Movers）",
+      "knowledge": "方式副词 slowly 与比较级 faster 对比",
+      "gloss": "攀爬",
+      "highlights": [
+        "climb"
+      ],
+      "learnItems": [
+        {
+          "word": "climb",
+          "gloss": "攀爬",
+          "image": "images/castle-on-the-cliff/words/climb.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p05.webp",
+      "audioEn": "audio/castle-on-the-cliff/p05-en.mp3",
+      "phrase": "\"Let's climb slowly!\" says Mia. Red Tip runs faster ahead.",
+      "phraseZh": "“我们慢慢往上爬吧！”米娅说。红尾狐在前面跑得更快。"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "The path gets taller and higher along the breezy **cliff**.",
+      "zh": "沿着微风拂面的悬崖，小路变得更高更陡了。",
+      "pattern": "The path gets taller and higher along the ___.",
+      "focusWord": "cliff",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "cliff（UFLI L98–102 · A1 Movers）",
+      "knowledge": "比较级 taller / higher 描绘爬坡过程",
+      "gloss": "悬崖",
+      "highlights": [
+        "cliff"
+      ],
+      "learnItems": [
+        {
+          "word": "cliff",
+          "gloss": "悬崖",
+          "image": "images/castle-on-the-cliff/words/cliff.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p06.webp",
+      "audioEn": "audio/castle-on-the-cliff/p06-en.mp3",
+      "phrase": "The path gets taller and higher along the breezy cliff.",
+      "phraseZh": "沿着微风拂面的悬崖，小路变得更高更陡了。"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "Wait! Red Tip stops softly by a fluffy white **lamb**!",
+      "zh": "等等！红尾狐轻轻停在一只毛茸茸的小白羊旁边！",
+      "pattern": "___ stops softly by a ___.",
+      "focusWord": "lamb",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "lamb（UFLI L98–102 · A1 Movers）",
+      "knowledge": "新角色小羊羔登场；方式副词 softly；静音 mb（lamb）",
+      "gloss": "小羊羔",
+      "highlights": [
+        "lamb"
+      ],
+      "learnItems": [
+        {
+          "word": "lamb",
+          "gloss": "小羊羔",
+          "image": "images/castle-on-the-cliff/words/lamb.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p07.webp",
+      "audioEn": "audio/castle-on-the-cliff/p07-en.mp3",
+      "phrase": "Wait! Red Tip stops softly by a fluffy white lamb!",
+      "phraseZh": "等等！红尾狐轻轻停在一只毛茸茸的小白羊旁边！"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "A flower **wreath** is stuck in a tight **knot** on the **lamb**!",
+      "zh": "一个鲜花花环打成死结，卡在了小羊羔的丝带上！",
+      "pattern": "A ___ is stuck in a tight ___ on the ___!",
+      "focusWord": "wreath · knot · lamb",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "wreath · knot · lamb（UFLI L98–102 · A1 Movers）",
+      "knowledge": "突发问题：花环缠结；静音组合 wr / kn / mb",
+      "gloss": "花环",
+      "highlights": [
+        "wreath",
+        "knot",
+        "lamb"
+      ],
+      "learnItems": [
+        {
+          "word": "wreath",
+          "gloss": "花环",
+          "image": "images/castle-on-the-cliff/words/wreath.webp"
+        },
+        {
+          "word": "knot",
+          "gloss": "绳结",
+          "image": "images/castle-on-the-cliff/words/knot.webp"
+        },
+        {
+          "word": "lamb",
+          "gloss": "小羊羔",
+          "image": "images/castle-on-the-cliff/words/lamb.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p08.webp",
+      "audioEn": "audio/castle-on-the-cliff/p08-en.mp3",
+      "phrase": "A flower wreath is stuck in a tight knot on the lamb!",
+      "phraseZh": "一个鲜花花环打成死结，卡在了小羊羔的丝带上！"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "The little **lamb** wobbles on one **knee** and bleats softly.",
+      "zh": "小羊羔一条腿的膝盖直打颤，轻轻咩咩叫着。",
+      "pattern": "The ___ wobbles on one ___ and bleats softly.",
+      "focusWord": "lamb · knee",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "lamb · knee（UFLI L98–102 · A1 Movers）",
+      "knowledge": "方式副词 softly 复现；静音 kn（knee）",
+      "gloss": "小羊羔",
+      "highlights": [
+        "lamb",
+        "knee"
+      ],
+      "learnItems": [
+        {
+          "word": "lamb",
+          "gloss": "小羊羔",
+          "image": "images/castle-on-the-cliff/words/lamb.webp"
+        },
+        {
+          "word": "knee",
+          "gloss": "膝盖",
+          "image": "images/castle-on-the-cliff/words/knee.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p09.webp",
+      "audioEn": "audio/castle-on-the-cliff/p09-en.mp3",
+      "phrase": "The little lamb wobbles on one knee and bleats softly.",
+      "phraseZh": "小羊羔一条腿的膝盖直打颤，轻轻咩咩叫着。"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "\"Don't be scared!\" Mia kneels on her **knee** beside the **lamb**.",
+      "zh": "“别害怕！”米娅单膝跪在小羊羔身旁。",
+      "pattern": "Mia kneels on her ___ beside the ___.",
+      "focusWord": "knee · lamb",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "knee · lamb（UFLI L98–102 · A1 Movers）",
+      "knowledge": "温暖安抚；静音 kn（knee）与 mb（lamb）复现",
+      "gloss": "膝盖",
+      "highlights": [
+        "knee",
+        "lamb"
+      ],
+      "learnItems": [
+        {
+          "word": "knee",
+          "gloss": "膝盖",
+          "image": "images/castle-on-the-cliff/words/knee.webp"
+        },
+        {
+          "word": "lamb",
+          "gloss": "小羊羔",
+          "image": "images/castle-on-the-cliff/words/lamb.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p10.webp",
+      "audioEn": "audio/castle-on-the-cliff/p10-en.mp3",
+      "phrase": "\"Don't be scared!\" Mia kneels on her knee beside the lamb.",
+      "phraseZh": "“别害怕！”米娅单膝跪在小羊羔身旁。"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "She uses her **thumb** to loosen the tight **knot** slowly.",
+      "zh": "她用大拇指慢慢把那个紧绳结一点点松开。",
+      "pattern": "She uses her ___ to loosen the ___ slowly.",
+      "focusWord": "thumb · knot",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "thumb · knot（UFLI L98–102 · A1 Movers）",
+      "knowledge": "方式副词 slowly 复现；静音 mb（thumb）与 kn（knot）",
+      "gloss": "大拇指",
+      "highlights": [
+        "thumb",
+        "knot"
+      ],
+      "learnItems": [
+        {
+          "word": "thumb",
+          "gloss": "大拇指",
+          "image": "images/castle-on-the-cliff/words/thumb.webp"
+        },
+        {
+          "word": "knot",
+          "gloss": "绳结",
+          "image": "images/castle-on-the-cliff/words/knot.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p11.webp",
+      "audioEn": "audio/castle-on-the-cliff/p11-en.mp3",
+      "phrase": "She uses her thumb to loosen the tight knot slowly.",
+      "phraseZh": "她用大拇指慢慢把那个紧绳结一点点松开。"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "Mia takes a small **comb** and brushes the **lamb**'s wool softly.",
+      "zh": "米娅拿出小梳子，轻柔地梳理小羊羔的蓬松羊毛。",
+      "pattern": "Mia takes a ___ and brushes ___ softly.",
+      "focusWord": "comb · lamb",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "comb · lamb（UFLI L98–102 · A1 Movers）",
+      "knowledge": "方式副词 softly 复现；静音 mb（comb / lamb）",
+      "gloss": "梳子",
+      "highlights": [
+        "comb",
+        "lamb"
+      ],
+      "learnItems": [
+        {
+          "word": "comb",
+          "gloss": "梳子",
+          "image": "images/castle-on-the-cliff/words/comb.webp"
+        },
+        {
+          "word": "lamb",
+          "gloss": "小羊羔",
+          "image": "images/castle-on-the-cliff/words/lamb.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p12.webp",
+      "audioEn": "audio/castle-on-the-cliff/p12-en.mp3",
+      "phrase": "Mia takes a small comb and brushes the lamb's wool softly.",
+      "phraseZh": "米娅拿出小梳子，轻柔地梳理小羊羔的蓬松羊毛。"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "Ben shares a sweet **crumb** from the **wrap**ped snack box.",
+      "zh": "本从包装好的点心盒里分出一小块香甜面包屑。",
+      "pattern": "Ben shares a ___ from the ___.",
+      "focusWord": "crumb · wrap",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "crumb · wrap（UFLI L98–102 · A1 Movers）",
+      "knowledge": "温暖鼓励小羊；静音 mb（crumb）与 wr（wrap）",
+      "gloss": "面包屑",
+      "highlights": [
+        "crumb",
+        "wrap"
+      ],
+      "learnItems": [
+        {
+          "word": "crumb",
+          "gloss": "面包屑",
+          "image": "images/castle-on-the-cliff/words/crumb.webp"
+        },
+        {
+          "word": "wrap",
+          "gloss": "包装",
+          "image": "images/castle-on-the-cliff/words/wrap.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p13.webp",
+      "audioEn": "audio/castle-on-the-cliff/p13-en.mp3",
+      "phrase": "Ben shares a sweet crumb from the wrapped snack box.",
+      "phraseZh": "本从包装好的点心盒里分出一小块香甜面包屑。"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "The **lamb** eats every **crumb** happily and smiles at Ben.",
+      "zh": "小羊羔开心地吃光每一粒面包屑，朝本甜甜地笑了。",
+      "pattern": "The ___ eats every ___ happily.",
+      "focusWord": "lamb · crumb",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "lamb · crumb（UFLI L98–102 · A1 Movers）",
+      "knowledge": "方式副词 happily；小羊恢复元气",
+      "gloss": "小羊羔",
+      "highlights": [
+        "lamb",
+        "crumb"
+      ],
+      "learnItems": [
+        {
+          "word": "lamb",
+          "gloss": "小羊羔",
+          "image": "images/castle-on-the-cliff/words/lamb.webp"
+        },
+        {
+          "word": "crumb",
+          "gloss": "面包屑",
+          "image": "images/castle-on-the-cliff/words/crumb.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p14.webp",
+      "audioEn": "audio/castle-on-the-cliff/p14-en.mp3",
+      "phrase": "The lamb eats every crumb happily and smiles at Ben.",
+      "phraseZh": "小羊羔开心地吃光每一粒面包屑，朝本甜甜地笑了。"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "Red Tip is the fastest guide! It leads bravely up the **cliff**.",
+      "zh": "红尾狐是最快的向导！它勇敢地领着大家爬上悬崖。",
+      "pattern": "___ is the fastest guide! It leads bravely up the ___.",
+      "focusWord": "cliff",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "cliff（UFLI L98–102 · A1 Movers）",
+      "knowledge": "最高级 fastest 与方式副词 bravely",
+      "gloss": "悬崖",
+      "highlights": [
+        "cliff"
+      ],
+      "learnItems": [
+        {
+          "word": "cliff",
+          "gloss": "悬崖",
+          "image": "images/castle-on-the-cliff/words/cliff.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p15.webp",
+      "audioEn": "audio/castle-on-the-cliff/p15-en.mp3",
+      "phrase": "Red Tip is the fastest guide! It leads bravely up the cliff.",
+      "phraseZh": "红尾狐是最快的向导！它勇敢地领着大家爬上悬崖。"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "Mia, Ben, and the **lamb** **climb** bravely toward the **castle**.",
+      "zh": "米娅、本和小羊羔一起勇敢地朝小城堡攀爬。",
+      "pattern": "___ climb bravely toward the ___.",
+      "focusWord": "lamb · climb · castle",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "lamb · climb · castle（UFLI L98–102 · A1 Movers）",
+      "knowledge": "方式副词 bravely 复现；齐心登顶",
+      "gloss": "小羊羔",
+      "highlights": [
+        "lamb",
+        "climb",
+        "castle"
+      ],
+      "learnItems": [
+        {
+          "word": "lamb",
+          "gloss": "小羊羔",
+          "image": "images/castle-on-the-cliff/words/lamb.webp"
+        },
+        {
+          "word": "climb",
+          "gloss": "攀爬",
+          "image": "images/castle-on-the-cliff/words/climb.webp"
+        },
+        {
+          "word": "castle",
+          "gloss": "城堡",
+          "image": "images/castle-on-the-cliff/words/castle.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p16.webp",
+      "audioEn": "audio/castle-on-the-cliff/p16-en.mp3",
+      "phrase": "Mia, Ben, and the lamb climb bravely toward the castle.",
+      "phraseZh": "米娅、本和小羊羔一起勇敢地朝小城堡攀爬。"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "At the tallest **cliff**, the **castle** gate has a shiny **knob**.",
+      "zh": "到了最高的悬崖顶，城堡大门上有一个亮晶晶的门把手。",
+      "pattern": "At the tallest ___, the ___ has a shiny ___.",
+      "focusWord": "cliff · castle · knob",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "cliff · castle · knob（UFLI L98–102 · A1 Movers）",
+      "knowledge": "最高级 tallest 复现；静音 kn（knob）",
+      "gloss": "悬崖",
+      "highlights": [
+        "cliff",
+        "castle",
+        "knob"
+      ],
+      "learnItems": [
+        {
+          "word": "cliff",
+          "gloss": "悬崖",
+          "image": "images/castle-on-the-cliff/words/cliff.webp"
+        },
+        {
+          "word": "castle",
+          "gloss": "城堡",
+          "image": "images/castle-on-the-cliff/words/castle.webp"
+        },
+        {
+          "word": "knob",
+          "gloss": "门把手",
+          "image": "images/castle-on-the-cliff/words/knob.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p17.webp",
+      "audioEn": "audio/castle-on-the-cliff/p17-en.mp3",
+      "phrase": "At the tallest cliff, the castle gate has a shiny knob.",
+      "phraseZh": "到了最高的悬崖顶，城堡大门上有一个亮晶晶的门把手。"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "Ben raises his **wrist** and turns the brass **knob** slowly.",
+      "zh": "本抬起手腕，慢慢拧动黄铜门把手。",
+      "pattern": "Ben raises his ___ and turns the ___ slowly.",
+      "focusWord": "wrist · knob",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "wrist · knob（UFLI L98–102 · A1 Movers）",
+      "knowledge": "方式副词 slowly 复现；静音 wr（wrist）与 kn（knob）",
+      "gloss": "手腕",
+      "highlights": [
+        "wrist",
+        "knob"
+      ],
+      "learnItems": [
+        {
+          "word": "wrist",
+          "gloss": "手腕",
+          "image": "images/castle-on-the-cliff/words/wrist.webp"
+        },
+        {
+          "word": "knob",
+          "gloss": "门把手",
+          "image": "images/castle-on-the-cliff/words/knob.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p18.webp",
+      "audioEn": "audio/castle-on-the-cliff/p18-en.mp3",
+      "phrase": "Ben raises his wrist and turns the brass knob slowly.",
+      "phraseZh": "本抬起手腕，慢慢拧动黄铜门把手。"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "Creak! A smiling wooden **knight** greets them inside the **castle**!",
+      "zh": "吱呀！城堡里一位微笑的木头小骑士正迎接他们呢！",
+      "pattern": "A smiling ___ greets them inside the ___!",
+      "focusWord": "knight · castle",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "knight · castle（UFLI L98–102 · A1 Movers）",
+      "knowledge": "城堡温馨揭晓；静音 kn（knight）",
+      "gloss": "骑士",
+      "highlights": [
+        "knight",
+        "castle"
+      ],
+      "learnItems": [
+        {
+          "word": "knight",
+          "gloss": "骑士",
+          "image": "images/castle-on-the-cliff/words/knight.webp"
+        },
+        {
+          "word": "castle",
+          "gloss": "城堡",
+          "image": "images/castle-on-the-cliff/words/castle.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p19.webp",
+      "audioEn": "audio/castle-on-the-cliff/p19-en.mp3",
+      "phrase": "Creak! A smiling wooden knight greets them inside the castle!",
+      "phraseZh": "吱呀！城堡里一位微笑的木头小骑士正迎接他们呢！"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Mia hangs the flower **wreath** neatly on the shiny **knob**.",
+      "zh": "米娅把鲜花花环整整齐齐地挂在亮晶晶的门把手上。",
+      "pattern": "Mia hangs the ___ neatly on the ___.",
+      "focusWord": "wreath · knob",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "wreath · knob（UFLI L98–102 · A1 Movers）",
+      "knowledge": "方式副词 neatly；花环与门把手完美呼应 P08",
+      "gloss": "花环",
+      "highlights": [
+        "wreath",
+        "knob"
+      ],
+      "learnItems": [
+        {
+          "word": "wreath",
+          "gloss": "花环",
+          "image": "images/castle-on-the-cliff/words/wreath.webp"
+        },
+        {
+          "word": "knob",
+          "gloss": "门把手",
+          "image": "images/castle-on-the-cliff/words/knob.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p20.webp",
+      "audioEn": "audio/castle-on-the-cliff/p20-en.mp3",
+      "phrase": "Mia hangs the flower wreath neatly on the shiny knob.",
+      "phraseZh": "米娅把鲜花花环整整齐齐地挂在亮晶晶的门把手上。"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "The **lamb** trots softly to its cozy garden, neat from Mia's **comb**.",
+      "zh": "小羊羔轻快地跑回温馨花圃，被米娅的梳子梳得整整齐齐。",
+      "pattern": "The ___ trots softly to its cozy garden.",
+      "focusWord": "lamb · comb",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "lamb · comb（UFLI L98–102 · A1 Movers）",
+      "knowledge": "方式副词 softly 复现；小羊平安回家",
+      "gloss": "小羊羔",
+      "highlights": [
+        "lamb",
+        "comb"
+      ],
+      "learnItems": [
+        {
+          "word": "lamb",
+          "gloss": "小羊羔",
+          "image": "images/castle-on-the-cliff/words/lamb.webp"
+        },
+        {
+          "word": "comb",
+          "gloss": "梳子",
+          "image": "images/castle-on-the-cliff/words/comb.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p21.webp",
+      "audioEn": "audio/castle-on-the-cliff/p21-en.mp3",
+      "phrase": "The lamb trots softly to its cozy garden, neat from Mia's comb.",
+      "phraseZh": "小羊羔轻快地跑回温馨花圃，被米娅的梳子梳得整整齐齐。"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "Mia **write**s a happy card and **wrap**s a gift. Not one **crumb** is left!",
+      "zh": "米娅写好开心卡片并包好礼物。连一粒面包屑都没剩！",
+      "pattern": "Mia writes a ___ and wraps a ___.",
+      "focusWord": "write · wrap · crumb",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "write · wrap · crumb（UFLI L98–102 · A1 Movers）",
+      "knowledge": "回调 P03 礼物卡片目标；静音 wr / mb",
+      "gloss": "写字",
+      "highlights": [
+        "write",
+        "wrap",
+        "crumb"
+      ],
+      "learnItems": [
+        {
+          "word": "write",
+          "gloss": "写字",
+          "image": "images/castle-on-the-cliff/words/write.webp"
+        },
+        {
+          "word": "wrap",
+          "gloss": "包装",
+          "image": "images/castle-on-the-cliff/words/wrap.webp"
+        },
+        {
+          "word": "crumb",
+          "gloss": "面包屑",
+          "image": "images/castle-on-the-cliff/words/crumb.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p22.webp",
+      "audioEn": "audio/castle-on-the-cliff/p22-en.mp3",
+      "phrase": "Mia writes a happy card and wraps a gift. Not one crumb is left!",
+      "phraseZh": "米娅写好开心卡片并包好礼物。连一粒面包屑都没剩！"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "Ben gives a big **thumb**s-up! \"That **lamb** is the bravest **knight**!\"",
+      "zh": "本竖起大拇指！“那只小羊羔是最勇敢的小骑士！”",
+      "pattern": "___ is the bravest ___!",
+      "focusWord": "thumb · lamb · knight",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "thumb · lamb · knight（UFLI L98–102 · A1 Movers）",
+      "knowledge": "最高级 bravest 温暖致敬；静音 mb / kn",
+      "gloss": "大拇指",
+      "highlights": [
+        "thumb",
+        "lamb",
+        "knight"
+      ],
+      "learnItems": [
+        {
+          "word": "thumb",
+          "gloss": "大拇指",
+          "image": "images/castle-on-the-cliff/words/thumb.webp"
+        },
+        {
+          "word": "lamb",
+          "gloss": "小羊羔",
+          "image": "images/castle-on-the-cliff/words/lamb.webp"
+        },
+        {
+          "word": "knight",
+          "gloss": "骑士",
+          "image": "images/castle-on-the-cliff/words/knight.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p23.webp",
+      "audioEn": "audio/castle-on-the-cliff/p23-en.mp3",
+      "phrase": "Ben gives a big thumbs-up! \"That lamb is the bravest knight!\"",
+      "phraseZh": "本竖起大拇指！“那只小羊羔是最勇敢的小骑士！”"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "They cheer on the tallest **cliff** beside the sunny **castle**!",
+      "zh": "大家在最高的悬崖顶、阳光小城堡旁一起欢呼！",
+      "pattern": "They cheer on the tallest ___ beside the ___!",
+      "focusWord": "cliff · castle",
+      "focusNote": "UFLI L98–102 · A1 Movers",
+      "focusRaw": "cliff · castle（UFLI L98–102 · A1 Movers）",
+      "knowledge": "最高级 tallest 圆满收尾；首尾呼应 P01 cliff / castle",
+      "gloss": "悬崖",
+      "highlights": [
+        "cliff",
+        "castle"
+      ],
+      "learnItems": [
+        {
+          "word": "cliff",
+          "gloss": "悬崖",
+          "image": "images/castle-on-the-cliff/words/cliff.webp"
+        },
+        {
+          "word": "castle",
+          "gloss": "城堡",
+          "image": "images/castle-on-the-cliff/words/castle.webp"
+        }
+      ],
+      "image": "images/castle-on-the-cliff/p24.webp",
+      "audioEn": "audio/castle-on-the-cliff/p24-en.mp3",
+      "phrase": "They cheer on the tallest cliff beside the sunny castle!",
+      "phraseZh": "大家在最高的悬崖顶、阳光小城堡旁一起欢呼！"
+    }
+  ],
+  "summarySkipWords": []
+}

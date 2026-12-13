@@ -1,0 +1,819 @@
+{
+  "id": "star-island-parade",
+  "title": "Star Island Parade!",
+  "titleZh": "星词岛大巡游！",
+  "version": "v1",
+  "label": "故事 20",
+  "scene": "阳光灿烂的星词岛海湾大道与彩虹广场（大巡游木仓库、五彩星形花车、气球束、飘扬丝带、暖光纸灯笼、海面真实彩虹与欢庆拱门）（白天晴空与雨后彩虹 / 描边软陶）",
+  "structure": "星词岛大巡游开幕（立目标：全员齐心打造五彩彩虹花车，举办盛大星词岛大巡游）→ 分工开锁、拆箱、绑丝带、挂灯笼、拿气球（自然呈现 be going to、when 时间从句与 un-/re-/-ful 词缀）→ 突发事件：海湾刮来一阵顽皮大海风，丝带缠成团、气球挂在灯笼杆上、花车木拱门倒塌且彩虹漆刮花 → 全员高潮协作：乐于助人的螃蟹与红尾狐解开丝带气球，本和帽帽重建更坚固的花车拱门，菲吉和小老鼠重涂五彩彩虹，帕普和青蛙拆出新灯笼与新丝带 → 盛大圆满结局：完工瞬间真实彩虹跃上海岛天空，奶奶开锁推开广场大门，全员十位好朋友伴着鼓点音乐盛大巡游，为第二季画上温暖圆满的句号",
+  "notes": "篇幅：24 页 · 每页英文 9–11 词、≤ 68 字符 · be going to 将来打算 + when 时间从句 + 全季综合收官 · 画面不写字 · 新课标 UFLI L103–108 × Cambridge A1 Movers",
+  "source": "stories/star-island-parade.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "Today is the grand Star **Island** **Parade**! Everyone is so **cheerful**!",
+      "zh": "今天是盛大的星词岛大巡游！每个人都欢快极了！",
+      "pattern": "Today is the grand ___! Everyone is so ___!",
+      "focusWord": "island · parade · cheerful",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "island · parade · cheerful（UFLI L103–108 · A1 Movers）",
+      "knowledge": "大结局开篇定盛大庆典基调；后缀 -ful（cheerful）",
+      "gloss": "海岛",
+      "highlights": [
+        "Island",
+        "Parade",
+        "cheerful"
+      ],
+      "learnItems": [
+        {
+          "word": "island",
+          "gloss": "海岛",
+          "image": "images/star-island-parade/words/island.webp"
+        },
+        {
+          "word": "parade",
+          "gloss": "巡游",
+          "image": "images/star-island-parade/words/parade.webp"
+        },
+        {
+          "word": "cheerful",
+          "gloss": "欢快的",
+          "image": "images/star-island-parade/words/cheerful.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p01.webp",
+      "audioEn": "audio/star-island-parade/p01-en.mp3",
+      "phrase": "Today is the grand Star Island Parade! Everyone is so cheerful!",
+      "phraseZh": "今天是盛大的星词岛大巡游！每个人都欢快极了！"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "Mia and Ben are going to **unlock** the big **parade** shed.",
+      "zh": "米娅和本正要去开锁打开大巡游仓库。",
+      "pattern": "___ are going to ___ the ___.",
+      "focusWord": "unlock · parade",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "unlock · parade（UFLI L103–108 · A1 Movers）",
+      "knowledge": "核心句型 be going to 表达将来打算；前缀 un-（unlock）",
+      "gloss": "开锁",
+      "highlights": [
+        "unlock",
+        "parade"
+      ],
+      "learnItems": [
+        {
+          "word": "unlock",
+          "gloss": "开锁",
+          "image": "images/star-island-parade/words/unlock.webp"
+        },
+        {
+          "word": "parade",
+          "gloss": "巡游",
+          "image": "images/star-island-parade/words/parade.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p02.webp",
+      "audioEn": "audio/star-island-parade/p02-en.mp3",
+      "phrase": "Mia and Ben are going to unlock the big parade shed.",
+      "phraseZh": "米娅和本正要去开锁打开大巡游仓库。"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "Nan and Cap **unpack** bright **balloon**s and warm paper **lantern**s.",
+      "zh": "奶奶和帽帽拆箱取出亮丽的气球和温暖的纸灯笼。",
+      "pattern": "___ unpack ___ and ___.",
+      "focusWord": "unpack · balloon · lantern",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "unpack · balloon · lantern（UFLI L103–108 · A1 Movers）",
+      "knowledge": "前缀 un-（unpack）；庆典词 balloon / lantern",
+      "gloss": "打开行李",
+      "highlights": [
+        "unpack",
+        "balloon",
+        "lantern"
+      ],
+      "learnItems": [
+        {
+          "word": "unpack",
+          "gloss": "打开行李",
+          "image": "images/star-island-parade/words/unpack.webp"
+        },
+        {
+          "word": "balloon",
+          "gloss": "气球",
+          "image": "images/star-island-parade/words/balloon.webp"
+        },
+        {
+          "word": "lantern",
+          "gloss": "灯笼",
+          "image": "images/star-island-parade/words/lantern.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p03.webp",
+      "audioEn": "audio/star-island-parade/p03-en.mp3",
+      "phrase": "Nan and Cap unpack bright balloons and warm paper lanterns.",
+      "phraseZh": "奶奶和帽帽拆箱取出亮丽的气球和温暖的纸灯笼。"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "\"We are going to make a **colorful** **rainbow** float!\" says Mia.",
+      "zh": "“我们要做一辆五彩斑斓的彩虹花车！”米娅说。",
+      "pattern": "We are going to make a ___!",
+      "focusWord": "colorful · rainbow",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "colorful · rainbow（UFLI L103–108 · A1 Movers）",
+      "knowledge": "立目标；be going to 复现；后缀 -ful（colorful）与复合词 rainbow",
+      "gloss": "五彩的",
+      "highlights": [
+        "colorful",
+        "rainbow"
+      ],
+      "learnItems": [
+        {
+          "word": "colorful",
+          "gloss": "五彩的",
+          "image": "images/star-island-parade/words/colorful.webp"
+        },
+        {
+          "word": "rainbow",
+          "gloss": "彩虹",
+          "image": "images/star-island-parade/words/rainbow.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p04.webp",
+      "audioEn": "audio/star-island-parade/p04-en.mp3",
+      "phrase": "\"We are going to make a colorful rainbow float!\" says Mia.",
+      "phraseZh": "“我们要做一辆五彩斑斓的彩虹花车！”米娅说。"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "**Helpful** Rat brings gold stars, and Figgy ties a silky **ribbon**.",
+      "zh": "乐于助人的小老鼠抱来金色星星，菲吉系上顺滑的丝带。",
+      "pattern": "Helpful ___ brings ___, and ___ ties a ___.",
+      "focusWord": "helpful · ribbon",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "helpful · ribbon（UFLI L103–108 · A1 Movers）",
+      "knowledge": "老朋友大团圆：小老鼠与菲吉；后缀 -ful（helpful）",
+      "gloss": "乐于助人的",
+      "highlights": [
+        "Helpful",
+        "ribbon"
+      ],
+      "learnItems": [
+        {
+          "word": "helpful",
+          "gloss": "乐于助人的",
+          "image": "images/star-island-parade/words/helpful.webp"
+        },
+        {
+          "word": "ribbon",
+          "gloss": "丝带",
+          "image": "images/star-island-parade/words/ribbon.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p05.webp",
+      "audioEn": "audio/star-island-parade/p05-en.mp3",
+      "phrase": "Helpful Rat brings gold stars, and Figgy ties a silky ribbon.",
+      "phraseZh": "乐于助人的小老鼠抱来金色星星，菲吉系上顺滑的丝带。"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "**Playful** Pup and **cheerful** Frog bounce with **colorful** **balloon**s!",
+      "zh": "爱玩的帕普和欢快的青蛙举着五彩气球蹦蹦跳跳！",
+      "pattern": "Playful ___ and cheerful ___ bounce with ___!",
+      "focusWord": "playful · cheerful · colorful · balloon",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "playful · cheerful · colorful · balloon（UFLI L103–108 · A1 Movers）",
+      "knowledge": "后缀 -ful 集中复现（playful / cheerful / colorful）",
+      "gloss": "爱玩的",
+      "highlights": [
+        "Playful",
+        "cheerful",
+        "colorful",
+        "balloon"
+      ],
+      "learnItems": [
+        {
+          "word": "playful",
+          "gloss": "爱玩的",
+          "image": "images/star-island-parade/words/playful.webp"
+        },
+        {
+          "word": "cheerful",
+          "gloss": "欢快的",
+          "image": "images/star-island-parade/words/cheerful.webp"
+        },
+        {
+          "word": "colorful",
+          "gloss": "五彩的",
+          "image": "images/star-island-parade/words/colorful.webp"
+        },
+        {
+          "word": "balloon",
+          "gloss": "气球",
+          "image": "images/star-island-parade/words/balloon.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p06.webp",
+      "audioEn": "audio/star-island-parade/p06-en.mp3",
+      "phrase": "Playful Pup and cheerful Frog bounce with colorful balloons!",
+      "phraseZh": "爱玩的帕普和欢快的青蛙举着五彩气球蹦蹦跳跳！"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "Crab and Red Tip hang glowing **lantern**s along the wooden arch.",
+      "zh": "小螃蟹和红尾狐沿着木拱门挂起发光的灯笼。",
+      "pattern": "___ hang ___ along the ___.",
+      "focusWord": "lantern",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "lantern（UFLI L103–108 · A1 Movers）",
+      "knowledge": "螃蟹与红尾狐登场合作，十位主角全员到齐",
+      "gloss": "灯笼",
+      "highlights": [
+        "lantern"
+      ],
+      "learnItems": [
+        {
+          "word": "lantern",
+          "gloss": "灯笼",
+          "image": "images/star-island-parade/words/lantern.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p07.webp",
+      "audioEn": "audio/star-island-parade/p07-en.mp3",
+      "phrase": "Crab and Red Tip hang glowing lanterns along the wooden arch.",
+      "phraseZh": "小螃蟹和红尾狐沿着木拱门挂起发光的灯笼。"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "When the music starts, the whole **island** is going to dance!",
+      "zh": "当音乐响起时，整座海岛都会跟着起舞！",
+      "pattern": "When ___, the whole ___ is going to ___!",
+      "focusWord": "island",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "island（UFLI L103–108 · A1 Movers）",
+      "knowledge": "核心语法 when 时间从句 + be going to 复合运用",
+      "gloss": "海岛",
+      "highlights": [
+        "island"
+      ],
+      "learnItems": [
+        {
+          "word": "island",
+          "gloss": "海岛",
+          "image": "images/star-island-parade/words/island.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p08.webp",
+      "audioEn": "audio/star-island-parade/p08-en.mp3",
+      "phrase": "When the music starts, the whole island is going to dance!",
+      "phraseZh": "当音乐响起时，整座海岛都会跟着起舞！"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "Whoosh! A wild sea breeze sweeps across the sunny **island**!",
+      "zh": "呼——！一阵调皮的大海风吹过阳光海岛！",
+      "pattern": "A wild sea breeze sweeps across the ___!",
+      "focusWord": "island",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "island（UFLI L103–108 · A1 Movers）",
+      "knowledge": "突发危机开端：海风突袭",
+      "gloss": "海岛",
+      "highlights": [
+        "island"
+      ],
+      "learnItems": [
+        {
+          "word": "island",
+          "gloss": "海岛",
+          "image": "images/star-island-parade/words/island.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p09.webp",
+      "audioEn": "audio/star-island-parade/p09-en.mp3",
+      "phrase": "Whoosh! A wild sea breeze sweeps across the sunny island!",
+      "phraseZh": "呼——！一阵调皮的大海风吹过阳光海岛！"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "When the gust hits, the **ribbon**s twist and tangle the **balloon**s!",
+      "zh": "当阵风吹来时，丝带拧成一团，把气球都缠住了！",
+      "pattern": "When ___, the ___ twist and tangle the ___!",
+      "focusWord": "ribbon · balloon",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "ribbon · balloon（UFLI L103–108 · A1 Movers）",
+      "knowledge": "when 时间从句复现；危机展现",
+      "gloss": "丝带",
+      "highlights": [
+        "ribbon",
+        "balloon"
+      ],
+      "learnItems": [
+        {
+          "word": "ribbon",
+          "gloss": "丝带",
+          "image": "images/star-island-parade/words/ribbon.webp"
+        },
+        {
+          "word": "balloon",
+          "gloss": "气球",
+          "image": "images/star-island-parade/words/balloon.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p10.webp",
+      "audioEn": "audio/star-island-parade/p10-en.mp3",
+      "phrase": "When the gust hits, the ribbons twist and tangle the balloons!",
+      "phraseZh": "当阵风吹来时，丝带拧成一团，把气球都缠住了！"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "Crash! The float arch tips, and the **rainbow** paint gets scratched!",
+      "zh": "哗啦！花车拱门歪倒了，彩虹漆面也刮花了！",
+      "pattern": "The ___ tips, and the ___ gets scratched!",
+      "focusWord": "rainbow",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "rainbow（UFLI L103–108 · A1 Movers）",
+      "knowledge": "危机升级：拱门倒塌、彩虹漆刮花，需要重建与重涂",
+      "gloss": "彩虹",
+      "highlights": [
+        "rainbow"
+      ],
+      "learnItems": [
+        {
+          "word": "rainbow",
+          "gloss": "彩虹",
+          "image": "images/star-island-parade/words/rainbow.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p11.webp",
+      "audioEn": "audio/star-island-parade/p11-en.mp3",
+      "phrase": "Crash! The float arch tips, and the rainbow paint gets scratched!",
+      "phraseZh": "哗啦！花车拱门歪倒了，彩虹漆面也刮花了！"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "\"Oh no! The **lantern**s fell, and the **parade** starts soon!\"",
+      "zh": "“糟了！灯笼掉了，巡游马上就要开始了！”",
+      "pattern": "The ___ fell, and the ___ starts soon!",
+      "focusWord": "lantern · parade",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "lantern · parade（UFLI L103–108 · A1 Movers）",
+      "knowledge": "时间紧迫感；灯笼与巡游复现",
+      "gloss": "灯笼",
+      "highlights": [
+        "lantern",
+        "parade"
+      ],
+      "learnItems": [
+        {
+          "word": "lantern",
+          "gloss": "灯笼",
+          "image": "images/star-island-parade/words/lantern.webp"
+        },
+        {
+          "word": "parade",
+          "gloss": "巡游",
+          "image": "images/star-island-parade/words/parade.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p12.webp",
+      "audioEn": "audio/star-island-parade/p12-en.mp3",
+      "phrase": "\"Oh no! The lanterns fell, and the parade starts soon!\"",
+      "phraseZh": "“糟了！灯笼掉了，巡游马上就要开始了！”"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "Mia smiles. \"We are going to **rebuild** and **repaint** it together!\"",
+      "zh": "米娅笑了。“我们要一起把它重建并重新涂色！”",
+      "pattern": "We are going to ___ and ___ it together!",
+      "focusWord": "rebuild · repaint",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "rebuild · repaint（UFLI L103–108 · A1 Movers）",
+      "knowledge": "be going to 鼓舞士气；前缀 re-（rebuild / repaint）",
+      "gloss": "重建",
+      "highlights": [
+        "rebuild",
+        "repaint"
+      ],
+      "learnItems": [
+        {
+          "word": "rebuild",
+          "gloss": "重建",
+          "image": "images/star-island-parade/words/rebuild.webp"
+        },
+        {
+          "word": "repaint",
+          "gloss": "重涂",
+          "image": "images/star-island-parade/words/repaint.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p13.webp",
+      "audioEn": "audio/star-island-parade/p13-en.mp3",
+      "phrase": "Mia smiles. \"We are going to rebuild and repaint it together!\"",
+      "phraseZh": "米娅笑了。“我们要一起把它重建并重新涂色！”"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "**Helpful** Crab snaps softly to **untie** every tangled **ribbon** knot!",
+      "zh": "乐于助人的螃蟹轻轻用钳子解开每一个缠住的丝带结！",
+      "pattern": "Helpful ___ snaps softly to untie every ___!",
+      "focusWord": "helpful · untie · ribbon",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "helpful · untie · ribbon（UFLI L103–108 · A1 Movers）",
+      "knowledge": "螃蟹发挥特长；前缀 un-（untie）与后缀 -ful（helpful）",
+      "gloss": "乐于助人的",
+      "highlights": [
+        "Helpful",
+        "untie",
+        "ribbon"
+      ],
+      "learnItems": [
+        {
+          "word": "helpful",
+          "gloss": "乐于助人的",
+          "image": "images/star-island-parade/words/helpful.webp"
+        },
+        {
+          "word": "untie",
+          "gloss": "解开",
+          "image": "images/star-island-parade/words/untie.webp"
+        },
+        {
+          "word": "ribbon",
+          "gloss": "丝带",
+          "image": "images/star-island-parade/words/ribbon.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p14.webp",
+      "audioEn": "audio/star-island-parade/p14-en.mp3",
+      "phrase": "Helpful Crab snaps softly to untie every tangled ribbon knot!",
+      "phraseZh": "乐于助人的螃蟹轻轻用钳子解开每一个缠住的丝带结！"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "Red Tip helps **untie** the **balloon**s so they float high again.",
+      "zh": "红尾狐帮忙解开气球，让它们重新高高飘起来。",
+      "pattern": "___ helps untie the ___ so they float high again.",
+      "focusWord": "untie · balloon",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "untie · balloon（UFLI L103–108 · A1 Movers）",
+      "knowledge": "前缀 un-（untie）复现；团队接力解围",
+      "gloss": "解开",
+      "highlights": [
+        "untie",
+        "balloon"
+      ],
+      "learnItems": [
+        {
+          "word": "untie",
+          "gloss": "解开",
+          "image": "images/star-island-parade/words/untie.webp"
+        },
+        {
+          "word": "balloon",
+          "gloss": "气球",
+          "image": "images/star-island-parade/words/balloon.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p15.webp",
+      "audioEn": "audio/star-island-parade/p15-en.mp3",
+      "phrase": "Red Tip helps untie the balloons so they float high again.",
+      "phraseZh": "红尾狐帮忙解开气球，让它们重新高高飘起来。"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "Ben and Cap **rebuild** the float arch stronger and taller!",
+      "zh": "本和帽帽把花车拱门重建得更结实、更高大！",
+      "pattern": "___ rebuild the ___ stronger and taller!",
+      "focusWord": "rebuild",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "rebuild（UFLI L103–108 · A1 Movers）",
+      "knowledge": "前缀 re-（rebuild）复现 + 比较级 stronger and taller 回调",
+      "gloss": "重建",
+      "highlights": [
+        "rebuild"
+      ],
+      "learnItems": [
+        {
+          "word": "rebuild",
+          "gloss": "重建",
+          "image": "images/star-island-parade/words/rebuild.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p16.webp",
+      "audioEn": "audio/star-island-parade/p16-en.mp3",
+      "phrase": "Ben and Cap rebuild the float arch stronger and taller!",
+      "phraseZh": "本和帽帽把花车拱门重建得更结实、更高大！"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "Figgy and Rat **repaint** the **rainbow** with **colorful** stripes!",
+      "zh": "菲吉和小老鼠用五彩条纹把彩虹重新涂得亮闪闪！",
+      "pattern": "___ repaint the ___ with ___!",
+      "focusWord": "repaint · rainbow · colorful",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "repaint · rainbow · colorful（UFLI L103–108 · A1 Movers）",
+      "knowledge": "前缀 re-（repaint）与后缀 -ful（colorful）完美结合",
+      "gloss": "重涂",
+      "highlights": [
+        "repaint",
+        "rainbow",
+        "colorful"
+      ],
+      "learnItems": [
+        {
+          "word": "repaint",
+          "gloss": "重涂",
+          "image": "images/star-island-parade/words/repaint.webp"
+        },
+        {
+          "word": "rainbow",
+          "gloss": "彩虹",
+          "image": "images/star-island-parade/words/rainbow.webp"
+        },
+        {
+          "word": "colorful",
+          "gloss": "五彩的",
+          "image": "images/star-island-parade/words/colorful.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p17.webp",
+      "audioEn": "audio/star-island-parade/p17-en.mp3",
+      "phrase": "Figgy and Rat repaint the rainbow with colorful stripes!",
+      "phraseZh": "菲吉和小老鼠用五彩条纹把彩虹重新涂得亮闪闪！"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "**Playful** Pup and Frog **unpack** fresh **lantern**s and new **ribbon**s.",
+      "zh": "爱玩的帕普和青蛙拆出崭新的灯笼和新丝带。",
+      "pattern": "Playful ___ and ___ unpack ___ and ___.",
+      "focusWord": "playful · unpack · lantern · ribbon",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "playful · unpack · lantern · ribbon（UFLI L103–108 · A1 Movers）",
+      "knowledge": "前缀 un-（unpack）与后缀 -ful（playful）复现",
+      "gloss": "爱玩的",
+      "highlights": [
+        "Playful",
+        "unpack",
+        "lantern",
+        "ribbon"
+      ],
+      "learnItems": [
+        {
+          "word": "playful",
+          "gloss": "爱玩的",
+          "image": "images/star-island-parade/words/playful.webp"
+        },
+        {
+          "word": "unpack",
+          "gloss": "打开行李",
+          "image": "images/star-island-parade/words/unpack.webp"
+        },
+        {
+          "word": "lantern",
+          "gloss": "灯笼",
+          "image": "images/star-island-parade/words/lantern.webp"
+        },
+        {
+          "word": "ribbon",
+          "gloss": "丝带",
+          "image": "images/star-island-parade/words/ribbon.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p18.webp",
+      "audioEn": "audio/star-island-parade/p18-en.mp3",
+      "phrase": "Playful Pup and Frog unpack fresh lanterns and new ribbons.",
+      "phraseZh": "爱玩的帕普和青蛙拆出崭新的灯笼和新丝带。"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "When they finish, a real **rainbow** shines above Star **Island**!",
+      "zh": "当他们完工时，一道真正的彩虹闪耀在星词岛上空！",
+      "pattern": "When they finish, a real ___ shines above ___!",
+      "focusWord": "rainbow · island",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "rainbow · island（UFLI L103–108 · A1 Movers）",
+      "knowledge": "when 时间从句高潮呼应；真实彩虹降临",
+      "gloss": "彩虹",
+      "highlights": [
+        "rainbow",
+        "Island"
+      ],
+      "learnItems": [
+        {
+          "word": "rainbow",
+          "gloss": "彩虹",
+          "image": "images/star-island-parade/words/rainbow.webp"
+        },
+        {
+          "word": "island",
+          "gloss": "海岛",
+          "image": "images/star-island-parade/words/island.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p19.webp",
+      "audioEn": "audio/star-island-parade/p19-en.mp3",
+      "phrase": "When they finish, a real rainbow shines above Star Island!",
+      "phraseZh": "当他们完工时，一道真正的彩虹闪耀在星词岛上空！"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Nan smiles and **unlock**s the grand gate. \"Time for the **parade**!\"",
+      "zh": "奶奶微笑着开锁推开广场大门。“大巡游时间到！”",
+      "pattern": "Nan smiles and unlocks the ___.",
+      "focusWord": "unlock · parade",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "unlock · parade（UFLI L103–108 · A1 Movers）",
+      "knowledge": "前缀 un-（unlock）首尾呼应 P02；巡游正式启程",
+      "gloss": "开锁",
+      "highlights": [
+        "unlock",
+        "parade"
+      ],
+      "learnItems": [
+        {
+          "word": "unlock",
+          "gloss": "开锁",
+          "image": "images/star-island-parade/words/unlock.webp"
+        },
+        {
+          "word": "parade",
+          "gloss": "巡游",
+          "image": "images/star-island-parade/words/parade.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p20.webp",
+      "audioEn": "audio/star-island-parade/p20-en.mp3",
+      "phrase": "Nan smiles and unlocks the grand gate. \"Time for the parade!\"",
+      "phraseZh": "奶奶微笑着开锁推开广场大门。“大巡游时间到！”"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "Boom, boom! **Cheerful** music plays as the **colorful** **parade** rolls out!",
+      "zh": "咚咚！欢快的音乐响起，五彩大巡游出发啦！",
+      "pattern": "Cheerful music plays as the ___ rolls out!",
+      "focusWord": "cheerful · colorful · parade",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "cheerful · colorful · parade（UFLI L103–108 · A1 Movers）",
+      "knowledge": "盛大巡游高潮；后缀 -ful 复现",
+      "gloss": "欢快的",
+      "highlights": [
+        "Cheerful",
+        "colorful",
+        "parade"
+      ],
+      "learnItems": [
+        {
+          "word": "cheerful",
+          "gloss": "欢快的",
+          "image": "images/star-island-parade/words/cheerful.webp"
+        },
+        {
+          "word": "colorful",
+          "gloss": "五彩的",
+          "image": "images/star-island-parade/words/colorful.webp"
+        },
+        {
+          "word": "parade",
+          "gloss": "巡游",
+          "image": "images/star-island-parade/words/parade.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p21.webp",
+      "audioEn": "audio/star-island-parade/p21-en.mp3",
+      "phrase": "Boom, boom! Cheerful music plays as the colorful parade rolls out!",
+      "phraseZh": "咚咚！欢快的音乐响起，五彩大巡游出发啦！"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "**Balloon**s bob, **ribbon**s wave, and warm **lantern**s glow softly.",
+      "zh": "气球轻轻晃动，丝带随风飘扬，温暖的灯笼柔柔发光。",
+      "pattern": "___ bob, ___ wave, and ___ glow softly.",
+      "focusWord": "balloon · ribbon · lantern",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "balloon · ribbon · lantern（UFLI L103–108 · A1 Movers）",
+      "knowledge": "排比短句描绘巡游盛景；方式副词 softly 回调",
+      "gloss": "气球",
+      "highlights": [
+        "Balloon",
+        "ribbon",
+        "lantern"
+      ],
+      "learnItems": [
+        {
+          "word": "balloon",
+          "gloss": "气球",
+          "image": "images/star-island-parade/words/balloon.webp"
+        },
+        {
+          "word": "ribbon",
+          "gloss": "丝带",
+          "image": "images/star-island-parade/words/ribbon.webp"
+        },
+        {
+          "word": "lantern",
+          "gloss": "灯笼",
+          "image": "images/star-island-parade/words/lantern.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p22.webp",
+      "audioEn": "audio/star-island-parade/p22-en.mp3",
+      "phrase": "Balloons bob, ribbons wave, and warm lanterns glow softly.",
+      "phraseZh": "气球轻轻晃动，丝带随风飘扬，温暖的灯笼柔柔发光。"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "**Helpful**, **playful**, **cheerful** friends march together under the **rainbow**!",
+      "zh": "乐于助人、爱玩又欢快的好朋友们在彩虹下并肩前行！",
+      "pattern": "Helpful, playful, cheerful friends march together under the ___!",
+      "focusWord": "helpful · playful · cheerful · rainbow",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "helpful · playful · cheerful · rainbow（UFLI L103–108 · A1 Movers）",
+      "knowledge": "后缀 -ful 主题升华；全员十人同框大合照",
+      "gloss": "乐于助人的",
+      "highlights": [
+        "Helpful",
+        "playful",
+        "cheerful",
+        "rainbow"
+      ],
+      "learnItems": [
+        {
+          "word": "helpful",
+          "gloss": "乐于助人的",
+          "image": "images/star-island-parade/words/helpful.webp"
+        },
+        {
+          "word": "playful",
+          "gloss": "爱玩的",
+          "image": "images/star-island-parade/words/playful.webp"
+        },
+        {
+          "word": "cheerful",
+          "gloss": "欢快的",
+          "image": "images/star-island-parade/words/cheerful.webp"
+        },
+        {
+          "word": "rainbow",
+          "gloss": "彩虹",
+          "image": "images/star-island-parade/words/rainbow.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p23.webp",
+      "audioEn": "audio/star-island-parade/p23-en.mp3",
+      "phrase": "Helpful, playful, cheerful friends march together under the rainbow!",
+      "phraseZh": "乐于助人、爱玩又欢快的好朋友们在彩虹下并肩前行！"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "We are going to keep reading on Star **Island**! Hooray!",
+      "zh": "我们要继续在星词岛快乐阅读！万岁！",
+      "pattern": "We are going to keep reading on ___!",
+      "focusWord": "island",
+      "focusNote": "UFLI L103–108 · A1 Movers",
+      "focusRaw": "island（UFLI L103–108 · A1 Movers）",
+      "knowledge": "第二季圆满收官寄语；be going to 展望未来阅读之旅",
+      "gloss": "海岛",
+      "highlights": [
+        "Island"
+      ],
+      "learnItems": [
+        {
+          "word": "island",
+          "gloss": "海岛",
+          "image": "images/star-island-parade/words/island.webp"
+        }
+      ],
+      "image": "images/star-island-parade/p24.webp",
+      "audioEn": "audio/star-island-parade/p24-en.mp3",
+      "phrase": "We are going to keep reading on Star Island! Hooray!",
+      "phraseZh": "我们要继续在星词岛快乐阅读！万岁！"
+    }
+  ],
+  "summarySkipWords": []
+}

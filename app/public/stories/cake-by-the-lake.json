@@ -1,0 +1,809 @@
+{
+  "id": "cake-by-the-lake",
+  "title": "Cake by the Lake!",
+  "titleZh": "湖畔蛋糕派对！",
+  "version": "v1",
+  "label": "故事 10",
+  "scene": "阳光明媚的蓝色湖畔与奶奶花园木屋（白色木篱笆大门、高大翠绿松树、温馨烘焙小厨房、湖畔花园餐桌、黄色小滑梯与草地）→ 湖边骑车放风筝与捉迷藏 → 松树挂风筝巧救援 → 湖畔生日蛋糕派对（白天 / 描边软陶）",
+  "structure": "骑车去蓝湖畔为奶奶庆生，穿过大门与松树受到奶奶微笑挥手迎接 → 一起在厨房烘焙生日蛋糕（操练 ___ likes baking / Do you like ___? Yes, I do. / No, I don't. / some，用青柠和葡萄装饰）→ 烤好蛋糕后到湖畔草地玩游戏：本骑车放风筝掠过湖浪、米娅滑滑梯、帕普玩躲猫猫 → 突发事件：大风把风筝吹挂在高松树枝上，本急停自行车犯难 → 温暖协作：不再躲藏的小狗帕普汪汪示警，发现风筝线垂在黄滑梯上方，米娅安全爬上滑梯梯子解救风筝 → 温暖收尾：奶奶从大门挥手喊大家吃蛋糕，湖畔围坐分享青柠葡萄蛋糕，满载微笑与挥手告别",
+  "notes": "篇幅：24 页 · 每页英文 9–12 词、≤ 68 字符 · 一般现在时与对话并列短句 · 画面不写字 · 新课标 UFLI L54–55 × Cambridge Pre A1 Starters",
+  "source": "stories/cake-by-the-lake.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "Nan lives by a blue **lake**. Mia, Ben, and Pup visit!",
+      "zh": "奶奶住在蓝色的湖边。米娅、本和帕普来看她啦！",
+      "pattern": "Nan lives by a ___.",
+      "focusWord": "lake",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "lake（UFLI L54–55 · Starters）",
+      "knowledge": "开篇定场景；视觉词 live（lives）；Magic E 长元音 a_e（lake）",
+      "gloss": "湖",
+      "highlights": [
+        "lake"
+      ],
+      "learnItems": [
+        {
+          "word": "lake",
+          "gloss": "湖",
+          "image": "images/cake-by-the-lake/words/lake.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p01.webp",
+      "audioEn": "audio/cake-by-the-lake/p01-en.mp3",
+      "phrase": "Nan lives by a blue lake. Mia, Ben, and Pup visit!",
+      "phraseZh": "奶奶住在蓝色的湖边。米娅、本和帕普来看她啦！"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "Ben rides his red **bike** past a tall green **pine**.",
+      "zh": "本骑着红自行车经过一棵高大的绿松树。",
+      "pattern": "Ben rides his ___ past a ___.",
+      "focusWord": "bike · pine",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "bike · pine（UFLI L54–55 · Starters）",
+      "knowledge": "Magic E 长元音 i_e（bike / pine）；伏笔高松树",
+      "gloss": "自行车",
+      "highlights": [
+        "bike",
+        "pine"
+      ],
+      "learnItems": [
+        {
+          "word": "bike",
+          "gloss": "自行车",
+          "image": "images/cake-by-the-lake/words/bike.webp"
+        },
+        {
+          "word": "pine",
+          "gloss": "松树",
+          "image": "images/cake-by-the-lake/words/pine.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p02.webp",
+      "audioEn": "audio/cake-by-the-lake/p02-en.mp3",
+      "phrase": "Ben rides his red bike past a tall green pine.",
+      "phraseZh": "本骑着红自行车经过一棵高大的绿松树。"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "Nan stands by the white **gate** with a big **smile**.",
+      "zh": "奶奶带着大大的微笑站在白色大门旁。",
+      "pattern": "Nan stands by the ___ with a big ___.",
+      "focusWord": "gate · smile",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "gate · smile（UFLI L54–55 · Starters）",
+      "knowledge": "a_e（gate）与 i_e（smile）同页对比；奶奶温暖出场",
+      "gloss": "大门",
+      "highlights": [
+        "gate",
+        "smile"
+      ],
+      "learnItems": [
+        {
+          "word": "gate",
+          "gloss": "大门",
+          "image": "images/cake-by-the-lake/words/gate.webp"
+        },
+        {
+          "word": "smile",
+          "gloss": "微笑",
+          "image": "images/cake-by-the-lake/words/smile.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p03.webp",
+      "audioEn": "audio/cake-by-the-lake/p03-en.mp3",
+      "phrase": "Nan stands by the white gate with a big smile.",
+      "phraseZh": "奶奶带着大大的微笑站在白色大门旁。"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "Nan gives a warm **wave**. \"Come in! Happy birthday, Nan!\"",
+      "zh": "奶奶热情地挥挥手。“快进来吧！”“奶奶生日快乐！”",
+      "pattern": "Nan gives a warm ___.",
+      "focusWord": "wave",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "wave（UFLI L54–55 · Starters）",
+      "knowledge": "视觉词 give / come；点明庆生目标；Magic E a_e（wave）",
+      "gloss": "挥手",
+      "highlights": [
+        "wave"
+      ],
+      "learnItems": [
+        {
+          "word": "wave",
+          "gloss": "挥手",
+          "image": "images/cake-by-the-lake/words/wave.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p04.webp",
+      "audioEn": "audio/cake-by-the-lake/p04-en.mp3",
+      "phrase": "Nan gives a warm wave. \"Come in! Happy birthday, Nan!\"",
+      "phraseZh": "奶奶热情地挥挥手。“快进来吧！”“奶奶生日快乐！”"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "\"Nan likes baking! Let's **bake** a birthday **cake**!\" says Mia.",
+      "zh": "“奶奶喜欢烘焙！我们来烤一个生日蛋糕吧！”米娅说。",
+      "pattern": "___ likes baking! Let's bake a ___!",
+      "focusWord": "bake · cake",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "bake · cake（UFLI L54–55 · Starters）",
+      "knowledge": "核心句型 ___ likes + V-ing（likes baking）；a_e 词族韵脚 bake / cake",
+      "gloss": "烘焙",
+      "highlights": [
+        "bake",
+        "cake"
+      ],
+      "learnItems": [
+        {
+          "word": "bake",
+          "gloss": "烘焙",
+          "image": "images/cake-by-the-lake/words/bake.webp"
+        },
+        {
+          "word": "cake",
+          "gloss": "蛋糕",
+          "image": "images/cake-by-the-lake/words/cake.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p05.webp",
+      "audioEn": "audio/cake-by-the-lake/p05-en.mp3",
+      "phrase": "\"Nan likes baking! Let's bake a birthday cake!\" says Mia.",
+      "phraseZh": "“奶奶喜欢烘焙！我们来烤一个生日蛋糕吧！”米娅说。"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "\"Do you like **grape**s, Ben?\" \"Yes, I do! Add some **grape**s!\"",
+      "zh": "“本，你喜欢葡萄吗？”“是的，我喜欢！加一些葡萄吧！”",
+      "pattern": "Do you like ___? Yes, I do!",
+      "focusWord": "grape",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "grape（UFLI L54–55 · Starters）",
+      "knowledge": "核心问答 Do you like ___? Yes, I do!；视觉词 do / some；辅音连缀 + a_e（grape）",
+      "gloss": "葡萄",
+      "highlights": [
+        "grape",
+        "grape"
+      ],
+      "learnItems": [
+        {
+          "word": "grape",
+          "gloss": "葡萄",
+          "image": "images/cake-by-the-lake/words/grape.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p06.webp",
+      "audioEn": "audio/cake-by-the-lake/p06-en.mp3",
+      "phrase": "\"Do you like grapes, Ben?\" \"Yes, I do! Add some grapes!\"",
+      "phraseZh": "“本，你喜欢葡萄吗？”“是的，我喜欢！加一些葡萄吧！”"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "\"Do you like **lime**, Ben?\" \"No, I don't! Nan likes **lime**!\"",
+      "zh": "“本，你喜欢青柠吗？”“不，我不喜欢！奶奶喜欢青柠！”",
+      "pattern": "Do you like ___? No, I don't! ___ likes ___.",
+      "focusWord": "lime",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "lime（UFLI L54–55 · Starters）",
+      "knowledge": "完整呈现否定回答 No, I don't! 与第三人称 likes；Magic E i_e（lime）",
+      "gloss": "青柠",
+      "highlights": [
+        "lime",
+        "lime"
+      ],
+      "learnItems": [
+        {
+          "word": "lime",
+          "gloss": "青柠",
+          "image": "images/cake-by-the-lake/words/lime.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p07.webp",
+      "audioEn": "audio/cake-by-the-lake/p07-en.mp3",
+      "phrase": "\"Do you like lime, Ben?\" \"No, I don't! Nan likes lime!\"",
+      "phraseZh": "“本，你喜欢青柠吗？”“不，我不喜欢！奶奶喜欢青柠！”"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "They **bake** a sweet **cake** and set it on a big **plate**.",
+      "zh": "他们烤出香甜的蛋糕，把它放在一个大盘子上。",
+      "pattern": "They bake a ___ and set it on a ___.",
+      "focusWord": "bake · cake · plate",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "bake · cake · plate（UFLI L54–55 · Starters）",
+      "knowledge": "a_e 三词集中复现（bake / cake / plate）；蛋糕完成准备开玩",
+      "gloss": "烘焙",
+      "highlights": [
+        "bake",
+        "cake",
+        "plate"
+      ],
+      "learnItems": [
+        {
+          "word": "bake",
+          "gloss": "烘焙",
+          "image": "images/cake-by-the-lake/words/bake.webp"
+        },
+        {
+          "word": "cake",
+          "gloss": "蛋糕",
+          "image": "images/cake-by-the-lake/words/cake.webp"
+        },
+        {
+          "word": "plate",
+          "gloss": "盘子",
+          "image": "images/cake-by-the-lake/words/plate.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p08.webp",
+      "audioEn": "audio/cake-by-the-lake/p08-en.mp3",
+      "phrase": "They bake a sweet cake and set it on a big plate.",
+      "phraseZh": "他们烤出香甜的蛋糕，把它放在一个大盘子上。"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "\"Now let's play a **game** by the **lake**!\" says Ben.",
+      "zh": "“现在我们到湖边玩游戏吧！”本说。",
+      "pattern": "Let's play a ___ by the ___!",
+      "focusWord": "game · lake",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "game · lake（UFLI L54–55 · Starters）",
+      "knowledge": "场景自然切到户外草地；Magic E a_e（game / lake）",
+      "gloss": "游戏",
+      "highlights": [
+        "game",
+        "lake"
+      ],
+      "learnItems": [
+        {
+          "word": "game",
+          "gloss": "游戏",
+          "image": "images/cake-by-the-lake/words/game.webp"
+        },
+        {
+          "word": "lake",
+          "gloss": "湖",
+          "image": "images/cake-by-the-lake/words/lake.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p09.webp",
+      "audioEn": "audio/cake-by-the-lake/p09-en.mp3",
+      "phrase": "\"Now let's play a game by the lake!\" says Ben.",
+      "phraseZh": "“现在我们到湖边玩游戏吧！”本说。"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "Ben likes riding his **bike** and flying his bright **kite**.",
+      "zh": "本喜欢骑他的自行车，还喜欢放亮丽的风筝。",
+      "pattern": "___ likes riding his ___ and flying his ___.",
+      "focusWord": "bike · kite",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "bike · kite（UFLI L54–55 · Starters）",
+      "knowledge": "巩固 ___ likes doing 并列短语；i_e 韵脚 bike / kite",
+      "gloss": "自行车",
+      "highlights": [
+        "bike",
+        "kite"
+      ],
+      "learnItems": [
+        {
+          "word": "bike",
+          "gloss": "自行车",
+          "image": "images/cake-by-the-lake/words/bike.webp"
+        },
+        {
+          "word": "kite",
+          "gloss": "风筝",
+          "image": "images/cake-by-the-lake/words/kite.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p10.webp",
+      "audioEn": "audio/cake-by-the-lake/p10-en.mp3",
+      "phrase": "Ben likes riding his bike and flying his bright kite.",
+      "phraseZh": "本喜欢骑他的自行车，还喜欢放亮丽的风筝。"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "The bright **kite** dips over each sparkling **lake** **wave**.",
+      "zh": "亮丽的风筝在闪闪发亮的湖浪上方轻轻掠过。",
+      "pattern": "The ___ dips over each ___.",
+      "focusWord": "kite · lake · wave",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "kite · lake · wave（UFLI L54–55 · Starters）",
+      "knowledge": "拓展 wave 词义（从 P04 挥手自然过渡到湖面波浪）；i_e / a_e 交织",
+      "gloss": "风筝",
+      "highlights": [
+        "kite",
+        "lake",
+        "wave"
+      ],
+      "learnItems": [
+        {
+          "word": "kite",
+          "gloss": "风筝",
+          "image": "images/cake-by-the-lake/words/kite.webp"
+        },
+        {
+          "word": "lake",
+          "gloss": "湖",
+          "image": "images/cake-by-the-lake/words/lake.webp"
+        },
+        {
+          "word": "wave",
+          "gloss": "挥手",
+          "image": "images/cake-by-the-lake/words/wave.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p11.webp",
+      "audioEn": "audio/cake-by-the-lake/p11-en.mp3",
+      "phrase": "The bright kite dips over each sparkling lake wave.",
+      "phraseZh": "亮丽的风筝在闪闪发亮的湖浪上方轻轻掠过。"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "Mia likes the tall **slide**! Pup likes a **hide** **game**!",
+      "zh": "米娅喜欢高高的滑梯！帕普喜欢捉迷藏游戏！",
+      "pattern": "___ likes the ___! ___ likes a ___!",
+      "focusWord": "slide · hide · game",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "slide · hide · game（UFLI L54–55 · Starters）",
+      "knowledge": "核心句型 ___ likes + 名词；i_e 韵脚 slide / hide",
+      "gloss": "滑梯",
+      "highlights": [
+        "slide",
+        "hide",
+        "game"
+      ],
+      "learnItems": [
+        {
+          "word": "slide",
+          "gloss": "滑梯",
+          "image": "images/cake-by-the-lake/words/slide.webp"
+        },
+        {
+          "word": "hide",
+          "gloss": "躲藏",
+          "image": "images/cake-by-the-lake/words/hide.webp"
+        },
+        {
+          "word": "game",
+          "gloss": "游戏",
+          "image": "images/cake-by-the-lake/words/game.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p12.webp",
+      "audioEn": "audio/cake-by-the-lake/p12-en.mp3",
+      "phrase": "Mia likes the tall slide! Pup likes a hide game!",
+      "phraseZh": "米娅喜欢高高的滑梯！帕普喜欢捉迷藏游戏！"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "Pup zips down the **slide** and runs to **hide** by a **pine**.",
+      "zh": "帕普嗖地滑下滑梯，跑去躲在一棵松树后面。",
+      "pattern": "Pup zips down the ___ and runs to ___ by a ___.",
+      "focusWord": "slide · hide · pine",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "slide · hide · pine（UFLI L54–55 · Starters）",
+      "knowledge": "i_e 三词连动（slide / hide / pine）；帕普躲到松树边埋下救援伏笔",
+      "gloss": "滑梯",
+      "highlights": [
+        "slide",
+        "hide",
+        "pine"
+      ],
+      "learnItems": [
+        {
+          "word": "slide",
+          "gloss": "滑梯",
+          "image": "images/cake-by-the-lake/words/slide.webp"
+        },
+        {
+          "word": "hide",
+          "gloss": "躲藏",
+          "image": "images/cake-by-the-lake/words/hide.webp"
+        },
+        {
+          "word": "pine",
+          "gloss": "松树",
+          "image": "images/cake-by-the-lake/words/pine.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p13.webp",
+      "audioEn": "audio/cake-by-the-lake/p13-en.mp3",
+      "phrase": "Pup zips down the slide and runs to hide by a pine.",
+      "phraseZh": "帕普嗖地滑下滑梯，跑去躲在一棵松树后面。"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "Whoosh! A big gust pulls Ben's **kite** into the tall **pine**!",
+      "zh": "呼——！一阵大风把本的风筝吹进了高松树里！",
+      "pattern": "A big gust pulls ___ into the ___!",
+      "focusWord": "kite · pine",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "kite · pine（UFLI L54–55 · Starters）",
+      "knowledge": "突发事件：风筝挂上高松树；复现 kite / pine",
+      "gloss": "风筝",
+      "highlights": [
+        "kite",
+        "pine"
+      ],
+      "learnItems": [
+        {
+          "word": "kite",
+          "gloss": "风筝",
+          "image": "images/cake-by-the-lake/words/kite.webp"
+        },
+        {
+          "word": "pine",
+          "gloss": "松树",
+          "image": "images/cake-by-the-lake/words/pine.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p14.webp",
+      "audioEn": "audio/cake-by-the-lake/p14-en.mp3",
+      "phrase": "Whoosh! A big gust pulls Ben's kite into the tall pine!",
+      "phraseZh": "呼——！一阵大风把本的风筝吹进了高松树里！"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "\"Oh no! My **kite** is stuck!\" Ben stops his **bike** fast.",
+      "zh": "“糟了！我的风筝卡住了！”本赶紧停下自行车。",
+      "pattern": "My ___ is stuck!",
+      "focusWord": "kite · bike",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "kite · bike（UFLI L54–55 · Starters）",
+      "knowledge": "挫折时刻：大树太高够不到；复现 i_e 韵脚 kite / bike",
+      "gloss": "风筝",
+      "highlights": [
+        "kite",
+        "bike"
+      ],
+      "learnItems": [
+        {
+          "word": "kite",
+          "gloss": "风筝",
+          "image": "images/cake-by-the-lake/words/kite.webp"
+        },
+        {
+          "word": "bike",
+          "gloss": "自行车",
+          "image": "images/cake-by-the-lake/words/bike.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p15.webp",
+      "audioEn": "audio/cake-by-the-lake/p15-en.mp3",
+      "phrase": "\"Oh no! My kite is stuck!\" Ben stops his bike fast.",
+      "phraseZh": "“糟了！我的风筝卡住了！”本赶紧停下自行车。"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "Pup does not **hide** now! Pup barks near the tall **slide**.",
+      "zh": "帕普现在不躲藏了！它在高高的滑梯旁汪汪叫起来。",
+      "pattern": "Pup does not ___ now!",
+      "focusWord": "hide · slide",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "hide · slide（UFLI L54–55 · Starters）",
+      "knowledge": "视觉词 does；小狗放弃躲猫猫主动示警，展现机灵与忠诚",
+      "gloss": "躲藏",
+      "highlights": [
+        "hide",
+        "slide"
+      ],
+      "learnItems": [
+        {
+          "word": "hide",
+          "gloss": "躲藏",
+          "image": "images/cake-by-the-lake/words/hide.webp"
+        },
+        {
+          "word": "slide",
+          "gloss": "滑梯",
+          "image": "images/cake-by-the-lake/words/slide.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p16.webp",
+      "audioEn": "audio/cake-by-the-lake/p16-en.mp3",
+      "phrase": "Pup does not hide now! Pup barks near the tall slide.",
+      "phraseZh": "帕普现在不躲藏了！它在高高的滑梯旁汪汪叫起来。"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "Look! The **kite** string hangs right over the yellow **slide**!",
+      "zh": "快看！风筝线刚好垂在黄色滑梯的正上方！",
+      "pattern": "The ___ string hangs right over the ___!",
+      "focusWord": "kite · slide",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "kite · slide（UFLI L54–55 · Starters）",
+      "knowledge": "巧妙解题线索揭晓；复现 kite / slide",
+      "gloss": "风筝",
+      "highlights": [
+        "kite",
+        "slide"
+      ],
+      "learnItems": [
+        {
+          "word": "kite",
+          "gloss": "风筝",
+          "image": "images/cake-by-the-lake/words/kite.webp"
+        },
+        {
+          "word": "slide",
+          "gloss": "滑梯",
+          "image": "images/cake-by-the-lake/words/slide.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p17.webp",
+      "audioEn": "audio/cake-by-the-lake/p17-en.mp3",
+      "phrase": "Look! The kite string hangs right over the yellow slide!",
+      "phraseZh": "快看！风筝线刚好垂在黄色滑梯的正上方！"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "Mia climbs up safely and pulls. The **kite** glides free!",
+      "zh": "米娅稳稳爬上滑梯轻轻一拉，风筝顺顺滑了出来！",
+      "pattern": "Mia climbs up and pulls. The ___ glides free!",
+      "focusWord": "kite",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "kite（UFLI L54–55 · Starters）",
+      "knowledge": "协作救援高潮，安全又机智地拿回风筝",
+      "gloss": "风筝",
+      "highlights": [
+        "kite"
+      ],
+      "learnItems": [
+        {
+          "word": "kite",
+          "gloss": "风筝",
+          "image": "images/cake-by-the-lake/words/kite.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p18.webp",
+      "audioEn": "audio/cake-by-the-lake/p18-en.mp3",
+      "phrase": "Mia climbs up safely and pulls. The kite glides free!",
+      "phraseZh": "米娅稳稳爬上滑梯轻轻一拉，风筝顺顺滑了出来！"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "Ben **smile**s wide! \"Good boy, Pup! You win this **game**!\"",
+      "zh": "本露出大大的微笑！“好孩子帕普！这场游戏你赢啦！”",
+      "pattern": "Ben smiles wide! You win this ___!",
+      "focusWord": "smile · game",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "smile · game（UFLI L54–55 · Starters）",
+      "knowledge": "温暖夸奖小狗英雄；动词第三人称单数 smiles；复现 smile / game",
+      "gloss": "微笑",
+      "highlights": [
+        "smile",
+        "game"
+      ],
+      "learnItems": [
+        {
+          "word": "smile",
+          "gloss": "微笑",
+          "image": "images/cake-by-the-lake/words/smile.webp"
+        },
+        {
+          "word": "game",
+          "gloss": "游戏",
+          "image": "images/cake-by-the-lake/words/game.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p19.webp",
+      "audioEn": "audio/cake-by-the-lake/p19-en.mp3",
+      "phrase": "Ben smiles wide! \"Good boy, Pup! You win this game!\"",
+      "phraseZh": "本露出大大的微笑！“好孩子帕普！这场游戏你赢啦！”"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Nan **wave**s from the **gate**. \"Come have some **cake** now!\"",
+      "zh": "奶奶从大门边挥挥手。“快来吃些蛋糕吧！”",
+      "pattern": "Nan waves from the ___. Come have some ___!",
+      "focusWord": "wave · gate · cake",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "wave · gate · cake（UFLI L54–55 · Starters）",
+      "knowledge": "视觉词 come / have / some；呼应 P03/P04 大门挥手，切入生日派对高潮",
+      "gloss": "挥手",
+      "highlights": [
+        "wave",
+        "gate",
+        "cake"
+      ],
+      "learnItems": [
+        {
+          "word": "wave",
+          "gloss": "挥手",
+          "image": "images/cake-by-the-lake/words/wave.webp"
+        },
+        {
+          "word": "gate",
+          "gloss": "大门",
+          "image": "images/cake-by-the-lake/words/gate.webp"
+        },
+        {
+          "word": "cake",
+          "gloss": "蛋糕",
+          "image": "images/cake-by-the-lake/words/cake.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p20.webp",
+      "audioEn": "audio/cake-by-the-lake/p20-en.mp3",
+      "phrase": "Nan waves from the gate. \"Come have some cake now!\"",
+      "phraseZh": "奶奶从大门边挥挥手。“快来吃些蛋糕吧！”"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "They sit by the **lake** with a **plate** of **cake** and **grape**s.",
+      "zh": "大家坐在湖边，面前摆着盛满蛋糕和葡萄的大盘子。",
+      "pattern": "They sit by the ___ with a ___ of ___.",
+      "focusWord": "lake · plate · cake · grape",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "lake · plate · cake · grape（UFLI L54–55 · Starters）",
+      "knowledge": "a_e 四词大汇聚（lake / plate / cake / grape），点题 Cake by the Lake!",
+      "gloss": "湖",
+      "highlights": [
+        "lake",
+        "plate",
+        "cake",
+        "grape"
+      ],
+      "learnItems": [
+        {
+          "word": "lake",
+          "gloss": "湖",
+          "image": "images/cake-by-the-lake/words/lake.webp"
+        },
+        {
+          "word": "plate",
+          "gloss": "盘子",
+          "image": "images/cake-by-the-lake/words/plate.webp"
+        },
+        {
+          "word": "cake",
+          "gloss": "蛋糕",
+          "image": "images/cake-by-the-lake/words/cake.webp"
+        },
+        {
+          "word": "grape",
+          "gloss": "葡萄",
+          "image": "images/cake-by-the-lake/words/grape.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p21.webp",
+      "audioEn": "audio/cake-by-the-lake/p21-en.mp3",
+      "phrase": "They sit by the lake with a plate of cake and grapes.",
+      "phraseZh": "大家坐在湖边，面前摆着盛满蛋糕和葡萄的大盘子。"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "\"Do you like **lime** **cake**, Mia?\" \"Yes, I do! So yummy!\"",
+      "zh": "“米娅，你喜欢青柠蛋糕吗？”“是的，我喜欢！太好吃啦！”",
+      "pattern": "Do you like ___? Yes, I do!",
+      "focusWord": "lime · cake",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "lime · cake（UFLI L54–55 · Starters）",
+      "knowledge": "复现核心问答 Do you like ___? Yes, I do!；呼应 P07 青柠口味",
+      "gloss": "青柠",
+      "highlights": [
+        "lime",
+        "cake"
+      ],
+      "learnItems": [
+        {
+          "word": "lime",
+          "gloss": "青柠",
+          "image": "images/cake-by-the-lake/words/lime.webp"
+        },
+        {
+          "word": "cake",
+          "gloss": "蛋糕",
+          "image": "images/cake-by-the-lake/words/cake.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p22.webp",
+      "audioEn": "audio/cake-by-the-lake/p22-en.mp3",
+      "phrase": "\"Do you like lime cake, Mia?\" \"Yes, I do! So yummy!\"",
+      "phraseZh": "“米娅，你喜欢青柠蛋糕吗？”“是的，我喜欢！太好吃啦！”"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "Nan gives everyone a **plate** with **cake** and a warm **smile**.",
+      "zh": "奶奶带着温暖的微笑，给每个人都递上一盘蛋糕。",
+      "pattern": "Nan gives everyone a ___ with ___ and a ___.",
+      "focusWord": "plate · cake · smile",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "plate · cake · smile（UFLI L54–55 · Starters）",
+      "knowledge": "视觉词 give（gives）；温馨分享时刻，复现 plate / cake / smile",
+      "gloss": "盘子",
+      "highlights": [
+        "plate",
+        "cake",
+        "smile"
+      ],
+      "learnItems": [
+        {
+          "word": "plate",
+          "gloss": "盘子",
+          "image": "images/cake-by-the-lake/words/plate.webp"
+        },
+        {
+          "word": "cake",
+          "gloss": "蛋糕",
+          "image": "images/cake-by-the-lake/words/cake.webp"
+        },
+        {
+          "word": "smile",
+          "gloss": "微笑",
+          "image": "images/cake-by-the-lake/words/smile.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p23.webp",
+      "audioEn": "audio/cake-by-the-lake/p23-en.mp3",
+      "phrase": "Nan gives everyone a plate with cake and a warm smile.",
+      "phraseZh": "奶奶带着温暖的微笑，给每个人都递上一盘蛋糕。"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "They **wave** by the sunny **lake** and **pine**s. What a day!",
+      "zh": "他们在阳光蓝湖与松树旁开心地挥手。多美好的一天！",
+      "pattern": "They wave by the ___ and ___.",
+      "focusWord": "wave · lake · pine",
+      "focusNote": "UFLI L54–55 · Starters",
+      "focusRaw": "wave · lake · pine（UFLI L54–55 · Starters）",
+      "knowledge": "首尾呼应 P01/P02/P04 湖泊、松树与挥手，温暖圆满收官",
+      "gloss": "挥手",
+      "highlights": [
+        "wave",
+        "lake",
+        "pine"
+      ],
+      "learnItems": [
+        {
+          "word": "wave",
+          "gloss": "挥手",
+          "image": "images/cake-by-the-lake/words/wave.webp"
+        },
+        {
+          "word": "lake",
+          "gloss": "湖",
+          "image": "images/cake-by-the-lake/words/lake.webp"
+        },
+        {
+          "word": "pine",
+          "gloss": "松树",
+          "image": "images/cake-by-the-lake/words/pine.webp"
+        }
+      ],
+      "image": "images/cake-by-the-lake/p24.webp",
+      "audioEn": "audio/cake-by-the-lake/p24-en.mp3",
+      "phrase": "They wave by the sunny lake and pines. What a day!",
+      "phraseZh": "他们在阳光蓝湖与松树旁开心地挥手。多美好的一天！"
+    }
+  ],
+  "summarySkipWords": []
+}

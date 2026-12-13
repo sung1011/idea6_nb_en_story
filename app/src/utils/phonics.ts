@@ -6,6 +6,7 @@ const MULTI_GRAPHEMES = [
   'tch',
   'dge',
   'igh',
+  'ore',
   'sh',
   'ch',
   'th',
@@ -14,12 +15,19 @@ const MULTI_GRAPHEMES = [
   'ck',
   'ng',
   'qu',
+  'kn',
+  'wr',
+  'mb',
   'ee',
   'ea',
   'oo',
   'oa',
   'ai',
   'ay',
+  'ie',
+  'ui',
+  'ue',
+  'ew',
   'oi',
   'oy',
   'ou',
@@ -52,9 +60,13 @@ export function segmentPhonics(raw: string): string[] {
   const parts: string[] = []
   let i = 0
   while (i < clean.length) {
-    // Keep final "ce" / "ge" / "se" / "ve" together when preceded by a consonant or vowel
+    // Keep final "ce" / "ge" / "se" / "ve" / "le" together when preceded by a consonant or vowel
     const rem = clean.slice(i)
-    if (rem.length === 2 && /^(ce|ge|ve|le)$/.test(rem) && i > 0) {
+    if (rem === 'nge' && i > 0) {
+      parts.push('n', 'ge')
+      break
+    }
+    if (rem.length === 2 && /^(ce|ge|se|ve|le)$/.test(rem) && i > 0) {
       parts.push(rem)
       break
     }
