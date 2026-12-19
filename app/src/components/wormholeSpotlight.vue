@@ -3,15 +3,15 @@ import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import hashes from 'virtual:media-manifest'
 import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
-import type { LearnItem, Story } from '@/types/story'
+import type { LearnItem } from '@/types/story'
 import { playCorrectChime, playWrongWood } from '@/utils/correctChime'
-import { recordGameWin, recordWordHit, recordWordMiss } from '@/utils/mastery'
+import { recordGameWin, recordWordHit, recordWordMiss, useWordOnlyMode } from '@/utils/mastery'
 import { mediaUrl } from '@/utils/mediaUrl'
+import { loadStoryWordPool } from '@/utils/storyWordPool'
 import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
 import { pickPraiseLine } from '@/utils/praiseLine'
 import {
   SPOTLIGHT_MIN_WORDS,
-  collectWordCards,
   makeSpotlightRound,
   type SpotlightQuestion,
 } from '@/utils/wormholeSpotlight'
@@ -85,9 +85,7 @@ const veilStyle = computed(() => {
   }
 })
 
-function storiesUrl(file: string) {
-  return `${import.meta.env.BASE_URL}stories/${file}`
-}
+const { wordOnly } = useWordOnlyMode()
 
 function stopAudio() {
   if (audio) {
@@ -296,11 +294,9 @@ function endPointer(event: PointerEvent) {
 
 onMounted(async () => {
   try {
-    const response = await fetch(storiesUrl(`${props.storyId}.json`))
-    if (!response.ok) throw new Error(`Failed to load story (${response.status})`)
-    const story = (await response.json()) as Story
-    storyTitle.value = story.title || ''
-    const cards = collectWordCards(story)
+    const loaded = await loadStoryWordPool(props.storyId)
+    storyTitle.value = loaded.title || ''
+    const cards = loaded.items
     if (cards.length < SPOTLIGHT_MIN_WORDS) {
       error.value = 'Need at least 3 word cards to play.'
       return
@@ -414,13 +410,20 @@ onUnmounted(() => {
           :data-word="card.word"
           :style="{ left: `${card.left}%`, top: `${card.top}%` }"
         >
-          <img :src="mediaUrl(card.image)" :alt="card.word" draggable="false" />
+          <span v-if="wordOnly" class="word-only-face">{{ card.word }}</span>
+          <img v-else :src="mediaUrl(card.image)" :alt="card.word" draggable="false" />
         </div>
         <div class="veil" :style="veilStyle" aria-hidden="true" />
         <div class="beam" aria-hidden="true" />
         <CorrectBurst :tick="burstTick" :text="praise" />
       </div>
-      <p class="hint">Drag the warm flashlight beam · tap the matching picture inside it</p>
+      <p class="hint">
+        {{
+          wordOnly
+            ? 'Drag the warm flashlight beam · tap the matching English word inside it'
+            : 'Drag the warm flashlight beam · tap the matching picture inside it'
+        }}
+      </p>
       <GameWinBanner
         v-if="phase === 'done'"
         sub="Six pictures found in the light."

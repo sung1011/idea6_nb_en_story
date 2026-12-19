@@ -3,10 +3,11 @@ import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import hashes from 'virtual:media-manifest'
 import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
-import type { LearnItem, Story } from '@/types/story'
+import type { LearnItem } from '@/types/story'
 import { playCorrectChime, playWrongWood, warmCorrectChime } from '@/utils/correctChime'
-import { recordGameWin, recordWordHit, recordWordMiss } from '@/utils/mastery'
+import { recordGameWin, recordWordHit, recordWordMiss, useWordOnlyMode } from '@/utils/mastery'
 import { mediaUrl } from '@/utils/mediaUrl'
+import { loadStoryWordPool } from '@/utils/storyWordPool'
 import { pickPraiseLine } from '@/utils/praiseLine'
 import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
 import {
@@ -26,7 +27,6 @@ import {
   type ClawSim,
   type TreasureBody,
 } from '@/utils/subTreasureClaw'
-import { collectWordCards } from '@/utils/wordMatchGarden'
 
 const props = defineProps<{
   storyId: string
@@ -105,9 +105,7 @@ const rigStyle = computed(() => {
   }
 })
 
-function storiesUrl(file: string) {
-  return `${import.meta.env.BASE_URL}stories/${file}`
-}
+const { wordOnly } = useWordOnlyMode()
 
 function pearlLit(index: number) {
   return phase.value === 'done' || index <= caught.value
@@ -334,11 +332,9 @@ onMounted(async () => {
   stopMotionWatch = () => motion.removeEventListener('change', onMotion)
   window.addEventListener('keydown', onKeyDown)
   try {
-    const response = await fetch(storiesUrl(`${props.storyId}.json`))
-    if (!response.ok) throw new Error(`Failed to load story (${response.status})`)
-    const story = (await response.json()) as Story
+    const loaded = await loadStoryWordPool(props.storyId)
     if (!mounted) return
-    const cards = collectWordCards(story)
+    const cards = loaded.items
     if (!cards.length) {
       error.value = 'Need at least 1 word card to play.'
       return
@@ -432,7 +428,7 @@ onUnmounted(() => {
               />
             </svg>
           </span>
-          <span class="word">{{ targetWord }}</span>
+          <span class="word">{{ wordOnly ? 'Listen' : targetWord }}</span>
         </button>
       </div>
 
@@ -458,7 +454,8 @@ onUnmounted(() => {
           :style="treasureStyle(item)"
         >
           <span class="frame">
-            <img :src="mediaUrl(item.image)" alt="" draggable="false" />
+            <span v-if="wordOnly" class="word-only-face">{{ item.word }}</span>
+            <img v-else :src="mediaUrl(item.image)" alt="" draggable="false" />
           </span>
         </div>
 

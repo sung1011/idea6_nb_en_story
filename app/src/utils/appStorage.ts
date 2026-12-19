@@ -8,6 +8,7 @@ export const AUTO_READ_KEY = `${STORAGE_PREFIX}autoRead`
 export const READ_CHINESE_KEY = `${STORAGE_PREFIX}readChinese`
 export const SFX_ENABLED_KEY = `${STORAGE_PREFIX}sfx`
 export const MASTERY_KEY = `${STORAGE_PREFIX}mastery`
+export const GAME_WORD_ONLY_KEY = `${STORAGE_PREFIX}gameWordOnly`
 export const ZH_VOICE_KEY = `${STORAGE_PREFIX}zhVoice`
 export const DISPLAY_MODE_KEY = `${STORAGE_PREFIX}displayMode`
 export const LEGACY_SHOW_ZH_PREFIX = `${STORAGE_PREFIX}showZh:`

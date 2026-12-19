@@ -145,3 +145,13 @@ export function playPageFlip(): void {
     strike(audio, 587.33, now, 0.04, 'sine', 0.04)
   })
 }
+
+/** Crisp playful pentatonic clay-block pop when placing letter tiles or pattern words. */
+export function playTileTap(step = 0): void {
+  withRunningAudio((audio) => {
+    const scale = [523.25, 587.33, 659.25, 783.99, 880, 1046.5]
+    const freq = scale[Math.abs(step) % scale.length] ?? 587.33
+    const now = audio.currentTime + 0.004
+    strike(audio, freq, now, 0.065, 'triangle', 0.09)
+  })
+}

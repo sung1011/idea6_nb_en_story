@@ -25,7 +25,21 @@
         "a-lot-of-dots",
         "the-big-tug",
         "one-hundred-steps",
-        "mia-can-cook"
+        "mia-can-cook",
+        "camp-by-the-pond",
+        "shop-by-the-ship",
+        "band-on-the-bench",
+        "cake-by-the-lake",
+        "tune-at-home",
+        "prince-on-stage",
+        "sunset-picnic",
+        "sunny-bridge-fair",
+        "stars-at-the-farm",
+        "rain-train-to-the-beach",
+        "moonlight-pie-camp",
+        "crown-at-the-fair",
+        "castle-on-the-cliff",
+        "star-island-parade"
       ]
     },
     {
@@ -39,7 +53,21 @@
         "a-lot-of-dots",
         "the-big-tug",
         "one-hundred-steps",
-        "mia-can-cook"
+        "mia-can-cook",
+        "camp-by-the-pond",
+        "shop-by-the-ship",
+        "band-on-the-bench",
+        "cake-by-the-lake",
+        "tune-at-home",
+        "prince-on-stage",
+        "sunset-picnic",
+        "sunny-bridge-fair",
+        "stars-at-the-farm",
+        "rain-train-to-the-beach",
+        "moonlight-pie-camp",
+        "crown-at-the-fair",
+        "castle-on-the-cliff",
+        "star-island-parade"
       ]
     },
     {
@@ -53,7 +81,21 @@
         "a-lot-of-dots",
         "the-big-tug",
         "one-hundred-steps",
-        "mia-can-cook"
+        "mia-can-cook",
+        "camp-by-the-pond",
+        "shop-by-the-ship",
+        "band-on-the-bench",
+        "cake-by-the-lake",
+        "tune-at-home",
+        "prince-on-stage",
+        "sunset-picnic",
+        "sunny-bridge-fair",
+        "stars-at-the-farm",
+        "rain-train-to-the-beach",
+        "moonlight-pie-camp",
+        "crown-at-the-fair",
+        "castle-on-the-cliff",
+        "star-island-parade"
       ]
     },
     {
@@ -67,7 +109,21 @@
         "a-lot-of-dots",
         "the-big-tug",
         "one-hundred-steps",
-        "mia-can-cook"
+        "mia-can-cook",
+        "camp-by-the-pond",
+        "shop-by-the-ship",
+        "band-on-the-bench",
+        "cake-by-the-lake",
+        "tune-at-home",
+        "prince-on-stage",
+        "sunset-picnic",
+        "sunny-bridge-fair",
+        "stars-at-the-farm",
+        "rain-train-to-the-beach",
+        "moonlight-pie-camp",
+        "crown-at-the-fair",
+        "castle-on-the-cliff",
+        "star-island-parade"
       ]
     },
     {
@@ -81,7 +137,49 @@
         "a-lot-of-dots",
         "the-big-tug",
         "one-hundred-steps",
-        "mia-can-cook"
+        "mia-can-cook",
+        "camp-by-the-pond",
+        "shop-by-the-ship",
+        "band-on-the-bench",
+        "cake-by-the-lake",
+        "tune-at-home",
+        "prince-on-stage",
+        "sunset-picnic",
+        "sunny-bridge-fair",
+        "stars-at-the-farm",
+        "rain-train-to-the-beach",
+        "moonlight-pie-camp",
+        "crown-at-the-fair",
+        "castle-on-the-cliff",
+        "star-island-parade"
+      ]
+    },
+    {
+      "id": "phonics-tile-builder",
+      "title": "Phonics Tile Builder",
+      "titleZh": "软陶拼词工坊",
+      "cover": "games/phonics-tile-builder/img/cover.webp",
+      "openStoryIds": [
+        "flag-in-the-fog",
+        "spot-the-cub",
+        "a-lot-of-dots",
+        "the-big-tug",
+        "one-hundred-steps",
+        "mia-can-cook",
+        "camp-by-the-pond",
+        "shop-by-the-ship",
+        "band-on-the-bench",
+        "cake-by-the-lake",
+        "tune-at-home",
+        "prince-on-stage",
+        "sunset-picnic",
+        "sunny-bridge-fair",
+        "stars-at-the-farm",
+        "rain-train-to-the-beach",
+        "moonlight-pie-camp",
+        "crown-at-the-fair",
+        "castle-on-the-cliff",
+        "star-island-parade"
       ]
     }
   ]

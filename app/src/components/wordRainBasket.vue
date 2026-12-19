@@ -3,13 +3,13 @@ import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import hashes from 'virtual:media-manifest'
 import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
-import type { LearnItem, Story } from '@/types/story'
+import type { LearnItem } from '@/types/story'
 import { playCorrectChime, playWrongWood, warmCorrectChime } from '@/utils/correctChime'
-import { recordGameWin, recordWordHit, recordWordMiss } from '@/utils/mastery'
+import { recordGameWin, recordWordHit, recordWordMiss, useWordOnlyMode } from '@/utils/mastery'
 import { mediaUrl } from '@/utils/mediaUrl'
+import { loadStoryWordPool } from '@/utils/storyWordPool'
 import { pickPraiseLine } from '@/utils/praiseLine'
 import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
-import { collectWordCards } from '@/utils/wordMatchGarden'
 import {
   BASKET_BOTTOM_MARGIN,
   RAIN_ADVANCE_MS,
@@ -93,9 +93,7 @@ function berryLit(index: number) {
   return phase.value === 'done' || index <= questionIndex.value
 }
 
-function storiesUrl(file: string) {
-  return `${import.meta.env.BASE_URL}stories/${file}`
-}
+const { wordOnly } = useWordOnlyMode()
 
 function stopAudio() {
   if (audio) {
@@ -361,11 +359,9 @@ onMounted(async () => {
   window.addEventListener('keyup', onKeyUp)
   window.addEventListener('blur', onBlur)
   try {
-    const response = await fetch(storiesUrl(`${props.storyId}.json`))
-    if (!response.ok) throw new Error(`Failed to load story (${response.status})`)
-    const story = (await response.json()) as Story
+    const loaded = await loadStoryWordPool(props.storyId)
     if (!mounted) return
-    const cards = collectWordCards(story)
+    const cards = loaded.items
     if (!cards.length) {
       error.value = 'Need at least 1 word card to play.'
       return
@@ -463,7 +459,7 @@ onUnmounted(() => {
               />
             </svg>
           </span>
-          <span class="word">{{ targetWord }}</span>
+          <span class="word">{{ wordOnly ? 'Listen' : targetWord }}</span>
         </button>
       </div>
 
@@ -563,7 +559,8 @@ onUnmounted(() => {
             </template>
           </svg>
           <div class="badge" :style="{ '--accent': rainLook(drop.look).shade }">
-            <img :src="mediaUrl(drop.image)" alt="" draggable="false" />
+            <span v-if="wordOnly" class="word-only-face">{{ drop.word }}</span>
+            <img v-else :src="mediaUrl(drop.image)" alt="" draggable="false" />
           </div>
         </div>
 

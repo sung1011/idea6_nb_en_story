@@ -2,23 +2,32 @@
 import { computed, onMounted, ref } from 'vue'
 import type { StoryIndexEntry } from '@/types/storyIndex'
 import { parseGamesIndex, type GameIndexEntry } from '@/types/games'
-import { getGameStars, getStoryTotalStars } from '@/utils/mastery'
+import { getGameStars, getStoryTotalStars, useWordOnlyMode } from '@/utils/mastery'
 import { mediaUrl } from '@/utils/mediaUrl'
+import { REVIEW_STORY_ID } from '@/utils/storyWordPool'
+import LearningReport from './learningReport.vue'
 
 const props = defineProps<{
   storyId: string
+  fallbackStoryId?: string
   stories: StoryIndexEntry[]
 }>()
 
 const emit = defineEmits<{
   back: []
   play: [gameId: string, storyId: string]
+  switchScope: [nextStoryId: string]
 }>()
 
+const { wordOnly, toggle: toggleWordOnly } = useWordOnlyMode()
 const games = ref<GameIndexEntry[]>([])
 const error = ref('')
+const showReport = ref(false)
 
-const story = computed(() => props.stories.find((item) => item.id === props.storyId))
+const isReview = computed(() => props.storyId === REVIEW_STORY_ID)
+const story = computed(() =>
+  props.stories.find((item) => item.id === (isReview.value ? props.fallbackStoryId : props.storyId)),
+)
 
 const openGameIds = computed(() =>
   games.value.filter((item) => isOpen(item)).map((item) => item.id),
@@ -31,11 +40,23 @@ function gamesUrl(file: string) {
 }
 
 function isOpen(game: GameIndexEntry) {
+  if (isReview.value) {
+    // Wormhole Orchard uses chapter-specific phonics hole files; all 6 word-pool games support All-Island Review!
+    return game.id !== 'wormhole-orchard'
+  }
   return game.openStoryIds.includes(props.storyId)
 }
 
 function starsFor(gameId: string) {
   return getGameStars(props.storyId, gameId)
+}
+
+function onToggleScope() {
+  if (isReview.value) {
+    emit('switchScope', props.fallbackStoryId || props.stories[0]?.id || '')
+  } else {
+    emit('switchScope', REVIEW_STORY_ID)
+  }
 }
 
 onMounted(async () => {
@@ -57,16 +78,63 @@ onMounted(async () => {
       </button>
       <div class="titles">
         <h1>Star Word Games</h1>
-        <p v-if="story" class="sub">
+        <p v-if="isReview" class="sub review-sub">
+          All-Island Weak Words<span class="sub-zh"> · 全岛错词复习</span>
+        </p>
+        <p v-else-if="story" class="sub">
           {{ story.title }}<span v-if="story.titleZh" class="sub-zh"> · {{ story.titleZh }}</span>
         </p>
       </div>
-      <div v-if="totalStars.max > 0" class="star-tally" :aria-label="`${totalStars.earned} of ${totalStars.max} stars earned`">
+      <button
+        type="button"
+        class="star-tally tap"
+        :aria-expanded="showReport"
+        aria-label="Open learning report"
+        @click="showReport = !showReport"
+      >
         <span class="tally-ico" aria-hidden="true">★</span>
-        <span>{{ totalStars.earned }}/{{ totalStars.max }}</span>
-      </div>
-      <span v-else class="spacer" aria-hidden="true" />
+        <span>{{ totalStars.earned }}/{{ totalStars.max || 21 }}</span>
+      </button>
     </header>
+
+    <div class="hub-controls">
+      <button
+        type="button"
+        class="ctrl-pill tap"
+        :class="{ active: isReview }"
+        @click="onToggleScope"
+      >
+        {{ isReview ? '🌟 All-Island Review · 全岛错词' : '📚 This Story · 当前绘本' }}
+      </button>
+      <button
+        type="button"
+        class="ctrl-pill tap"
+        :class="{ active: wordOnly }"
+        :aria-pressed="wordOnly"
+        @click="toggleWordOnly"
+      >
+        {{ wordOnly ? '🔤 Word Only · 脱图进阶' : '🖼️ Pictures · 看图模式' }}
+      </button>
+      <button
+        type="button"
+        class="ctrl-pill tap"
+        :class="{ active: showReport }"
+        @click="showReport = !showReport"
+      >
+        📊 Report · 成长报告
+      </button>
+    </div>
+
+    <div v-if="showReport" class="report-drawer">
+      <LearningReport
+        @practice-weak="
+          () => {
+            showReport = false
+            emit('switchScope', REVIEW_STORY_ID)
+          }
+        "
+      />
+    </div>
 
     <p v-if="error" class="status error">{{ error }}</p>
     <p v-else-if="!games.length" class="status">Loading games…</p>
@@ -77,7 +145,7 @@ onMounted(async () => {
           class="card tap"
           :class="{ locked: !isOpen(game) }"
           :disabled="!isOpen(game)"
-          :aria-label="isOpen(game) ? game.title : `${game.title}, Coming soon`"
+          :aria-label="isOpen(game) ? game.title : `${game.title}, Story mode only`"
           @click="isOpen(game) && emit('play', game.id, storyId)"
         >
           <span class="cover-wrap">
@@ -95,7 +163,7 @@ onMounted(async () => {
               <span class="title">{{ game.title }}</span>
               <span v-if="game.titleZh" class="zh">{{ game.titleZh }}</span>
             </span>
-            <span v-if="!isOpen(game)" class="badge">Soon</span>
+            <span v-if="!isOpen(game)" class="badge">Story only</span>
             <span v-else class="badge open">▶ Play</span>
           </span>
         </button>
@@ -198,6 +266,51 @@ onMounted(async () => {
   color: #e69d18;
   font-size: 1rem;
   line-height: 1;
+}
+
+.review-sub {
+  color: var(--coral-dark);
+}
+
+.hub-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.ctrl-pill {
+  min-height: 38px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 2px solid var(--outline);
+  background: linear-gradient(180deg, #fffefb 0%, #f8eed8 100%);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 800;
+  box-shadow: 0 2.5px 0 rgba(43, 60, 56, 0.25);
+  transition: transform 90ms ease, background 120ms ease, border-color 120ms ease;
+}
+
+.ctrl-pill:active {
+  transform: translateY(1.5px);
+}
+
+.ctrl-pill.active {
+  border-color: var(--coral-dark);
+  background: linear-gradient(180deg, #fff2ec 0%, #fcd7c8 100%);
+  color: var(--coral-dark);
+}
+
+.report-drawer {
+  margin-bottom: 18px;
+  padding: 16px;
+  border-radius: 22px;
+  border: 2.5px solid var(--outline);
+  background: #fffdf8;
+  box-shadow: 0 4px 0 rgba(43, 60, 56, 0.16);
 }
 
 .status {

@@ -1,7 +1,9 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { mediaUrl } from '@/utils/mediaUrl'
-import { segmentPhonics } from '@/utils/phonics'
+import { phonicsSpeakCue, segmentPhonics } from '@/utils/phonics'
+import { playTileTap } from '@/utils/correctChime'
+import { speakSystemTts } from '@/utils/systemTts'
 
 export type GlossAnchor = Pick<DOMRect, 'top' | 'left' | 'width' | 'height' | 'bottom' | 'right'>
 
@@ -54,6 +56,24 @@ const emit = defineEmits<{
 function onSpeakWord() {
   animateGraphemes()
   emit('speakEn')
+}
+
+function onTapPhoneme(part: string, idx: number) {
+  clearStepTimers()
+  activeGrapheme.value = idx
+  playTileTap(idx)
+  if (typeof window !== 'undefined' && window.speechSynthesis) {
+    const utter = new SpeechSynthesisUtterance(phonicsSpeakCue(part))
+    utter.lang = 'en-US'
+    utter.rate = 0.85
+    utter.pitch = 1.1
+    speakSystemTts(utter)
+  }
+  stepTimers.push(
+    window.setTimeout(() => {
+      if (activeGrapheme.value === idx) activeGrapheme.value = -1
+    }, 360),
+  )
 }
 
 const panelRef = ref<HTMLElement | null>(null)
@@ -167,18 +187,16 @@ onUnmounted(() => {
         </svg>
         <span>{{ heading }}</span>
       </button>
-      <div
-        v-if="graphemes.length > 1"
-        class="phonics"
-        aria-label="Phonics breakdown"
-        @click="onSpeakWord"
-      >
-        <span
+      <div v-if="graphemes.length > 1" class="phonics" aria-label="Tap letters to sound out">
+        <button
           v-for="(part, idx) in graphemes"
           :key="`${part}-${idx}`"
+          type="button"
           class="phoneme"
           :class="{ lit: activeGrapheme === idx }"
-        >{{ part }}</span>
+          :aria-label="`Sound ${part}`"
+          @click.stop="onTapPhoneme(part, idx)"
+        >{{ part }}</button>
       </div>
       <p class="meaning" :class="{ solo: !heading }">{{ body }}</p>
       <button

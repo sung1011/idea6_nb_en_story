@@ -2,7 +2,7 @@
 import { computed, onMounted, onUnmounted, ref, toRef, watch } from 'vue'
 import type { LearnItem, Story, StoryPhrase } from '@/types/story'
 import type { StoryIndexEntry } from '@/types/storyIndex'
-import { playPageFlip } from '@/utils/correctChime'
+import { playPageFlip, playWinFanfare } from '@/utils/correctChime'
 import { markStoryCompleted, recordStoryVisit, recordWordGloss } from '@/utils/mastery'
 import { parseEnSegments } from '@/utils/parseEn'
 import { useStoryProgress } from '@/composables/useStoryProgress'
@@ -14,6 +14,7 @@ import GlossPanel, { type GlossAnchor } from './glossPanel.vue'
 import AppSettings from './appSettings.vue'
 import StorySummary from './storySummary.vue'
 import StorySwitcher from './storySwitcher.vue'
+import EchoRecorder from './echoRecorder.vue'
 
 const props = defineProps<{
   story: Story
@@ -23,6 +24,7 @@ const props = defineProps<{
 const emit = defineEmits<{
   select: [id: string]
   practice: []
+  reviewWeak: []
 }>()
 
 const pageCount = computed(() => props.story.pageCount || props.story.pages.length)
@@ -255,6 +257,7 @@ function goNext() {
     closePanels()
     onSummary.value = true
     markStoryCompleted(props.story.id, pageCount.value)
+    playWinFanfare()
     return
   }
   next()
@@ -431,7 +434,11 @@ onUnmounted(() => {
             </svg>
             <span>Games</span>
           </button>
-          <AppSettings :cache-label="cacheLabel" :cache-fade="cacheFade" />
+          <AppSettings
+            :cache-label="cacheLabel"
+            :cache-fade="cacheFade"
+            @review-weak="emit('reviewWeak')"
+          />
         </div>
       </div>
       <h1>
@@ -513,6 +520,15 @@ onUnmounted(() => {
             :class="{ open: isOpenWord(item.word) }"
             @click="openGloss(item.word, $event)"
           >{{ item.word }}</button>
+          <EchoRecorder
+            :page-key="`${story.id}:${page.id}`"
+            @start-record="
+              () => {
+                cancelAuto()
+                stop()
+              }
+            "
+          />
         </div>
       </section>
     </template>

@@ -3,15 +3,15 @@ import { computed, onMounted, onUnmounted, ref } from 'vue'
 import hashes from 'virtual:media-manifest'
 import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
-import type { LearnItem, Story } from '@/types/story'
+import type { LearnItem } from '@/types/story'
 import { playCorrectChime, playWrongWood } from '@/utils/correctChime'
-import { recordGameWin, recordWordHit, recordWordMiss } from '@/utils/mastery'
+import { recordGameWin, recordWordHit, recordWordMiss, useWordOnlyMode } from '@/utils/mastery'
 import { mediaUrl } from '@/utils/mediaUrl'
+import { loadStoryWordPool } from '@/utils/storyWordPool'
 import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
 import { pickPraiseLine } from '@/utils/praiseLine'
 import {
   WORD_MATCH_MIN_PAIRS,
-  collectWordCards,
   makeGardenTiles,
   pickWordCards,
   type GardenTile,
@@ -56,9 +56,7 @@ const boardStyle = computed(() => {
   return src ? { backgroundImage: `url("${src}")` } : {}
 })
 
-function storiesUrl(file: string) {
-  return `${import.meta.env.BASE_URL}stories/${file}`
-}
+const { wordOnly } = useWordOnlyMode()
 
 function stopAudio() {
   if (audio) {
@@ -205,11 +203,9 @@ function tapTile(tile: GardenTile) {
 
 onMounted(async () => {
   try {
-    const response = await fetch(storiesUrl(`${props.storyId}.json`))
-    if (!response.ok) throw new Error(`Failed to load story (${response.status})`)
-    const story = (await response.json()) as Story
-    storyTitle.value = story.title || ''
-    const cards = collectWordCards(story)
+    const loaded = await loadStoryWordPool(props.storyId)
+    storyTitle.value = loaded.title || ''
+    const cards = loaded.items
     if (cards.length < WORD_MATCH_MIN_PAIRS) {
       error.value = 'Need at least 2 word cards to play.'
       return
@@ -286,13 +282,16 @@ onUnmounted(() => {
               },
             ]"
             :disabled="isCleared(tile.id) || phase === 'done'"
-            :aria-label="tile.kind === 'word' ? `Word ${tile.word}` : `Picture ${tile.word}`"
+            :aria-label="tile.kind === 'word' ? `Word ${tile.word}` : wordOnly && tile.gloss ? `Meaning ${tile.gloss}` : `Picture ${tile.word}`"
             :aria-pressed="isSelected(tile.id)"
             @click="tapTile(tile)"
           >
             <span class="face">
+              <span v-if="tile.kind === 'picture' && wordOnly && tile.gloss" class="word-only-face">
+                {{ tile.gloss }}
+              </span>
               <img
-                v-if="tile.kind === 'picture'"
+                v-else-if="tile.kind === 'picture'"
                 class="art"
                 :src="mediaUrl(tile.image)"
                 :alt="tile.word"
@@ -304,7 +303,13 @@ onUnmounted(() => {
           </button>
         </li>
       </ul>
-      <p class="hint">{{ remaining }} tiles left · tap a word and its matching picture</p>
+      <p class="hint">
+        {{
+          wordOnly
+            ? `${remaining} tiles left · match each English word to its Chinese meaning`
+            : `${remaining} tiles left · tap a word and its matching picture`
+        }}
+      </p>
       <GameWinBanner
         v-if="phase === 'done'"
         sub="Every word found its picture."

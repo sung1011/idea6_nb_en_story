@@ -4,6 +4,7 @@ import StoryReader from './components/storyReader.vue'
 import type { Story } from './types/story'
 import { parseStoryIndex, type StoryIndexEntry } from './types/storyIndex'
 import { SELECTED_STORY_KEY } from './utils/appStorage'
+import { REVIEW_STORY_ID } from './utils/storyWordPool'
 
 const loadPracticeGames = () => import('./components/practiceGames.vue')
 const PracticeGames = defineAsyncComponent(loadPracticeGames)
@@ -13,9 +14,10 @@ const WormholeSpotlight = defineAsyncComponent(() => import('./components/wormho
 const StarSlingshot = defineAsyncComponent(() => import('./components/starSlingshot.vue'))
 const WordRainBasket = defineAsyncComponent(() => import('./components/wordRainBasket.vue'))
 const SubTreasureClaw = defineAsyncComponent(() => import('./components/subTreasureClaw.vue'))
+const PhonicsTileBuilder = defineAsyncComponent(() => import('./components/phonicsTileBuilder.vue'))
 
 type Mode = 'story' | 'practice'
-type PracticeView = 'games' | 'orchard' | 'garden' | 'spotlight' | 'slingshot' | 'basket' | 'claw'
+type PracticeView = 'games' | 'orchard' | 'garden' | 'spotlight' | 'slingshot' | 'basket' | 'claw' | 'tiles'
 
 const GAME_ID_TO_VIEW: Record<string, Exclude<PracticeView, 'games'>> = {
   'wormhole-orchard': 'orchard',
@@ -24,6 +26,7 @@ const GAME_ID_TO_VIEW: Record<string, Exclude<PracticeView, 'games'>> = {
   'star-slingshot': 'slingshot',
   'word-rain-basket': 'basket',
   'sub-treasure-claw': 'claw',
+  'phonics-tile-builder': 'tiles',
 }
 
 const VIEW_TO_GAME_ID: Record<Exclude<PracticeView, 'games'>, string> = {
@@ -33,6 +36,7 @@ const VIEW_TO_GAME_ID: Record<Exclude<PracticeView, 'games'>, string> = {
   slingshot: 'star-slingshot',
   basket: 'word-rain-basket',
   claw: 'sub-treasure-claw',
+  tiles: 'phonics-tile-builder',
 }
 
 const catalog = ref<StoryIndexEntry[]>([])
@@ -59,7 +63,9 @@ function pickStoryId(entries: StoryIndexEntry[], wanted: string | null) {
 function buildLocationUrl(): string {
   const url = new URL(window.location.href)
   const currentStoryId =
-    mode.value === 'practice' ? practiceStoryId.value || story.value?.id : story.value?.id
+    mode.value === 'practice'
+      ? activeGameStoryId.value || practiceStoryId.value || story.value?.id
+      : story.value?.id
   url.search = ''
   if (currentStoryId) {
     url.searchParams.set('story', currentStoryId)
@@ -132,6 +138,14 @@ function openPractice() {
   pushNavState()
 }
 
+function openWeakReview() {
+  practiceStoryId.value = REVIEW_STORY_ID
+  activeGameStoryId.value = ''
+  practiceView.value = 'games'
+  mode.value = 'practice'
+  pushNavState()
+}
+
 function backToStory() {
   mode.value = 'story'
   practiceView.value = 'games'
@@ -162,20 +176,22 @@ async function syncFromLocation(entries: StoryIndexEntry[], isInitial = false) {
   const queryView = params.get('view')
   const queryGame = params.get('game')
   const saved = localStorage.getItem(SELECTED_STORY_KEY)
-  const targetStory = pickStoryId(entries, queryStory || saved)
+  const isReviewParam = queryStory === REVIEW_STORY_ID
+  const targetStory = pickStoryId(entries, isReviewParam ? saved : queryStory || saved)
 
   if (!story.value || story.value.id !== targetStory) {
     await openStory(targetStory, !isInitial)
   }
 
+  const practiceTarget = isReviewParam ? REVIEW_STORY_ID : targetStory
   const mappedGame = queryGame ? GAME_ID_TO_VIEW[queryGame] : undefined
   if (mappedGame) {
-    practiceStoryId.value = targetStory
-    activeGameStoryId.value = targetStory
+    practiceStoryId.value = practiceTarget
+    activeGameStoryId.value = practiceTarget
     practiceView.value = mappedGame
     mode.value = 'practice'
   } else if (queryView === 'games') {
-    practiceStoryId.value = targetStory
+    practiceStoryId.value = practiceTarget
     activeGameStoryId.value = ''
     practiceView.value = 'games'
     mode.value = 'practice'
@@ -240,9 +256,11 @@ onUnmounted(() => {
       <PracticeGames
         v-if="practiceView === 'games'"
         :story-id="practiceStoryId"
+        :fallback-story-id="story?.id || catalog[0]?.id || ''"
         :stories="catalog"
         @back="backToStory"
         @play="playGame"
+        @switch-scope="(nextId) => (practiceStoryId = nextId)"
       />
       <WormholeOrchard
         v-else-if="practiceView === 'orchard'"
@@ -274,6 +292,11 @@ onUnmounted(() => {
         :story-id="activeGameStoryId"
         @back="backFromGame"
       />
+      <PhonicsTileBuilder
+        v-else-if="practiceView === 'tiles'"
+        :story-id="activeGameStoryId"
+        @back="backFromGame"
+      />
     </template>
     <div v-else-if="!story" class="loading-box" role="status" aria-live="polite">
       <span class="loading-star" aria-hidden="true">★</span>
@@ -286,6 +309,7 @@ onUnmounted(() => {
       :stories="catalog"
       @select="selectStory"
       @practice="openPractice"
+      @review-weak="openWeakReview"
     />
   </main>
 </template>

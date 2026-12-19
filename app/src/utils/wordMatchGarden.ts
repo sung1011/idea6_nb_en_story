@@ -11,6 +11,7 @@ export interface GardenTile {
   word: string
   kind: GardenTileKind
   image: string
+  gloss: string
 }
 
 export function collectWordCards(story: Story): LearnItem[] {
@@ -51,8 +52,9 @@ export function makeGardenTiles(items: LearnItem[]): GardenTile[] {
   const tiles: GardenTile[] = []
   for (const item of items) {
     const image = item.image || ''
-    tiles.push({ id: `word:${item.word}`, word: item.word, kind: 'word', image })
-    tiles.push({ id: `picture:${item.word}`, word: item.word, kind: 'picture', image })
+    const gloss = item.gloss || ''
+    tiles.push({ id: `word:${item.word}`, word: item.word, kind: 'word', image, gloss })
+    tiles.push({ id: `picture:${item.word}`, word: item.word, kind: 'picture', image, gloss })
   }
   return shuffleList(tiles)
 }

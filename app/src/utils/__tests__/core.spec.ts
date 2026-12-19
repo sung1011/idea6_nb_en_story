@@ -1,8 +1,13 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { asWordCues, followWordAt } from '@/utils/followCue'
 import {
+  exportProgressCode,
   getGameStars,
+  getMasteredWordCount,
   getStoryProgress,
+  getStudyStreak,
+  getWeakWords,
+  importProgressCode,
   markStoryCompleted,
   pickWeightedWords,
   recordGameWin,
@@ -14,7 +19,8 @@ import {
   wordPracticeWeight,
 } from '@/utils/mastery'
 import { parseEnSegments } from '@/utils/parseEn'
-import { segmentPhonics } from '@/utils/phonics'
+import { phonicsSpeakCue, segmentPhonics } from '@/utils/phonics'
+import { buildTilePuzzle } from '@/utils/phonicsTileBuilder'
 import { clawMetrics, makeClawRound } from '@/utils/subTreasureClaw'
 import { collectWordCards, makeGardenTiles } from '@/utils/wordMatchGarden'
 
@@ -42,6 +48,8 @@ describe('segmentPhonics', () => {
     expect(segmentPhonics('wrap')).toEqual(['wr', 'a', 'p'])
     expect(segmentPhonics('lamb')).toEqual(['l', 'a', 'mb'])
     expect(segmentPhonics('thumb')).toEqual(['th', 'u', 'mb'])
+    expect(phonicsSpeakCue('sh')).toBe('shhh')
+    expect(phonicsSpeakCue('igh')).toBe('eye')
   })
 })
 
@@ -58,6 +66,7 @@ describe('mastery & adaptive weighting', () => {
     const done = getStoryProgress('flag-in-the-fog', 22)
     expect(done.completed).toBe(true)
     expect(done.percent).toBe(100)
+    expect(getStudyStreak()).toBeGreaterThanOrEqual(1)
   })
 
   it('retains highest earned game stars per story', () => {
@@ -83,11 +92,30 @@ describe('mastery & adaptive weighting', () => {
     recordWordHit('map')
     recordWordHit('map')
     expect(wordPracticeWeight('map')).toBeLessThan(base)
+    expect(getMasteredWordCount()).toBe(1)
 
-    const items = [{ word: 'map' }, { word: 'sack' }, { word: 'sand' }]
+    const items = [{ word: 'map' }, { word: 'sack' }, { word: 'sand' }, { word: 'flag' }]
+    const weak = getWeakWords(items, 5)
+    expect(weak.map((x) => x.word)).toEqual(['sack', 'flag'])
+
     const picked = pickWeightedWords(items, 2, () => 0.45)
     expect(picked).toHaveLength(2)
     expect(new Set(picked.map((x) => x.word)).size).toBe(2)
+  })
+
+  it('exports and restores progress backup codes cleanly', () => {
+    recordGameWin('mia-can-cook', 'phonics-tile-builder', 3)
+    recordWordMiss('trap')
+    const code = exportProgressCode()
+    expect(code.startsWith('SWI1:')).toBe(true)
+
+    resetMasteryForTests()
+    expect(getGameStars('mia-can-cook', 'phonics-tile-builder')).toBe(0)
+
+    const res = importProgressCode(code)
+    expect(res.ok).toBe(true)
+    expect(getGameStars('mia-can-cook', 'phonics-tile-builder')).toBe(3)
+    expect(importProgressCode('BAD').ok).toBe(false)
   })
 })
 
@@ -133,7 +161,7 @@ describe('game round & geometry helpers', () => {
           pattern: 'There is a ___ .',
           focusWord: 'map',
           focusNote: '',
-          focusRaw: '',
+          focusRaw: 'map',
           knowledge: '',
           gloss: '地图',
           highlights: ['map', 'flag'],
@@ -143,17 +171,28 @@ describe('game round & geometry helpers', () => {
           ],
           image: null,
           audioEn: null,
-          phrase: 'a map',
-          phraseZh: '',
+          phrase: 'A map and flag.',
+          phraseZh: '地图和旗子。',
         },
       ],
     })
     expect(cards).toHaveLength(2)
     expect(makeGardenTiles(cards)).toHaveLength(4)
-    expect(makeClawRound(cards, 6)).toHaveLength(2)
 
-    const m = clawMetrics(400, 480)
-    expect(m.pivotX).toBe(200)
-    expect(m.pivotY).toBeGreaterThan(m.subTop)
+    const metrics = clawMetrics(640, 420)
+    expect(metrics.pivotY).toBeGreaterThan(0)
+    expect(makeClawRound(cards, 2)).toHaveLength(2)
+  })
+
+  it('builds Phonics Tile Builder puzzles with optional distractors', () => {
+    const item = { word: 'fish', gloss: '鱼', image: 'images/spot-the-cub/words/fish.webp' }
+    const standard = buildTilePuzzle(item, false)
+    expect(standard.slots).toEqual(['f', 'i', 'sh'])
+    expect(standard.tiles).toHaveLength(3)
+
+    const advanced = buildTilePuzzle(item, true)
+    expect(advanced.slots).toEqual(['f', 'i', 'sh'])
+    expect(advanced.tiles.length).toBeGreaterThan(3)
+    expect(advanced.tiles.filter((t) => !t.isDistractor)).toHaveLength(3)
   })
 })

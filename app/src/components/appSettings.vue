@@ -13,8 +13,9 @@ import {
   type AddToHomeKind,
 } from '@/utils/addToHome'
 import VersionRow from './versionRow.vue'
+import LearningReport from './learningReport.vue'
 
-type SettingsTab = 'general' | 'version' | 'gm'
+type SettingsTab = 'general' | 'progress' | 'version' | 'gm'
 
 const FLASH_MS = 2000
 
@@ -36,6 +37,15 @@ defineProps<{
   cacheLabel?: string
   cacheFade?: boolean
 }>()
+
+const emit = defineEmits<{
+  reviewWeak: []
+}>()
+
+function onPracticeWeak() {
+  close()
+  emit('reviewWeak')
+}
 
 function onVoiceInput(event: Event) {
   const value = Number((event.target as HTMLInputElement).value)
@@ -176,6 +186,15 @@ onUnmounted(() => {
         <button
           type="button"
           role="tab"
+          :aria-selected="tab === 'progress'"
+          :class="{ active: tab === 'progress' }"
+          @click="tab = 'progress'"
+        >
+          Report
+        </button>
+        <button
+          type="button"
+          role="tab"
           :aria-selected="tab === 'version'"
           :class="{ active: tab === 'version' }"
           @click="tab = 'version'"
@@ -282,6 +301,10 @@ onUnmounted(() => {
             >+</button>
           </div>
         </div>
+      </div>
+
+      <div v-else-if="tab === 'progress'" class="pane" role="tabpanel">
+        <LearningReport @practice-weak="onPracticeWeak" />
       </div>
 
       <div v-else-if="tab === 'version'" class="pane" role="tabpanel">

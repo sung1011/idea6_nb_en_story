@@ -425,6 +425,27 @@ export function usePageSpeech(page: Ref<StoryPage | undefined>) {
     systemSpeak(spoken, lang, token, done, 1, true)
   }
 
+  function phraseSlug(text: string): string {
+    return text
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '')
+      .slice(0, 56)
+  }
+
+  function phraseAudioSrc(spokenEn: string): string {
+    const slug = phraseSlug(spokenEn)
+    if (slug) {
+      const rel = `audio/phrases/${slug}.mp3`
+      if (hashes[rel]) return mediaUrl(rel)
+    }
+    const current = page.value
+    if (current?.audioEn && plainSpeakText(current.en).toLowerCase() === spokenEn.toLowerCase()) {
+      return mediaUrl(current.audioEn)
+    }
+    return wordAudioSrc(spokenEn)
+  }
+
   function playPhrase(en: string, zh?: string | null) {
     const spokenEn = plainSpeakText(en)
     if (!spokenEn) return
@@ -448,6 +469,11 @@ export function usePageSpeech(page: Ref<StoryPage | undefined>) {
         if (seq !== token) return
         systemSpeak(spokenZh, 'zh', token, done, 1, true)
       }, PHRASE_GAP_MS)
+    }
+    const src = phraseAudioSrc(spokenEn)
+    if (src) {
+      playFile(src, spokenEn, 'en', token, afterEn, 1)
+      return
     }
     systemSpeak(spokenEn, 'en', token, afterEn, 1, true)
   }
