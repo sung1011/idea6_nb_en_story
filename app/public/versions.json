@@ -1,5 +1,11 @@
 [
   {
+    "id": "v0.6.102",
+    "version": "0.6.102",
+    "date": "2026-12-19",
+    "summary": "P2 architecture & quality upgrade: extracted shared useGameSession composable across all 6 word games, decomposed StoryReader into useReaderNav and useGlossPopover, added 3-story LRU offline cache pruning to protect mobile Safari storage quotas across 20 stories, expanded Vitest coverage across all game engines and cache/nav utilities, and added automated Playwright E2E smoke tests."
+  },
+  {
     "id": "v0.6.101",
     "version": "0.6.101",
     "date": "2026-12-19",

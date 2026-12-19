@@ -1,15 +1,12 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
-import hashes from 'virtual:media-manifest'
 import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
+import { useGameSession } from '@/composables/useGameSession'
 import type { LearnItem } from '@/types/story'
-import { playCorrectChime, playWrongWood, warmCorrectChime } from '@/utils/correctChime'
-import { recordGameWin, recordWordHit, recordWordMiss, useWordOnlyMode } from '@/utils/mastery'
+import { warmCorrectChime } from '@/utils/correctChime'
 import { mediaUrl } from '@/utils/mediaUrl'
 import { loadStoryWordPool } from '@/utils/storyWordPool'
-import { pickPraiseLine } from '@/utils/praiseLine'
-import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
 import {
   CLAW_ADVANCE_MS,
   beginClawTarget,
@@ -46,19 +43,26 @@ const questionIndex = ref(0)
 const phase = ref<Phase>('play')
 const treasures = ref<TreasureBody[]>([])
 const bits = ref<BubbleBit[]>([])
-const burstTick = ref(0)
-const praise = ref('')
 const caught = ref(0)
-const mistakes = ref(0)
-const earnedStars = ref(3)
 const angle = ref(0)
 const rope = ref(48)
 const holding = ref(false)
 const box = ref<ClawMetrics | null>(null)
 const stageRef = ref<HTMLElement | null>(null)
 
-let audio: HTMLAudioElement | null = null
-let uttering: SpeechSynthesisUtterance | null = null
+const {
+  burstTick,
+  praise,
+  earnedStars,
+  wordOnly,
+  playWordAudio,
+  stopAudio,
+  celebrateHit,
+  recordMiss,
+  completeGame,
+  resetSession,
+} = useGameSession('sub-treasure-claw', { threeStarMax: 1, twoStarMax: 3 })
+
 let advanceTimer: ReturnType<typeof setTimeout> | null = null
 let resizeObserver: ResizeObserver | null = null
 let sim: ClawSim | null = null
@@ -105,54 +109,12 @@ const rigStyle = computed(() => {
   }
 })
 
-const { wordOnly } = useWordOnlyMode()
-
 function pearlLit(index: number) {
   return phase.value === 'done' || index <= caught.value
 }
 
 function pearlKind(index: number) {
   return index % 2 === 0 ? 'shell' : 'pearl'
-}
-
-function stopAudio() {
-  if (audio) {
-    audio.pause()
-    audio = null
-  }
-  resetSystemTts()
-  uttering = null
-}
-
-function speakFallback(word: string) {
-  if (!mounted || !window.speechSynthesis) return
-  const utter = new SpeechSynthesisUtterance(word)
-  utter.lang = 'en-US'
-  utter.rate = 1
-  utter.pitch = 1
-  uttering = utter
-  speakSystemTts(utter, () => uttering === utter)
-}
-
-function playWordAudio(word: string) {
-  stopAudio()
-  const key = word.trim().toLowerCase()
-  if (!key) return
-  const file = `games/wormhole-orchard/audio/${key}.mp3`
-  if (!hashes[file]) {
-    speakFallback(key)
-    return
-  }
-  const src = mediaUrl(file)
-  if (!src) {
-    speakFallback(key)
-    return
-  }
-  const el = new Audio(src)
-  audio = el
-  void el.play().catch(() => {
-    if (audio === el) speakFallback(key)
-  })
 }
 
 function clearTimers() {
@@ -203,7 +165,7 @@ function beginQuestion() {
 
 function dealRound() {
   clearTimers()
-  stopAudio()
+  resetSession()
   const round = makeClawRound(pool.value)
   if (!round.length) {
     error.value = 'Need at least 1 word card to play.'
@@ -212,10 +174,6 @@ function dealRound() {
   questions.value = round
   questionIndex.value = 0
   caught.value = 0
-  mistakes.value = 0
-  earnedStars.value = 3
-  burstTick.value = 0
-  praise.value = ''
   phase.value = 'play'
   sim = createClawSim(pool.value.map((item) => ({ word: item.word, image: item.image || '' })))
   beginQuestion()
@@ -227,8 +185,7 @@ function goNext() {
     beginQuestion()
     return
   }
-  earnedStars.value = mistakes.value <= 1 ? 3 : mistakes.value <= 3 ? 2 : 1
-  recordGameWin(props.storyId, 'sub-treasure-claw', earnedStars.value)
+  completeGame(props.storyId)
   phase.value = 'done'
   stopAudio()
   publish()
@@ -243,10 +200,7 @@ function onClawEvent(event: ClawEvent) {
   if (!mounted || phase.value === 'done') return
   if (event.type === 'correct') {
     caught.value += 1
-    recordWordHit(event.word)
-    praise.value = pickPraiseLine()
-    burstTick.value += 1
-    playCorrectChime()
+    celebrateHit(event.word)
     if (advanceTimer) clearTimeout(advanceTimer)
     advanceTimer = setTimeout(() => {
       if (mounted) goNext()
@@ -254,9 +208,7 @@ function onClawEvent(event: ClawEvent) {
     return
   }
   if (event.type === 'wrong') {
-    mistakes.value += 1
-    if (targetWord.value) recordWordMiss(targetWord.value)
-    playWrongWood()
+    recordMiss(targetWord.value || undefined)
   }
   if (targetWord.value) playWordAudio(targetWord.value)
 }

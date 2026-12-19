@@ -1,7 +1,7 @@
 {
   "name": "idea6-nb-en-story",
   "private": true,
-  "version": "0.6.101",
+  "version": "0.6.102",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "doctor": "node scripts/storyDoctor.mjs",
+    "smoke": "python3 scripts/smokeTest.py",
     "parse-stories": "node scripts/parseStory.mjs",
     "gen-tts": "node scripts/genStoryTts.mjs",
     "gen-en-timings": "node scripts/genEnTimings.mjs"

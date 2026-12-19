@@ -1,15 +1,12 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
-import hashes from 'virtual:media-manifest'
 import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
+import { useGameSession } from '@/composables/useGameSession'
 import type { LearnItem } from '@/types/story'
-import { playCorrectChime, playWrongWood, warmCorrectChime } from '@/utils/correctChime'
-import { recordGameWin, recordWordHit, recordWordMiss, useWordOnlyMode } from '@/utils/mastery'
+import { warmCorrectChime } from '@/utils/correctChime'
 import { mediaUrl } from '@/utils/mediaUrl'
 import { loadStoryWordPool } from '@/utils/storyWordPool'
-import { pickPraiseLine } from '@/utils/praiseLine'
-import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
 import {
   BASKET_BOTTOM_MARGIN,
   RAIN_ADVANCE_MS,
@@ -45,10 +42,6 @@ const questions = ref<RainCard[]>([])
 const questionIndex = ref(0)
 const phase = ref<Phase>('play')
 const drops = ref<RainDrop[]>([])
-const burstTick = ref(0)
-const praise = ref('')
-const mistakes = ref(0)
-const earnedStars = ref(3)
 const basketX = ref(0)
 const tilt = ref(0)
 const bob = ref(0)
@@ -56,8 +49,19 @@ const dragging = ref(false)
 const box = ref<RainMetrics | null>(null)
 const stageRef = ref<HTMLElement | null>(null)
 
-let audio: HTMLAudioElement | null = null
-let uttering: SpeechSynthesisUtterance | null = null
+const {
+  burstTick,
+  praise,
+  earnedStars,
+  wordOnly,
+  playWordAudio,
+  stopAudio,
+  celebrateHit,
+  recordMiss,
+  completeGame,
+  resetSession,
+} = useGameSession('word-rain-basket', { threeStarMax: 1, twoStarMax: 3 })
+
 let advanceTimer: ReturnType<typeof setTimeout> | null = null
 let resizeObserver: ResizeObserver | null = null
 let pointerId: number | null = null
@@ -91,48 +95,6 @@ function pipKind(index: number) {
 
 function berryLit(index: number) {
   return phase.value === 'done' || index <= questionIndex.value
-}
-
-const { wordOnly } = useWordOnlyMode()
-
-function stopAudio() {
-  if (audio) {
-    audio.pause()
-    audio = null
-  }
-  resetSystemTts()
-  uttering = null
-}
-
-function speakFallback(word: string) {
-  if (!mounted || !window.speechSynthesis) return
-  const utter = new SpeechSynthesisUtterance(word)
-  utter.lang = 'en-US'
-  utter.rate = 1
-  utter.pitch = 1
-  uttering = utter
-  speakSystemTts(utter, () => uttering === utter)
-}
-
-function playWordAudio(word: string) {
-  stopAudio()
-  const key = word.trim().toLowerCase()
-  if (!key) return
-  const file = `games/wormhole-orchard/audio/${key}.mp3`
-  if (!hashes[file]) {
-    speakFallback(key)
-    return
-  }
-  const src = mediaUrl(file)
-  if (!src) {
-    speakFallback(key)
-    return
-  }
-  const el = new Audio(src)
-  audio = el
-  void el.play().catch(() => {
-    if (audio === el) speakFallback(key)
-  })
 }
 
 function clearTimers() {
@@ -182,7 +144,7 @@ function beginQuestion() {
 
 function dealRound() {
   clearTimers()
-  stopAudio()
+  resetSession()
   const round = makeRainRound(pool.value)
   if (!round.length) {
     error.value = 'Need at least 1 word card to play.'
@@ -190,10 +152,6 @@ function dealRound() {
   }
   questions.value = round
   questionIndex.value = 0
-  mistakes.value = 0
-  earnedStars.value = 3
-  burstTick.value = 0
-  praise.value = ''
   sim = createRainSim(
     pool.value.map((item) => ({ word: item.word, image: item.image || '' })),
   )
@@ -206,8 +164,7 @@ function goNext() {
     beginQuestion()
     return
   }
-  earnedStars.value = mistakes.value <= 1 ? 3 : mistakes.value <= 3 ? 2 : 1
-  recordGameWin(props.storyId, 'word-rain-basket', earnedStars.value)
+  completeGame(props.storyId)
   phase.value = 'done'
   stopAudio()
   publish()
@@ -221,10 +178,7 @@ function replay() {
 function onRainEvent(event: RainEvent) {
   if (!mounted) return
   if (event.type === 'correct') {
-    recordWordHit(event.word)
-    praise.value = pickPraiseLine()
-    burstTick.value += 1
-    playCorrectChime()
+    celebrateHit(event.word)
     if (advanceTimer) clearTimeout(advanceTimer)
     advanceTimer = setTimeout(() => {
       if (mounted) goNext()
@@ -232,9 +186,7 @@ function onRainEvent(event: RainEvent) {
     return
   }
   if (event.type === 'wrong') {
-    mistakes.value += 1
-    if (targetWord.value) recordWordMiss(targetWord.value)
-    playWrongWood()
+    recordMiss(targetWord.value || undefined)
   }
   if (targetWord.value) playWordAudio(targetWord.value)
 }

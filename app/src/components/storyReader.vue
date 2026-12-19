@@ -1,16 +1,17 @@
 <script setup lang="ts">
-import { computed, onMounted, onUnmounted, ref, toRef, watch } from 'vue'
+import { computed, onUnmounted, ref, toRef, watch } from 'vue'
 import type { LearnItem, Story, StoryPhrase } from '@/types/story'
 import type { StoryIndexEntry } from '@/types/storyIndex'
-import { playPageFlip, playWinFanfare } from '@/utils/correctChime'
-import { markStoryCompleted, recordStoryVisit, recordWordGloss } from '@/utils/mastery'
+import { markStoryCompleted, recordStoryVisit } from '@/utils/mastery'
 import { parseEnSegments } from '@/utils/parseEn'
 import { useStoryProgress } from '@/composables/useStoryProgress'
 import { usePageSpeech } from '@/composables/usePageSpeech'
 import { useStoryPreload } from '@/composables/useStoryPreload'
 import { useAutoRead } from '@/composables/useAutoRead'
+import { useReaderNav } from '@/composables/useReaderNav'
+import { useGlossPopover } from '@/composables/useGlossPopover'
 import PagePlaceholder from './pagePlaceholder.vue'
-import GlossPanel, { type GlossAnchor } from './glossPanel.vue'
+import GlossPanel from './glossPanel.vue'
 import AppSettings from './appSettings.vue'
 import StorySummary from './storySummary.vue'
 import StorySwitcher from './storySwitcher.vue'
@@ -27,10 +28,10 @@ const emit = defineEmits<{
   reviewWeak: []
 }>()
 
+const storyId = computed(() => props.story.id)
 const pageCount = computed(() => props.story.pageCount || props.story.pages.length)
 const { pageIndex, ready, next, prev, restart } = useStoryProgress(props.story.id, pageCount.value)
 const onSummary = ref(false)
-const turnDir = ref<'next' | 'prev'>('next')
 const { cacheLabel, cacheFade, nextPageLoading } = useStoryPreload(toRef(props, 'story'), pageIndex)
 
 const page = computed(() => {
@@ -110,53 +111,53 @@ const summaryPatterns = computed(() => {
   }
   return list
 })
-const canPrev = computed(() => onSummary.value || pageIndex.value > 1)
-const canNext = computed(() => !onSummary.value)
-const prevEnabled = computed(() => canPrev.value && !pageNarrating.value)
-const nextEnabled = computed(() => canNext.value && !pageNarrating.value)
 const showChinese = computed(() => Boolean(page.value?.zh))
-const openLearn = ref<LearnItem | null>(null)
-const openZh = ref(false)
-const glossAnchor = ref<GlossAnchor | null>(null)
 
-function findLearnItem(word: string): LearnItem | null {
-  const key = word.trim().toLowerCase()
-  return uniqueWords.value.find((item) => item.word.toLowerCase() === key) ?? null
-}
+const {
+  openLearn,
+  openZh,
+  glossAnchor,
+  openGloss,
+  openSummaryWord,
+  closeGloss,
+  closeZh,
+  closePanels,
+  toggleZh,
+  speakPanelEn,
+  speakPanelZh,
+  isOpenWord,
+  hasOpenPanel,
+} = useGlossPopover({
+  uniqueWords,
+  cancelAuto,
+  stopSpeech: stop,
+  playWordThenZh,
+  playZhLine: () => playLine('zh'),
+})
 
-function openGloss(word: string, event: Event) {
-  const item = findLearnItem(word)
-  if (!item) return
-  cancelAuto()
-  openZh.value = false
-  const target = event.currentTarget as HTMLElement | null
-  if (target) glossAnchor.value = target.getBoundingClientRect()
-  openLearn.value = item
-  recordWordGloss(item.word)
-  playWordThenZh(item.word, item.gloss)
-}
-
-function openSummaryWord(item: LearnItem, event: Event) {
-  openGloss(item.word, event)
-}
-
-function closeGloss() {
-  stop()
-  openLearn.value = null
-  if (!openZh.value) glossAnchor.value = null
-}
-
-function closeZh() {
-  openZh.value = false
-  if (!openLearn.value) glossAnchor.value = null
-}
-
-function closePanels() {
-  if (openLearn.value) stop()
-  openLearn.value = null
-  openZh.value = false
-  glossAnchor.value = null
-}
+const {
+  turnDir,
+  prevEnabled,
+  nextEnabled,
+  goRestart,
+  onSwipeStart,
+  onSwipeEnd,
+  onSwipeCancel,
+  onNavHoldStart,
+  onNavHoldClear,
+  onNavClick,
+} = useReaderNav({
+  storyId,
+  pageIndex,
+  pageCount,
+  onSummary,
+  pageNarrating,
+  hasOpenPanel,
+  closePanels,
+  next,
+  prev,
+  restart,
+})
 
 function playEnglish() {
   cancelAuto()
@@ -169,209 +170,11 @@ function onLineTextKey(event: KeyboardEvent) {
   playEnglish()
 }
 
-function toggleZh(event: Event) {
-  event.stopPropagation()
-  cancelAuto()
-  if (openZh.value) {
-    closeZh()
-    return
-  }
-  openLearn.value = null
-  const target = event.currentTarget as HTMLElement | null
-  if (target) glossAnchor.value = target.getBoundingClientRect()
-  openZh.value = true
-  playLine('zh')
-}
-
 function playPagePhrase(item: { phrase?: string; phraseZh?: string }) {
   const spoken = String(item.phrase || '').trim()
   if (!spoken) return
   cancelAuto()
   playPhrase(spoken, item.phraseZh)
-}
-
-function speakPanelEn() {
-  if (!openLearn.value) return
-  cancelAuto()
-  playWordThenZh(openLearn.value.word, openLearn.value.gloss)
-}
-
-function speakPanelZh() {
-  cancelAuto()
-  if (openZh.value) playLine('zh')
-}
-
-function isOpenWord(word: string) {
-  return openLearn.value?.word.toLowerCase() === word.trim().toLowerCase()
-}
-
-function onPointerDown(event: PointerEvent) {
-  if (!openLearn.value && !openZh.value) return
-  const target = event.target as HTMLElement | null
-  if (!target) return
-  if (target.closest('[data-gloss-panel]')) return
-  if (target.closest('.chip.tap, .word-card')) return
-  closePanels()
-}
-
-function onViewportChange() {
-  if (openLearn.value || openZh.value) closePanels()
-}
-
-function onKey(event: KeyboardEvent) {
-  const target = event.target as HTMLElement | null
-  if (target && ['INPUT', 'TEXTAREA'].includes(target.tagName)) return
-  if (document.querySelector('[data-story-switcher-open]')) {
-    if (event.key === 'Escape') closePanels()
-    return
-  }
-  if (event.key === 'Escape' && (openLearn.value || openZh.value)) {
-    event.preventDefault()
-    closePanels()
-    return
-  }
-  if (event.key === 'ArrowRight' || event.key === 'PageDown') {
-    event.preventDefault()
-    if (pageNarrating.value) return
-    goNext()
-  } else if (event.key === 'ArrowLeft' || event.key === 'PageUp') {
-    event.preventDefault()
-    if (pageNarrating.value) return
-    goPrev()
-  } else if (event.key === 'Home') {
-    event.preventDefault()
-    if (pageNarrating.value) return
-    goRestart()
-  } else if (event.key === 'End') {
-    event.preventDefault()
-    if (pageNarrating.value) return
-    goLast()
-  }
-}
-
-function goNext() {
-  if (pageNarrating.value || onSummary.value) return
-  turnDir.value = 'next'
-  playPageFlip()
-  if (pageIndex.value >= pageCount.value) {
-    closePanels()
-    onSummary.value = true
-    markStoryCompleted(props.story.id, pageCount.value)
-    playWinFanfare()
-    return
-  }
-  next()
-}
-
-function goPrev() {
-  if (pageNarrating.value) return
-  turnDir.value = 'prev'
-  if (onSummary.value) {
-    playPageFlip()
-    closePanels()
-    onSummary.value = false
-    return
-  }
-  if (pageIndex.value > 1) playPageFlip()
-  prev()
-}
-
-function goRestart() {
-  if (pageNarrating.value) return
-  turnDir.value = 'prev'
-  playPageFlip()
-  closePanels()
-  onSummary.value = false
-  restart()
-}
-
-function goLast() {
-  if (pageNarrating.value) return
-  turnDir.value = 'next'
-  playPageFlip()
-  closePanels()
-  onSummary.value = false
-  pageIndex.value = pageCount.value
-}
-
-const SWIPE_MIN_X = 48
-const SWIPE_MAX_MS = 700
-let swipeStart: { id: number; x: number; y: number; t: number } | null = null
-
-function onSwipeStart(event: PointerEvent) {
-  if (!event.isPrimary) return
-  if (event.pointerType === 'mouse' && event.button !== 0) return
-  const target = event.target as HTMLElement | null
-  if (target?.closest('button, a, input, [data-gloss-panel]')) return
-  swipeStart = {
-    id: event.pointerId,
-    x: event.clientX,
-    y: event.clientY,
-    t: performance.now(),
-  }
-}
-
-function onSwipeCancel() {
-  swipeStart = null
-}
-
-function onSwipeEnd(event: PointerEvent) {
-  if (!swipeStart || event.pointerId !== swipeStart.id) return
-  const dx = event.clientX - swipeStart.x
-  const dy = event.clientY - swipeStart.y
-  const dt = performance.now() - swipeStart.t
-  swipeStart = null
-  if (dt > SWIPE_MAX_MS) return
-  if (Math.abs(dx) < SWIPE_MIN_X || Math.abs(dx) < Math.abs(dy) * 1.8) return
-  if (pageNarrating.value) return
-  if (dx < 0) goNext()
-  else goPrev()
-}
-
-const NAV_HOLD_MS = 500
-let navHoldTimer: ReturnType<typeof setTimeout> | null = null
-let navHoldConsumed = false
-
-function clearNavHold() {
-  if (navHoldTimer == null) return
-  clearTimeout(navHoldTimer)
-  navHoldTimer = null
-}
-
-function onNavHoldStart(event: PointerEvent, action: 'prev' | 'next') {
-  if (event.button !== 0) return
-  if (pageNarrating.value) return
-  const enabled = action === 'prev' ? canPrev.value : canNext.value
-  if (!enabled) return
-  clearNavHold()
-  navHoldConsumed = false
-  navHoldTimer = setTimeout(() => {
-    navHoldTimer = null
-    if (pageNarrating.value) return
-    const stillEnabled = action === 'prev' ? canPrev.value : canNext.value
-    if (!stillEnabled) return
-    navHoldConsumed = true
-    if (action === 'prev') goRestart()
-    else goLast()
-  }, NAV_HOLD_MS)
-}
-
-function onNavHoldClear() {
-  clearNavHold()
-}
-
-function onNavClick(event: MouseEvent, action: 'prev' | 'next') {
-  if (navHoldConsumed) {
-    event.preventDefault()
-    navHoldConsumed = false
-    return
-  }
-  if (pageNarrating.value) {
-    event.preventDefault()
-    return
-  }
-  if (action === 'prev') goPrev()
-  else goNext()
 }
 
 watch(
@@ -391,19 +194,7 @@ watch(
   { immediate: true },
 )
 
-onMounted(() => {
-  window.addEventListener('keydown', onKey)
-  window.addEventListener('pointerdown', onPointerDown)
-  window.addEventListener('scroll', onViewportChange, true)
-  window.addEventListener('resize', onViewportChange)
-})
-
 onUnmounted(() => {
-  window.removeEventListener('keydown', onKey)
-  window.removeEventListener('pointerdown', onPointerDown)
-  window.removeEventListener('scroll', onViewportChange, true)
-  window.removeEventListener('resize', onViewportChange)
-  clearNavHold()
   stop()
 })
 </script>

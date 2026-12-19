@@ -1,23 +1,11 @@
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, ref } from 'vue'
-import hashes from 'virtual:media-manifest'
 import CorrectBurst from './correctBurst.vue'
 import GameWinBanner from './gameWinBanner.vue'
+import { useGameSession } from '@/composables/useGameSession'
 import type { LearnItem } from '@/types/story'
 import { mediaUrl } from '@/utils/mediaUrl'
-import {
-  playCorrectChime,
-  playTileTap,
-  playWrongWood,
-  warmCorrectChime,
-} from '@/utils/correctChime'
-import {
-  recordGameWin,
-  recordWordHit,
-  recordWordMiss,
-  useWordOnlyMode,
-} from '@/utils/mastery'
-import { pickPraiseLine } from '@/utils/praiseLine'
+import { playTileTap, warmCorrectChime } from '@/utils/correctChime'
 import { loadStoryWordPool } from '@/utils/storyWordPool'
 import {
   TILE_BUILDER_ROUNDS,
@@ -26,7 +14,6 @@ import {
   type TileChoice,
   type TilePuzzle,
 } from '@/utils/phonicsTileBuilder'
-import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
 
 const props = defineProps<{
   storyId: string
@@ -36,7 +23,18 @@ const emit = defineEmits<{
   back: []
 }>()
 
-const { wordOnly } = useWordOnlyMode()
+const {
+  burstTick,
+  praise: burstText,
+  earnedStars,
+  wordOnly,
+  playWordAudio,
+  celebrateHit,
+  recordMiss,
+  completeGame,
+  resetSession,
+} = useGameSession('phonics-tile-builder', { threeStarMax: 1, twoStarMax: 4 })
+
 const loading = ref(true)
 const error = ref('')
 const pool = ref<LearnItem[]>([])
@@ -47,11 +45,7 @@ const placed = ref<TileChoice[]>([])
 const wrongTileId = ref('')
 const solved = ref(false)
 const finished = ref(false)
-const misses = ref(0)
-const burstTick = ref(0)
-const burstText = ref('')
 
-let audio: HTMLAudioElement | null = null
 let advanceTimer = 0
 let wrongTimer = 0
 
@@ -60,65 +54,21 @@ const placedIds = computed(() => new Set(placed.value.map((t) => t.id)))
 const bgSrc = computed(() => mediaUrl('games/phonics-tile-builder/img/bg.webp'))
 const showPictureHint = computed(() => !wordOnly.value || solved.value)
 
-const earnedStars = computed(() => {
-  if (misses.value <= 1) return 3
-  if (misses.value <= 4) return 2
-  return 1
-})
-
-function wordMp3(word: string): string {
-  const key = word.trim().toLowerCase()
-  const rel = `games/wormhole-orchard/audio/${key}.mp3`
-  return hashes[rel] ? mediaUrl(rel) : ''
-}
-
-function stopAudio() {
-  resetSystemTts()
-  if (audio) {
-    audio.pause()
-    audio.currentTime = 0
-  }
-}
-
-function speakWord(word: string) {
-  const clean = word.trim()
-  if (!clean) return
-  stopAudio()
-  const src = wordMp3(clean)
-  if (src) {
-    if (!audio) audio = new Audio()
-    audio.src = src
-    void audio.play().catch(() => {
-      speakFallback(clean)
-    })
-    return
-  }
-  speakFallback(clean)
-}
-
-function speakFallback(word: string) {
-  if (typeof window === 'undefined' || !window.speechSynthesis) return
-  const u = new SpeechSynthesisUtterance(word)
-  u.lang = 'en-US'
-  u.rate = 0.85
-  speakSystemTts(u)
-}
-
 function startRound() {
   if (advanceTimer) {
     window.clearTimeout(advanceTimer)
     advanceTimer = 0
   }
+  resetSession()
   const chosen = pickTileBuilderWords(pool.value, TILE_BUILDER_ROUNDS)
   puzzles.value = chosen.map((item) => buildTilePuzzle(item, wordOnly.value))
   roundIdx.value = 0
   placed.value = []
   solved.value = false
   finished.value = false
-  misses.value = 0
   wrongTileId.value = ''
   if (puzzles.value[0]) {
-    window.setTimeout(() => speakWord(puzzles.value[0]!.word), 240)
+    window.setTimeout(() => playWordAudio(puzzles.value[0]!.word, 0.85), 240)
   }
 }
 
@@ -134,28 +84,23 @@ function onTapTile(tile: TileChoice) {
     playTileTap(placed.value.length - 1)
     if (placed.value.length === puzzle.slots.length) {
       solved.value = true
-      recordWordHit(puzzle.word)
-      playCorrectChime()
-      burstText.value = pickPraiseLine()
-      burstTick.value += 1
-      window.setTimeout(() => speakWord(puzzle.word), 220)
+      celebrateHit(puzzle.word)
+      window.setTimeout(() => playWordAudio(puzzle.word, 0.85), 220)
       advanceTimer = window.setTimeout(() => {
         advanceTimer = 0
         if (roundIdx.value + 1 >= puzzles.value.length) {
+          completeGame(props.storyId)
           finished.value = true
-          recordGameWin(props.storyId, 'phonics-tile-builder', earnedStars.value)
         } else {
           roundIdx.value += 1
           placed.value = []
           solved.value = false
-          if (current.value) speakWord(current.value.word)
+          if (current.value) playWordAudio(current.value.word, 0.85)
         }
       }, 1150)
     }
   } else {
-    misses.value += 1
-    recordWordMiss(puzzle.word)
-    playWrongWood()
+    recordMiss(puzzle.word)
     wrongTileId.value = tile.id
     if (wrongTimer) window.clearTimeout(wrongTimer)
     wrongTimer = window.setTimeout(() => {
@@ -167,7 +112,7 @@ function onTapTile(tile: TileChoice) {
 
 function onReplay() {
   warmCorrectChime()
-  if (current.value) speakWord(current.value.word)
+  if (current.value) playWordAudio(current.value.word, 0.85)
 }
 
 onMounted(async () => {
@@ -188,7 +133,6 @@ onMounted(async () => {
 })
 
 onUnmounted(() => {
-  stopAudio()
   if (advanceTimer) window.clearTimeout(advanceTimer)
   if (wrongTimer) window.clearTimeout(wrongTimer)
 })

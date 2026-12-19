@@ -2,6 +2,7 @@ import { computed, nextTick, onMounted, onUnmounted, ref, watch, type Ref } from
 import hashes from 'virtual:media-manifest'
 import type { Story, StoryPage } from '@/types/story'
 import { mediaUrl } from '@/utils/mediaUrl'
+import { recordAndPruneStoryCache, storyIdFromMediaUrl } from '@/utils/storyCacheLru'
 
 const WARM_CONCURRENCY = 2
 const LOOKAHEAD_PAGES = 2
@@ -13,6 +14,16 @@ const warmedStories = new Set<string>()
 const warmingStories = new Set<string>()
 const cachedUrls = new Set<string>()
 const inflight = new Map<string, Promise<void>>()
+
+function forgetEvictedStories(evicted: string[]) {
+  if (!evicted.length) return
+  const evictSet = new Set(evicted)
+  for (const id of evicted) warmedStories.delete(id)
+  for (const url of [...cachedUrls]) {
+    const owner = storyIdFromMediaUrl(url)
+    if (owner && evictSet.has(owner)) cachedUrls.delete(url)
+  }
+}
 
 function uniqueUrls(urls: Array<string | null | undefined>): string[] {
   const seen = new Set<string>()
@@ -251,6 +262,7 @@ export function useStoryPreload(story: Ref<Story>, pageIndex: Ref<number>) {
     if (!id || cacheSkipped.value || warmedStories.has(id) || warmingStories.has(id) || saveDataOn()) {
       return
     }
+    void recordAndPruneStoryCache(id).then(forgetEvictedStories)
     warmingStories.add(id)
     warmAbort?.abort()
     warmAbort = new AbortController()
@@ -279,7 +291,8 @@ export function useStoryPreload(story: Ref<Story>, pageIndex: Ref<number>) {
 
   watch(
     () => story.value.id,
-    () => {
+    (id) => {
+      if (id) void recordAndPruneStoryCache(id).then(forgetEvictedStories)
       void scanExisting().then(() => {
         if (idleHandle) cancelIdle(idleHandle)
         idleHandle = whenIdle(startWarmup)
@@ -289,6 +302,7 @@ export function useStoryPreload(story: Ref<Story>, pageIndex: Ref<number>) {
 
   onMounted(() => {
     void nextTick(() => {
+      if (story.value.id) void recordAndPruneStoryCache(story.value.id).then(forgetEvictedStories)
       void scanExisting().then(() => {
         idleHandle = whenIdle(startWarmup)
       })

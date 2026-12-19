@@ -1,15 +1,11 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
-import hashes from 'virtual:media-manifest'
 import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
+import { useGameSession } from '@/composables/useGameSession'
 import type { LearnItem } from '@/types/story'
-import { playCorrectChime, playWrongWood } from '@/utils/correctChime'
-import { recordGameWin, recordWordHit, recordWordMiss, useWordOnlyMode } from '@/utils/mastery'
 import { mediaUrl } from '@/utils/mediaUrl'
 import { loadStoryWordPool } from '@/utils/storyWordPool'
-import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
-import { pickPraiseLine } from '@/utils/praiseLine'
 import {
   SPOTLIGHT_MIN_WORDS,
   makeSpotlightRound,
@@ -36,23 +32,29 @@ const questions = ref<SpotlightQuestion[]>([])
 const questionIndex = ref(0)
 const phase = ref<Phase>('play')
 const shakingWord = ref('')
-const burstTick = ref(0)
-const praise = ref('')
 const spot = ref({ x: 0.5, y: 0.42 })
 const stageW = ref(320)
 const stageH = ref(240)
 const dragging = ref(false)
 const itemMisses = ref(0)
-const mistakes = ref(0)
-const earnedStars = ref(3)
+
+const {
+  burstTick,
+  praise,
+  earnedStars,
+  wordOnly,
+  playWordAudio,
+  celebrateHit,
+  recordMiss,
+  completeGame,
+  resetSession,
+} = useGameSession('wormhole-spotlight', { threeStarMax: 1, twoStarMax: 3 })
 
 const stageRef = ref<HTMLElement | null>(null)
 const stageBg = computed(() => mediaUrl('games/wormhole-spotlight/img/bg.webp'))
 
-let audio: HTMLAudioElement | null = null
 let shakeTimer: ReturnType<typeof setTimeout> | null = null
 let advanceTimer: ReturnType<typeof setTimeout> | null = null
-let uttering: SpeechSynthesisUtterance | null = null
 let resizeObserver: ResizeObserver | null = null
 let pointerId: number | null = null
 let startClient = { x: 0, y: 0 }
@@ -84,48 +86,6 @@ const veilStyle = computed(() => {
     maskImage: mask,
   }
 })
-
-const { wordOnly } = useWordOnlyMode()
-
-function stopAudio() {
-  if (audio) {
-    audio.pause()
-    audio = null
-  }
-  resetSystemTts()
-  uttering = null
-}
-
-function speakFallback(word: string) {
-  if (!window.speechSynthesis) return
-  const utter = new SpeechSynthesisUtterance(word)
-  utter.lang = 'en-US'
-  utter.rate = 1
-  utter.pitch = 1
-  uttering = utter
-  speakSystemTts(utter, () => uttering === utter)
-}
-
-function playWordAudio(word: string) {
-  stopAudio()
-  const key = word.trim().toLowerCase()
-  if (!key) return
-  const file = `games/wormhole-orchard/audio/${key}.mp3`
-  if (!hashes[file]) {
-    speakFallback(key)
-    return
-  }
-  const src = mediaUrl(file)
-  if (!src) {
-    speakFallback(key)
-    return
-  }
-  const el = new Audio(src)
-  audio = el
-  void el.play().catch(() => {
-    if (audio === el) speakFallback(key)
-  })
-}
 
 function clearTimers() {
   if (shakeTimer) {
@@ -164,13 +124,9 @@ function enterQuestion() {
 
 function dealRound() {
   clearTimers()
-  stopAudio()
+  resetSession()
   shakingWord.value = ''
   itemMisses.value = 0
-  mistakes.value = 0
-  earnedStars.value = 3
-  burstTick.value = 0
-  praise.value = ''
   questions.value = makeSpotlightRound(pool.value)
   questionIndex.value = 0
   phase.value = 'play'
@@ -193,8 +149,7 @@ function goNext() {
     enterQuestion()
     return
   }
-  earnedStars.value = mistakes.value <= 1 ? 3 : mistakes.value <= 3 ? 2 : 1
-  recordGameWin(props.storyId, 'wormhole-spotlight', earnedStars.value)
+  completeGame(props.storyId)
   phase.value = 'done'
 }
 
@@ -202,18 +157,13 @@ function pickCard(word: string) {
   if (phase.value !== 'play' || !current.value) return
   if (word.toLowerCase() === current.value.target.toLowerCase()) {
     shakingWord.value = ''
-    recordWordHit(current.value.target)
     phase.value = 'correct'
-    praise.value = pickPraiseLine()
-    burstTick.value += 1
-    playCorrectChime()
+    celebrateHit(current.value.target)
     advanceTimer = setTimeout(() => goNext(), 720)
     return
   }
-  recordWordMiss(current.value.target)
   itemMisses.value += 1
-  mistakes.value += 1
-  playWrongWood()
+  recordMiss(current.value.target)
   if (itemMisses.value >= 2) playWordAudio(current.value.target)
   shakingWord.value = word
   if (shakeTimer) clearTimeout(shakeTimer)
@@ -322,7 +272,6 @@ watch(stageRef, (el) => {
 })
 
 onUnmounted(() => {
-  stopAudio()
   clearTimers()
   resizeObserver?.disconnect()
   resizeObserver = null

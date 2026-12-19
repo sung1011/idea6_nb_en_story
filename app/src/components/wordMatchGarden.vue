@@ -1,15 +1,11 @@
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, ref } from 'vue'
-import hashes from 'virtual:media-manifest'
 import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
+import { useGameSession } from '@/composables/useGameSession'
 import type { LearnItem } from '@/types/story'
-import { playCorrectChime, playWrongWood } from '@/utils/correctChime'
-import { recordGameWin, recordWordHit, recordWordMiss, useWordOnlyMode } from '@/utils/mastery'
 import { mediaUrl } from '@/utils/mediaUrl'
 import { loadStoryWordPool } from '@/utils/storyWordPool'
-import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
-import { pickPraiseLine } from '@/utils/praiseLine'
 import {
   WORD_MATCH_MIN_PAIRS,
   makeGardenTiles,
@@ -37,15 +33,21 @@ const selectedId = ref<string | null>(null)
 const shakingIds = ref<string[]>([])
 const matchingIds = ref<string[]>([])
 const phase = ref<Phase>('play')
-const burstTick = ref(0)
-const praise = ref('')
-const mistakes = ref(0)
-const earnedStars = ref(3)
 
-let audio: HTMLAudioElement | null = null
+const {
+  burstTick,
+  praise,
+  earnedStars,
+  wordOnly,
+  playWordAudio,
+  celebrateHit,
+  recordMiss,
+  completeGame,
+  resetSession,
+} = useGameSession('word-match-garden', { threeStarMax: 2, twoStarMax: 5 })
+
 let shakeTimer: ReturnType<typeof setTimeout> | null = null
 let matchTimer: ReturnType<typeof setTimeout> | null = null
-let uttering: SpeechSynthesisUtterance | null = null
 
 const remaining = computed(() => tiles.value.filter((tile) => !cleared.value.has(tile.id)).length)
 const pairCount = computed(() => Math.floor(tiles.value.length / 2))
@@ -55,48 +57,6 @@ const boardStyle = computed(() => {
   const src = boardBg.value
   return src ? { backgroundImage: `url("${src}")` } : {}
 })
-
-const { wordOnly } = useWordOnlyMode()
-
-function stopAudio() {
-  if (audio) {
-    audio.pause()
-    audio = null
-  }
-  resetSystemTts()
-  uttering = null
-}
-
-function speakFallback(word: string) {
-  if (!window.speechSynthesis) return
-  const utter = new SpeechSynthesisUtterance(word)
-  utter.lang = 'en-US'
-  utter.rate = 1
-  utter.pitch = 1
-  uttering = utter
-  speakSystemTts(utter, () => uttering === utter)
-}
-
-function playWordAudio(word: string) {
-  stopAudio()
-  const key = word.trim().toLowerCase()
-  if (!key) return
-  const file = `games/wormhole-orchard/audio/${key}.mp3`
-  if (!hashes[file]) {
-    speakFallback(key)
-    return
-  }
-  const src = mediaUrl(file)
-  if (!src) {
-    speakFallback(key)
-    return
-  }
-  const el = new Audio(src)
-  audio = el
-  void el.play().catch(() => {
-    if (audio === el) speakFallback(key)
-  })
-}
 
 function clearTimers() {
   if (shakeTimer) {
@@ -111,14 +71,10 @@ function clearTimers() {
 
 function dealRound() {
   clearTimers()
-  stopAudio()
+  resetSession()
   selectedId.value = null
   shakingIds.value = []
   matchingIds.value = []
-  burstTick.value = 0
-  praise.value = ''
-  mistakes.value = 0
-  earnedStars.value = 3
   const picked = pickWordCards(pool.value)
   tiles.value = makeGardenTiles(picked)
   cleared.value = new Set()
@@ -149,10 +105,7 @@ function tileById(id: string | null) {
 function finishMatch(first: GardenTile, second: GardenTile) {
   selectedId.value = null
   matchingIds.value = [first.id, second.id]
-  recordWordHit(first.word)
-  praise.value = pickPraiseLine()
-  burstTick.value += 1
-  playCorrectChime()
+  celebrateHit(first.word)
   matchTimer = setTimeout(() => {
     const next = new Set(cleared.value)
     next.add(first.id)
@@ -161,8 +114,7 @@ function finishMatch(first: GardenTile, second: GardenTile) {
     matchingIds.value = []
     selectedId.value = null
     if (next.size >= tiles.value.length) {
-      earnedStars.value = mistakes.value <= 2 ? 3 : mistakes.value <= 5 ? 2 : 1
-      recordGameWin(props.storyId, 'word-match-garden', earnedStars.value)
+      completeGame(props.storyId)
       phase.value = 'done'
     }
   }, 480)
@@ -170,9 +122,7 @@ function finishMatch(first: GardenTile, second: GardenTile) {
 
 function mismatch(first: GardenTile, second: GardenTile) {
   selectedId.value = null
-  mistakes.value += 1
-  recordWordMiss(first.word)
-  playWrongWood()
+  recordMiss(first.word)
   shakingIds.value = [first.id, second.id]
   shakeTimer = setTimeout(() => {
     shakingIds.value = []
@@ -220,7 +170,6 @@ onMounted(async () => {
 })
 
 onUnmounted(() => {
-  stopAudio()
   clearTimers()
 })
 </script>

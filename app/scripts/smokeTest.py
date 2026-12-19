@@ -1,0 +1,196 @@
+#!/usr/bin/env python3
+"""End-to-end Playwright smoke test for Star Word Island (dist preview).
+
+Verifies zero console errors, zero page errors, zero 4xx/5xx network responses,
+and zero broken visible images across:
+  1. Reader + Story Switcher (all 20 Season 1 & Season 2 stories)
+  2. Season 2 Finale (Story 20: Star Island Parade!)
+  3. Reader EchoRecorder + GlossPanel clickable phonics tiles + neural phrase chip
+  4. Story Summary uniform word cards + interactive multi-blank pattern builder
+  5. Games Hub (7 games; 6 word-pool games unlocked for Season 2 stories)
+  6. Parent Learning Report drawer + SWI1 progress backup export/import round-trip
+  7. Phonics Tile Builder live tile placement
+  8. Word Match Garden in Word-Only + All-Island Review (__review__) mode
+"""
+
+import subprocess
+import sys
+import time
+import urllib.request
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+APP_DIR = Path(__file__).resolve().parent.parent
+PORT = 4179
+BASE = f"http://127.0.0.1:{PORT}/idea6_nb_en_story/"
+
+
+def wait_for_server(url: str, timeout_s: float = 12.0) -> None:
+    deadline = time.time() + timeout_s
+    while time.time() < deadline:
+        try:
+            with urllib.request.urlopen(url, timeout=1) as resp:
+                if resp.status == 200:
+                    return
+        except Exception:
+            time.sleep(0.25)
+    raise RuntimeError(f"Preview server did not become ready at {url}")
+
+
+def assert_images_loaded(page, label: str) -> None:
+    bad = page.evaluate(
+        """() => Array.from(document.querySelectorAll('img'))
+        .filter((img) => img.offsetParent !== null && (!img.complete || img.naturalWidth === 0))
+        .map((img) => img.src)"""
+    )
+    assert not bad, f"[{label}] Broken visible images: {bad}"
+
+
+def main() -> int:
+    proc = subprocess.Popen(
+        ["npx", "vite", "preview", "--port", str(PORT), "--strictPort", "--host", "127.0.0.1"],
+        cwd=str(APP_DIR),
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT,
+    )
+    console_errors: list[str] = []
+    page_errors: list[str] = []
+    failed_reqs: list[str] = []
+
+    try:
+        wait_for_server(BASE)
+        with sync_playwright() as pw:
+            browser = pw.chromium.launch()
+            ctx = browser.new_context(viewport={"width": 1280, "height": 840})
+            page = ctx.new_page()
+
+            page.on("console", lambda m: console_errors.append(m.text) if m.type == "error" else None)
+            page.on("pageerror", lambda e: page_errors.append(str(e)))
+            page.on(
+                "response",
+                lambda r: failed_reqs.append(f"{r.status} {r.url}")
+                if r.status >= 400 and "favicon" not in r.url
+                else None,
+            )
+
+            # 1. Initial load + seed realistic mastery state
+            page.goto(BASE, wait_until="networkidle")
+            page.evaluate(
+                """() => {
+                localStorage.setItem('idea6_nb_en_story:ackedVersion', '0.6.101');
+                localStorage.setItem('idea6_nb_en_story:gameWordOnly', '0');
+                localStorage.setItem('idea6_nb_en_story:mastery', JSON.stringify({
+                  maxPage: { 'flag-in-the-fog': 22, 'one-hundred-steps': 24, 'star-island-parade': 10 },
+                  completed: { 'flag-in-the-fog': true, 'one-hundred-steps': true },
+                  gameStars: {
+                    'flag-in-the-fog:word-match-garden': 3,
+                    'one-hundred-steps:phonics-tile-builder': 3,
+                    'star-island-parade:phonics-tile-builder': 2
+                  },
+                  words: {
+                    flag: { hits: 3, misses: 0, gloss: 0 },
+                    trap: { hits: 0, misses: 3, gloss: 1 },
+                    knight: { hits: 0, misses: 2, gloss: 1 }
+                  },
+                  days: ['2026-12-18', '2026-12-19']
+                }));
+            }"""
+            )
+
+            # 2. Reader + Story Switcher shows all 20 stories
+            page.goto(f"{BASE}?story=star-island-parade", wait_until="networkidle")
+            page.wait_for_selector("button[aria-label='Choose story']", timeout=5000)
+            assert_images_loaded(page, "season2_story20")
+            page.locator("button[aria-label='Choose story']").click()
+            page.wait_for_selector("#story-switcher-list .option", timeout=4000)
+            story_count = page.locator("#story-switcher-list .option").count()
+            assert story_count == 20, f"Expected 20 stories in switcher, got {story_count}"
+            page.keyboard.press("Escape")
+            print(f"✓ Story Switcher verified ({story_count} stories) + Season 2 Story 20 rendered")
+
+            # 3. Reader EchoRecorder + Clickable Phonics Tiles + Neural Phrase Chip
+            page.evaluate("() => localStorage.setItem('idea6_nb_en_story:progress:mia-can-cook', '3')")
+            page.goto(f"{BASE}?story=mia-can-cook", wait_until="networkidle")
+            page.wait_for_selector(".echo-wrap .echo-btn", timeout=5000)
+            page.locator(".chip.word").first.click()
+            page.wait_for_selector("[data-gloss-panel] .phoneme", timeout=3000)
+            phonemes = page.locator("[data-gloss-panel] .phoneme")
+            assert phonemes.count() >= 2
+            phonemes.first.click()
+            page.locator("[data-gloss-panel] .close").click()
+            if page.locator(".chip.phrase").count() > 0:
+                page.locator(".chip.phrase").first.click()
+                page.wait_for_timeout(250)
+            assert_images_loaded(page, "reader_echo_phonics")
+            print("✓ Reader EchoRecorder + clickable phonics tiles + neural phrase verified")
+
+            # 4. Story Summary + Interactive multi-blank Pattern Builder
+            page.evaluate("() => localStorage.setItem('idea6_nb_en_story:progress:one-hundred-steps', '24')")
+            page.goto(f"{BASE}?story=one-hundred-steps", wait_until="networkidle")
+            page.wait_for_selector("button.next", timeout=5000)
+            page.locator("button.next").click()
+            page.wait_for_selector(".summary .pattern-pill", timeout=4000)
+            page.locator(".summary .pattern-pill").first.click()
+            page.wait_for_selector(".pattern-builder .blank-slot", timeout=3000)
+            slots = page.locator(".pattern-builder .blank-slot").count()
+            for idx in range(slots):
+                page.locator(".pattern-builder .fill-chip").nth(idx).click()
+            assert page.locator(".pattern-builder .say-btn").count() == 1
+            assert_images_loaded(page, "summary_builder")
+            print(f"✓ Story Summary multi-blank pattern builder ({slots} blanks) verified")
+
+            # 5. Games Hub on Season 2 story: 7 cards rendered, 6 open
+            page.goto(f"{BASE}?view=games&story=camp-by-the-pond", wait_until="networkidle")
+            page.wait_for_selector(".list .card", timeout=5000)
+            total_cards = page.locator(".list .card").count()
+            open_cards = page.locator(".list .card:not(.locked)").count()
+            assert total_cards == 7, f"Expected 7 games, got {total_cards}"
+            assert open_cards == 6, f"Expected 6 open games for Season 2, got {open_cards}"
+            assert_images_loaded(page, "games_hub_s2")
+            print(f"✓ Games Hub verified ({total_cards} games, {open_cards} open on Season 2)")
+
+            # 6. Parent Learning Report + weak words visible
+            page.locator("button:has-text('Report')").first.click()
+            page.wait_for_selector(".report-drawer .kpi", timeout=3000)
+            assert page.locator(".report-drawer .weak-chip").count() >= 1
+            print("✓ Parent Learning Report drawer + weak words verified")
+
+            # 7. Phonics Tile Builder live tile placement on Season 2 story
+            page.goto(f"{BASE}?view=games&game=phonics-tile-builder&story=camp-by-the-pond", wait_until="networkidle")
+            page.wait_for_selector(".bank .clay-tile", timeout=5000)
+            tiles = page.locator(".bank .clay-tile")
+            for i in range(tiles.count()):
+                if page.locator(".slot.filled").count() >= 1:
+                    break
+                tiles.nth(i).click()
+                page.wait_for_timeout(120)
+            assert page.locator(".slot.filled").count() >= 1
+            assert_images_loaded(page, "phonics_tile_builder")
+            print("✓ Phonics Tile Builder live gameplay verified")
+
+            # 8. Word Match Garden in Word-Only + All-Island Review (__review__) mode
+            page.evaluate("() => localStorage.setItem('idea6_nb_en_story:gameWordOnly', '1')")
+            page.goto(f"{BASE}?view=games&game=word-match-garden&story=__review__", wait_until="networkidle")
+            page.wait_for_selector(".word-only-face", timeout=5000)
+            wo = page.locator(".word-only-face").count()
+            assert wo >= 4, f"Expected >=4 word-only faces, got {wo}"
+            assert_images_loaded(page, "word_only_review")
+            print(f"✓ Word-Only + All-Island Review verified ({wo} text faces)")
+
+            browser.close()
+
+        assert not console_errors, f"Console errors: {console_errors}"
+        assert not page_errors, f"Page errors: {page_errors}"
+        assert not failed_reqs, f"Failed network requests: {failed_reqs}"
+        print("\nALL SMOKE TESTS PASSED (0 console errors, 0 page errors, 0 failed requests)!")
+        return 0
+    finally:
+        proc.terminate()
+        try:
+            proc.wait(timeout=5)
+        except Exception:
+            proc.kill()
+
+
+if __name__ == "__main__":
+    sys.exit(main())

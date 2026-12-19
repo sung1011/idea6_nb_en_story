@@ -1,15 +1,12 @@
 <script setup lang="ts">
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
-import hashes from 'virtual:media-manifest'
 import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
+import { useGameSession } from '@/composables/useGameSession'
 import type { LearnItem } from '@/types/story'
-import { playCorrectChime, playWrongWood, warmCorrectChime } from '@/utils/correctChime'
-import { recordGameWin, recordWordHit, recordWordMiss, useWordOnlyMode } from '@/utils/mastery'
+import { warmCorrectChime } from '@/utils/correctChime'
 import { mediaUrl } from '@/utils/mediaUrl'
 import { loadStoryWordPool } from '@/utils/storyWordPool'
-import { pickPraiseLine } from '@/utils/praiseLine'
-import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
 import {
   SLINGSHOT_MIN_WORDS,
   SLING_HIT_PAD,
@@ -52,10 +49,6 @@ const phase = ref<Phase>('aim')
 const bubbles = ref<BubbleBody[]>([])
 const shakingWord = ref('')
 const poppedWord = ref('')
-const burstTick = ref(0)
-const praise = ref('')
-const mistakes = ref(0)
-const earnedStars = ref(3)
 const stageW = ref(0)
 const stageH = ref(0)
 const aiming = ref(false)
@@ -67,8 +60,19 @@ const flightY = ref(0)
 const trail = ref<Point[]>([])
 const stageRef = ref<HTMLElement | null>(null)
 
-let audio: HTMLAudioElement | null = null
-let uttering: SpeechSynthesisUtterance | null = null
+const {
+  burstTick,
+  praise,
+  earnedStars,
+  wordOnly,
+  playWordAudio,
+  stopAudio,
+  celebrateHit,
+  recordMiss,
+  completeGame,
+  resetSession,
+} = useGameSession('star-slingshot', { threeStarMax: 1, twoStarMax: 4 })
+
 let shakeTimer: ReturnType<typeof setTimeout> | null = null
 let advanceTimer: ReturnType<typeof setTimeout> | null = null
 let resizeObserver: ResizeObserver | null = null
@@ -125,8 +129,6 @@ function starLit(index: number) {
   return phase.value === 'done' || index <= questionIndex.value
 }
 
-const { wordOnly } = useWordOnlyMode()
-
 function bubbleStyle(bubble: BubbleBody) {
   const size = bubble.r * 2
   return {
@@ -135,46 +137,6 @@ function bubbleStyle(bubble: BubbleBody) {
     width: `${size}px`,
     height: `${size}px`,
   }
-}
-
-function stopAudio() {
-  if (audio) {
-    audio.pause()
-    audio = null
-  }
-  resetSystemTts()
-  uttering = null
-}
-
-function speakFallback(word: string) {
-  if (!mounted || !window.speechSynthesis) return
-  const utter = new SpeechSynthesisUtterance(word)
-  utter.lang = 'en-US'
-  utter.rate = 1
-  utter.pitch = 1
-  uttering = utter
-  speakSystemTts(utter, () => uttering === utter)
-}
-
-function playWordAudio(word: string) {
-  stopAudio()
-  const key = word.trim().toLowerCase()
-  if (!key) return
-  const file = `games/wormhole-orchard/audio/${key}.mp3`
-  if (!hashes[file]) {
-    speakFallback(key)
-    return
-  }
-  const src = mediaUrl(file)
-  if (!src) {
-    speakFallback(key)
-    return
-  }
-  const el = new Audio(src)
-  audio = el
-  void el.play().catch(() => {
-    if (audio === el) speakFallback(key)
-  })
 }
 
 function clearTimers() {
@@ -244,7 +206,7 @@ function beginQuestion() {
 
 function dealRound() {
   clearTimers()
-  stopAudio()
+  resetSession()
   const round = makeSlingshotRound(pool.value)
   if (!round.length) {
     error.value = 'Need at least 3 word cards to play.'
@@ -252,10 +214,6 @@ function dealRound() {
   }
   questions.value = round
   questionIndex.value = 0
-  mistakes.value = 0
-  earnedStars.value = 3
-  burstTick.value = 0
-  praise.value = ''
   beginQuestion()
 }
 
@@ -265,8 +223,7 @@ function goNext() {
     beginQuestion()
     return
   }
-  earnedStars.value = mistakes.value <= 1 ? 3 : mistakes.value <= 4 ? 2 : 1
-  recordGameWin(props.storyId, 'star-slingshot', earnedStars.value)
+  completeGame(props.storyId)
   phase.value = 'done'
   poppedWord.value = ''
   shakingWord.value = ''
@@ -290,19 +247,14 @@ function resolveHit(word: string) {
   if (word.toLowerCase() === target.toLowerCase()) {
     poppedWord.value = word
     shakingWord.value = ''
-    recordWordHit(target)
     phase.value = 'correct'
-    praise.value = pickPraiseLine()
-    burstTick.value += 1
-    playCorrectChime()
+    celebrateHit(target)
     advanceTimer = setTimeout(() => {
       if (mounted) goNext()
     }, 700)
     return
   }
-  mistakes.value += 1
-  if (target) recordWordMiss(target)
-  playWrongWood()
+  recordMiss(target || undefined)
   shakingWord.value = word
   phase.value = 'aim'
   parkStar()
