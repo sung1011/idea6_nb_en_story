@@ -1,0 +1,194 @@
+{
+  "storyId": "castle-on-the-cliff",
+  "version": 1,
+  "pages": {
+    "P01": {
+      "hotspots": [
+        {
+          "id": "stone-castle",
+          "x": 29,
+          "y": 32,
+          "r": 15,
+          "label": "castle",
+          "word": "castle",
+          "line": "High on the tallest cliff stands a sunny stone castle!"
+        },
+        {
+          "id": "tall-cliff",
+          "x": 38,
+          "y": 66,
+          "r": 13,
+          "label": "cliff",
+          "word": "cliff",
+          "line": "A breezy stone path climbs up the sea cliff!"
+        }
+      ]
+    },
+    "P03": {
+      "hotspots": [
+        {
+          "id": "wrapped-snack",
+          "x": 70,
+          "y": 56,
+          "r": 11,
+          "label": "wrap",
+          "word": "wrap",
+          "line": "Mia neatly wraps a sweet snack box for the climb!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s19-p03-pack-climb",
+        "prompt": "Time to climb up to the castle! What do you get ready first?",
+        "promptZh": "准备爬上悬崖城堡啦！你想先准备好哪一样？",
+        "anyValid": true,
+        "options": [
+          {
+            "id": "opt-wrap",
+            "label": "Wrap a snack!",
+            "word": "wrap",
+            "image": "images/castle-on-the-cliff/words/wrap.webp",
+            "reaction": "Neat! Wrapped treats stay fresh for the climb!"
+          },
+          {
+            "id": "opt-write",
+            "label": "Write a note!",
+            "word": "write",
+            "image": "images/castle-on-the-cliff/words/write.webp",
+            "reaction": "Sweet! Mia writes a cheerful heart card!"
+          },
+          {
+            "id": "opt-comb",
+            "label": "Pack a comb!",
+            "word": "comb",
+            "image": "images/castle-on-the-cliff/words/comb.webp",
+            "reaction": "Smart! A little comb might come in handy!"
+          }
+        ]
+      }
+    },
+    "P04": {
+      "hotspots": [
+        {
+          "id": "neat-knot",
+          "x": 48,
+          "y": 64,
+          "r": 10,
+          "label": "knot",
+          "word": "knot",
+          "line": "Ben ties a neat red ribbon knot while Red Tip watches!"
+        }
+      ]
+    },
+    "P08": {
+      "hotspots": [
+        {
+          "id": "tangled-wreath",
+          "x": 50,
+          "y": 70,
+          "r": 13,
+          "label": "wreath",
+          "word": "wreath",
+          "line": "Baa! A flower wreath is stuck in a tight knot on the lamb!"
+        }
+      ]
+    },
+    "P11": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s19-p11-untie-knot",
+        "prompt": "Tap gently 3 times to help Mia loosen the tight knot with her thumb!",
+        "promptZh": "轻轻点 3 下，帮 Mia 用大拇指解开小羊身上的紧绳结！",
+        "targetX": 52,
+        "targetY": 62,
+        "targetR": 13,
+        "taps": 3,
+        "actionLabel": "Loosen!",
+        "word": "knot",
+        "successLine": "Phew! The tight knot opens softly—the little lamb smiles!"
+      }
+    },
+    "P12": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s19-p12-comb-lamb",
+        "prompt": "Now the wreath is free! Drag what Mia uses to brush the lamb's wool!",
+        "promptZh": "花环解开啦！把 Mia 用来给小羊梳毛的小工具拖过来！",
+        "targetX": 56,
+        "targetY": 58,
+        "targetR": 15,
+        "targetLabel": "lamb",
+        "successLine": "So soft! The little lamb loves Mia's gentle comb!",
+        "props": [
+          {
+            "id": "prop-comb",
+            "label": "comb",
+            "word": "comb",
+            "image": "images/castle-on-the-cliff/words/comb.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-knob",
+            "label": "knob",
+            "word": "knob",
+            "image": "images/castle-on-the-cliff/words/knob.webp"
+          },
+          {
+            "id": "prop-cliff",
+            "label": "cliff",
+            "word": "cliff",
+            "image": "images/castle-on-the-cliff/words/cliff.webp"
+          }
+        ]
+      }
+    },
+    "P13": {
+      "hotspots": [
+        {
+          "id": "sweet-crumb",
+          "x": 47,
+          "y": 60,
+          "r": 9,
+          "label": "crumb",
+          "word": "crumb",
+          "line": "Munch! The happy lamb eats every sweet snack crumb!"
+        }
+      ]
+    },
+    "P18": {
+      "hotspots": [
+        {
+          "id": "brass-knob",
+          "x": 76,
+          "y": 61,
+          "r": 10,
+          "label": "knob",
+          "word": "knob",
+          "line": "Creak! Ben turns the shiny brass castle knob slowly!"
+        }
+      ]
+    },
+    "P19": {
+      "hotspots": [
+        {
+          "id": "wooden-knight",
+          "x": 39,
+          "y": 64,
+          "r": 12,
+          "label": "knight",
+          "word": "knight",
+          "line": "Welcome! A smiling wooden knight greets everyone inside!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s19-p19-spell-knight",
+        "prompt": "The castle gate opens! Spell who greets us inside!",
+        "promptZh": "城堡大门打开啦！拼出在门里迎接大家的沉默字母单词！",
+        "word": "knight",
+        "image": "images/castle-on-the-cliff/words/knight.webp",
+        "successLine": "K-N-I-G-H-T! Big thumbs-up for the bravest castle team!"
+      }
+    }
+  }
+}

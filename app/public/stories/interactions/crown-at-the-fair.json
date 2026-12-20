@@ -1,0 +1,194 @@
+{
+  "storyId": "crown-at-the-fair",
+  "version": 1,
+  "pages": {
+    "P02": {
+      "hotspots": [
+        {
+          "id": "gold-crown",
+          "x": 50,
+          "y": 48,
+          "r": 13,
+          "label": "crown",
+          "word": "crown",
+          "line": "Ooh! A sparkling woven gold crown on display!"
+        }
+      ]
+    },
+    "P03": {
+      "hotspots": [
+        {
+          "id": "warm-bread",
+          "x": 58,
+          "y": 42,
+          "r": 10,
+          "label": "bread",
+          "word": "bread",
+          "line": "Mmm! Fresh warm bread baked by Cap!"
+        },
+        {
+          "id": "pup-paw",
+          "x": 62,
+          "y": 69,
+          "r": 9,
+          "label": "paw",
+          "word": "paw",
+          "line": "High-five! Pup lifts one happy white paw!"
+        }
+      ]
+    },
+    "P05": {
+      "hotspots": [
+        {
+          "id": "wooden-toy",
+          "x": 56,
+          "y": 62,
+          "r": 10,
+          "label": "toy",
+          "word": "toy",
+          "line": "Mia spends her shiny coin on a cute wooden toy!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s18-p05-fair-coin",
+        "prompt": "You have a shiny fair coin! What do you pick first?",
+        "promptZh": "你手里有一枚闪亮硬币！在集市上最想先挑什么？",
+        "anyValid": true,
+        "options": [
+          {
+            "id": "opt-toy",
+            "label": "Wooden toy!",
+            "word": "toy",
+            "image": "images/crown-at-the-fair/words/toy.webp",
+            "reaction": "Roll, roll! A charming little wooden toy cart!"
+          },
+          {
+            "id": "opt-bread",
+            "label": "Warm bread!",
+            "word": "bread",
+            "image": "images/crown-at-the-fair/words/bread.webp",
+            "reaction": "Yum! Golden warm bread straight from Cap's stall!"
+          },
+          {
+            "id": "opt-feather",
+            "label": "Bright feather!",
+            "word": "feather",
+            "image": "images/crown-at-the-fair/words/feather.webp",
+            "reaction": "Pretty! A soft blue feather to wear at the fair!"
+          }
+        ]
+      }
+    },
+    "P06": {
+      "hotspots": [
+        {
+          "id": "gentle-cow",
+          "x": 58,
+          "y": 60,
+          "r": 14,
+          "label": "cow",
+          "word": "cow",
+          "line": "Moo! A gentle cow munches golden straw by Nan's house!"
+        }
+      ]
+    },
+    "P09": {
+      "hotspots": [
+        {
+          "id": "shy-mouse",
+          "x": 36,
+          "y": 60,
+          "r": 10,
+          "label": "mouse",
+          "word": "mouse",
+          "line": "Squeak! A tiny mouse peeks out of the golden straw!"
+        }
+      ]
+    },
+    "P11": {
+      "hotspots": [
+        {
+          "id": "fallen-crown",
+          "x": 27,
+          "y": 66,
+          "r": 12,
+          "label": "soil",
+          "word": "soil",
+          "line": "Oops! The gold crown tumbled into the soft brown soil!"
+        }
+      ]
+    },
+    "P15": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s18-p15-find-feather",
+        "prompt": "Tap the straw beside the cow 3 times to help Pup spot the feather!",
+        "promptZh": "点一点奶牛旁的稻草 3 下，帮小狗找出落下来的羽毛！",
+        "targetX": 35,
+        "targetY": 80,
+        "targetR": 13,
+        "taps": 3,
+        "actionLabel": "Search!",
+        "word": "feather",
+        "successLine": "Woof! Look right there—the bright blue feather landed safely!"
+      }
+    },
+    "P19": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s18-p19-fix-crown",
+        "prompt": "Help Ben finish fixing the crown! Drag the bright top piece into place!",
+        "promptZh": "帮 Ben 修好皇冠！把亮晶晶的顶部装饰拖回皇冠上！",
+        "targetX": 50,
+        "targetY": 64,
+        "targetR": 15,
+        "targetLabel": "crown",
+        "successLine": "Sparkle! Fresh straw and the bright feather make it shine again!",
+        "props": [
+          {
+            "id": "prop-feather",
+            "label": "feather",
+            "word": "feather",
+            "image": "images/crown-at-the-fair/words/feather.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-soil",
+            "label": "soil",
+            "word": "soil",
+            "image": "images/crown-at-the-fair/words/soil.webp"
+          },
+          {
+            "id": "prop-coin",
+            "label": "coin",
+            "word": "coin",
+            "image": "images/crown-at-the-fair/words/coin.webp"
+          }
+        ]
+      }
+    },
+    "P21": {
+      "hotspots": [
+        {
+          "id": "nan-crown",
+          "x": 44,
+          "y": 28,
+          "r": 12,
+          "label": "head",
+          "word": "head",
+          "line": "You are our queen, Nan! The crown fits right on her head!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s18-p21-spell-crown",
+        "prompt": "Spell the sparkling royal gift Mia places on Nan's head!",
+        "promptZh": "拼出 Mia 戴在奶奶头上的闪亮礼物单词吧！",
+        "word": "crown",
+        "image": "images/crown-at-the-fair/words/crown.webp",
+        "successLine": "C-R-O-W-N! Cheers for Queen Nan at the sunny fair!"
+      }
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "storyId": "tune-at-home",
+  "version": 1,
+  "pages": {
+    "P03": {
+      "hotspots": [
+        {
+          "id": "blue-whale",
+          "x": 52,
+          "y": 43,
+          "r": 10,
+          "label": "whale",
+          "word": "whale",
+          "line": "It is mine! Mia's cute blue toy whale!"
+        }
+      ]
+    },
+    "P06": {
+      "hotspots": [
+        {
+          "id": "desk-globe",
+          "x": 81,
+          "y": 43,
+          "r": 12,
+          "label": "globe",
+          "word": "globe",
+          "line": "Spin the shiny globe on Dad's desk!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s11-p06-whose-treasure",
+        "prompt": "Let's explore the cozy living room! Which treasure do you check first?",
+        "promptZh": "客厅里藏着好多宝贝！你想先看看哪一个？",
+        "anyValid": true,
+        "options": [
+          {
+            "id": "opt-globe",
+            "label": "Dad's globe!",
+            "word": "globe",
+            "image": "images/tune-at-home/words/globe.webp",
+            "reaction": "Spin, spin! The big world globe sits on Dad's desk!"
+          },
+          {
+            "id": "opt-stone",
+            "label": "Smooth stone!",
+            "word": "stone",
+            "image": "images/tune-at-home/words/stone.webp",
+            "reaction": "Tap! A smooth grey stone for our rhythm!"
+          },
+          {
+            "id": "opt-whale",
+            "label": "Cute whale!",
+            "word": "whale",
+            "image": "images/tune-at-home/words/whale.webp",
+            "reaction": "Splash! Mia's favorite blue toy whale!"
+          }
+        ]
+      }
+    },
+    "P11": {
+      "hotspots": [
+        {
+          "id": "pup-bone",
+          "x": 31,
+          "y": 78,
+          "r": 10,
+          "label": "bone",
+          "word": "bone",
+          "line": "Woof! Pup dropped his favorite white bone!"
+        },
+        {
+          "id": "pup-nose",
+          "x": 42,
+          "y": 65,
+          "r": 8,
+          "label": "nose",
+          "word": "nose",
+          "line": "Sniff, sniff! Pup's pink nose is searching!"
+        }
+      ]
+    },
+    "P13": {
+      "hotspots": [
+        {
+          "id": "red-rose",
+          "x": 49,
+          "y": 60,
+          "r": 9,
+          "label": "rose",
+          "word": "rose",
+          "line": "A sweet red rose for Mom!"
+        },
+        {
+          "id": "brown-rope",
+          "x": 33,
+          "y": 68,
+          "r": 10,
+          "label": "rope",
+          "word": "rope",
+          "line": "A neat coil of brown rope!"
+        }
+      ]
+    },
+    "P15": {
+      "hotspots": [
+        {
+          "id": "wall-phone",
+          "x": 79,
+          "y": 25,
+          "r": 10,
+          "label": "phone",
+          "word": "phone",
+          "line": "Ring, ring! No flute clue on Dad's phone!"
+        }
+      ]
+    },
+    "P18": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s11-p18-tug-rope",
+        "prompt": "Tap the rope 3 times to help Pup open the brown tube!",
+        "promptZh": "点一点绳子 3 下，帮小狗拉开棕色纸筒！",
+        "targetX": 51,
+        "targetY": 75,
+        "targetR": 13,
+        "taps": 3,
+        "actionLabel": "Tug!",
+        "word": "rope",
+        "successLine": "Pop! The rope comes untied—what's inside the tube?"
+      }
+    },
+    "P19": {
+      "hotspots": [
+        {
+          "id": "found-flute",
+          "x": 48,
+          "y": 84,
+          "r": 12,
+          "label": "flute",
+          "word": "flute",
+          "line": "Aha! Mia's shiny silver flute slid right out!"
+        }
+      ]
+    },
+    "P22": {
+      "hotspots": [
+        {
+          "id": "music-notes",
+          "x": 60,
+          "y": 26,
+          "r": 10,
+          "label": "note",
+          "word": "note",
+          "line": "Sweet music notes dance through our cozy home!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s11-p22-spell-flute",
+        "prompt": "Spell Mia's musical instrument to play the song!",
+        "promptZh": "拼出 Mia 的乐器单词，奏响家里的音乐会！",
+        "word": "flute",
+        "image": "images/tune-at-home/words/flute.webp",
+        "successLine": "F-L-U-T-E! Bravo! What a sweet tune at home!"
+      }
+    },
+    "P23": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s11-p23-give-cone",
+        "prompt": "Bravo, Mia! Drag Mom's sweet reward over to Mia!",
+        "promptZh": "演奏太棒啦！把妈妈带来的甜蜜奖励拖给 Mia！",
+        "targetX": 66,
+        "targetY": 56,
+        "targetR": 14,
+        "targetLabel": "Mia",
+        "successLine": "Yum! A sweet ice-cream cone for our star musician!",
+        "props": [
+          {
+            "id": "prop-cone",
+            "label": "cone",
+            "word": "cone",
+            "image": "images/tune-at-home/words/cone.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-stone",
+            "label": "stone",
+            "word": "stone",
+            "image": "images/tune-at-home/words/stone.webp"
+          },
+          {
+            "id": "prop-bone",
+            "label": "bone",
+            "word": "bone",
+            "image": "images/tune-at-home/words/bone.webp"
+          }
+        ]
+      }
+    }
+  }
+}

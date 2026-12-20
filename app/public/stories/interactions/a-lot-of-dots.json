@@ -1,0 +1,216 @@
+{
+  "storyId": "a-lot-of-dots",
+  "version": 1,
+  "pages": {
+    "P03": {
+      "hotspots": [
+        {
+          "id": "yellow-wig",
+          "x": 29,
+          "y": 32,
+          "r": 12,
+          "label": "wig",
+          "word": "wig",
+          "line": "I am Figgy in my curly yellow wig!"
+        },
+        {
+          "id": "fig-easel",
+          "x": 60,
+          "y": 50,
+          "r": 11,
+          "label": "fig",
+          "word": "fig",
+          "line": "Sweet purple figs on the easel!"
+        }
+      ]
+    },
+    "P04": {
+      "hotspots": [
+        {
+          "id": "hat-cat",
+          "x": 29,
+          "y": 44,
+          "r": 12,
+          "label": "cat",
+          "word": "cat",
+          "line": "Meow! Look at my big sun hat!"
+        },
+        {
+          "id": "color-pens",
+          "x": 38,
+          "y": 56,
+          "r": 9,
+          "label": "pen",
+          "word": "pen",
+          "line": "A cup full of bright pens!"
+        }
+      ]
+    },
+    "P08": {
+      "hotspots": [
+        {
+          "id": "flying-dots",
+          "x": 56,
+          "y": 36,
+          "r": 12,
+          "label": "dot",
+          "word": "dot",
+          "line": "Splat! Colorful paint dots fly!"
+        },
+        {
+          "id": "spotted-pup",
+          "x": 76,
+          "y": 60,
+          "r": 11,
+          "label": "pup",
+          "word": "pup",
+          "line": "Woof! Pup chased the red sock!"
+        }
+      ]
+    },
+    "P11": {
+      "hotspots": [
+        {
+          "id": "shared-pens",
+          "x": 28,
+          "y": 64,
+          "r": 11,
+          "label": "pen",
+          "word": "pen",
+          "line": "Friends share all their pens!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s3-p11-pick-tool",
+        "prompt": "Time to repaint! Which fun tool do you try first?",
+        "promptZh": "朋友来帮忙重画啦！你想先用哪种有趣画具？",
+        "anyValid": true,
+        "options": [
+          {
+            "id": "opt-pen",
+            "label": "Cat's bright pens!",
+            "word": "pen",
+            "image": "images/a-lot-of-dots/words/pen.webp",
+            "reaction": "Swish! Bright colorful lines with Cat's pens!"
+          },
+          {
+            "id": "opt-wig",
+            "label": "Figgy's yellow wig!",
+            "word": "wig",
+            "image": "images/a-lot-of-dots/words/wig.webp",
+            "reaction": "Pat, pat! Fluffy golden paint dots!"
+          }
+        ]
+      }
+    },
+    "P15": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s3-p15-twig-rescue",
+        "prompt": "Help Pup! Drag the twig up to pull the painting off the cab!",
+        "promptZh": "把小树枝拖到车顶画纸旁，帮小狗够回画作！",
+        "targetX": 56,
+        "targetY": 24,
+        "targetR": 13,
+        "targetLabel": "Pull painting with twig",
+        "successLine": "Good pup! Pup hooks the painting right off the cab!",
+        "props": [
+          {
+            "id": "prop-twig",
+            "label": "twig",
+            "word": "twig",
+            "image": "images/a-lot-of-dots/words/twig.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-sock",
+            "label": "sock",
+            "word": "sock",
+            "image": "images/a-lot-of-dots/words/sock.webp",
+            "correct": false
+          },
+          {
+            "id": "prop-fig",
+            "label": "fig",
+            "word": "fig",
+            "image": "images/a-lot-of-dots/words/fig.webp",
+            "correct": false
+          }
+        ]
+      }
+    },
+    "P16": {
+      "hotspots": [
+        {
+          "id": "yellow-cab",
+          "x": 28,
+          "y": 58,
+          "r": 13,
+          "label": "cab",
+          "word": "cab",
+          "line": "A bright yellow taxi cab!"
+        }
+      ]
+    },
+    "P17": {
+      "hotspots": [
+        {
+          "id": "heavy-rocks",
+          "x": 32,
+          "y": 72,
+          "r": 10,
+          "label": "rock",
+          "word": "rock",
+          "line": "Rocks hold the paper down!"
+        },
+        {
+          "id": "art-pad",
+          "x": 52,
+          "y": 68,
+          "r": 11,
+          "label": "pad",
+          "word": "pad",
+          "line": "Mia's big painting pad!"
+        }
+      ]
+    },
+    "P20": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s3-p20-pat-dots",
+        "prompt": "Tap the painting 3 times to stamp fun colorful dots!",
+        "promptZh": "点 3 下画纸，和大家一起印满彩色圆点！",
+        "targetX": 52,
+        "targetY": 72,
+        "targetR": 14,
+        "taps": 3,
+        "actionLabel": "Pat Dots!",
+        "word": "dot",
+        "successLine": "Dot, dot, dot! What an amazing dot painting!"
+      }
+    },
+    "P23": {
+      "hotspots": [
+        {
+          "id": "gold-cup",
+          "x": 59,
+          "y": 44,
+          "r": 11,
+          "label": "cup",
+          "word": "cup",
+          "line": "The gold prize cup full of figs!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s3-p23-spell-cup",
+        "prompt": "Spell cup to lift the gold winner's trophy!",
+        "promptZh": "拼出 cup 一起举起装满无花果的冠军金杯！",
+        "word": "cup",
+        "image": "images/a-lot-of-dots/words/cup.webp",
+        "successLine": "We all win the gold cup!"
+      }
+    }
+  }
+}

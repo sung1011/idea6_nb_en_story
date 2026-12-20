@@ -1,0 +1,216 @@
+{
+  "storyId": "spot-the-cub",
+  "version": 1,
+  "pages": {
+    "P03": {
+      "hotspots": [
+        {
+          "id": "scared-cub",
+          "x": 74,
+          "y": 58,
+          "r": 11,
+          "label": "cub",
+          "word": "cub",
+          "line": "Help! A little spotted cub on the log!"
+        },
+        {
+          "id": "wet-log",
+          "x": 73,
+          "y": 78,
+          "r": 10,
+          "label": "log",
+          "word": "log",
+          "line": "A wet log floating in the river!"
+        }
+      ]
+    },
+    "P05": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s2-p05-rug-rescue",
+        "prompt": "Help Ben! Drag the striped rug out to the cub!",
+        "promptZh": "把小毯子拖给河里木头上的小豹吧！",
+        "targetX": 76,
+        "targetY": 62,
+        "targetR": 14,
+        "targetLabel": "Reach cub with rug",
+        "successLine": "Hold on, little cub! Mia and Ben tug you safe!",
+        "props": [
+          {
+            "id": "prop-rug",
+            "label": "rug",
+            "word": "rug",
+            "image": "images/spot-the-cub/words/rug.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-mug",
+            "label": "mug",
+            "word": "mug",
+            "image": "images/spot-the-cub/words/mug.webp",
+            "correct": false
+          },
+          {
+            "id": "prop-egg",
+            "label": "egg",
+            "word": "egg",
+            "image": "images/spot-the-cub/words/egg.webp",
+            "correct": false
+          }
+        ]
+      }
+    },
+    "P10": {
+      "hotspots": [
+        {
+          "id": "red-bug",
+          "x": 84,
+          "y": 52,
+          "r": 10,
+          "label": "bug",
+          "word": "bug",
+          "line": "Hi! I am Bug! I see spots!"
+        }
+      ]
+    },
+    "P12": {
+      "hotspots": [
+        {
+          "id": "spotted-mug",
+          "x": 45,
+          "y": 58,
+          "r": 9,
+          "label": "mug",
+          "word": "mug",
+          "line": "Oops! Just a cute mug with dots!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s2-p12-spotted-mug",
+        "prompt": "Spots on the stump! Is it Mom?",
+        "promptZh": "树桩上有斑点！那是小豹妈妈吗？",
+        "options": [
+          {
+            "id": "opt-mug",
+            "label": "No, a spotted mug!",
+            "word": "mug",
+            "image": "images/spot-the-cub/words/mug.webp",
+            "correct": true,
+            "reaction": "Haha! It is a mug with dots! Keep looking!"
+          },
+          {
+            "id": "opt-mom",
+            "label": "Yes, it is Mom!",
+            "word": "mom",
+            "image": "images/spot-the-cub/words/mom.webp",
+            "correct": false
+          }
+        ]
+      }
+    },
+    "P14": {
+      "hotspots": [
+        {
+          "id": "spotted-egg",
+          "x": 55,
+          "y": 18,
+          "r": 10,
+          "label": "egg",
+          "word": "egg",
+          "line": "A big spotted egg in a tree nest!"
+        },
+        {
+          "id": "tree-bug",
+          "x": 68,
+          "y": 24,
+          "r": 8,
+          "label": "bug",
+          "word": "bug",
+          "line": "Not Mom! Let's check the river!"
+        }
+      ]
+    },
+    "P15": {
+      "hotspots": [
+        {
+          "id": "spotted-fish",
+          "x": 33,
+          "y": 52,
+          "r": 10,
+          "label": "fish",
+          "word": "fish",
+          "line": "Splash! A yellow spotted fish!"
+        },
+        {
+          "id": "blue-river",
+          "x": 25,
+          "y": 76,
+          "r": 11,
+          "label": "river",
+          "word": "river",
+          "line": "Sparkling cool river water!"
+        }
+      ]
+    },
+    "P16": {
+      "hotspots": [
+        {
+          "id": "fence-rug",
+          "x": 76,
+          "y": 48,
+          "r": 12,
+          "label": "spot",
+          "word": "spot",
+          "line": "Big spots hanging over the fence!"
+        },
+        {
+          "id": "wood-fence",
+          "x": 62,
+          "y": 64,
+          "r": 10,
+          "label": "fence",
+          "word": "fence",
+          "line": "A wooden garden fence!"
+        }
+      ]
+    },
+    "P20": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s2-p20-bug-fly",
+        "prompt": "Tap Bug 3 times to fly high above the tall trees!",
+        "promptZh": "点 3 下小瓢虫帮它飞到高空找到妈妈！",
+        "targetX": 75,
+        "targetY": 22,
+        "targetR": 12,
+        "taps": 3,
+        "actionLabel": "Fly Up!",
+        "word": "bug",
+        "successLine": "Up, up, up! Bug sees Mom's big spots!"
+      }
+    },
+    "P22": {
+      "hotspots": [
+        {
+          "id": "warm-hug",
+          "x": 64,
+          "y": 54,
+          "r": 13,
+          "label": "hug",
+          "word": "hug",
+          "line": "Mom and cub hug tight!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s2-p22-spell-cub",
+        "prompt": "Spell cub to celebrate their happy hug!",
+        "promptZh": "拼出 cub 庆祝小豹和妈妈重逢拥抱！",
+        "word": "cub",
+        "image": "images/spot-the-cub/words/cub.webp",
+        "successLine": "Hooray! The little cub is home with Mom!"
+      }
+    }
+  }
+}

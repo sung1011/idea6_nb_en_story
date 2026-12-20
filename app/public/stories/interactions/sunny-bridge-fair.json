@@ -1,0 +1,189 @@
+{
+  "storyId": "sunny-bridge-fair",
+  "version": 1,
+  "pages": {
+    "P02": {
+      "hotspots": [
+        {
+          "id": "wooden-bridge",
+          "x": 48,
+          "y": 60,
+          "r": 14,
+          "label": "bridge",
+          "word": "bridge",
+          "line": "Step across the sunny wooden bridge to the fair!"
+        }
+      ]
+    },
+    "P03": {
+      "hotspots": [
+        {
+          "id": "red-apples",
+          "x": 44,
+          "y": 58,
+          "r": 10,
+          "label": "apple",
+          "word": "apple",
+          "line": "Crisp red apples set on the fair table!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s14-p03-fair-treat",
+        "prompt": "Welcome to Sunny Bridge Fair! Would you like an apple or candy?",
+        "promptZh": "欢迎来到晴桥集市！你想要红苹果还是小糖果？",
+        "anyValid": true,
+        "options": [
+          {
+            "id": "opt-apple",
+            "label": "Red apple!",
+            "word": "apple",
+            "image": "images/sunny-bridge-fair/words/apple.webp",
+            "reaction": "Crunch! Yes, please—a crisp red apple!"
+          },
+          {
+            "id": "opt-candy",
+            "label": "Sweet candy!",
+            "word": "candy",
+            "image": "images/sunny-bridge-fair/words/candy.webp",
+            "reaction": "Yum! Little Bug loves sweet fair candy too!"
+          }
+        ]
+      }
+    },
+    "P06": {
+      "hotspots": [
+        {
+          "id": "shiny-bubble",
+          "x": 52,
+          "y": 42,
+          "r": 13,
+          "label": "bubble",
+          "word": "bubble",
+          "line": "Pop, pop! Ben blows a giant rainbow bubble!"
+        }
+      ]
+    },
+    "P08": {
+      "hotspots": [
+        {
+          "id": "happy-bug",
+          "x": 56,
+          "y": 60,
+          "r": 11,
+          "label": "candy",
+          "word": "candy",
+          "line": "Little Bug nods yes for a tiny bit of candy!"
+        }
+      ]
+    },
+    "P10": {
+      "hotspots": [
+        {
+          "id": "star-puzzle",
+          "x": 50,
+          "y": 68,
+          "r": 14,
+          "label": "puzzle",
+          "word": "puzzle",
+          "line": "Finish the star puzzle to win a shiny gold badge!"
+        }
+      ]
+    },
+    "P12": {
+      "hotspots": [
+        {
+          "id": "sky-bubble",
+          "x": 50,
+          "y": 32,
+          "r": 13,
+          "label": "sky",
+          "word": "sky",
+          "line": "Oh no! A bubble lifted the last gold piece into the sky!"
+        }
+      ]
+    },
+    "P18": {
+      "hotspots": [
+        {
+          "id": "sunny-sun",
+          "x": 73,
+          "y": 25,
+          "r": 10,
+          "label": "sunny",
+          "word": "sunny",
+          "line": "Brave Bug zooms right up into the sunny sky!"
+        }
+      ],
+      "beat": {
+        "type": "magic-taps",
+        "id": "s14-p18-pop-bubble",
+        "prompt": "Tap the big bubble 3 times to help Bug pop it!",
+        "promptZh": "点一点大泡泡 3 下，帮勇敢的小瓢虫戳破它！",
+        "targetX": 58,
+        "targetY": 68,
+        "targetR": 15,
+        "taps": 3,
+        "actionLabel": "Pop!",
+        "word": "bubble",
+        "successLine": "POP! Down drops the shining gold puzzle piece!"
+      }
+    },
+    "P20": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s14-p20-catch-gold",
+        "prompt": "Catch it, Ben! Drag the falling gold star into Ben's hands!",
+        "promptZh": "接住它，Ben！把落下来的金色拼图拖到 Ben 手里！",
+        "targetX": 57,
+        "targetY": 64,
+        "targetR": 15,
+        "targetLabel": "Ben's hands",
+        "successLine": "Great catch, Ben! Now we can finish the star puzzle!",
+        "props": [
+          {
+            "id": "prop-gold",
+            "label": "gold",
+            "word": "gold",
+            "image": "images/sunny-bridge-fair/words/gold.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-apple",
+            "label": "apple",
+            "word": "apple",
+            "image": "images/sunny-bridge-fair/words/apple.webp"
+          },
+          {
+            "id": "prop-watch",
+            "label": "watch",
+            "word": "watch",
+            "image": "images/sunny-bridge-fair/words/watch.webp"
+          }
+        ]
+      }
+    },
+    "P22": {
+      "hotspots": [
+        {
+          "id": "gold-badge",
+          "x": 71,
+          "y": 61,
+          "r": 10,
+          "label": "badge",
+          "word": "badge",
+          "line": "Hooray! Sparkling gold badges for Mia, Ben, and Bug!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s14-p22-spell-gold",
+        "prompt": "Spell the shiny color of the prize badges!",
+        "promptZh": "拼出闪亮徽章的颜色单词，庆祝胜利吧！",
+        "word": "gold",
+        "image": "images/sunny-bridge-fair/words/gold.webp",
+        "successLine": "G-O-L-D! All three friends shine with gold badges!"
+      }
+    }
+  }
+}

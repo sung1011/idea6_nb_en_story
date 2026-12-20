@@ -1,0 +1,223 @@
+{
+  "storyId": "band-on-the-bench",
+  "version": 1,
+  "pages": {
+    "P02": {
+      "hotspots": [
+        {
+          "id": "park-bench",
+          "x": 32,
+          "y": 62,
+          "r": 11,
+          "label": "bench",
+          "word": "bench",
+          "line": "Come sit on the sunny wooden bench!"
+        },
+        {
+          "id": "lunch-basket",
+          "x": 56,
+          "y": 77,
+          "r": 9,
+          "label": "lunch",
+          "word": "lunch",
+          "line": "Yummy park lunch packed inside!"
+        }
+      ]
+    },
+    "P03": {
+      "hotspots": [
+        {
+          "id": "king-crown",
+          "x": 35,
+          "y": 22,
+          "r": 8,
+          "label": "king",
+          "word": "king",
+          "line": "King Figgy wears a sparkling gold crown!"
+        },
+        {
+          "id": "gold-ring",
+          "x": 50,
+          "y": 50,
+          "r": 8,
+          "label": "ring",
+          "word": "ring",
+          "line": "Twinkle! Figgy's shiny gold ring!"
+        }
+      ]
+    },
+    "P06": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s9-p06-push-swing",
+        "prompt": "Tap the swing 3 times to push Figgy high!",
+        "promptZh": "点一点秋千 3 下，推 Figgy 荡高高！",
+        "targetX": 48,
+        "targetY": 48,
+        "targetR": 15,
+        "taps": 3,
+        "actionLabel": "Push!",
+        "word": "swing",
+        "successLine": "Wheee! Figgy swings higher and higher!"
+      }
+    },
+    "P08": {
+      "hotspots": [
+        {
+          "id": "pink-drink",
+          "x": 56,
+          "y": 56,
+          "r": 10,
+          "label": "drink",
+          "word": "drink",
+          "line": "Swirl! A sweet, frothy pink drink!"
+        }
+      ],
+      "beat": {
+        "type": "prop-drag",
+        "id": "s9-p08-whisk-drink",
+        "prompt": "Drag the right tool to help Cap mix the frothy pink drink!",
+        "promptZh": "把正确的工具拖给 Cap，打出一杯绵密的粉色饮料！",
+        "targetX": 56,
+        "targetY": 54,
+        "targetR": 14,
+        "targetLabel": "pitcher",
+        "successLine": "Whirl, whirl! The silver whisk makes it frothy!",
+        "props": [
+          {
+            "id": "prop-whisk",
+            "label": "whisk",
+            "word": "whisk",
+            "image": "images/band-on-the-bench/words/whisk.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-ring",
+            "label": "ring",
+            "word": "ring",
+            "image": "images/band-on-the-bench/words/ring.webp"
+          },
+          {
+            "id": "prop-bench",
+            "label": "bench",
+            "word": "bench",
+            "image": "images/band-on-the-bench/words/bench.webp"
+          }
+        ]
+      }
+    },
+    "P11": {
+      "hotspots": [
+        {
+          "id": "tiny-chick",
+          "x": 59,
+          "y": 73,
+          "r": 10,
+          "label": "chick",
+          "word": "chick",
+          "line": "Cheep, cheep! A tiny yellow chick hops up!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s9-p11-chick-snack",
+        "prompt": "A friendly chick visits the bench! What should we share?",
+        "promptZh": "可爱的小鸡蹦来啦！你想和它分享什么？",
+        "anyValid": true,
+        "options": [
+          {
+            "id": "opt-chip",
+            "label": "Crunchy chip!",
+            "word": "chip",
+            "image": "images/band-on-the-bench/words/chip.webp",
+            "reaction": "Crunch! The little chick loves crunchy chips!"
+          },
+          {
+            "id": "opt-pink",
+            "label": "Pink sip!",
+            "word": "pink",
+            "image": "images/band-on-the-bench/words/pink.webp",
+            "reaction": "Sip! A sweet drop of pink drink!"
+          },
+          {
+            "id": "opt-lunch",
+            "label": "Picnic lunch!",
+            "word": "lunch",
+            "image": "images/band-on-the-bench/words/lunch.webp",
+            "reaction": "Yum! Sharing lunch on the bench!"
+          }
+        ]
+      }
+    },
+    "P17": {
+      "hotspots": [
+        {
+          "id": "found-ring",
+          "x": 73,
+          "y": 71,
+          "r": 9,
+          "label": "ring",
+          "word": "ring",
+          "line": "Sparkle! The chick spotted Figgy's gold ring!"
+        },
+        {
+          "id": "river-bank",
+          "x": 25,
+          "y": 75,
+          "r": 10,
+          "label": "bank",
+          "word": "bank",
+          "line": "Soft green clover along the river bank!"
+        }
+      ]
+    },
+    "P19": {
+      "hotspots": [
+        {
+          "id": "return-ring",
+          "x": 44,
+          "y": 58,
+          "r": 9,
+          "label": "ring",
+          "word": "ring",
+          "line": "Thank you, Mia and clever little chick!"
+        }
+      ]
+    },
+    "P22": {
+      "hotspots": [
+        {
+          "id": "chick-wing",
+          "x": 67,
+          "y": 62,
+          "r": 9,
+          "label": "wing",
+          "word": "wing",
+          "line": "Flap, flap! The chick keeps the rhythm!"
+        }
+      ]
+    },
+    "P24": {
+      "hotspots": [
+        {
+          "id": "band-notes",
+          "x": 56,
+          "y": 26,
+          "r": 12,
+          "label": "sing",
+          "word": "sing",
+          "line": "La-la-la! Happy music floats over the river bank!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s9-p24-spell-sing",
+        "prompt": "Spell the band's favorite word to sing along!",
+        "promptZh": "拼出乐队最喜欢的单词，一起在河岸大合唱！",
+        "word": "sing",
+        "image": "images/band-on-the-bench/words/sing.webp",
+        "successLine": "S-I-N-G! Everyone sings on the sunny river bank!"
+      }
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "storyId": "sunset-picnic",
+  "version": 1,
+  "pages": {
+    "P02": {
+      "hotspots": [
+        {
+          "id": "warm-pancake",
+          "x": 71,
+          "y": 69,
+          "r": 10,
+          "label": "pancake",
+          "word": "pancake",
+          "line": "Warm golden pancakes fresh from Cap's kitchen!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s13-p02-picnic-treat",
+        "prompt": "Cap cooked a picnic feast! Which treat do you pack first?",
+        "promptZh": "Cap 做好了野餐大餐！你想先装进哪一样美味？",
+        "anyValid": true,
+        "options": [
+          {
+            "id": "opt-cupcake",
+            "label": "Sweet cupcake!",
+            "word": "cupcake",
+            "image": "images/sunset-picnic/words/cupcake.webp",
+            "reaction": "Yum! A fluffy pink-frosted cupcake!"
+          },
+          {
+            "id": "opt-pancake",
+            "label": "Warm pancake!",
+            "word": "pancake",
+            "image": "images/sunset-picnic/words/pancake.webp",
+            "reaction": "Mmm! Soft warm pancakes for the hill!"
+          },
+          {
+            "id": "opt-hotdog",
+            "label": "Grilled hotdog!",
+            "word": "hotdog",
+            "image": "images/sunset-picnic/words/hotdog.webp",
+            "reaction": "Sizzle! A tasty grilled picnic hotdog!"
+          }
+        ]
+      }
+    },
+    "P04": {
+      "hotspots": [
+        {
+          "id": "blue-lunchbox",
+          "x": 46,
+          "y": 76,
+          "r": 12,
+          "label": "lunchbox",
+          "word": "lunchbox",
+          "line": "Mia tucks a yellow lemon and two cupcakes inside!"
+        }
+      ]
+    },
+    "P05": {
+      "hotspots": [
+        {
+          "id": "green-backpack",
+          "x": 43,
+          "y": 58,
+          "r": 11,
+          "label": "backpack",
+          "word": "backpack",
+          "line": "Ben zips up his big green backpack!"
+        },
+        {
+          "id": "toy-robot",
+          "x": 44,
+          "y": 42,
+          "r": 9,
+          "label": "robot",
+          "word": "robot",
+          "line": "Beep-boop! Ben's toy robot joins the picnic!"
+        }
+      ]
+    },
+    "P07": {
+      "hotspots": [
+        {
+          "id": "hill-windmill",
+          "x": 73,
+          "y": 35,
+          "r": 14,
+          "label": "windmill",
+          "word": "windmill",
+          "line": "Whoosh! The tall windmill turns in the sunshine!"
+        }
+      ]
+    },
+    "P10": {
+      "hotspots": [
+        {
+          "id": "plush-tiger",
+          "x": 42,
+          "y": 56,
+          "r": 10,
+          "label": "tiger",
+          "word": "tiger",
+          "line": "Roar! Mia's plush tiger leaps into the sandbox!"
+        },
+        {
+          "id": "wooden-sandbox",
+          "x": 52,
+          "y": 76,
+          "r": 12,
+          "label": "sandbox",
+          "word": "sandbox",
+          "line": "Playtime in the sunny wooden sandbox!"
+        }
+      ]
+    },
+    "P15": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s13-p15-follow-spider",
+        "prompt": "Tap the tiny spider 3 times to follow its shiny silk clue!",
+        "promptZh": "点一点风车上的小蜘蛛 3 下，顺着它的蛛丝找线索！",
+        "targetX": 42,
+        "targetY": 46,
+        "targetR": 11,
+        "taps": 3,
+        "actionLabel": "Follow!",
+        "word": "spider",
+        "successLine": "Look! The friendly spider drops a silk line to the lunchbox!"
+      }
+    },
+    "P17": {
+      "hotspots": [
+        {
+          "id": "found-lunchbox",
+          "x": 78,
+          "y": 84,
+          "r": 11,
+          "label": "lunchbox",
+          "word": "lunchbox",
+          "line": "Aha! Every treat stayed clean and safe inside!"
+        }
+      ]
+    },
+    "P19": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s13-p19-pour-milkshake",
+        "prompt": "Picnic time! Drag the cool drink Cap pours for everyone!",
+        "promptZh": "野餐开动啦！把 Cap 给大家倒的冰凉饮品拖到野餐垫上！",
+        "targetX": 46,
+        "targetY": 66,
+        "targetR": 15,
+        "targetLabel": "picnic blanket",
+        "successLine": "Sip, sip! Cool lemon milkshake on the sunny hill!",
+        "props": [
+          {
+            "id": "prop-milkshake",
+            "label": "milkshake",
+            "word": "milkshake",
+            "image": "images/sunset-picnic/words/milkshake.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-robot",
+            "label": "robot",
+            "word": "robot",
+            "image": "images/sunset-picnic/words/robot.webp"
+          },
+          {
+            "id": "prop-sandbox",
+            "label": "sandbox",
+            "word": "sandbox",
+            "image": "images/sunset-picnic/words/sandbox.webp"
+          }
+        ]
+      }
+    },
+    "P22": {
+      "hotspots": [
+        {
+          "id": "golden-sunset",
+          "x": 70,
+          "y": 68,
+          "r": 13,
+          "label": "sunset",
+          "word": "sunset",
+          "line": "Soft pink and gold sunset behind the windmill!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s13-p22-spell-sunset",
+        "prompt": "Spell the golden evening sky word to wave goodbye!",
+        "promptZh": "拼出金色晚霞的单词，和美丽日落说再见！",
+        "word": "sunset",
+        "image": "images/sunset-picnic/words/sunset.webp",
+        "successLine": "S-U-N-S-E-T! What a warm sunset picnic!"
+      }
+    }
+  }
+}

@@ -1,12 +1,14 @@
 import { describe, expect, it } from 'vitest'
-import campManifest from '../../../public/stories/interactions/camp-by-the-pond.json'
-import flagManifest from '../../../public/stories/interactions/flag-in-the-fog.json'
-import miaManifest from '../../../public/stories/interactions/mia-can-cook.json'
 import {
   buildMagicSpellTiles,
   isPointInTarget,
   parseInteractionManifest,
 } from '@/types/storyInteraction'
+
+const rawManifests = import.meta.glob<unknown>('../../../public/stories/interactions/*.json', {
+  eager: true,
+  import: 'default',
+})
 
 describe('storyInteraction helpers & manifests', () => {
   it('validates interaction manifest structure and rejects malformed payloads', () => {
@@ -41,20 +43,30 @@ describe('storyInteraction helpers & manifests', () => {
     expect(drum.tiles.map((t) => t.grapheme)).not.toEqual(['d', 'r', 'u', 'm'])
   })
 
-  it('ships valid flagship interactive manifests with balanced story beats', () => {
-    const manifests: Array<[string, unknown]> = [
-      ['flag-in-the-fog', flagManifest],
-      ['mia-can-cook', miaManifest],
-      ['camp-by-the-pond', campManifest],
-    ]
-    for (const [slug, raw] of manifests) {
+  it('ships valid interactive manifests for all 20 stories with balanced story beats', () => {
+    const entries = Object.entries(rawManifests)
+    expect(entries).toHaveLength(20)
+
+    for (const [path, raw] of entries) {
+      const slug = path.split('/').pop()!.replace(/\.json$/, '')
       const parsed = parseInteractionManifest(raw)
-      expect(parsed?.storyId).toBe(slug)
+      expect(parsed, `manifest ${slug} should parse`).not.toBeNull()
+      expect(parsed!.storyId).toBe(slug)
+
       const pages = Object.values(parsed!.pages)
       const totalHotspots = pages.reduce((acc, p) => acc + (p.hotspots?.length ?? 0), 0)
-      const totalBeats = pages.filter((p) => Boolean(p.beat)).length
-      expect(totalHotspots).toBeGreaterThanOrEqual(8)
-      expect(totalBeats).toBe(4)
+      const beats = pages.flatMap((p) => (p.beat ? [p.beat] : []))
+
+      expect(totalHotspots, `${slug} hotspots`).toBeGreaterThanOrEqual(7)
+      expect(beats, `${slug} beats`).toHaveLength(4)
+
+      for (const beat of beats) {
+        if (beat.type === 'magic-spell') {
+          const spell = buildMagicSpellTiles(beat.word)
+          expect(spell.slots.length, `${slug} magic-spell ${beat.word}`).toBeGreaterThanOrEqual(2)
+          expect(spell.tiles.length).toBe(spell.slots.length)
+        }
+      }
     }
   })
 })

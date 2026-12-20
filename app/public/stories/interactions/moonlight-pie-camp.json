@@ -1,0 +1,194 @@
+{
+  "storyId": "moonlight-pie-camp",
+  "version": 1,
+  "pages": {
+    "P03": {
+      "hotspots": [
+        {
+          "id": "warm-pie",
+          "x": 45,
+          "y": 52,
+          "r": 11,
+          "label": "pie",
+          "word": "pie",
+          "line": "Mmm! Warm fruit pie steaming under the bright moon!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s17-p03-camp-start",
+        "prompt": "Cozy moonlight camp at the zoo! What do you enjoy first?",
+        "promptZh": "月光露营开始啦！你想先做什么？",
+        "anyValid": true,
+        "options": [
+          {
+            "id": "opt-pie",
+            "label": "Warm fruit pie!",
+            "word": "pie",
+            "image": "images/moonlight-pie-camp/words/pie.webp",
+            "reaction": "Yum! Sweet warm fruit pie under the moon!"
+          },
+          {
+            "id": "opt-book",
+            "label": "Story book!",
+            "word": "book",
+            "image": "images/moonlight-pie-camp/words/book.webp",
+            "reaction": "Cub holds up a big bedtime story book!"
+          },
+          {
+            "id": "opt-fruit",
+            "label": "Fresh fruit!",
+            "word": "fruit",
+            "image": "images/moonlight-pie-camp/words/fruit.webp",
+            "reaction": "Juicy fresh berries and fruit from Mom Leopard!"
+          }
+        ]
+      }
+    },
+    "P04": {
+      "hotspots": [
+        {
+          "id": "story-book",
+          "x": 53,
+          "y": 66,
+          "r": 10,
+          "label": "book",
+          "word": "book",
+          "line": "Cub wants to read a starry story book tonight!"
+        }
+      ]
+    },
+    "P06": {
+      "hotspots": [
+        {
+          "id": "hook-light",
+          "x": 49,
+          "y": 36,
+          "r": 10,
+          "label": "hook",
+          "word": "hook",
+          "line": "Ben hangs a bright lantern on the small wooden hook!"
+        },
+        {
+          "id": "blue-pool",
+          "x": 24,
+          "y": 88,
+          "r": 12,
+          "label": "pool",
+          "word": "pool",
+          "line": "Shimmer! Calm blue water in the camp pool!"
+        }
+      ]
+    },
+    "P08": {
+      "hotspots": [
+        {
+          "id": "big-boot",
+          "x": 48,
+          "y": 52,
+          "r": 10,
+          "label": "boot",
+          "word": "boot",
+          "line": "Haha! Cub's yellow boot is way bigger than one foot!"
+        }
+      ]
+    },
+    "P11": {
+      "hotspots": [
+        {
+          "id": "dropped-book",
+          "x": 68,
+          "y": 86,
+          "r": 9,
+          "label": "book",
+          "word": "book",
+          "line": "Oh no! Cub bumped the wood pole and dropped the book!"
+        }
+      ]
+    },
+    "P17": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s17-p17-glue-book",
+        "prompt": "The book page came loose! Drag what Mia uses to fix Cub's book!",
+        "promptZh": "故事书掉了一页！把能帮小豹修好书的工具拖过来！",
+        "targetX": 52,
+        "targetY": 72,
+        "targetR": 15,
+        "targetLabel": "story book",
+        "successLine": "Press softly, Cub! Craft glue makes the book good as new!",
+        "props": [
+          {
+            "id": "prop-glue",
+            "label": "glue",
+            "word": "glue",
+            "image": "images/moonlight-pie-camp/words/glue.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-spoon",
+            "label": "spoon",
+            "word": "spoon",
+            "image": "images/moonlight-pie-camp/words/spoon.webp"
+          },
+          {
+            "id": "prop-boot",
+            "label": "boot",
+            "word": "boot",
+            "image": "images/moonlight-pie-camp/words/boot.webp"
+          }
+        ]
+      }
+    },
+    "P20": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s17-p20-glow-light",
+        "prompt": "Tap the camp lantern 3 times to make it shine brighter than before!",
+        "promptZh": "点一点吊灯 3 下，让营地灯光比刚才更明亮！",
+        "targetX": 56,
+        "targetY": 36,
+        "targetR": 13,
+        "taps": 3,
+        "actionLabel": "Glow!",
+        "word": "light",
+        "successLine": "Click! The bright light glows warmly over camp!"
+      }
+    },
+    "P21": {
+      "hotspots": [
+        {
+          "id": "pie-spoon",
+          "x": 52,
+          "y": 78,
+          "r": 12,
+          "label": "spoon",
+          "word": "spoon",
+          "line": "Scoop! Mia serves warm fruit pie with a clean spoon!"
+        }
+      ]
+    },
+    "P23": {
+      "hotspots": [
+        {
+          "id": "bright-moon",
+          "x": 58,
+          "y": 25,
+          "r": 11,
+          "label": "moon",
+          "word": "moon",
+          "line": "A bigger, brighter round moon lights the cozy zoo night!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s17-p23-spell-moon",
+        "prompt": "Look up at the glowing sky! Spell what shines over story time!",
+        "promptZh": "抬头看看夜空！拼出照亮睡前故事的单词吧！",
+        "word": "moon",
+        "image": "images/moonlight-pie-camp/words/moon.webp",
+        "successLine": "M-O-O-N! Goodnight under the bright full moon!"
+      }
+    }
+  }
+}

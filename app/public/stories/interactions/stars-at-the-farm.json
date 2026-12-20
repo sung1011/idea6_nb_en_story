@@ -1,0 +1,196 @@
+{
+  "storyId": "stars-at-the-farm",
+  "version": 1,
+  "pages": {
+    "P04": {
+      "hotspots": [
+        {
+          "id": "red-barn",
+          "x": 78,
+          "y": 34,
+          "r": 14,
+          "label": "barn",
+          "word": "barn",
+          "line": "Look at Nan's big red barn on the hillside farm!"
+        }
+      ]
+    },
+    "P05": {
+      "hotspots": [
+        {
+          "id": "red-tip-fox",
+          "x": 58,
+          "y": 70,
+          "r": 12,
+          "label": "farm",
+          "word": "farm",
+          "line": "Red Tip trots by to greet Mia on the farm!"
+        }
+      ]
+    },
+    "P07": {
+      "hotspots": [
+        {
+          "id": "brown-horse",
+          "x": 27,
+          "y": 46,
+          "r": 14,
+          "label": "horse",
+          "word": "horse",
+          "line": "Munch, munch! Nan's gentle brown horse lives in the barn!"
+        }
+      ],
+      "beat": {
+        "type": "prop-drag",
+        "id": "s15-p07-feed-horse",
+        "prompt": "The gentle horse is hungry! Drag the sweet farm snack to feed it!",
+        "promptZh": "温柔的棕色小马饿啦！拖出香甜的农场零食喂给它！",
+        "targetX": 43,
+        "targetY": 44,
+        "targetR": 15,
+        "targetLabel": "horse",
+        "successLine": "Munch, munch! The brown horse loves sweet yellow corn!",
+        "props": [
+          {
+            "id": "prop-corn",
+            "label": "corn",
+            "word": "corn",
+            "image": "images/stars-at-the-farm/words/corn.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-fork",
+            "label": "fork",
+            "word": "fork",
+            "image": "images/stars-at-the-farm/words/fork.webp"
+          },
+          {
+            "id": "prop-shark",
+            "label": "shark",
+            "word": "shark",
+            "image": "images/stars-at-the-farm/words/shark.webp"
+          }
+        ]
+      }
+    },
+    "P08": {
+      "hotspots": [
+        {
+          "id": "green-turtle",
+          "x": 66,
+          "y": 56,
+          "r": 13,
+          "label": "turtle",
+          "word": "turtle",
+          "line": "A calm green turtle rests by clean pond water!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s15-p08-pond-friend",
+        "prompt": "Look by the farm pond! Which animal friend do you say hello to first?",
+        "promptZh": "农场池塘边真热闹！你想先和哪位动物朋友打招呼？",
+        "anyValid": true,
+        "options": [
+          {
+            "id": "opt-turtle",
+            "label": "Green turtle!",
+            "word": "turtle",
+            "image": "images/stars-at-the-farm/words/turtle.webp",
+            "reaction": "Turtles live peacefully by clean pond water!"
+          },
+          {
+            "id": "opt-bird",
+            "label": "Blue bird!",
+            "word": "bird",
+            "image": "images/stars-at-the-farm/words/bird.webp",
+            "reaction": "Tweet, tweet! Singing high in the tall green trees!"
+          },
+          {
+            "id": "opt-horse",
+            "label": "Brown horse!",
+            "word": "horse",
+            "image": "images/stars-at-the-farm/words/horse.webp",
+            "reaction": "Neigh! Happy in Nan's big red barn!"
+          }
+        ]
+      }
+    },
+    "P10": {
+      "hotspots": [
+        {
+          "id": "plush-shark",
+          "x": 44,
+          "y": 56,
+          "r": 10,
+          "label": "shark",
+          "word": "shark",
+          "line": "Haha! Sharks live in the deep sea, not on Nan's farm!"
+        }
+      ]
+    },
+    "P14": {
+      "hotspots": [
+        {
+          "id": "sore-bird",
+          "x": 65,
+          "y": 76,
+          "r": 10,
+          "label": "bird",
+          "word": "bird",
+          "line": "Peep, peep! Let's get the kind animal nurse to help!"
+        }
+      ]
+    },
+    "P19": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s15-p19-heal-bird",
+        "prompt": "Tap gently 3 times to help the kind nurse wrap the bird's wing!",
+        "promptZh": "轻轻点 3 下，帮温柔的动物护士给小鸟包扎翅膀！",
+        "targetX": 46,
+        "targetY": 62,
+        "targetR": 13,
+        "taps": 3,
+        "actionLabel": "Care!",
+        "word": "nurse",
+        "successLine": "Tweet! The little blue bird feels much better now!"
+      }
+    },
+    "P21": {
+      "hotspots": [
+        {
+          "id": "night-stars",
+          "x": 64,
+          "y": 24,
+          "r": 13,
+          "label": "star",
+          "word": "star",
+          "line": "Eight o'clock! Sparkling stars glow over Nan's farm!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s15-p21-spell-star",
+        "prompt": "Look up at the night sky! Spell what sparkles over the farm!",
+        "promptZh": "抬头看夜空！拼出在农场上方闪烁的单词吧！",
+        "word": "star",
+        "image": "images/stars-at-the-farm/words/star.webp",
+        "successLine": "S-T-A-R! What a magical star night at the farm!"
+      }
+    },
+    "P22": {
+      "hotspots": [
+        {
+          "id": "warm-corn",
+          "x": 53,
+          "y": 82,
+          "r": 12,
+          "label": "fork",
+          "word": "fork",
+          "line": "Yum! Sharing warm yellow corn with picnic forks!"
+        }
+      ]
+    }
+  }
+}

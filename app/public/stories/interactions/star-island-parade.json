@@ -1,0 +1,194 @@
+{
+  "storyId": "star-island-parade",
+  "version": 1,
+  "pages": {
+    "P02": {
+      "hotspots": [
+        {
+          "id": "shed-lock",
+          "x": 38,
+          "y": 60,
+          "r": 11,
+          "label": "unlock",
+          "word": "unlock",
+          "line": "Click! Mia and Ben unlock the big parade shed!"
+        }
+      ]
+    },
+    "P03": {
+      "hotspots": [
+        {
+          "id": "paper-lantern",
+          "x": 58,
+          "y": 52,
+          "r": 10,
+          "label": "lantern",
+          "word": "lantern",
+          "line": "Warm glowing paper lanterns for Star Island Parade!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s20-p03-unpack-parade",
+        "prompt": "Parade day on Star Island! What should we unpack first?",
+        "promptZh": "星词岛盛大游行开始筹备啦！先拆开哪一样装饰？",
+        "anyValid": true,
+        "options": [
+          {
+            "id": "opt-balloon",
+            "label": "Bright balloons!",
+            "word": "balloon",
+            "image": "images/star-island-parade/words/balloon.webp",
+            "reaction": "Pop-free and colorful—floating high in the sky!"
+          },
+          {
+            "id": "opt-lantern",
+            "label": "Warm lanterns!",
+            "word": "lantern",
+            "image": "images/star-island-parade/words/lantern.webp",
+            "reaction": "Glow! Golden lanterns light up the parade arch!"
+          },
+          {
+            "id": "opt-ribbon",
+            "label": "Silky ribbon!",
+            "word": "ribbon",
+            "image": "images/star-island-parade/words/ribbon.webp",
+            "reaction": "Swish! Silky colorful ribbons wave in the breeze!"
+          }
+        ]
+      }
+    },
+    "P05": {
+      "hotspots": [
+        {
+          "id": "silky-ribbon",
+          "x": 58,
+          "y": 54,
+          "r": 11,
+          "label": "ribbon",
+          "word": "ribbon",
+          "line": "Helpful Rat brings gold stars while Figgy ties a silky ribbon!"
+        }
+      ]
+    },
+    "P06": {
+      "hotspots": [
+        {
+          "id": "colorful-balloons",
+          "x": 31,
+          "y": 28,
+          "r": 12,
+          "label": "balloon",
+          "word": "balloon",
+          "line": "Bounce, bounce! Playful Pup and cheerful Frog hold bright balloons!"
+        }
+      ]
+    },
+    "P11": {
+      "hotspots": [
+        {
+          "id": "tipped-arch",
+          "x": 37,
+          "y": 50,
+          "r": 15,
+          "label": "rebuild",
+          "word": "rebuild",
+          "line": "Crash! Don't worry—we are going to rebuild it together!"
+        }
+      ]
+    },
+    "P14": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s20-p14-untie-ribbon",
+        "prompt": "Tap the tangled ribbon 3 times to help Crab untie every knot!",
+        "promptZh": "点一点打结的彩带 3 下，帮热心小螃蟹解开所有绳结！",
+        "targetX": 46,
+        "targetY": 64,
+        "targetR": 14,
+        "taps": 3,
+        "actionLabel": "Untie!",
+        "word": "untie",
+        "successLine": "Snip-snap! Helpful Crab unties every ribbon knot!"
+      }
+    },
+    "P17": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s20-p17-repaint-rainbow",
+        "prompt": "Time to repaint the float! Drag the bright sky arch back into place!",
+        "promptZh": "一起来重新粉刷花车！把七彩拱门拖回花车上吧！",
+        "targetX": 54,
+        "targetY": 38,
+        "targetR": 16,
+        "targetLabel": "parade float",
+        "successLine": "Splendid! Figgy and Rat repaint a dazzling rainbow float!",
+        "props": [
+          {
+            "id": "prop-rainbow",
+            "label": "rainbow",
+            "word": "rainbow",
+            "image": "images/star-island-parade/words/rainbow.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-unlock",
+            "label": "unlock",
+            "word": "unlock",
+            "image": "images/star-island-parade/words/unlock.webp"
+          },
+          {
+            "id": "prop-untie",
+            "label": "untie",
+            "word": "untie",
+            "image": "images/star-island-parade/words/untie.webp"
+          }
+        ]
+      }
+    },
+    "P20": {
+      "hotspots": [
+        {
+          "id": "grand-gate",
+          "x": 45,
+          "y": 56,
+          "r": 12,
+          "label": "parade",
+          "word": "parade",
+          "line": "Nan smiles and unlocks the grand gate—time for the parade!"
+        }
+      ]
+    },
+    "P23": {
+      "hotspots": [
+        {
+          "id": "giant-rainbow",
+          "x": 50,
+          "y": 26,
+          "r": 16,
+          "label": "rainbow",
+          "word": "rainbow",
+          "line": "A real bright rainbow shines above Star Island!"
+        },
+        {
+          "id": "all-friends",
+          "x": 84,
+          "y": 78,
+          "r": 13,
+          "label": "cheerful",
+          "word": "cheerful",
+          "line": "Helpful, playful, cheerful friends march together! Hooray!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s20-p23-spell-rainbow",
+        "prompt": "Grand Finale! Spell what shines bright over all our Star Island friends!",
+        "promptZh": "大结局啦！拼出照耀全体星词岛好朋友的彩虹单词！",
+        "word": "rainbow",
+        "image": "images/star-island-parade/words/rainbow.webp",
+        "successLine": "R-A-I-N-B-O-W! We are going to keep reading on Star Island! Hooray!"
+      }
+    }
+  }
+}

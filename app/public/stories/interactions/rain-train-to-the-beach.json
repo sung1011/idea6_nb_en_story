@@ -1,0 +1,187 @@
+{
+  "storyId": "rain-train-to-the-beach",
+  "version": 1,
+  "pages": {
+    "P04": {
+      "hotspots": [
+        {
+          "id": "pink-peaches",
+          "x": 52,
+          "y": 66,
+          "r": 11,
+          "label": "peach",
+          "word": "peach",
+          "line": "Sweet pink peaches packed in Mom's basket!"
+        },
+        {
+          "id": "warm-coat",
+          "x": 36,
+          "y": 46,
+          "r": 11,
+          "label": "coat",
+          "word": "coat",
+          "line": "Zip up a warm coat for a rainy trip!"
+        }
+      ]
+    },
+    "P05": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s16-p05-toot-train",
+        "prompt": "Tap the red train 3 times to toot the whistle and roll out!",
+        "promptZh": "点一点红色小火车 3 下，鸣笛出发去海边！",
+        "targetX": 72,
+        "targetY": 48,
+        "targetR": 16,
+        "taps": 3,
+        "actionLabel": "Choo!",
+        "word": "train",
+        "successLine": "Choo-choo! All aboard the red rain train!"
+      }
+    },
+    "P07": {
+      "hotspots": [
+        {
+          "id": "white-sheep",
+          "x": 76,
+          "y": 56,
+          "r": 14,
+          "label": "sheep",
+          "word": "sheep",
+          "line": "Baa! Fluffy white sheep wag each tail—bright like snow!"
+        }
+      ]
+    },
+    "P09": {
+      "hotspots": [
+        {
+          "id": "tiny-snail",
+          "x": 43,
+          "y": 73,
+          "r": 9,
+          "label": "snail",
+          "word": "snail",
+          "line": "A tiny snail rests cozy and dry under a leaf!"
+        }
+      ]
+    },
+    "P10": {
+      "hotspots": [
+        {
+          "id": "fuzzy-bee",
+          "x": 59,
+          "y": 60,
+          "r": 11,
+          "label": "bee",
+          "word": "bee",
+          "line": "Buzz! A fuzzy yellow bee hides from the rain!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s16-p10-rain-friend",
+        "prompt": "Two tiny friends stay dry under a leaf! Who do you greet first?",
+        "promptZh": "两位小伙伴躲在树叶下避雨！你想先和谁打招呼？",
+        "anyValid": true,
+        "options": [
+          {
+            "id": "opt-bee",
+            "label": "Fuzzy bee!",
+            "word": "bee",
+            "image": "images/rain-train-to-the-beach/words/bee.webp",
+            "reaction": "Buzz, buzz! Staying cozy until the sun comes out!"
+          },
+          {
+            "id": "opt-snail",
+            "label": "Little snail!",
+            "word": "snail",
+            "image": "images/rain-train-to-the-beach/words/snail.webp",
+            "reaction": "Peek! Slow and safe under the green leaf!"
+          }
+        ]
+      }
+    },
+    "P13": {
+      "hotspots": [
+        {
+          "id": "bay-boat",
+          "x": 72,
+          "y": 48,
+          "r": 13,
+          "label": "boat",
+          "word": "boat",
+          "line": "Our little wooden boat waits by the rainy bay!"
+        }
+      ]
+    },
+    "P17": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s16-p17-leaf-umbrella",
+        "prompt": "Rain is falling! Drag a giant nature umbrella over the bee and snail!",
+        "promptZh": "下雨啦！拖出一片大大的天然雨伞为小蜜蜂和蜗牛遮雨！",
+        "targetX": 64,
+        "targetY": 42,
+        "targetR": 16,
+        "targetLabel": "bee & snail",
+        "successLine": "Dry and cozy! Mia's giant leaf shields both tiny friends!",
+        "props": [
+          {
+            "id": "prop-leaf",
+            "label": "leaf",
+            "word": "leaf",
+            "image": "images/rain-train-to-the-beach/words/leaf.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-snow",
+            "label": "snow",
+            "word": "snow",
+            "image": "images/rain-train-to-the-beach/words/snow.webp"
+          },
+          {
+            "id": "prop-tail",
+            "label": "tail",
+            "word": "tail",
+            "image": "images/rain-train-to-the-beach/words/tail.webp"
+          }
+        ]
+      }
+    },
+    "P19": {
+      "hotspots": [
+        {
+          "id": "sunny-boat",
+          "x": 50,
+          "y": 78,
+          "r": 14,
+          "label": "boat",
+          "word": "boat",
+          "line": "Glide, glide! Bright golden sun warms the blue bay!"
+        }
+      ]
+    },
+    "P22": {
+      "hotspots": [
+        {
+          "id": "warm-beach",
+          "x": 18,
+          "y": 76,
+          "r": 11,
+          "label": "beach",
+          "word": "beach",
+          "line": "Warm golden sand and sweet peaches after the rain!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s16-p22-spell-beach",
+        "prompt": "The sun is shining! Spell our sunny seaside spot!",
+        "promptZh": "太阳出来啦！拼出我们乘火车和小船到达的海滩单词！",
+        "word": "beach",
+        "image": "images/rain-train-to-the-beach/words/beach.webp",
+        "successLine": "B-E-A-C-H! After rain, golden sunshine warms the beach!"
+      }
+    }
+  }
+}

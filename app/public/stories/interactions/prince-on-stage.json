@@ -1,0 +1,203 @@
+{
+  "storyId": "prince-on-stage",
+  "version": 1,
+  "pages": {
+    "P02": {
+      "hotspots": [
+        {
+          "id": "warm-rice",
+          "x": 52,
+          "y": 54,
+          "r": 9,
+          "label": "rice",
+          "word": "rice",
+          "line": "Steaming warm rice snacks from Cat!"
+        },
+        {
+          "id": "sweet-oranges",
+          "x": 65,
+          "y": 56,
+          "r": 9,
+          "label": "orange",
+          "word": "orange",
+          "line": "Bright sweet oranges for the puppet cast!"
+        }
+      ]
+    },
+    "P03": {
+      "hotspots": [
+        {
+          "id": "cold-juice",
+          "x": 54,
+          "y": 56,
+          "r": 11,
+          "label": "juice",
+          "word": "juice",
+          "line": "Cold cups of orange juice with clinking ice!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s12-p03-market-snack",
+        "prompt": "The show starts soon! Pick a market snack for the cast!",
+        "promptZh": "木偶剧马上开演！先挑一份市集小点心吧！",
+        "anyValid": true,
+        "options": [
+          {
+            "id": "opt-juice",
+            "label": "Cold juice!",
+            "word": "juice",
+            "image": "images/prince-on-stage/words/juice.webp",
+            "reaction": "Clink! Refreshing orange juice with ice!"
+          },
+          {
+            "id": "opt-rice",
+            "label": "Warm rice!",
+            "word": "rice",
+            "image": "images/prince-on-stage/words/rice.webp",
+            "reaction": "Yum! Cat's warm market rice bowl!"
+          },
+          {
+            "id": "opt-orange",
+            "label": "Sweet orange!",
+            "word": "orange",
+            "image": "images/prince-on-stage/words/orange.webp",
+            "reaction": "Juicy! A bright orange slice for everyone!"
+          }
+        ]
+      }
+    },
+    "P05": {
+      "hotspots": [
+        {
+          "id": "story-page",
+          "x": 48,
+          "y": 46,
+          "r": 13,
+          "label": "page",
+          "word": "page",
+          "line": "Once upon a time on a huge storybook page!"
+        }
+      ]
+    },
+    "P06": {
+      "hotspots": [
+        {
+          "id": "toy-prince",
+          "x": 41,
+          "y": 40,
+          "r": 9,
+          "label": "prince",
+          "word": "prince",
+          "line": "Hooray! The brave little toy prince bows!"
+        },
+        {
+          "id": "two-mice",
+          "x": 75,
+          "y": 78,
+          "r": 9,
+          "label": "mice",
+          "word": "mice",
+          "line": "Squeak! Two tiny mice watch from the front!"
+        }
+      ]
+    },
+    "P08": {
+      "hotspots": [
+        {
+          "id": "stage-tent",
+          "x": 66,
+          "y": 44,
+          "r": 11,
+          "label": "stage",
+          "word": "stage",
+          "line": "The bright striped puppet stage!"
+        }
+      ]
+    },
+    "P14": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s12-p14-ice-splash",
+        "prompt": "Plop! Drag what jumped out of the juice onto Rat's funny face!",
+        "promptZh": "扑通！拖出从果汁杯里飞到小老鼠脸上的凉冰块！",
+        "targetX": 54,
+        "targetY": 40,
+        "targetR": 14,
+        "targetLabel": "Rat's face",
+        "successLine": "Brr! Cold ice splashes right on Rat's nose!",
+        "props": [
+          {
+            "id": "prop-ice",
+            "label": "ice",
+            "word": "ice",
+            "image": "images/prince-on-stage/words/ice.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-page",
+            "label": "page",
+            "word": "page",
+            "image": "images/prince-on-stage/words/page.webp"
+          },
+          {
+            "id": "prop-cage",
+            "label": "cage",
+            "word": "cage",
+            "image": "images/prince-on-stage/words/cage.webp"
+          }
+        ]
+      }
+    },
+    "P16": {
+      "hotspots": [
+        {
+          "id": "prop-cage",
+          "x": 36,
+          "y": 56,
+          "r": 14,
+          "label": "cage",
+          "word": "cage",
+          "line": "Squeak! Rat hopped straight into the prop cage!"
+        }
+      ]
+    },
+    "P18": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s12-p18-open-cage",
+        "prompt": "Tap the cage door 3 times to help Mia invite Rat out!",
+        "promptZh": "点一点笼门 3 下，帮 Mia 打开门邀请 Rat 一起演戏！",
+        "targetX": 44,
+        "targetY": 62,
+        "targetR": 14,
+        "taps": 3,
+        "actionLabel": "Open!",
+        "word": "cage",
+        "successLine": "Click! There is space for you on stage, Rat!"
+      }
+    },
+    "P21": {
+      "hotspots": [
+        {
+          "id": "prince-dance",
+          "x": 57,
+          "y": 54,
+          "r": 12,
+          "label": "dance",
+          "word": "dance",
+          "line": "Bravo! Rat makes the prince dance across the stage!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s12-p21-spell-stage",
+        "prompt": "Spell the spotlight spot where Rat and the prince shine!",
+        "promptZh": "拼出舞台的单词，点亮 Rat 和王子的演出！",
+        "word": "stage",
+        "image": "images/prince-on-stage/words/stage.webp",
+        "successLine": "S-T-A-G-E! Bravo! Every face has a huge smile!"
+      }
+    }
+  }
+}

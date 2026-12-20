@@ -77,7 +77,7 @@ def main() -> int:
             page.goto(BASE, wait_until="networkidle")
             page.evaluate(
                 """() => {
-                localStorage.setItem('idea6_nb_en_story:ackedVersion', '0.6.101');
+                localStorage.setItem('idea6_nb_en_story:ackedVersion', '0.6.104');
                 localStorage.setItem('idea6_nb_en_story:gameWordOnly', '0');
                 localStorage.setItem('idea6_nb_en_story:mastery', JSON.stringify({
                   maxPage: { 'flag-in-the-fog': 22, 'one-hundred-steps': 24, 'star-island-parade': 10 },
@@ -97,16 +97,18 @@ def main() -> int:
             }"""
             )
 
-            # 2. Reader + Story Switcher shows all 20 stories
+            # 2. Reader + Story Switcher shows all 20 stories with 20/20 Interactive badges
             page.goto(f"{BASE}?story=star-island-parade", wait_until="networkidle")
             page.wait_for_selector("button[aria-label='Choose story']", timeout=5000)
             assert_images_loaded(page, "season2_story20")
             page.locator("button[aria-label='Choose story']").click()
             page.wait_for_selector("#story-switcher-list .option", timeout=4000)
             story_count = page.locator("#story-switcher-list .option").count()
+            interactive_count = page.locator("#story-switcher-list .option .interactive-tag").count()
             assert story_count == 20, f"Expected 20 stories in switcher, got {story_count}"
+            assert interactive_count == 20, f"Expected 20/20 interactive badges, got {interactive_count}"
             page.keyboard.press("Escape")
-            print(f"✓ Story Switcher verified ({story_count} stories) + Season 2 Story 20 rendered")
+            print(f"✓ Story Switcher verified ({story_count} stories, {interactive_count}/20 interactive) + Season 2 Story 20 rendered")
 
             # 3. Reader EchoRecorder + Clickable Phonics Tiles + Neural Phrase Chip
             page.evaluate("() => localStorage.setItem('idea6_nb_en_story:progress:mia-can-cook', '3')")
@@ -177,9 +179,9 @@ def main() -> int:
             assert_images_loaded(page, "word_only_review")
             print(f"✓ Word-Only + All-Island Review verified ({wo} text faces)")
 
-            # 9. Living Clay Storybook Interactive Mode (Hotspots + Story Choice + Prop Drag + Mode Toggle)
+            # 9. Living Clay Storybook Interactive Mode (Hotspots + Story Choice + Prop Drag + Story 20 Finale + Mode Toggle)
             page.evaluate("""() => {
-                localStorage.setItem('idea6_nb_en_story:ackedVersion', '0.6.103');
+                localStorage.setItem('idea6_nb_en_story:ackedVersion', '0.6.104');
                 localStorage.setItem('idea6_nb_en_story:interactiveMode', '1');
                 localStorage.setItem('idea6_nb_en_story:progress:camp-by-the-pond', '2');
             }""")
@@ -201,13 +203,20 @@ def main() -> int:
             page.wait_for_selector(".beat-card.solved", timeout=3000)
             assert_images_loaded(page, "interactive_prop_drag")
 
+            # Test Story 20 Grand Finale (Star Island Parade P23 magic-spell + hotspots)
+            page.evaluate("() => localStorage.setItem('idea6_nb_en_story:progress:star-island-parade', '23')")
+            page.goto(f"{BASE}?story=star-island-parade", wait_until="networkidle")
+            page.wait_for_selector(".art-overlay .hotspot", timeout=5000)
+            page.wait_for_selector(".beat-card .spell-tile", timeout=3000)
+            assert_images_loaded(page, "interactive_story20_finale")
+
             # Toggle Interactive OFF -> Read only hides overlay & beat card
             page.locator("button.interactive-pill").click()
             page.wait_for_timeout(150)
             assert page.locator(".beat-card").count() == 0, "Beat card should hide in Read only mode"
             page.locator("button.interactive-pill").click()
             page.wait_for_selector(".beat-card", timeout=3000)
-            print("✓ Living Clay Storybook interactive hotspots, choice beat, prop-drag, and mode toggle verified")
+            print("✓ Living Clay Storybook interactive hotspots, choice beat, prop-drag, Story 20 finale, and mode toggle verified")
 
             browser.close()
 

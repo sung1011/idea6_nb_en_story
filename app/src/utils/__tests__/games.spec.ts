@@ -122,16 +122,17 @@ describe('Star Slingshot', () => {
     const pts = previewPath(sling.anchor, { x: aim!.dirX, y: aim!.dirY }, bounds)
     expect(pts.length).toBeGreaterThanOrEqual(2)
 
+    const target = [...bodies].sort((a, b) => b.y - a.y)[0]!
     const hit = hitAlongPath(
       [
-        { x: bodies[0]!.x, y: bodies[0]!.y + 80 },
-        { x: bodies[0]!.x, y: bodies[0]!.y - 80 },
+        { x: target.x, y: target.y + 80 },
+        { x: target.x, y: target.y - 80 },
       ],
       bodies,
       '',
       14,
     )
-    expect(hit?.word).toBe(bodies[0]!.word)
+    expect(hit?.word).toBe(target.word)
   })
 })
 

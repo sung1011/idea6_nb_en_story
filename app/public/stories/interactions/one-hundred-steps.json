@@ -1,0 +1,226 @@
+{
+  "storyId": "one-hundred-steps",
+  "version": 1,
+  "pages": {
+    "P02": {
+      "hotspots": [
+        {
+          "id": "top-hut",
+          "x": 49,
+          "y": 13,
+          "r": 10,
+          "label": "hut",
+          "word": "hut",
+          "line": "A cozy wooden hut at the top of 100 steps!"
+        },
+        {
+          "id": "hundred-sign",
+          "x": 16,
+          "y": 64,
+          "r": 11,
+          "label": "100 steps",
+          "line": "One hundred steps up the green hill!"
+        }
+      ]
+    },
+    "P05": {
+      "hotspots": [
+        {
+          "id": "leaf-ants",
+          "x": 30,
+          "y": 68,
+          "r": 12,
+          "label": "ant",
+          "word": "ant",
+          "line": "March, march! Tiny ants carry green leaves!"
+        }
+      ],
+      "beat": {
+        "type": "magic-taps",
+        "id": "s5-p05-hop-steps",
+        "prompt": "Tap the steps 3 times to count and hop up with Mia!",
+        "promptZh": "点 3 下石阶，跟着米娅边数数边蹦上山！",
+        "targetX": 58,
+        "targetY": 56,
+        "targetR": 13,
+        "taps": 3,
+        "actionLabel": "Hop Up!",
+        "word": "ant",
+        "successLine": "One, two, three! Wait kindly for the little ants!"
+      }
+    },
+    "P07": {
+      "hotspots": [
+        {
+          "id": "wood-deck",
+          "x": 43,
+          "y": 62,
+          "r": 12,
+          "label": "deck",
+          "word": "deck",
+          "line": "Fifty steps! Halfway up at the wooden deck!"
+        }
+      ]
+    },
+    "P11": {
+      "hotspots": [
+        {
+          "id": "spider-web",
+          "x": 52,
+          "y": 48,
+          "r": 12,
+          "label": "web",
+          "word": "web",
+          "line": "A tuft of bright red fur on the web!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s5-p11-whose-fur",
+        "prompt": "Whose soft red fur is caught on the spider web?",
+        "promptZh": "蜘蛛网上挂着一撮红毛，猜猜是谁的？",
+        "options": [
+          {
+            "id": "opt-fox",
+            "label": "A friendly red fox!",
+            "word": "fox",
+            "image": "images/one-hundred-steps/words/fox.webp",
+            "correct": true,
+            "reaction": "Yes! A clever little fox with a white tail tip!"
+          },
+          {
+            "id": "opt-ant",
+            "label": "A tiny ant",
+            "word": "ant",
+            "image": "images/one-hundred-steps/words/ant.webp",
+            "correct": false
+          }
+        ]
+      }
+    },
+    "P12": {
+      "hotspots": [
+        {
+          "id": "stone-well",
+          "x": 34,
+          "y": 58,
+          "r": 12,
+          "label": "well",
+          "word": "well",
+          "line": "An old stone well by the trail!"
+        },
+        {
+          "id": "trail-rat",
+          "x": 14,
+          "y": 70,
+          "r": 10,
+          "label": "rat",
+          "word": "rat",
+          "line": "Squeak! Rat points up the hill!"
+        }
+      ]
+    },
+    "P14": {
+      "hotspots": [
+        {
+          "id": "rock-fox",
+          "x": 69,
+          "y": 25,
+          "r": 12,
+          "label": "fox",
+          "word": "fox",
+          "line": "Wink, wag! Follow Red Tip up the hill!"
+        }
+      ]
+    },
+    "P22": {
+      "hotspots": [
+        {
+          "id": "nan-desk",
+          "x": 22,
+          "y": 74,
+          "r": 11,
+          "label": "desk",
+          "word": "desk",
+          "line": "Nan reads a book at her wooden desk!"
+        },
+        {
+          "id": "hut-fox",
+          "x": 47,
+          "y": 54,
+          "r": 10,
+          "label": "fox",
+          "word": "fox",
+          "line": "Red Tip lives right here with Nan!"
+        }
+      ]
+    },
+    "P23": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s5-p23-noodle-wok",
+        "prompt": "Dinner time! Drag the hot wok of noodles to Nan's stove!",
+        "promptZh": "爬完一百级台阶好饿呀！把热面条炒锅拖到灶台上吧！",
+        "targetX": 18,
+        "targetY": 64,
+        "targetR": 14,
+        "targetLabel": "Cook noodles in wok",
+        "successLine": "Yum! Hot noodles in a wok at the mountain top!",
+        "props": [
+          {
+            "id": "prop-wok",
+            "label": "wok",
+            "word": "wok",
+            "image": "images/one-hundred-steps/words/wok.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-web",
+            "label": "web",
+            "word": "web",
+            "image": "images/one-hundred-steps/words/web.webp",
+            "correct": false
+          },
+          {
+            "id": "prop-well",
+            "label": "well",
+            "word": "well",
+            "image": "images/one-hundred-steps/words/well.webp",
+            "correct": false
+          }
+        ]
+      }
+    },
+    "P24": {
+      "hotspots": [
+        {
+          "id": "sunset-tent",
+          "x": 26,
+          "y": 60,
+          "r": 12,
+          "label": "tent",
+          "word": "tent",
+          "line": "Our cozy green tent at sunset!"
+        },
+        {
+          "id": "winking-fox",
+          "x": 66,
+          "y": 72,
+          "r": 10,
+          "label": "wink",
+          "word": "wink",
+          "line": "Red Tip winks goodnight!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s5-p24-spell-fox",
+        "prompt": "Spell fox to say goodnight to Red Tip!",
+        "promptZh": "拼出 fox 和小红狐狸说晚安！",
+        "word": "fox",
+        "image": "images/one-hundred-steps/words/fox.webp",
+        "successLine": "Goodnight, Red Tip! What a proud climb!"
+      }
+    }
+  }
+}

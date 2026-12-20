@@ -1,5 +1,11 @@
 [
   {
+    "id": "v0.6.104",
+    "version": "0.6.104",
+    "date": "2026-12-20",
+    "summary": "All 20/20 stories in Star Word Island (Season 1 Stories 1–6 + Season 2 Stories 7–20) are now Living Clay Storybook interactive picture books! Added 17 visually coordinate-verified sidecar interaction manifests (~190 scene hotspots and 80 story-tailored beats across choice, prop-drag, rhythm magic-taps, and phonics magic-spell locks), expanded Vitest and Playwright E2E coverage across all 20 manifests, and unlocked 20/20 Interactive badges on the Story Switcher shelf."
+  },
+  {
     "id": "v0.6.103",
     "version": "0.6.103",
     "date": "2026-12-19",

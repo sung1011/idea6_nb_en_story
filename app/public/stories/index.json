@@ -10,25 +10,29 @@
     "id": "spot-the-cub",
     "title": "Spot the Cub",
     "titleZh": "找小豹",
-    "pageCount": 23
+    "pageCount": 23,
+    "interactive": true
   },
   {
     "id": "a-lot-of-dots",
     "title": "A Lot of Dots!",
     "titleZh": "点点大乱画",
-    "pageCount": 24
+    "pageCount": 24,
+    "interactive": true
   },
   {
     "id": "the-big-tug",
     "title": "The Big Tug!",
     "titleZh": "沙漠大拔河",
-    "pageCount": 25
+    "pageCount": 25,
+    "interactive": true
   },
   {
     "id": "one-hundred-steps",
     "title": "One Hundred Steps!",
     "titleZh": "一百级台阶！",
-    "pageCount": 24
+    "pageCount": 24,
+    "interactive": true
   },
   {
     "id": "mia-can-cook",
@@ -50,90 +54,103 @@
     "title": "Shop by the Ship!",
     "titleZh": "大船边的小店！",
     "pageCount": 24,
-    "tag": "S2 · Digraphs"
+    "tag": "S2 · Digraphs",
+    "interactive": true
   },
   {
     "id": "band-on-the-bench",
     "title": "Band on the Bench!",
     "titleZh": "长椅小乐队！",
     "pageCount": 24,
-    "tag": "S2 · Digraphs"
+    "tag": "S2 · Digraphs",
+    "interactive": true
   },
   {
     "id": "cake-by-the-lake",
     "title": "Cake by the Lake!",
     "titleZh": "湖畔蛋糕派对！",
     "pageCount": 24,
-    "tag": "S2 · Magic E"
+    "tag": "S2 · Magic E",
+    "interactive": true
   },
   {
     "id": "tune-at-home",
     "title": "Tune at Home!",
     "titleZh": "家里的音乐角！",
     "pageCount": 24,
-    "tag": "S2 · Magic E"
+    "tag": "S2 · Magic E",
+    "interactive": true
   },
   {
     "id": "prince-on-stage",
     "title": "Prince on Stage!",
     "titleZh": "舞台上的小王子！",
     "pageCount": 24,
-    "tag": "S2 · Soft C/G"
+    "tag": "S2 · Soft C/G",
+    "interactive": true
   },
   {
     "id": "sunset-picnic",
     "title": "Sunset Picnic!",
     "titleZh": "日落风车野餐！",
     "pageCount": 24,
-    "tag": "S2 · Syllables"
+    "tag": "S2 · Syllables",
+    "interactive": true
   },
   {
     "id": "sunny-bridge-fair",
     "title": "Sunny Bridge Fair!",
     "titleZh": "晴天小桥园游会！",
     "pageCount": 24,
-    "tag": "S2 · Endings"
+    "tag": "S2 · Endings",
+    "interactive": true
   },
   {
     "id": "stars-at-the-farm",
     "title": "Stars at the Farm!",
     "titleZh": "农场星空夜！",
     "pageCount": 24,
-    "tag": "S2 · Bossy R"
+    "tag": "S2 · Bossy R",
+    "interactive": true
   },
   {
     "id": "rain-train-to-the-beach",
     "title": "Rain Train to the Beach!",
     "titleZh": "雨天海滩小火车！",
     "pageCount": 24,
-    "tag": "S2 · Vowel Teams"
+    "tag": "S2 · Vowel Teams",
+    "interactive": true
   },
   {
     "id": "moonlight-pie-camp",
     "title": "Moonlight Pie Camp!",
     "titleZh": "月光果派营地！",
     "pageCount": 24,
-    "tag": "S2 · Vowel Teams"
+    "tag": "S2 · Vowel Teams",
+    "interactive": true
   },
   {
     "id": "crown-at-the-fair",
     "title": "Crown at the Fair!",
     "titleZh": "丰收节的小皇冠！",
     "pageCount": 24,
-    "tag": "S2 · Diphthongs"
+    "tag": "S2 · Diphthongs",
+    "interactive": true
   },
   {
     "id": "castle-on-the-cliff",
     "title": "Castle on the Cliff!",
     "titleZh": "悬崖上的小城堡！",
     "pageCount": 24,
-    "tag": "S2 · Silent"
+    "tag": "S2 · Silent",
+    "interactive": true
   },
   {
     "id": "star-island-parade",
     "title": "Star Island Parade!",
     "titleZh": "星词岛大巡游！",
     "pageCount": 24,
-    "tag": "S2 · Finale"
+    "tag": "S2 · Finale",
+    "interactive": true
   }
 ]

@@ -1,0 +1,196 @@
+{
+  "storyId": "cake-by-the-lake",
+  "version": 1,
+  "pages": {
+    "P02": {
+      "hotspots": [
+        {
+          "id": "red-bike",
+          "x": 42,
+          "y": 68,
+          "r": 12,
+          "label": "bike",
+          "word": "bike",
+          "line": "Ring-ring! Ben rides his shiny red bike!"
+        },
+        {
+          "id": "tall-pine",
+          "x": 19,
+          "y": 44,
+          "r": 13,
+          "label": "pine",
+          "word": "pine",
+          "line": "A tall green pine tree by the lake trail!"
+        }
+      ]
+    },
+    "P03": {
+      "hotspots": [
+        {
+          "id": "white-gate",
+          "x": 24,
+          "y": 62,
+          "r": 11,
+          "label": "gate",
+          "word": "gate",
+          "line": "Welcome! Nan opens her white garden gate!"
+        }
+      ]
+    },
+    "P06": {
+      "hotspots": [
+        {
+          "id": "sweet-grapes",
+          "x": 42,
+          "y": 48,
+          "r": 9,
+          "label": "grape",
+          "word": "grape",
+          "line": "Sweet purple grapes for Nan's birthday cake!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s10-p06-cake-flavor",
+        "prompt": "Let's bake Nan's birthday cake! Which fruit goes in first?",
+        "promptZh": "一起给奶奶烤生日蛋糕！先放哪一种水果？",
+        "anyValid": true,
+        "options": [
+          {
+            "id": "opt-grape",
+            "label": "Sweet grapes!",
+            "word": "grape",
+            "image": "images/cake-by-the-lake/words/grape.webp",
+            "reaction": "Yum! Ben loves sweet purple grapes!"
+          },
+          {
+            "id": "opt-lime",
+            "label": "Fresh lime!",
+            "word": "lime",
+            "image": "images/cake-by-the-lake/words/lime.webp",
+            "reaction": "Zesty! Nan loves fresh green lime!"
+          }
+        ]
+      }
+    },
+    "P08": {
+      "hotspots": [
+        {
+          "id": "birthday-cake",
+          "x": 42,
+          "y": 64,
+          "r": 13,
+          "label": "cake",
+          "word": "cake",
+          "line": "Ta-da! A fluffy birthday cake on a big plate!"
+        }
+      ]
+    },
+    "P10": {
+      "hotspots": [
+        {
+          "id": "flying-kite",
+          "x": 72,
+          "y": 24,
+          "r": 11,
+          "label": "kite",
+          "word": "kite",
+          "line": "Whoosh! Ben's bright kite soars over the lake!"
+        },
+        {
+          "id": "lake-waves",
+          "x": 66,
+          "y": 68,
+          "r": 11,
+          "label": "wave",
+          "word": "wave",
+          "line": "Sparkling blue lake waves!"
+        }
+      ]
+    },
+    "P14": {
+      "hotspots": [
+        {
+          "id": "stuck-kite",
+          "x": 43,
+          "y": 28,
+          "r": 11,
+          "label": "kite",
+          "word": "kite",
+          "line": "Oh no! A big gust blew the kite into the pine!"
+        }
+      ]
+    },
+    "P17": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s10-p17-reach-kite",
+        "prompt": "The kite string hangs high! Drag what helps Mia climb up safely!",
+        "promptZh": "风筝线挂得好高！拖出能帮 Mia 安全够到风筝的道具！",
+        "targetX": 64,
+        "targetY": 64,
+        "targetR": 15,
+        "targetLabel": "pine tree",
+        "successLine": "Clever! Mia can climb the yellow slide to reach the string!",
+        "props": [
+          {
+            "id": "prop-slide",
+            "label": "slide",
+            "word": "slide",
+            "image": "images/cake-by-the-lake/words/slide.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-plate",
+            "label": "plate",
+            "word": "plate",
+            "image": "images/cake-by-the-lake/words/plate.webp"
+          },
+          {
+            "id": "prop-bike",
+            "label": "bike",
+            "word": "bike",
+            "image": "images/cake-by-the-lake/words/bike.webp"
+          }
+        ]
+      }
+    },
+    "P18": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s10-p18-pull-kite",
+        "prompt": "Tap the kite 3 times to pull it free from the pine!",
+        "promptZh": "点一点风筝 3 下，帮 Mia 把它轻轻拉下来！",
+        "targetX": 64,
+        "targetY": 22,
+        "targetR": 13,
+        "taps": 3,
+        "actionLabel": "Pull!",
+        "word": "kite",
+        "successLine": "Hooray! The kite glides right back into the sky!"
+      }
+    },
+    "P21": {
+      "hotspots": [
+        {
+          "id": "cake-plate",
+          "x": 48,
+          "y": 60,
+          "r": 11,
+          "label": "plate",
+          "word": "plate",
+          "line": "Happy birthday, Nan! Time for cake by the lake!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s10-p21-spell-cake",
+        "prompt": "Spell the birthday treat to celebrate with Nan!",
+        "promptZh": "拼出生日甜点的单词，祝奶奶生日快乐！",
+        "word": "cake",
+        "image": "images/cake-by-the-lake/words/cake.webp",
+        "successLine": "C-A-K-E! Sweet birthday cake by the sunny lake!"
+      }
+    }
+  }
+}

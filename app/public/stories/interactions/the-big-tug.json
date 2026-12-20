@@ -1,0 +1,198 @@
+{
+  "storyId": "the-big-tug",
+  "version": 1,
+  "pages": {
+    "P02": {
+      "hotspots": [
+        {
+          "id": "pet-hen",
+          "x": 60,
+          "y": 40,
+          "r": 12,
+          "label": "hen",
+          "word": "hen",
+          "line": "Cluck, cluck! Mia's fluffy white pet hen!"
+        }
+      ]
+    },
+    "P04": {
+      "hotspots": [
+        {
+          "id": "desert-lizard",
+          "x": 77,
+          "y": 58,
+          "r": 13,
+          "label": "lizard",
+          "word": "lizard",
+          "line": "Zip! A fast orange desert lizard!"
+        }
+      ]
+    },
+    "P10": {
+      "hotspots": [
+        {
+          "id": "catch-mitt",
+          "x": 81,
+          "y": 65,
+          "r": 10,
+          "label": "mitt",
+          "word": "mitt",
+          "line": "A brown baseball mitt by the den!"
+        },
+        {
+          "id": "wood-bat",
+          "x": 88,
+          "y": 76,
+          "r": 9,
+          "label": "bat",
+          "word": "bat",
+          "line": "A wooden baseball bat!"
+        }
+      ]
+    },
+    "P11": {
+      "hotspots": [
+        {
+          "id": "tagged-gift",
+          "x": 42,
+          "y": 58,
+          "r": 10,
+          "label": "gift",
+          "word": "gift",
+          "line": "A gift box with a tag that says G!"
+        }
+      ]
+    },
+    "P14": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s4-p14-gum-stop",
+        "prompt": "Stop the sand ball! Drag the pink gum onto it!",
+        "promptZh": "把粉色泡泡糖拖到滚过来的沙球上粘住它！",
+        "targetX": 49,
+        "targetY": 64,
+        "targetR": 14,
+        "targetLabel": "Stick sand ball with gum",
+        "successLine": "Splat! The big pink gum sticks the sand ball tight!",
+        "props": [
+          {
+            "id": "prop-gum",
+            "label": "gum",
+            "word": "gum",
+            "image": "images/the-big-tug/words/gum.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-tag",
+            "label": "tag",
+            "word": "tag",
+            "image": "images/the-big-tug/words/tag.webp",
+            "correct": false
+          },
+          {
+            "id": "prop-bed",
+            "label": "bed",
+            "word": "bed",
+            "image": "images/the-big-tug/words/bed.webp",
+            "correct": false
+          }
+        ]
+      }
+    },
+    "P15": {
+      "hotspots": [
+        {
+          "id": "grumpy-lizard",
+          "x": 26,
+          "y": 62,
+          "r": 12,
+          "label": "lizard",
+          "word": "lizard",
+          "line": "More sand balls fly!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s4-p15-swing-bat",
+        "prompt": "What does brave Mia swing to hit the sand balls?",
+        "promptZh": "勇敢的米娅挥起什么打飞沙球？",
+        "options": [
+          {
+            "id": "opt-bat",
+            "label": "The wooden bat!",
+            "word": "bat",
+            "image": "images/the-big-tug/words/bat.webp",
+            "correct": true,
+            "reaction": "Whack! A big brave hit with the bat!"
+          },
+          {
+            "id": "opt-rag",
+            "label": "A cloth rag",
+            "word": "rag",
+            "image": "images/the-big-tug/words/rag.webp",
+            "correct": false
+          }
+        ]
+      }
+    },
+    "P20": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s4-p20-big-tug",
+        "prompt": "Tap the rope 3 times to tug together with Mom and Dad!",
+        "promptZh": "点 3 下绳子，和爸爸妈妈一起用力拔河救出母鸡！",
+        "targetX": 47,
+        "targetY": 66,
+        "targetR": 14,
+        "taps": 3,
+        "actionLabel": "Tug Rope!",
+        "word": "tug",
+        "successLine": "Pop! Out come the bags and pet Hen!"
+      }
+    },
+    "P22": {
+      "hotspots": [
+        {
+          "id": "baby-lizard",
+          "x": 36,
+          "y": 64,
+          "r": 12,
+          "label": "bed",
+          "word": "bed",
+          "line": "Peep! A thirsty baby lizard in a sand bed!"
+        }
+      ]
+    },
+    "P24": {
+      "hotspots": [
+        {
+          "id": "water-bowl",
+          "x": 44,
+          "y": 82,
+          "r": 10,
+          "label": "win",
+          "word": "win",
+          "line": "Glug, glug! Cool water for the baby lizard!"
+        },
+        {
+          "id": "kind-lizard",
+          "x": 77,
+          "y": 74,
+          "r": 12,
+          "label": "lizard",
+          "word": "lizard",
+          "line": "Sharing turns the lizard into a friend!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s4-p24-spell-win",
+        "prompt": "Spell win to celebrate sharing with our new desert friends!",
+        "promptZh": "拼出 win 庆祝大家一起分享胜利！",
+        "word": "win",
+        "image": "images/the-big-tug/words/win.webp",
+        "successLine": "We all win when we share!"
+      }
+    }
+  }
+}
