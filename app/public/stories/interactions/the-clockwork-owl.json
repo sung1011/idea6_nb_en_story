@@ -1,0 +1,194 @@
+{
+  "storyId": "the-clockwork-owl",
+  "version": 1,
+  "pages": {
+    "P02": {
+      "hotspots": [
+        {
+          "id": "sleeping-owl",
+          "x": 70,
+          "y": 26,
+          "r": 14,
+          "label": "owl",
+          "word": "owl",
+          "line": "Look! Grandpa's wooden clockwork owl sits on the dusty shelf!"
+        }
+      ]
+    },
+    "P04": {
+      "hotspots": [
+        {
+          "id": "tool-drawer",
+          "x": 52,
+          "y": 68,
+          "r": 13,
+          "label": "drawer",
+          "word": "drawer",
+          "line": "Neatly arranged tools inside the wide attic workbench drawer!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s22-p04-pick-tool",
+        "prompt": "First, Dad opens the big tool drawer! Which tool do you hand him first?",
+        "promptZh": "首先，爸爸拉开了大工具抽屉！你想先递给他哪一样工具？",
+        "anyValid": true,
+        "options": [
+          {
+            "id": "opt-wrench",
+            "label": "Silver wrench!",
+            "word": "wrench",
+            "image": "images/the-clockwork-owl/words/wrench.webp",
+            "reaction": "Click! Perfect for tightening Milo's loose brass bolt!"
+          },
+          {
+            "id": "opt-hammer",
+            "label": "Small hammer!",
+            "word": "hammer",
+            "image": "images/the-clockwork-owl/words/hammer.webp",
+            "reaction": "Tap, tap! Great for gently straightening the bent spring!"
+          },
+          {
+            "id": "opt-magnet",
+            "label": "Red magnet!",
+            "word": "magnet",
+            "image": "images/the-clockwork-owl/words/magnet.webp",
+            "reaction": "Ooh, smart eye! Keep that strong magnet handy for later!"
+          }
+        ]
+      }
+    },
+    "P06": {
+      "hotspots": [
+        {
+          "id": "bent-spring",
+          "x": 56,
+          "y": 62,
+          "r": 12,
+          "label": "spring",
+          "word": "spring",
+          "line": "One brass bolt is too loose, and this coiled spring is too bent!"
+        }
+      ]
+    },
+    "P09": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s22-p09-wind-dial",
+        "prompt": "Tap Milo's round brass dial 3 times to start his tick-tock!",
+        "promptZh": "点一点米洛胸口的黄铜表盘 3 下，启动他的滴答声！",
+        "targetX": 51,
+        "targetY": 66,
+        "targetR": 13,
+        "taps": 3,
+        "actionLabel": "Tick!",
+        "word": "dial",
+        "successLine": "Tick, tick, tick! A bright golden spark wakes Milo up!"
+      }
+    },
+    "P12": {
+      "hotspots": [
+        {
+          "id": "wild-broom",
+          "x": 44,
+          "y": 68,
+          "r": 14,
+          "label": "broom",
+          "word": "broom",
+          "line": "Whoosh! Milo zooms in silly circles with the wooden broom!"
+        }
+      ]
+    },
+    "P13": {
+      "hotspots": [
+        {
+          "id": "falling-teacup",
+          "x": 66,
+          "y": 56,
+          "r": 10,
+          "label": "teacup",
+          "word": "teacup",
+          "line": "Oops! Watch out—Dad's blue teacup flew off the shelf!"
+        },
+        {
+          "id": "wall-shelf",
+          "x": 84,
+          "y": 42,
+          "r": 12,
+          "label": "shelf",
+          "word": "shelf",
+          "line": "Milo's spinning broom bumped right past the attic wall shelf!"
+        }
+      ]
+    },
+    "P16": {
+      "hotspots": [
+        {
+          "id": "jammed-gear",
+          "x": 51,
+          "y": 68,
+          "r": 12,
+          "label": "gear",
+          "word": "gear",
+          "line": "Aha! A stray iron bolt jammed right between Milo's brass gears!"
+        }
+      ]
+    },
+    "P19": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s22-p19-magnet-pull",
+        "prompt": "The wrench is too wide! Drag the clever science tool that pulls out the stray bolt!",
+        "promptZh": "扳手太宽伸不进去！拖出能把小铁螺栓吸出来的科学工具！",
+        "targetX": 43,
+        "targetY": 64,
+        "targetR": 15,
+        "targetLabel": "Milo's gears",
+        "successLine": "Click! The strong red magnet snaps the stray bolt straight out!",
+        "props": [
+          {
+            "id": "prop-magnet",
+            "label": "magnet",
+            "word": "magnet",
+            "image": "images/the-clockwork-owl/words/magnet.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-broom",
+            "label": "broom",
+            "word": "broom",
+            "image": "images/the-clockwork-owl/words/broom.webp"
+          },
+          {
+            "id": "prop-teacup",
+            "label": "teacup",
+            "word": "teacup",
+            "image": "images/the-clockwork-owl/words/teacup.webp"
+          }
+        ]
+      }
+    },
+    "P23": {
+      "hotspots": [
+        {
+          "id": "safe-teacup",
+          "x": 26,
+          "y": 48,
+          "r": 11,
+          "label": "teacup",
+          "word": "teacup",
+          "line": "Bravo, Milo! Dad's warm teacup sits safely back on the shelf!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s22-p23-spell-spark",
+        "prompt": "Milo works like magic! Spell the bright golden glow in his eyes!",
+        "promptZh": "米洛修好啦！拼出他眼里闪耀的金色火花单词吧！",
+        "word": "spark",
+        "image": "images/the-clockwork-owl/words/spark.webp",
+        "successLine": "S-P-A-R-K! Soft tick, gentle spark—best inventors in the attic!"
+      }
+    }
+  }
+}

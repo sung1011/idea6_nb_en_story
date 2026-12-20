@@ -1,0 +1,750 @@
+{
+  "id": "the-clockwork-owl",
+  "title": "The Clockwork Owl!",
+  "titleZh": "发条猫头鹰！",
+  "version": "v1",
+  "label": "故事 22",
+  "scene": "阳光透过圆阁楼窗洒满金色光尘的温馨木屋顶层手工阁楼（老式工作台、成排黄铜齿轮、抽屉柜、书架、小茶壶与工具墙）（温暖蜂蜜日光 / 描边软陶）",
+  "structure": "阳光阁楼大发现（Mia 和爸爸在最高木架上发现一台沉睡的古董发条猫头鹰 Milo）→ 动手修理（先用扳手拧紧螺丝、再装回弹簧、接着转表盘启动，呈现 First / Next / Then / Finally 与 too + 形容词）→ 搞笑连环乌龙：Milo 刚醒来转得“太快”！扛着扫帚满阁楼乱扫、把茶杯和袜子胡乱塞进抽屉，逗得大家哭笑不得 → 工程排障：米娅发现一颗松脱的小螺丝卡住了齿轮，巧妙用抽屉里的红磁铁吸出故障螺丝并轻轻敲平弹簧 → 完美调校：Milo 发出温柔的滴答声，优雅地扫净木屑、端来温热茶杯，成为阁楼里最棒的小帮手",
+  "notes": "篇幅：24 页 · 每页英文 9–13 词、≤ 75 字符 · First / Next / Then / Finally + too + adj. · 画面不写字 · 新课标 Season 3 Stage 1（Invention Comedy）",
+  "source": "stories/the-clockwork-owl.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "Golden morning sun fills the cozy wooden **attic** above Mia's house.",
+      "zh": "金色晨光洒满了米娅家屋顶上温馨的木头阁楼。",
+      "pattern": "Golden morning sun fills the cozy ___.",
+      "focusWord": "attic",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "attic（Season 3 · Invention）",
+      "knowledge": "温暖阁楼工坊开篇；双音节词 attic",
+      "gloss": "阁楼",
+      "highlights": [
+        "attic"
+      ],
+      "learnItems": [
+        {
+          "word": "attic",
+          "gloss": "阁楼",
+          "image": "images/the-clockwork-owl/words/attic.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p01.webp",
+      "audioEn": "audio/the-clockwork-owl/p01-en.mp3",
+      "phrase": "Golden morning sun fills the cozy wooden attic above Mia's house.",
+      "phraseZh": "金色晨光洒满了米娅家屋顶上温馨的木头阁楼。"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "High on a dusty **shelf**, Mia spots a tiny brass and wood **owl**!",
+      "zh": "在高高的积灰木架上，米娅发现了一只小小的木铜猫头鹰！",
+      "pattern": "High on a ___, Mia spots a tiny ___!",
+      "focusWord": "shelf · owl",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "shelf · owl（Season 3 · Invention）",
+      "knowledge": "故事主角发条猫头鹰 Milo 登场；ou/ow 发 /aʊ/（owl）",
+      "gloss": "架子",
+      "highlights": [
+        "shelf",
+        "owl"
+      ],
+      "learnItems": [
+        {
+          "word": "shelf",
+          "gloss": "架子",
+          "image": "images/the-clockwork-owl/words/shelf.webp"
+        },
+        {
+          "word": "owl",
+          "gloss": "猫头鹰",
+          "image": "images/the-clockwork-owl/words/owl.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p02.webp",
+      "audioEn": "audio/the-clockwork-owl/p02-en.mp3",
+      "phrase": "High on a dusty shelf, Mia spots a tiny brass and wood owl!",
+      "phraseZh": "在高高的积灰木架上，米娅发现了一只小小的木铜猫头鹰！"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "\"That is Grandpa's clockwork **owl**, Milo!\" smiles Dad. \"Let's fix him!\"",
+      "zh": "“那是爷爷的发条猫头鹰米洛！”爸爸笑道，“我们修好他吧！”",
+      "pattern": "That is ___! Let's fix him!",
+      "focusWord": "owl",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "owl（Season 3 · Invention）",
+      "knowledge": "确立手工修复目标",
+      "gloss": "猫头鹰",
+      "highlights": [
+        "owl"
+      ],
+      "learnItems": [
+        {
+          "word": "owl",
+          "gloss": "猫头鹰",
+          "image": "images/the-clockwork-owl/words/owl.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p03.webp",
+      "audioEn": "audio/the-clockwork-owl/p03-en.mp3",
+      "phrase": "\"That is Grandpa's clockwork owl, Milo!\" smiles Dad. \"Let's fix him!\"",
+      "phraseZh": "“那是爷爷的发条猫头鹰米洛！”爸爸笑道，“我们修好他吧！”"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "First, Dad opens a wide tool **drawer** under the sunny **attic** bench.",
+      "zh": "首先，爸爸拉开阳光阁楼工作台下面宽宽的工具抽屉。",
+      "pattern": "First, ___ opens a ___ under the ___.",
+      "focusWord": "drawer · attic",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "drawer · attic（Season 3 · Invention）",
+      "knowledge": "顺序连词 First；元音组合 aw（drawer）",
+      "gloss": "抽屉",
+      "highlights": [
+        "drawer",
+        "attic"
+      ],
+      "learnItems": [
+        {
+          "word": "drawer",
+          "gloss": "抽屉",
+          "image": "images/the-clockwork-owl/words/drawer.webp"
+        },
+        {
+          "word": "attic",
+          "gloss": "阁楼",
+          "image": "images/the-clockwork-owl/words/attic.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p04.webp",
+      "audioEn": "audio/the-clockwork-owl/p04-en.mp3",
+      "phrase": "First, Dad opens a wide tool drawer under the sunny attic bench.",
+      "phraseZh": "首先，爸爸拉开阳光阁楼工作台下面宽宽的工具抽屉。"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "Next, Mia hands Dad a shiny silver **wrench** and a small **hammer**.",
+      "zh": "接着，米娅递给爸爸一把闪亮的银扳手和一把小锤子。",
+      "pattern": "Next, ___ hands ___ a ___ and a ___.",
+      "focusWord": "wrench · hammer",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "wrench · hammer（Season 3 · Invention）",
+      "knowledge": "顺序连词 Next；静音字母 wr（wrench）与双写辅音（hammer）",
+      "gloss": "扳手",
+      "highlights": [
+        "wrench",
+        "hammer"
+      ],
+      "learnItems": [
+        {
+          "word": "wrench",
+          "gloss": "扳手",
+          "image": "images/the-clockwork-owl/words/wrench.webp"
+        },
+        {
+          "word": "hammer",
+          "gloss": "锤子",
+          "image": "images/the-clockwork-owl/words/hammer.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p05.webp",
+      "audioEn": "audio/the-clockwork-owl/p05-en.mp3",
+      "phrase": "Next, Mia hands Dad a shiny silver wrench and a small hammer.",
+      "phraseZh": "接着，米娅递给爸爸一把闪亮的银扳手和一把小锤子。"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "\"One brass **bolt** is too loose, and this **spring** is too bent!\"",
+      "zh": "“一颗黄铜螺栓太松了，这根弹簧也弯得太厉害了！”",
+      "pattern": "One ___ is too ___, and this ___ is too ___!",
+      "focusWord": "bolt · spring",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "bolt · spring（Season 3 · Invention）",
+      "knowledge": "核心句型 too + 形容词（太……）；三辅音连缀 spr（spring）",
+      "gloss": "螺栓",
+      "highlights": [
+        "bolt",
+        "spring"
+      ],
+      "learnItems": [
+        {
+          "word": "bolt",
+          "gloss": "螺栓",
+          "image": "images/the-clockwork-owl/words/bolt.webp"
+        },
+        {
+          "word": "spring",
+          "gloss": "弹簧",
+          "image": "images/the-clockwork-owl/words/spring.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p06.webp",
+      "audioEn": "audio/the-clockwork-owl/p06-en.mp3",
+      "phrase": "\"One brass bolt is too loose, and this spring is too bent!\"",
+      "phraseZh": "“一颗黄铜螺栓太松了，这根弹簧也弯得太厉害了！”"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "Tap, tap! Dad uses the **hammer** gently and turns the **bolt** tight.",
+      "zh": "叮咚！爸爸轻轻用锤子敲平，再用扳手拧紧螺栓。",
+      "pattern": "___ uses the ___ gently and turns the ___ tight.",
+      "focusWord": "hammer · bolt",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "hammer · bolt（Season 3 · Invention）",
+      "knowledge": "修理动作描写；工具与零件配合",
+      "gloss": "锤子",
+      "highlights": [
+        "hammer",
+        "bolt"
+      ],
+      "learnItems": [
+        {
+          "word": "hammer",
+          "gloss": "锤子",
+          "image": "images/the-clockwork-owl/words/hammer.webp"
+        },
+        {
+          "word": "bolt",
+          "gloss": "螺栓",
+          "image": "images/the-clockwork-owl/words/bolt.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p07.webp",
+      "audioEn": "audio/the-clockwork-owl/p07-en.mp3",
+      "phrase": "Tap, tap! Dad uses the hammer gently and turns the bolt tight.",
+      "phraseZh": "叮咚！爸爸轻轻用锤子敲平，再用扳手拧紧螺栓。"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "Then Mia snaps a shiny golden **gear** right beside the coiled **spring**.",
+      "zh": "然后米娅把一个闪亮的金色齿轮卡进卷曲的弹簧旁边。",
+      "pattern": "Then ___ snaps a ___ beside the ___.",
+      "focusWord": "gear · spring",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "gear · spring（Season 3 · Invention）",
+      "knowledge": "顺序连词 Then；ear 组合（gear）",
+      "gloss": "齿轮",
+      "highlights": [
+        "gear",
+        "spring"
+      ],
+      "learnItems": [
+        {
+          "word": "gear",
+          "gloss": "齿轮",
+          "image": "images/the-clockwork-owl/words/gear.webp"
+        },
+        {
+          "word": "spring",
+          "gloss": "弹簧",
+          "image": "images/the-clockwork-owl/words/spring.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p08.webp",
+      "audioEn": "audio/the-clockwork-owl/p08-en.mp3",
+      "phrase": "Then Mia snaps a shiny golden gear right beside the coiled spring.",
+      "phraseZh": "然后米娅把一个闪亮的金色齿轮卡进卷曲的弹簧旁边。"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "Mia turns the brass **dial** on Milo's chest. **Tick**, **tick**, **tick**!",
+      "zh": "米娅转动米洛胸口的黄铜表盘。滴答、滴答、滴答！",
+      "pattern": "___ turns the ___ on Milo's chest.",
+      "focusWord": "dial · tick",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "dial · tick（Season 3 · Invention）",
+      "knowledge": "启动瞬间拟声词 tick；双音节词 dial",
+      "gloss": "表盘",
+      "highlights": [
+        "dial",
+        "Tick",
+        "tick",
+        "tick"
+      ],
+      "learnItems": [
+        {
+          "word": "dial",
+          "gloss": "表盘",
+          "image": "images/the-clockwork-owl/words/dial.webp"
+        },
+        {
+          "word": "tick",
+          "gloss": "滴答声",
+          "image": "images/the-clockwork-owl/words/tick.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p09.webp",
+      "audioEn": "audio/the-clockwork-owl/p09-en.mp3",
+      "phrase": "Mia turns the brass dial on Milo's chest. Tick, tick, tick!",
+      "phraseZh": "米娅转动米洛胸口的黄铜表盘。滴答、滴答、滴答！"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "Pop! A bright golden **spark** blinks in Milo's eyes—he wakes up!",
+      "zh": "啪！一道明亮的金色小火花在米洛眼里闪过——他醒啦！",
+      "pattern": "A bright golden ___ blinks in Milo's eyes!",
+      "focusWord": "spark",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "spark（Season 3 · Invention）",
+      "knowledge": "机械生命苏醒的高光时刻；ar 组合（spark）",
+      "gloss": "火花",
+      "highlights": [
+        "spark"
+      ],
+      "learnItems": [
+        {
+          "word": "spark",
+          "gloss": "火花",
+          "image": "images/the-clockwork-owl/words/spark.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p10.webp",
+      "audioEn": "audio/the-clockwork-owl/p10-en.mp3",
+      "phrase": "Pop! A bright golden spark blinks in Milo's eyes—he wakes up!",
+      "phraseZh": "啪！一道明亮的金色小火花在米洛眼里闪过——他醒啦！"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "Whoa! The **spring** is too strong! Milo spins too fast across the **attic**!",
+      "zh": "哇！弹簧太紧了！米洛在阁楼里转得太快啦！",
+      "pattern": "The ___ is too ___! Milo spins too ___!",
+      "focusWord": "spring · attic",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "spring · attic（Season 3 · Invention）",
+      "knowledge": "搞笑乌龙开端；too + adj. 连续强化",
+      "gloss": "弹簧",
+      "highlights": [
+        "spring",
+        "attic"
+      ],
+      "learnItems": [
+        {
+          "word": "spring",
+          "gloss": "弹簧",
+          "image": "images/the-clockwork-owl/words/spring.webp"
+        },
+        {
+          "word": "attic",
+          "gloss": "阁楼",
+          "image": "images/the-clockwork-owl/words/attic.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p11.webp",
+      "audioEn": "audio/the-clockwork-owl/p11-en.mp3",
+      "phrase": "Whoa! The spring is too strong! Milo spins too fast across the attic!",
+      "phraseZh": "哇！弹簧太紧了！米洛在阁楼里转得太快啦！"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "Milo grabs a wooden **broom** and zooms in silly circles! Whoosh!",
+      "zh": "米洛抓起一把木扫帚，滑稽地转起圈来！呼呼！",
+      "pattern": "Milo grabs a ___ and zooms in circles!",
+      "focusWord": "broom",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "broom（Season 3 · Invention）",
+      "knowledge": "喜剧动作场面；长 oo（broom）",
+      "gloss": "扫帚",
+      "highlights": [
+        "broom"
+      ],
+      "learnItems": [
+        {
+          "word": "broom",
+          "gloss": "扫帚",
+          "image": "images/the-clockwork-owl/words/broom.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p12.webp",
+      "audioEn": "audio/the-clockwork-owl/p12-en.mp3",
+      "phrase": "Milo grabs a wooden broom and zooms in silly circles! Whoosh!",
+      "phraseZh": "米洛抓起一把木扫帚，滑稽地转起圈来！呼呼！"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "Oops! His spinning **broom** nudges Dad's blue **teacup** off the **shelf**!",
+      "zh": "哎呀！他旋转的扫帚把爸爸的蓝色茶杯从架子上碰下来了！",
+      "pattern": "His ___ nudges ___ off the ___!",
+      "focusWord": "broom · teacup · shelf",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "broom · teacup · shelf（Season 3 · Invention）",
+      "knowledge": "喜剧冲突升级；复合词 tea + cup",
+      "gloss": "扫帚",
+      "highlights": [
+        "broom",
+        "teacup",
+        "shelf"
+      ],
+      "learnItems": [
+        {
+          "word": "broom",
+          "gloss": "扫帚",
+          "image": "images/the-clockwork-owl/words/broom.webp"
+        },
+        {
+          "word": "teacup",
+          "gloss": "茶杯",
+          "image": "images/the-clockwork-owl/words/teacup.webp"
+        },
+        {
+          "word": "shelf",
+          "gloss": "架子",
+          "image": "images/the-clockwork-owl/words/shelf.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p13.webp",
+      "audioEn": "audio/the-clockwork-owl/p13-en.mp3",
+      "phrase": "Oops! His spinning broom nudges Dad's blue teacup off the shelf!",
+      "phraseZh": "哎呀！他旋转的扫帚把爸爸的蓝色茶杯从架子上碰下来了！"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "Dad dives and catches the **teacup** just in time! \"Too wild, Milo!\"",
+      "zh": "爸爸一个俯冲及时接住了茶杯！“太狂野啦，米洛！”",
+      "pattern": "___ dives and catches the ___ just in time!",
+      "focusWord": "teacup",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "teacup（Season 3 · Invention）",
+      "knowledge": "幽默救场，零损坏、充满童趣",
+      "gloss": "茶杯",
+      "highlights": [
+        "teacup"
+      ],
+      "learnItems": [
+        {
+          "word": "teacup",
+          "gloss": "茶杯",
+          "image": "images/the-clockwork-owl/words/teacup.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p14.webp",
+      "audioEn": "audio/the-clockwork-owl/p14-en.mp3",
+      "phrase": "Dad dives and catches the teacup just in time! \"Too wild, Milo!\"",
+      "phraseZh": "爸爸一个俯冲及时接住了茶杯！“太狂野啦，米洛！”"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "Clink, clank! Milo's **tick** turns wobbly, and one **gear** stops moving!",
+      "zh": "哐当！米洛的滴答声变得歪歪扭扭，一个齿轮卡住不动了！",
+      "pattern": "Milo's ___ turns wobbly, and one ___ stops!",
+      "focusWord": "tick · gear",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "tick · gear（Season 3 · Invention）",
+      "knowledge": "故障暴露：需要工程排查思维",
+      "gloss": "滴答声",
+      "highlights": [
+        "tick",
+        "gear"
+      ],
+      "learnItems": [
+        {
+          "word": "tick",
+          "gloss": "滴答声",
+          "image": "images/the-clockwork-owl/words/tick.webp"
+        },
+        {
+          "word": "gear",
+          "gloss": "齿轮",
+          "image": "images/the-clockwork-owl/words/gear.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p15.webp",
+      "audioEn": "audio/the-clockwork-owl/p15-en.mp3",
+      "phrase": "Clink, clank! Milo's tick turns wobbly, and one gear stops moving!",
+      "phraseZh": "哐当！米洛的滴答声变得歪歪扭扭，一个齿轮卡住不动了！"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "Mia peeks inside with a lamp. \"Aha! A stray **bolt** jammed the **gear**!\"",
+      "zh": "米娅拿灯往里一瞧。“啊哈！一颗多余的小螺栓卡住齿轮了！”",
+      "pattern": "A stray ___ jammed the ___!",
+      "focusWord": "bolt · gear",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "bolt · gear（Season 3 · Invention）",
+      "knowledge": "观察与推理破案，培养工程排障意识",
+      "gloss": "螺栓",
+      "highlights": [
+        "bolt",
+        "gear"
+      ],
+      "learnItems": [
+        {
+          "word": "bolt",
+          "gloss": "螺栓",
+          "image": "images/the-clockwork-owl/words/bolt.webp"
+        },
+        {
+          "word": "gear",
+          "gloss": "齿轮",
+          "image": "images/the-clockwork-owl/words/gear.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p16.webp",
+      "audioEn": "audio/the-clockwork-owl/p16-en.mp3",
+      "phrase": "Mia peeks inside with a lamp. \"Aha! A stray bolt jammed the gear!\"",
+      "phraseZh": "米娅拿灯往里一瞧。“啊哈！一颗多余的小螺栓卡住齿轮了！”"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "Mia's fingers are too big, and the **wrench** is too wide to reach it.",
+      "zh": "米娅的手指太大，扳手也太宽，伸不进去夹出来。",
+      "pattern": "___ is too ___, and the ___ is too ___ to reach it.",
+      "focusWord": "wrench",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "wrench（Season 3 · Invention）",
+      "knowledge": "句型进阶：too + adj. + to V（太……而不能……）",
+      "gloss": "扳手",
+      "highlights": [
+        "wrench"
+      ],
+      "learnItems": [
+        {
+          "word": "wrench",
+          "gloss": "扳手",
+          "image": "images/the-clockwork-owl/words/wrench.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p17.webp",
+      "audioEn": "audio/the-clockwork-owl/p17-en.mp3",
+      "phrase": "Mia's fingers are too big, and the wrench is too wide to reach it.",
+      "phraseZh": "米娅的手指太大，扳手也太宽，伸不进去夹出来。"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "\"I know!\" grins Mia. She finds a red horseshoe **magnet** in the **drawer**!",
+      "zh": "“我有办法！”米娅笑道。她在抽屉里找到了一块红色马蹄形磁铁！",
+      "pattern": "She finds a ___ in the ___!",
+      "focusWord": "magnet · drawer",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "magnet · drawer（Season 3 · Invention）",
+      "knowledge": "科学创意解法：用磁铁吸铁螺栓！",
+      "gloss": "磁铁",
+      "highlights": [
+        "magnet",
+        "drawer"
+      ],
+      "learnItems": [
+        {
+          "word": "magnet",
+          "gloss": "磁铁",
+          "image": "images/the-clockwork-owl/words/magnet.webp"
+        },
+        {
+          "word": "drawer",
+          "gloss": "抽屉",
+          "image": "images/the-clockwork-owl/words/drawer.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p18.webp",
+      "audioEn": "audio/the-clockwork-owl/p18-en.mp3",
+      "phrase": "\"I know!\" grins Mia. She finds a red horseshoe magnet in the drawer!",
+      "phraseZh": "“我有办法！”米娅笑道。她在抽屉里找到了一块红色马蹄形磁铁！"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "Click! The strong **magnet** pulls the tiny iron **bolt** straight out!",
+      "zh": "咔哒！强力磁铁把那颗小小的铁螺栓直接吸了出来！",
+      "pattern": "The strong ___ pulls the tiny ___ straight out!",
+      "focusWord": "magnet · bolt",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "magnet · bolt（Season 3 · Invention）",
+      "knowledge": "科学高光瞬间：磁力解决难题",
+      "gloss": "磁铁",
+      "highlights": [
+        "magnet",
+        "bolt"
+      ],
+      "learnItems": [
+        {
+          "word": "magnet",
+          "gloss": "磁铁",
+          "image": "images/the-clockwork-owl/words/magnet.webp"
+        },
+        {
+          "word": "bolt",
+          "gloss": "螺栓",
+          "image": "images/the-clockwork-owl/words/bolt.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p19.webp",
+      "audioEn": "audio/the-clockwork-owl/p19-en.mp3",
+      "phrase": "Click! The strong magnet pulls the tiny iron bolt straight out!",
+      "phraseZh": "咔哒！强力磁铁把那颗小小的铁螺栓直接吸了出来！"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Dad sets the **dial** gently—not too fast and not too slow!",
+      "zh": "爸爸轻轻调好表盘——不太快，也不太慢！",
+      "pattern": "___ sets the ___ gently—not too ___ and not too ___!",
+      "focusWord": "dial",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "dial（Season 3 · Invention）",
+      "knowledge": "对比句式 not too fast and not too slow",
+      "gloss": "表盘",
+      "highlights": [
+        "dial"
+      ],
+      "learnItems": [
+        {
+          "word": "dial",
+          "gloss": "表盘",
+          "image": "images/the-clockwork-owl/words/dial.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p20.webp",
+      "audioEn": "audio/the-clockwork-owl/p20-en.mp3",
+      "phrase": "Dad sets the dial gently—not too fast and not too slow!",
+      "phraseZh": "爸爸轻轻调好表盘——不太快，也不太慢！"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "Soft **tick**, gentle **spark**! Milo flutters smoothly with a happy hoot!",
+      "zh": "轻柔的滴答声，温和的微光！米洛开心地咕咕叫着平稳拍翼！",
+      "pattern": "Soft ___, gentle ___!",
+      "focusWord": "tick · spark",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "tick · spark（Season 3 · Invention）",
+      "knowledge": "调校成功的温柔反馈",
+      "gloss": "滴答声",
+      "highlights": [
+        "tick",
+        "spark"
+      ],
+      "learnItems": [
+        {
+          "word": "tick",
+          "gloss": "滴答声",
+          "image": "images/the-clockwork-owl/words/tick.webp"
+        },
+        {
+          "word": "spark",
+          "gloss": "火花",
+          "image": "images/the-clockwork-owl/words/spark.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p21.webp",
+      "audioEn": "audio/the-clockwork-owl/p21-en.mp3",
+      "phrase": "Soft tick, gentle spark! Milo flutters smoothly with a happy hoot!",
+      "phraseZh": "轻柔的滴答声，温和的微光！米洛开心地咕咕叫着平稳拍翼！"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "Finally, the clever **owl** sweeps dust neatly with his little **broom**.",
+      "zh": "终于，聪明的猫头鹰拿着小扫帚利落地扫净了灰尘。",
+      "pattern": "Finally, the clever ___ sweeps ___ with his ___.",
+      "focusWord": "owl · broom",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "owl · broom（Season 3 · Invention）",
+      "knowledge": "顺序连词收官 Finally；与 P12 形成前后喜剧呼应",
+      "gloss": "猫头鹰",
+      "highlights": [
+        "owl",
+        "broom"
+      ],
+      "learnItems": [
+        {
+          "word": "owl",
+          "gloss": "猫头鹰",
+          "image": "images/the-clockwork-owl/words/owl.webp"
+        },
+        {
+          "word": "broom",
+          "gloss": "扫帚",
+          "image": "images/the-clockwork-owl/words/broom.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p22.webp",
+      "audioEn": "audio/the-clockwork-owl/p22-en.mp3",
+      "phrase": "Finally, the clever owl sweeps dust neatly with his little broom.",
+      "phraseZh": "终于，聪明的猫头鹰拿着小扫帚利落地扫净了灰尘。"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "Milo even sets Dad's warm **teacup** safely back on the wooden **shelf**!",
+      "zh": "米洛甚至把爸爸温暖的茶杯稳稳放回了木架上！",
+      "pattern": "Milo sets ___ safely back on the ___!",
+      "focusWord": "teacup · shelf",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "teacup · shelf（Season 3 · Invention）",
+      "knowledge": "与 P13 形成暖心反转呼应",
+      "gloss": "茶杯",
+      "highlights": [
+        "teacup",
+        "shelf"
+      ],
+      "learnItems": [
+        {
+          "word": "teacup",
+          "gloss": "茶杯",
+          "image": "images/the-clockwork-owl/words/teacup.webp"
+        },
+        {
+          "word": "shelf",
+          "gloss": "架子",
+          "image": "images/the-clockwork-owl/words/shelf.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p23.webp",
+      "audioEn": "audio/the-clockwork-owl/p23-en.mp3",
+      "phrase": "Milo even sets Dad's warm teacup safely back on the wooden shelf!",
+      "phraseZh": "米洛甚至把爸爸温暖的茶杯稳稳放回了木架上！"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "**Tick**, **tick**! Mia, Dad, and Milo are the best inventors in the **attic**!",
+      "zh": "滴答、滴答！米娅、爸爸和米洛是阁楼里最棒的发明家！",
+      "pattern": "___ are the best inventors in the ___!",
+      "focusWord": "tick · attic",
+      "focusNote": "Season 3 · Invention",
+      "focusRaw": "tick · attic（Season 3 · Invention）",
+      "knowledge": "温馨圆满结局，点亮“小发明家”成就感",
+      "gloss": "滴答声",
+      "highlights": [
+        "Tick",
+        "tick",
+        "attic"
+      ],
+      "learnItems": [
+        {
+          "word": "tick",
+          "gloss": "滴答声",
+          "image": "images/the-clockwork-owl/words/tick.webp"
+        },
+        {
+          "word": "attic",
+          "gloss": "阁楼",
+          "image": "images/the-clockwork-owl/words/attic.webp"
+        }
+      ],
+      "image": "images/the-clockwork-owl/p24.webp",
+      "audioEn": "audio/the-clockwork-owl/p24-en.mp3",
+      "phrase": "Tick, tick! Mia, Dad, and Milo are the best inventors in the attic!",
+      "phraseZh": "滴答、滴答！米娅、爸爸和米洛是阁楼里最棒的发明家！"
+    }
+  ],
+  "summarySkipWords": []
+}

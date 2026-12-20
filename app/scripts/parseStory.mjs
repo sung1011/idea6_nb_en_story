@@ -463,6 +463,22 @@ export const STORY_WORD_GLOSS = {
   rescue: '救援',
   flash: '闪光',
   compass: '罗盘',
+  // Story 22: the-clockwork-owl
+  owl: '猫头鹰',
+  gear: '齿轮',
+  spring: '弹簧',
+  wrench: '扳手',
+  attic: '阁楼',
+  bolt: '螺栓',
+  tick: '滴答声',
+  dial: '表盘',
+  hammer: '锤子',
+  magnet: '磁铁',
+  broom: '扫帚',
+  teacup: '茶杯',
+  drawer: '抽屉',
+  spark: '火花',
+  shelf: '架子',
 }
 
 const IRREGULAR_LEMMAS = {
@@ -755,6 +771,7 @@ const STORY_ORDER = [
   'castle-on-the-cliff',
   'star-island-parade',
   'secret-of-the-lighthouse',
+  'the-clockwork-owl',
 ]
 const STORY_PAGE_COUNTS = {
   'flag-in-the-fog': 22,
@@ -778,6 +795,7 @@ const STORY_PAGE_COUNTS = {
   'castle-on-the-cliff': 24,
   'star-island-parade': 24,
   'secret-of-the-lighthouse': 24,
+  'the-clockwork-owl': 24,
 }
 const STORY_TAGS = {
   'camp-by-the-pond': 'S2 · Blends',
@@ -795,6 +813,7 @@ const STORY_TAGS = {
   'castle-on-the-cliff': 'S2 · Silent',
   'star-island-parade': 'S2 · Finale',
   'secret-of-the-lighthouse': 'S3 · Mystery',
+  'the-clockwork-owl': 'S3 · Invention',
 }
 
 /** Story ids in index.json order. */

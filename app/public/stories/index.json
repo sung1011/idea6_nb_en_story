@@ -160,5 +160,13 @@
     "pageCount": 24,
     "tag": "S3 · Mystery",
     "interactive": true
+  },
+  {
+    "id": "the-clockwork-owl",
+    "title": "The Clockwork Owl!",
+    "titleZh": "发条猫头鹰！",
+    "pageCount": 24,
+    "tag": "S3 · Invention",
+    "interactive": true
   }
 ]
