@@ -152,5 +152,13 @@
     "pageCount": 24,
     "tag": "S2 · Finale",
     "interactive": true
+  },
+  {
+    "id": "secret-of-the-lighthouse",
+    "title": "Secret of the Lighthouse!",
+    "titleZh": "灯塔的秘密！",
+    "pageCount": 24,
+    "tag": "S3 · Mystery",
+    "interactive": true
   }
 ]

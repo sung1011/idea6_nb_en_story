@@ -447,6 +447,22 @@ export const STORY_WORD_GLOSS = {
   ribbon: '丝带',
   lantern: '灯笼',
   rainbow: '彩虹',
+  // Story 21: secret-of-the-lighthouse
+  lighthouse: '灯塔',
+  pier: '栈桥',
+  otter: '海獭',
+  spyglass: '望远镜',
+  harbor: '海港',
+  signal: '信号',
+  mirror: '镜子',
+  stairs: '楼梯',
+  beam: '光束',
+  anchor: '船锚',
+  sailor: '水手',
+  cave: '洞穴',
+  rescue: '救援',
+  flash: '闪光',
+  compass: '罗盘',
 }
 
 const IRREGULAR_LEMMAS = {
@@ -738,6 +754,7 @@ const STORY_ORDER = [
   'crown-at-the-fair',
   'castle-on-the-cliff',
   'star-island-parade',
+  'secret-of-the-lighthouse',
 ]
 const STORY_PAGE_COUNTS = {
   'flag-in-the-fog': 22,
@@ -760,6 +777,7 @@ const STORY_PAGE_COUNTS = {
   'crown-at-the-fair': 24,
   'castle-on-the-cliff': 24,
   'star-island-parade': 24,
+  'secret-of-the-lighthouse': 24,
 }
 const STORY_TAGS = {
   'camp-by-the-pond': 'S2 · Blends',
@@ -776,6 +794,7 @@ const STORY_TAGS = {
   'crown-at-the-fair': 'S2 · Diphthongs',
   'castle-on-the-cliff': 'S2 · Silent',
   'star-island-parade': 'S2 · Finale',
+  'secret-of-the-lighthouse': 'S3 · Mystery',
 }
 
 /** Story ids in index.json order. */

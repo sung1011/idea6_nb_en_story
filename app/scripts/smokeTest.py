@@ -13,6 +13,7 @@ and zero broken visible images across:
   8. Word Match Garden in Word-Only + All-Island Review (__review__) mode
 """
 
+import json
 import subprocess
 import sys
 import time
@@ -23,6 +24,8 @@ from playwright.sync_api import sync_playwright
 APP_DIR = Path(__file__).resolve().parent.parent
 PORT = 4179
 BASE = f"http://127.0.0.1:{PORT}/idea6_nb_en_story/"
+STORIES_INDEX = json.loads((APP_DIR / "public" / "stories" / "index.json").read_text())
+APP_VERSION = json.loads((APP_DIR / "package.json").read_text())["version"]
 
 
 def wait_for_server(url: str, timeout_s: float = 12.0) -> None:
@@ -76,8 +79,8 @@ def main() -> int:
             # 1. Initial load + seed realistic mastery state
             page.goto(BASE, wait_until="networkidle")
             page.evaluate(
-                """() => {
-                localStorage.setItem('idea6_nb_en_story:ackedVersion', '0.6.104');
+                """(ver) => {
+                localStorage.setItem('idea6_nb_en_story:ackedVersion', ver);
                 localStorage.setItem('idea6_nb_en_story:gameWordOnly', '0');
                 localStorage.setItem('idea6_nb_en_story:mastery', JSON.stringify({
                   maxPage: { 'flag-in-the-fog': 22, 'one-hundred-steps': 24, 'star-island-parade': 10 },
@@ -94,21 +97,24 @@ def main() -> int:
                   },
                   days: ['2026-12-18', '2026-12-19']
                 }));
-            }"""
+            }""",
+                APP_VERSION,
             )
 
-            # 2. Reader + Story Switcher shows all 20 stories with 20/20 Interactive badges
-            page.goto(f"{BASE}?story=star-island-parade", wait_until="networkidle")
+            # 2. Reader + Story Switcher shows all catalog stories with 100% Interactive badges
+            expected_count = len(STORIES_INDEX)
+            latest_slug = STORIES_INDEX[-1]["id"]
+            page.goto(f"{BASE}?story={latest_slug}", wait_until="networkidle")
             page.wait_for_selector("button[aria-label='Choose story']", timeout=5000)
-            assert_images_loaded(page, "season2_story20")
+            assert_images_loaded(page, f"latest_{latest_slug}")
             page.locator("button[aria-label='Choose story']").click()
             page.wait_for_selector("#story-switcher-list .option", timeout=4000)
             story_count = page.locator("#story-switcher-list .option").count()
             interactive_count = page.locator("#story-switcher-list .option .interactive-tag").count()
-            assert story_count == 20, f"Expected 20 stories in switcher, got {story_count}"
-            assert interactive_count == 20, f"Expected 20/20 interactive badges, got {interactive_count}"
+            assert story_count == expected_count, f"Expected {expected_count} stories in switcher, got {story_count}"
+            assert interactive_count == expected_count, f"Expected {expected_count}/{expected_count} interactive badges, got {interactive_count}"
             page.keyboard.press("Escape")
-            print(f"✓ Story Switcher verified ({story_count} stories, {interactive_count}/20 interactive) + Season 2 Story 20 rendered")
+            print(f"✓ Story Switcher verified ({story_count} stories, {interactive_count}/{expected_count} interactive) + {latest_slug} rendered")
 
             # 3. Reader EchoRecorder + Clickable Phonics Tiles + Neural Phrase Chip
             page.evaluate("() => localStorage.setItem('idea6_nb_en_story:progress:mia-can-cook', '3')")
@@ -180,11 +186,11 @@ def main() -> int:
             print(f"✓ Word-Only + All-Island Review verified ({wo} text faces)")
 
             # 9. Living Clay Storybook Interactive Mode (Hotspots + Story Choice + Prop Drag + Story 20 Finale + Mode Toggle)
-            page.evaluate("""() => {
-                localStorage.setItem('idea6_nb_en_story:ackedVersion', '0.6.104');
+            page.evaluate("""(ver) => {
+                localStorage.setItem('idea6_nb_en_story:ackedVersion', ver);
                 localStorage.setItem('idea6_nb_en_story:interactiveMode', '1');
                 localStorage.setItem('idea6_nb_en_story:progress:camp-by-the-pond', '2');
-            }""")
+            }""", APP_VERSION)
             page.goto(f"{BASE}?story=camp-by-the-pond", wait_until="networkidle")
             page.wait_for_selector(".art-overlay .hotspot", timeout=5000)
             page.locator(".art-overlay .hotspot").first.click()

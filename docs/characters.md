@@ -188,3 +188,15 @@
 ![Lamb](characters/lamb.webp)
 
 - 奶油白色蓬松卷毛小羊羔，浅粉小耳朵，脖子上系一条天蓝色丝带配一枚金色小圆铃铛，温顺活泼，爱跟着面包屑爬山坡。
+
+---
+
+## Season 3（Story 21–30）新登场角色参考表
+
+### 海獭船长 Captain Pip（Story 21 · Secret of the Lighthouse!）
+![Captain Pip](characters/captain-pip.webp)
+
+- 圆滚滚的暖棕色小海獭，奶油色圆脸颊和胡须，圆圆的黑亮眼睛和友善笑容
+- 头戴藏蓝色水手帽（带小金锚徽章），身穿亮黄色防雨短外套与海蓝雨靴，斜挎一枚黄铜单筒望远镜
+- 沉稳机智的星词岛灯塔守望员
+

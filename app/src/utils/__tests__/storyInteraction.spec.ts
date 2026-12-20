@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest'
+import storiesIndex from '../../../public/stories/index.json'
 import {
   buildMagicSpellTiles,
   isPointInTarget,
@@ -43,9 +44,10 @@ describe('storyInteraction helpers & manifests', () => {
     expect(drum.tiles.map((t) => t.grapheme)).not.toEqual(['d', 'r', 'u', 'm'])
   })
 
-  it('ships valid interactive manifests for all 20 stories with balanced story beats', () => {
+  it('ships valid interactive manifests for every story in index.json with balanced story beats', () => {
     const entries = Object.entries(rawManifests)
-    expect(entries).toHaveLength(20)
+    expect(storiesIndex.length).toBeGreaterThanOrEqual(20)
+    expect(entries).toHaveLength(storiesIndex.length)
 
     for (const [path, raw] of entries) {
       const slug = path.split('/').pop()!.replace(/\.json$/, '')
