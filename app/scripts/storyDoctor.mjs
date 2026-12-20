@@ -84,6 +84,53 @@ function main() {
     }
   }
 
+  const interactionsDir = path.join(PUBLIC_DIR, 'stories', 'interactions')
+  let interactiveCount = 0
+  if (fs.existsSync(interactionsDir)) {
+    const files = fs.readdirSync(interactionsDir).filter((f) => f.endsWith('.json'))
+    for (const file of files) {
+      const slug = file.replace(/\.json$/, '')
+      const storyFile = path.join(PUBLIC_DIR, 'stories', `${slug}.json`)
+      if (!fs.existsSync(storyFile)) {
+        issues.push(`Interaction manifest "${file}" has no matching story JSON`)
+        continue
+      }
+      const story = JSON.parse(fs.readFileSync(storyFile, 'utf8'))
+      const validPages = new Set((story.pages ?? []).map((p) => p.id))
+      const manifest = JSON.parse(fs.readFileSync(path.join(interactionsDir, file), 'utf8'))
+      if (manifest.storyId !== slug) {
+        issues.push(`Interaction manifest "${file}": storyId "${manifest.storyId}" !== "${slug}"`)
+      }
+      interactiveCount += 1
+      for (const [pageId, cfg] of Object.entries(manifest.pages ?? {})) {
+        if (!validPages.has(pageId)) {
+          issues.push(`Interaction "${slug}" references unknown page "${pageId}"`)
+        }
+        for (const spot of cfg.hotspots ?? []) {
+          if (typeof spot.x !== 'number' || spot.x < 1 || spot.x > 99 || typeof spot.y !== 'number' || spot.y < 1 || spot.y > 99) {
+            issues.push(`Interaction "${slug}" ${pageId} hotspot "${spot.id}" has out-of-range (x, y)`)
+          }
+        }
+        const beat = cfg.beat
+        if (beat) {
+          if (beat.type === 'choice') {
+            for (const opt of beat.options ?? []) {
+              if (opt.image && !existsNonEmpty(opt.image)) {
+                issues.push(`Interaction "${slug}" ${pageId} choice "${opt.id}" missing image (${opt.image})`)
+              }
+            }
+          } else if (beat.type === 'prop-drag') {
+            for (const prop of beat.props ?? []) {
+              if (!existsNonEmpty(prop.image)) {
+                issues.push(`Interaction "${slug}" ${pageId} prop "${prop.id}" missing image (${prop.image})`)
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
   if (issues.length > 0) {
     console.error(`story-doctor found ${issues.length} issue(s):`)
     for (const msg of issues) console.error(`  - ${msg}`)
@@ -91,7 +138,7 @@ function main() {
   }
 
   console.log(
-    `story-doctor ✓ verified ${storiesIndex.length} stories, ${totalPages} pages, ${uniqueWords.size} neural word MP3s, and ${(gamesIndex.games ?? []).length} game covers`,
+    `story-doctor ✓ verified ${storiesIndex.length} stories (${interactiveCount} interactive), ${totalPages} pages, ${uniqueWords.size} neural word MP3s, and ${(gamesIndex.games ?? []).length} game covers`,
   )
 }
 

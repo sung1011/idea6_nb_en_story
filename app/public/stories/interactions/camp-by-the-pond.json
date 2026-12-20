@@ -1,0 +1,312 @@
+{
+  "storyId": "camp-by-the-pond",
+  "version": 1,
+  "pages": {
+    "P01": {
+      "hotspots": [
+        {
+          "id": "camp-tent",
+          "x": 60,
+          "y": 56,
+          "r": 13,
+          "label": "camp",
+          "word": "camp",
+          "line": "Our sunny forest camp!"
+        },
+        {
+          "id": "blue-pond",
+          "x": 14,
+          "y": 65,
+          "r": 11,
+          "label": "pond",
+          "word": "pond",
+          "line": "Splash! Clear blue pond water!"
+        },
+        {
+          "id": "camp-pup",
+          "x": 31,
+          "y": 74,
+          "r": 9,
+          "label": "pup",
+          "word": "pup",
+          "line": "Woof! Let's play at camp!"
+        }
+      ]
+    },
+    "P02": {
+      "hotspots": [
+        {
+          "id": "sweet-plums",
+          "x": 52,
+          "y": 68,
+          "r": 10,
+          "label": "plum",
+          "word": "plum",
+          "line": "Juicy purple plums!"
+        },
+        {
+          "id": "cold-milk",
+          "x": 71,
+          "y": 64,
+          "r": 9,
+          "label": "milk",
+          "word": "milk",
+          "line": "Cold fresh milk!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s7-p02-picnic-pick",
+        "prompt": "Picnic time! Which treat do you pick first?",
+        "promptZh": "野餐垫铺好啦！你想先尝哪一样？",
+        "anyValid": true,
+        "options": [
+          {
+            "id": "opt-plum",
+            "label": "Sweet plums!",
+            "word": "plum",
+            "image": "images/camp-by-the-pond/words/plum.webp",
+            "reaction": "Yum! Sweet purple plums!"
+          },
+          {
+            "id": "opt-milk",
+            "label": "Cold milk!",
+            "word": "milk",
+            "image": "images/camp-by-the-pond/words/milk.webp",
+            "reaction": "Mmm! Cold fresh milk at camp!"
+          }
+        ]
+      }
+    },
+    "P03": {
+      "hotspots": [
+        {
+          "id": "red-drum",
+          "x": 41,
+          "y": 66,
+          "r": 10,
+          "label": "drum",
+          "word": "drum",
+          "line": "Boom, boom! Ben plays the red drum!"
+        }
+      ]
+    },
+    "P04": {
+      "hotspots": [
+        {
+          "id": "camp-lamp",
+          "x": 49,
+          "y": 63,
+          "r": 9,
+          "label": "lamp",
+          "word": "lamp",
+          "line": "A bright golden camp lamp!"
+        },
+        {
+          "id": "tall-plant",
+          "x": 58,
+          "y": 52,
+          "r": 10,
+          "label": "plant",
+          "word": "plant",
+          "line": "A tall green plant by the pond!"
+        }
+      ]
+    },
+    "P05": {
+      "hotspots": [
+        {
+          "id": "green-frog",
+          "x": 32,
+          "y": 42,
+          "r": 13,
+          "label": "frog",
+          "word": "frog",
+          "line": "Ribbit! I can jump and swim!"
+        }
+      ]
+    },
+    "P07": {
+      "hotspots": [
+        {
+          "id": "red-crab",
+          "x": 37,
+          "y": 66,
+          "r": 11,
+          "label": "crab",
+          "word": "crab",
+          "line": "Click, clack! I have strong claws!"
+        },
+        {
+          "id": "shade-plant",
+          "x": 24,
+          "y": 38,
+          "r": 12,
+          "label": "plant",
+          "word": "plant",
+          "line": "Cool green leaves!"
+        }
+      ]
+    },
+    "P10": {
+      "hotspots": [
+        {
+          "id": "tipping-lamp",
+          "x": 52,
+          "y": 68,
+          "r": 10,
+          "label": "lamp",
+          "word": "lamp",
+          "line": "Whoosh! The wind tips the lamp!"
+        }
+      ]
+    },
+    "P11": {
+      "hotspots": [
+        {
+          "id": "floating-lamp",
+          "x": 58,
+          "y": 68,
+          "r": 9,
+          "label": "lamp",
+          "word": "lamp",
+          "line": "The lamp floats on the pond!"
+        },
+        {
+          "id": "reed-nest",
+          "x": 86,
+          "y": 72,
+          "r": 9,
+          "label": "nest",
+          "word": "nest",
+          "line": "Peep! Keep the little bird nest safe!"
+        }
+      ]
+    },
+    "P14": {
+      "hotspots": [
+        {
+          "id": "far-lamp",
+          "x": 72,
+          "y": 47,
+          "r": 9,
+          "label": "lamp",
+          "word": "lamp",
+          "line": "Too far for Ben and Pup!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s7-p14-who-swims",
+        "prompt": "Oh no! Who can swim out to the lamp?",
+        "promptZh": "本和帕普够不到露营灯！谁会游泳去帮忙？",
+        "options": [
+          {
+            "id": "opt-frog",
+            "label": "Frog can swim!",
+            "word": "frog",
+            "image": "images/camp-by-the-pond/words/frog.webp",
+            "correct": true,
+            "reaction": "Splash! Frog swims right out into the pond!"
+          },
+          {
+            "id": "opt-drum",
+            "label": "The red drum",
+            "word": "drum",
+            "image": "images/camp-by-the-pond/words/drum.webp",
+            "correct": false
+          }
+        ]
+      }
+    },
+    "P16": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s7-p16-crab-rescue",
+        "prompt": "Frog can't lift it! Drag crab to pull the lamp up!",
+        "promptZh": "小青蛙抬不动露营灯！快把大力士红螃蟹拖到露营灯旁！",
+        "targetX": 42,
+        "targetY": 58,
+        "targetR": 14,
+        "targetLabel": "Pull the lamp up",
+        "successLine": "Click, clack! Crab spins over and lifts the lamp with big claws!",
+        "props": [
+          {
+            "id": "prop-crab",
+            "label": "crab",
+            "word": "crab",
+            "image": "images/camp-by-the-pond/words/crab.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-milk",
+            "label": "milk",
+            "word": "milk",
+            "image": "images/camp-by-the-pond/words/milk.webp",
+            "correct": false
+          },
+          {
+            "id": "prop-nest",
+            "label": "nest",
+            "word": "nest",
+            "image": "images/camp-by-the-pond/words/nest.webp",
+            "correct": false
+          }
+        ]
+      }
+    },
+    "P18": {
+      "hotspots": [
+        {
+          "id": "strong-crab",
+          "x": 35,
+          "y": 42,
+          "r": 13,
+          "label": "crab",
+          "word": "crab",
+          "line": "Big claws pull the lamp right up!"
+        },
+        {
+          "id": "team-frog",
+          "x": 68,
+          "y": 70,
+          "r": 11,
+          "label": "frog",
+          "word": "frog",
+          "line": "Ribbit! Great teamwork, Crab!"
+        }
+      ]
+    },
+    "P22": {
+      "hotspots": [
+        {
+          "id": "concert-drum",
+          "x": 41,
+          "y": 68,
+          "r": 10,
+          "label": "drum",
+          "word": "drum",
+          "line": "Boom, boom, boom!"
+        },
+        {
+          "id": "skipping-pup",
+          "x": 72,
+          "y": 72,
+          "r": 10,
+          "label": "skip",
+          "word": "skip",
+          "line": "Pup skips to the camp song!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s7-p22-spell-drum",
+        "prompt": "Spell drum to play the camp concert song!",
+        "promptZh": "按连缀音素拼出 drum 奏响营地音乐会！",
+        "word": "drum",
+        "image": "images/camp-by-the-pond/words/drum.webp",
+        "successLine": "Boom, boom! Everyone dances to the camp song!"
+      }
+    }
+  }
+}

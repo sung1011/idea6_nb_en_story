@@ -813,7 +813,7 @@ function writeStoriesIndex(stories) {
   const index = ordered.map((id) => {
     const story = byId.get(id)
     const tag = String(STORY_TAGS[id] ?? '').trim()
-    /** @type {{ id: string, title: string, titleZh: string, pageCount: number, tag?: string }} */
+    /** @type {{ id: string, title: string, titleZh: string, pageCount: number, tag?: string, interactive?: boolean }} */
     const entry = {
       id: story.id,
       title: story.title,
@@ -821,6 +821,10 @@ function writeStoriesIndex(stories) {
       pageCount: story.pageCount,
     }
     if (tag) entry.tag = tag
+    const interactionFile = path.join(OUT_DIR, 'interactions', `${story.id}.json`)
+    if (fs.existsSync(interactionFile) && fs.statSync(interactionFile).size > 0) {
+      entry.interactive = true
+    }
     return entry
   })
   const outFile = path.join(OUT_DIR, 'index.json')

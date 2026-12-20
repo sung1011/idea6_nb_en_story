@@ -1,0 +1,255 @@
+{
+  "storyId": "mia-can-cook",
+  "version": 1,
+  "pages": {
+    "P01": {
+      "hotspots": [
+        {
+          "id": "clay-pot",
+          "x": 55,
+          "y": 63,
+          "r": 9,
+          "label": "jam",
+          "word": "jam",
+          "line": "Time to cook sweet red jam for Nan!"
+        },
+        {
+          "id": "berry-bowl",
+          "x": 75,
+          "y": 63,
+          "r": 9,
+          "label": "berries",
+          "line": "Fresh red berries!"
+        }
+      ]
+    },
+    "P03": {
+      "hotspots": [
+        {
+          "id": "chef-cap",
+          "x": 23,
+          "y": 52,
+          "r": 11,
+          "label": "cap",
+          "word": "cap",
+          "line": "Hi! I am Cap! Let's cook!"
+        }
+      ]
+    },
+    "P06": {
+      "hotspots": [
+        {
+          "id": "ripping-bag",
+          "x": 55,
+          "y": 52,
+          "r": 11,
+          "label": "rip",
+          "word": "rip",
+          "line": "Oh no! Rip! The wet bag tears!"
+        }
+      ]
+    },
+    "P10": {
+      "hotspots": [
+        {
+          "id": "basket-trap",
+          "x": 51,
+          "y": 70,
+          "r": 11,
+          "label": "trap",
+          "word": "trap",
+          "line": "A soft woven basket trap!"
+        },
+        {
+          "id": "kitchen-pup",
+          "x": 71,
+          "y": 71,
+          "r": 10,
+          "label": "Pup",
+          "word": "pup",
+          "line": "Woof! Don't worry, I can help!"
+        }
+      ]
+    },
+    "P11": {
+      "hotspots": [
+        {
+          "id": "hero-pup",
+          "x": 47,
+          "y": 62,
+          "r": 12,
+          "label": "pup",
+          "word": "pup",
+          "line": "Woof! Fresh berries for Mia!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s6-p11-who-helps",
+        "prompt": "Who brings fresh berries to save the jam?",
+        "promptZh": "谁叼来了一小篮新鲜浆果救场？",
+        "options": [
+          {
+            "id": "opt-pup",
+            "label": "Pup brings berries!",
+            "word": "pup",
+            "image": "images/a-lot-of-dots/words/pup.webp",
+            "correct": true,
+            "reaction": "Good dog, Pup! Now Mia can cook!"
+          },
+          {
+            "id": "opt-trap",
+            "label": "The basket trap",
+            "word": "trap",
+            "image": "images/mia-can-cook/words/trap.webp",
+            "correct": false
+          }
+        ]
+      }
+    },
+    "P13": {
+      "hotspots": [
+        {
+          "id": "tipping-bowls",
+          "x": 54,
+          "y": 70,
+          "r": 12,
+          "label": "tip",
+          "word": "tip",
+          "line": "Tip, tip the berries into the pot!"
+        }
+      ]
+    },
+    "P14": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s6-p14-stir-beat",
+        "prompt": "Tap the pot 3 times with Cap's beat!",
+        "promptZh": "跟着小厨师的节拍点 3 下砂锅搅拌果酱！",
+        "targetX": 59,
+        "targetY": 76,
+        "targetR": 13,
+        "taps": 3,
+        "actionLabel": "Tap Pot!",
+        "word": "tap",
+        "successLine": "Tap, tap, tap! Sweet red jam is cooking!"
+      }
+    },
+    "P16": {
+      "hotspots": [
+        {
+          "id": "steam-jet",
+          "x": 31,
+          "y": 42,
+          "r": 13,
+          "label": "jet",
+          "word": "jet",
+          "line": "Puff! A sweet pink steam jet!"
+        }
+      ]
+    },
+    "P18": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s6-p18-serve-jam",
+        "prompt": "Time to dip! Drag the red jam to the table!",
+        "promptZh": "开吃啦！把红果酱拖到餐桌中间尝一尝！",
+        "targetX": 47,
+        "targetY": 73,
+        "targetR": 12,
+        "targetLabel": "Serve red jam",
+        "successLine": "Yum! Ben and Cap dip warm toast in the jam!",
+        "props": [
+          {
+            "id": "prop-jam",
+            "label": "jam",
+            "word": "jam",
+            "image": "images/mia-can-cook/words/jam.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-trap",
+            "label": "trap",
+            "word": "trap",
+            "image": "images/mia-can-cook/words/trap.webp",
+            "correct": false
+          },
+          {
+            "id": "prop-wet",
+            "label": "wet",
+            "word": "wet",
+            "image": "images/mia-can-cook/words/wet.webp",
+            "correct": false
+          }
+        ]
+      }
+    },
+    "P19": {
+      "hotspots": [
+        {
+          "id": "big-jug",
+          "x": 46,
+          "y": 69,
+          "r": 10,
+          "label": "jug",
+          "word": "jug",
+          "line": "Tip the big jug!"
+        },
+        {
+          "id": "cool-sip",
+          "x": 65,
+          "y": 60,
+          "r": 9,
+          "label": "sip",
+          "word": "sip",
+          "line": "Sip, sip! Cool sweet juice!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s6-p19-snack-pick",
+        "prompt": "Kitchen party! Which treat do you want first?",
+        "promptZh": "厨房点心派对！你想先尝哪一样？",
+        "anyValid": true,
+        "options": [
+          {
+            "id": "opt-dip-jam",
+            "label": "Dip in red jam!",
+            "word": "dip",
+            "image": "images/mia-can-cook/words/dip.webp",
+            "reaction": "Yum! Warm crispy toast with sweet red jam!"
+          },
+          {
+            "id": "opt-sip-juice",
+            "label": "Sip cool juice!",
+            "word": "sip",
+            "image": "images/mia-can-cook/words/sip.webp",
+            "reaction": "Ahhh! Cool fresh juice from the big jug!"
+          }
+        ]
+      }
+    },
+    "P24": {
+      "hotspots": [
+        {
+          "id": "glad-nan",
+          "x": 34,
+          "y": 58,
+          "r": 12,
+          "label": "glad",
+          "word": "glad",
+          "line": "Nan is so glad! Best jam ever!"
+        },
+        {
+          "id": "porch-jam",
+          "x": 52,
+          "y": 67,
+          "r": 8,
+          "label": "jam",
+          "word": "jam",
+          "line": "Sweet red jam made with love!"
+        }
+      ]
+    }
+  }
+}

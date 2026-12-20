@@ -1,0 +1,290 @@
+{
+  "storyId": "flag-in-the-fog",
+  "version": 1,
+  "pages": {
+    "P01": {
+      "hotspots": [
+        {
+          "id": "old-map",
+          "x": 61,
+          "y": 74,
+          "r": 12,
+          "label": "map",
+          "word": "map",
+          "line": "An old treasure map on the sand!"
+        },
+        {
+          "id": "distant-ship",
+          "x": 67,
+          "y": 24,
+          "r": 8,
+          "label": "ship",
+          "word": "ship",
+          "line": "Look! An old ship by the rocks!"
+        }
+      ]
+    },
+    "P02": {
+      "hotspots": [
+        {
+          "id": "map-flag",
+          "x": 56,
+          "y": 70,
+          "r": 10,
+          "label": "flag",
+          "word": "flag",
+          "line": "A red flag marks the treasure!"
+        }
+      ]
+    },
+    "P05": {
+      "hotspots": [
+        {
+          "id": "red-flag",
+          "x": 58,
+          "y": 17,
+          "r": 9,
+          "label": "flag",
+          "word": "flag",
+          "line": "We found the red flag!"
+        },
+        {
+          "id": "locked-box",
+          "x": 63,
+          "y": 34,
+          "r": 10,
+          "label": "box",
+          "word": "box",
+          "line": "A locked treasure box!"
+        },
+        {
+          "id": "big-rock",
+          "x": 62,
+          "y": 66,
+          "r": 12,
+          "label": "rock",
+          "word": "rock",
+          "line": "A big gray rock!"
+        }
+      ]
+    },
+    "P06": {
+      "hotspots": [
+        {
+          "id": "shiny-tin",
+          "x": 43,
+          "y": 60,
+          "r": 8,
+          "label": "tin",
+          "word": "tin",
+          "line": "Ding, ding! What is inside the tin?"
+        }
+      ]
+    },
+    "P07": {
+      "hotspots": [
+        {
+          "id": "sniffing-rat",
+          "x": 19,
+          "y": 66,
+          "r": 11,
+          "label": "rat",
+          "word": "rat",
+          "line": "Sniff, sniff! Something smells good!"
+        },
+        {
+          "id": "bens-bag",
+          "x": 50,
+          "y": 58,
+          "r": 8,
+          "label": "bag",
+          "word": "bag",
+          "line": "Ben's green bag!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s1-p07-who-sniffs",
+        "prompt": "Who is sniffing Ben's bag?",
+        "promptZh": "谁在悄悄闻本的背包？",
+        "options": [
+          {
+            "id": "opt-rat",
+            "label": "A little rat!",
+            "word": "rat",
+            "image": "images/flag-in-the-fog/words/rat.webp",
+            "correct": true,
+            "reaction": "Yes! A hungry little rat smells a snack!"
+          },
+          {
+            "id": "opt-fox",
+            "label": "A red fox",
+            "word": "fox",
+            "image": "images/one-hundred-steps/words/fox.webp",
+            "correct": false
+          }
+        ]
+      }
+    },
+    "P10": {
+      "hotspots": [
+        {
+          "id": "cave-den",
+          "x": 68,
+          "y": 54,
+          "r": 13,
+          "label": "den",
+          "word": "den",
+          "line": "A dark cave den in the hill!"
+        }
+      ]
+    },
+    "P13": {
+      "hotspots": [
+        {
+          "id": "empty-sack",
+          "x": 38,
+          "y": 73,
+          "r": 11,
+          "label": "sack",
+          "word": "sack",
+          "line": "Oh! Just an empty brown sack!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s1-p13-cave-find",
+        "prompt": "Is that Ben's bag on the floor?",
+        "promptZh": "地上那个是本的绿背包吗？",
+        "options": [
+          {
+            "id": "opt-sack",
+            "label": "No, an empty sack!",
+            "word": "sack",
+            "image": "images/flag-in-the-fog/words/sack.webp",
+            "correct": true,
+            "reaction": "Good eye! Keep looking deeper in the den!"
+          },
+          {
+            "id": "opt-box",
+            "label": "The gold box",
+            "word": "box",
+            "image": "images/flag-in-the-fog/words/box.webp",
+            "correct": false
+          }
+        ]
+      }
+    },
+    "P14": {
+      "hotspots": [
+        {
+          "id": "rat-with-tin",
+          "x": 67,
+          "y": 65,
+          "r": 11,
+          "label": "tin",
+          "word": "tin",
+          "line": "Squeak! The rat has the shiny tin!"
+        },
+        {
+          "id": "floor-bag",
+          "x": 78,
+          "y": 80,
+          "r": 9,
+          "label": "bag",
+          "word": "bag",
+          "line": "There is Ben's green bag!"
+        }
+      ]
+    },
+    "P17": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s1-p17-share-bun",
+        "prompt": "Help Mia! Drag the warm bun to the rat!",
+        "promptZh": "把热乎乎的面包拖给小老鼠换回铁盒吧！",
+        "targetX": 65,
+        "targetY": 66,
+        "targetR": 13,
+        "targetLabel": "Give bun to rat",
+        "successLine": "Yum! Thank you, Mia! Here is your tin!",
+        "props": [
+          {
+            "id": "prop-bun",
+            "label": "bun",
+            "word": "bun",
+            "image": "images/flag-in-the-fog/words/bun.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-rock",
+            "label": "rock",
+            "word": "rock",
+            "image": "images/flag-in-the-fog/words/rock.webp",
+            "correct": false
+          },
+          {
+            "id": "prop-map",
+            "label": "map",
+            "word": "map",
+            "image": "images/flag-in-the-fog/words/map.webp",
+            "correct": false
+          }
+        ]
+      }
+    },
+    "P19": {
+      "hotspots": [
+        {
+          "id": "open-tin-key",
+          "x": 46,
+          "y": 72,
+          "r": 9,
+          "label": "tin",
+          "word": "tin",
+          "line": "Look! A shiny gold key inside the tin!"
+        },
+        {
+          "id": "waiting-box",
+          "x": 80,
+          "y": 62,
+          "r": 9,
+          "label": "box",
+          "word": "box",
+          "line": "Let's unlock the box!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s1-p19-spell-box",
+        "prompt": "Spell box to unlock the treasure!",
+        "promptZh": "按发音拼出 box 打开海边宝箱！",
+        "word": "box",
+        "image": "images/flag-in-the-fog/words/box.webp",
+        "successLine": "Click! The treasure box unlocks!"
+      }
+    },
+    "P21": {
+      "hotspots": [
+        {
+          "id": "pink-shell",
+          "x": 40,
+          "y": 55,
+          "r": 8,
+          "label": "shell",
+          "word": "shell",
+          "line": "A pretty pink shell for our new friend!"
+        },
+        {
+          "id": "happy-rat",
+          "x": 49,
+          "y": 58,
+          "r": 10,
+          "label": "rat",
+          "word": "rat",
+          "line": "Squeak! Friends share together!"
+        }
+      ]
+    }
+  }
+}

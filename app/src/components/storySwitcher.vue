@@ -200,7 +200,8 @@ onUnmounted(() => {
             <span class="opt-body">
               <span class="opt-title-row">
                 <span class="label">{{ item.title }}</span>
-                <span v-if="item.tag" class="tag">{{ item.tag }}</span>
+                <span v-if="item.interactive" class="tag interactive-tag" title="Interactive Story">✨ Interactive</span>
+                <span v-else-if="item.tag" class="tag">{{ item.tag }}</span>
               </span>
               <span class="opt-sub-row">
                 <span v-if="item.titleZh" class="opt-zh">{{ item.titleZh }}</span>
@@ -524,6 +525,14 @@ onUnmounted(() => {
   font-weight: 600;
   letter-spacing: 0.04em;
   line-height: 1.25;
+}
+
+.tag.interactive-tag {
+  background: linear-gradient(180deg, #fff4cb 0%, #fde08e 100%);
+  border: 1.5px solid rgba(154, 100, 14, 0.35);
+  color: #6a4308;
+  font-weight: 800;
+  letter-spacing: 0.01em;
 }
 
 .option.on {

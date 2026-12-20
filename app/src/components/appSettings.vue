@@ -2,6 +2,7 @@
 import { onMounted, onUnmounted, ref } from 'vue'
 import { hardReload, useAppVersions } from '@/composables/useAppVersions'
 import { useAutoReadSetting, useReadChineseSetting } from '@/composables/useAutoRead'
+import { useInteractiveMode } from '@/composables/useInteractiveMode'
 import { VOICE_SPEED_MAX, VOICE_SPEED_MIN, VOICE_SPEED_STEP, useVoiceSpeed } from '@/composables/useVoiceSpeed'
 import { clearAppStorage } from '@/utils/appStorage'
 import { useSfxSetting } from '@/utils/correctChime'
@@ -28,6 +29,7 @@ const { percent: voicePercent, setPercent: setVoicePercent, slower, faster, canS
 const { enabled: autoRead, toggle: toggleAutoRead, label: autoReadLabel } = useAutoReadSetting()
 const { enabled: readChinese, toggle: toggleReadChinese, label: readChineseLabel } = useReadChineseSetting()
 const { enabled: sfxEnabled, toggle: toggleSfx, label: sfxLabel } = useSfxSetting()
+const { interactiveEnabled, toggleInteractive, interactiveLabel } = useInteractiveMode()
 const hideAddHome = ref(false)
 const addHomeKind = ref<AddToHomeKind>('inApp')
 const addHomeHint = ref<'ios' | 'inApp' | null>(null)
@@ -267,6 +269,19 @@ onUnmounted(() => {
             @click="toggleSfx"
           >
             {{ sfxLabel }}
+          </button>
+        </div>
+        <div class="auto-read">
+          <p class="setting-label">Interactive stories</p>
+          <button
+            type="button"
+            class="switch"
+            role="switch"
+            :aria-checked="interactiveEnabled"
+            aria-label="Interactive stories"
+            @click="toggleInteractive"
+          >
+            {{ interactiveLabel }}
           </button>
         </div>
         <div class="voice-speed">

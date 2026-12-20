@@ -12,6 +12,7 @@ const BACKGROUND_COLOR = '#f3ead8'
 
 function parseStoriesPlugin(): Plugin {
   const storiesDir = fileURLToPath(new URL('../stories', import.meta.url))
+  const interactionsDir = fileURLToPath(new URL('./public/stories/interactions', import.meta.url))
 
   return {
     name: 'parse-stories',
@@ -21,8 +22,12 @@ function parseStoriesPlugin(): Plugin {
     configureServer(server) {
       parseAndWriteStories()
       server.watcher.add(storiesDir)
-      server.watcher.on('change', (file) => {
-        if (file.endsWith('.md') && file.includes(`${storiesDir}`)) {
+      server.watcher.add(interactionsDir)
+      server.watcher.on('all', (_event, file) => {
+        if (
+          (file.endsWith('.md') && file.includes(`${storiesDir}`)) ||
+          (file.endsWith('.json') && file.includes(`${interactionsDir}`))
+        ) {
           parseAndWriteStories()
         }
       })

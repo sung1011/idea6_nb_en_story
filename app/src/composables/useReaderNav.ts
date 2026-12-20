@@ -91,7 +91,7 @@ export function useReaderNav(opts: ReaderNavOptions) {
     if (!event.isPrimary) return
     if (event.pointerType === 'mouse' && event.button !== 0) return
     const target = event.target as HTMLElement | null
-    if (target?.closest('button, a, input, [data-gloss-panel]')) return
+    if (target?.closest('button, a, input, [data-gloss-panel], [data-story-interactive]')) return
     swipeStart = {
       id: event.pointerId,
       x: event.clientX,

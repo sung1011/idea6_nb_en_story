@@ -3,7 +3,8 @@
     "id": "flag-in-the-fog",
     "title": "Flag in the Fog",
     "titleZh": "雾里的旗",
-    "pageCount": 22
+    "pageCount": 22,
+    "interactive": true
   },
   {
     "id": "spot-the-cub",
@@ -33,14 +34,16 @@
     "id": "mia-can-cook",
     "title": "Mia Can Cook!",
     "titleZh": "Mia 会做饭了！",
-    "pageCount": 24
+    "pageCount": 24,
+    "interactive": true
   },
   {
     "id": "camp-by-the-pond",
     "title": "Camp by the Pond!",
     "titleZh": "池塘边露营！",
     "pageCount": 24,
-    "tag": "S2 · Blends"
+    "tag": "S2 · Blends",
+    "interactive": true
   },
   {
     "id": "shop-by-the-ship",

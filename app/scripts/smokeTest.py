@@ -177,6 +177,38 @@ def main() -> int:
             assert_images_loaded(page, "word_only_review")
             print(f"✓ Word-Only + All-Island Review verified ({wo} text faces)")
 
+            # 9. Living Clay Storybook Interactive Mode (Hotspots + Story Choice + Prop Drag + Mode Toggle)
+            page.evaluate("""() => {
+                localStorage.setItem('idea6_nb_en_story:ackedVersion', '0.6.103');
+                localStorage.setItem('idea6_nb_en_story:interactiveMode', '1');
+                localStorage.setItem('idea6_nb_en_story:progress:camp-by-the-pond', '2');
+            }""")
+            page.goto(f"{BASE}?story=camp-by-the-pond", wait_until="networkidle")
+            page.wait_for_selector(".art-overlay .hotspot", timeout=5000)
+            page.locator(".art-overlay .hotspot").first.click()
+            page.wait_for_selector(".art-overlay .spot-bubble", timeout=3000)
+            page.wait_for_selector(".beat-card .choice-btn", timeout=3000)
+            page.locator(".beat-card .choice-btn").first.click()
+            page.wait_for_selector(".beat-card.solved", timeout=3000)
+
+            # Test Prop-to-Scene placement on Camp by the Pond P16 (Crab rescues Lamp)
+            page.evaluate("() => localStorage.setItem('idea6_nb_en_story:progress:camp-by-the-pond', '16')")
+            page.goto(f"{BASE}?story=camp-by-the-pond", wait_until="networkidle")
+            page.wait_for_selector(".beat-card .prop-coin", timeout=5000)
+            page.locator(".beat-card .prop-coin:has-text('crab')").click()
+            page.wait_for_selector(".art-overlay .target-ring.armed", timeout=3000)
+            page.locator(".art-overlay .target-ring").click()
+            page.wait_for_selector(".beat-card.solved", timeout=3000)
+            assert_images_loaded(page, "interactive_prop_drag")
+
+            # Toggle Interactive OFF -> Read only hides overlay & beat card
+            page.locator("button.interactive-pill").click()
+            page.wait_for_timeout(150)
+            assert page.locator(".beat-card").count() == 0, "Beat card should hide in Read only mode"
+            page.locator("button.interactive-pill").click()
+            page.wait_for_selector(".beat-card", timeout=3000)
+            print("✓ Living Clay Storybook interactive hotspots, choice beat, prop-drag, and mode toggle verified")
+
             browser.close()
 
         assert not console_errors, f"Console errors: {console_errors}"

@@ -4,6 +4,7 @@ export interface StoryIndexEntry {
   titleZh: string
   pageCount?: number
   tag?: string
+  interactive?: boolean
 }
 
 export function isStoryIndexEntry(value: unknown): value is StoryIndexEntry {
@@ -26,6 +27,7 @@ export function parseStoryIndex(data: unknown): StoryIndexEntry[] {
     }
     const tag = typeof entry.tag === 'string' ? entry.tag.trim() : ''
     if (tag) mapped.tag = tag
+    if (rawEntry.interactive === true) mapped.interactive = true
     return mapped
   })
 }

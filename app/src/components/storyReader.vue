@@ -10,12 +10,17 @@ import { useStoryPreload } from '@/composables/useStoryPreload'
 import { useAutoRead } from '@/composables/useAutoRead'
 import { useReaderNav } from '@/composables/useReaderNav'
 import { useGlossPopover } from '@/composables/useGlossPopover'
+import { isAuthorMode, useInteractiveMode } from '@/composables/useInteractiveMode'
+import { useStoryInteractions } from '@/composables/useStoryInteractions'
 import PagePlaceholder from './pagePlaceholder.vue'
 import GlossPanel from './glossPanel.vue'
 import AppSettings from './appSettings.vue'
 import StorySummary from './storySummary.vue'
 import StorySwitcher from './storySwitcher.vue'
 import EchoRecorder from './echoRecorder.vue'
+import CorrectBurst from './correctBurst.vue'
+import ArtInteractionOverlay from './artInteractionOverlay.vue'
+import StoryBeatCard from './storyBeatCard.vue'
 
 const props = defineProps<{
   story: Story
@@ -37,6 +42,7 @@ const { cacheLabel, cacheFade, nextPageLoading } = useStoryPreload(toRef(props, 
 const page = computed(() => {
   return props.story.pages.find((item) => item.index === pageIndex.value) ?? props.story.pages[0]
 })
+const pageId = computed(() => page.value?.id)
 const {
   playingLang,
   playingWord,
@@ -49,6 +55,52 @@ const {
   stop,
 } = usePageSpeech(page)
 const { cancelAuto } = useAutoRead(page, onSummary, ready, playLine, stop)
+
+const authorMode = isAuthorMode()
+const { interactiveEnabled, toggleInteractive } = useInteractiveMode()
+const storyHasInteractive = computed(() => {
+  const entry = props.stories.find((s) => s.id === props.story.id)
+  return Boolean(entry?.interactive)
+})
+
+const {
+  hasInteractions,
+  currentInteraction,
+  currentBeat,
+  currentBeatSolved,
+  currentReaction,
+  currentSpellData,
+  activeBubbleHotspotId,
+  pickedOptionIds,
+  tapCounts,
+  spellPlaced,
+  shakingId,
+  selectedPropId,
+  draggingProp,
+  hoveringTarget,
+  burstTick: interactionBurstTick,
+  burstText: interactionBurstText,
+  justSolvedPageId,
+  setArtElement,
+  isHotspotDiscovered,
+  onTapHotspot,
+  onPickChoice,
+  onSelectProp,
+  onPropDragMove,
+  onPropDragEnd,
+  onTapArtTarget,
+  onTapMagicSpellTile,
+  resetStorySession,
+} = useStoryInteractions({
+  storyId,
+  pageId,
+  storyHasInteractive,
+  interactiveEnabled,
+  onInterruptSpeech: () => {
+    cancelAuto()
+    stop()
+  },
+})
 
 function openPractice() {
   stop()
@@ -139,7 +191,7 @@ const {
   turnDir,
   prevEnabled,
   nextEnabled,
-  goRestart,
+  goRestart: navRestart,
   onSwipeStart,
   onSwipeEnd,
   onSwipeCancel,
@@ -158,6 +210,11 @@ const {
   prev,
   restart,
 })
+
+function goRestart() {
+  resetStorySession()
+  navRestart()
+}
 
 function playEnglish() {
   cancelAuto()
@@ -216,6 +273,18 @@ onUnmounted(() => {
           @select="emit('select', $event)"
         />
         <div class="top-actions">
+          <button
+            v-if="storyHasInteractive || hasInteractions"
+            type="button"
+            class="interactive-pill tap"
+            :class="{ on: interactiveEnabled }"
+            :aria-pressed="interactiveEnabled"
+            aria-label="Toggle interactive story mode"
+            @click="toggleInteractive"
+          >
+            <span aria-hidden="true">{{ interactiveEnabled ? '✨' : '📖' }}</span>
+            <span>{{ interactiveEnabled ? 'Interactive' : 'Read only' }}</span>
+          </button>
           <button type="button" class="practice-btn tap" aria-label="Games" @click="openPractice">
             <svg class="game-icon" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
               <path
@@ -242,6 +311,19 @@ onUnmounted(() => {
         <PagePlaceholder
           :page-index="page.index"
           :image="page.image"
+        />
+        <ArtInteractionOverlay
+          v-if="(interactiveEnabled && currentInteraction) || authorMode"
+          :interaction="currentInteraction"
+          :beat-solved="currentBeatSolved"
+          :active-bubble-hotspot-id="activeBubbleHotspotId"
+          :selected-prop-id="selectedPropId"
+          :hovering-target="hoveringTarget"
+          :tap-count="currentBeat ? (tapCounts[currentBeat.id] ?? 0) : 0"
+          :is-discovered="isHotspotDiscovered"
+          @mount-el="setArtElement"
+          @tap-hotspot="onTapHotspot"
+          @tap-target="onTapArtTarget"
         />
       </div>
 
@@ -321,6 +403,26 @@ onUnmounted(() => {
             "
           />
         </div>
+
+        <StoryBeatCard
+          v-if="interactiveEnabled && currentBeat"
+          :beat="currentBeat"
+          :solved="currentBeatSolved"
+          :reaction="currentReaction"
+          :picked-option-id="pickedOptionIds[currentBeat.id] ?? ''"
+          :shaking-id="shakingId"
+          :selected-prop-id="selectedPropId"
+          :dragging-prop="draggingProp"
+          :tap-count="tapCounts[currentBeat.id] ?? 0"
+          :spell-data="currentSpellData"
+          :spell-placed="spellPlaced[currentBeat.id] ?? []"
+          @pick-choice="(opt) => currentBeat?.type === 'choice' && onPickChoice(currentBeat, opt)"
+          @select-prop="onSelectProp"
+          @prop-drag-move="onPropDragMove"
+          @prop-drag-end="onPropDragEnd"
+          @tap-target="onTapArtTarget"
+          @tap-spell-tile="onTapMagicSpellTile"
+        />
       </section>
     </template>
 
@@ -362,7 +464,10 @@ onUnmounted(() => {
       <button
         type="button"
         class="next"
-        :class="{ loading: nextPageLoading }"
+        :class="{
+          loading: nextPageLoading,
+          'quest-done': justSolvedPageId === page.id && nextEnabled,
+        }"
         :disabled="!nextEnabled"
         :aria-busy="nextPageLoading ? true : undefined"
         title="Hold to jump to last page"
@@ -391,6 +496,8 @@ onUnmounted(() => {
       </button>
     </div>
 
+    <CorrectBurst :tick="interactionBurstTick" :text="interactionBurstText" />
+
     <GlossPanel
       v-if="glossAnchor && (openLearn || openZh)"
       :heading="openLearn?.word"
@@ -410,6 +517,7 @@ onUnmounted(() => {
 
 <style scoped>
 .reader {
+  position: relative;
   max-width: 840px;
   margin: 0 auto;
   background: linear-gradient(180deg, #fffefb 0%, var(--paper) 64%, #fcf6e8 100%);
@@ -440,6 +548,43 @@ onUnmounted(() => {
   align-items: center;
   gap: 8px;
   flex-shrink: 0;
+}
+
+.interactive-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  padding: 0 13px;
+  border: 2.5px solid var(--outline);
+  border-radius: 999px;
+  background: #f8f0dd;
+  color: #5b4d38;
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 800;
+  box-shadow: 0 3px 0 var(--outline);
+  cursor: pointer;
+  transition: transform 90ms ease, background 120ms ease;
+}
+
+.interactive-pill.on {
+  background: linear-gradient(180deg, #e7fbf5 0%, #b5ece0 100%);
+  color: #164941;
+}
+
+.interactive-pill:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--outline);
+}
+
+@media (max-width: 560px) {
+  .interactive-pill span:last-child {
+    display: none;
+  }
+  .interactive-pill {
+    padding: 0 11px;
+  }
 }
 
 .practice-btn {
@@ -495,6 +640,10 @@ h1 {
   font-size: 0.62em;
   font-weight: 600;
   color: var(--muted);
+}
+
+.art-pane {
+  position: relative;
 }
 
 .copy {
@@ -786,6 +935,26 @@ h1 {
 .nav .next.loading {
   opacity: 0.55;
   filter: saturate(0.7);
+}
+
+.nav .next.quest-done {
+  animation: next-glow 1.3s ease-in-out infinite;
+}
+
+@keyframes next-glow {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 3px rgba(255, 206, 92, 0.45),
+      inset 0 1px 0 rgba(255, 255, 255, 0.4),
+      0 4px 0 var(--outline);
+  }
+  50% {
+    box-shadow:
+      0 0 0 6px rgba(255, 206, 92, 0.72),
+      inset 0 1px 0 rgba(255, 255, 255, 0.4),
+      0 4px 0 var(--outline);
+  }
 }
 
 .count-pill {

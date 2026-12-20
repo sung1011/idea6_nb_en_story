@@ -1,5 +1,11 @@
 [
   {
+    "id": "v0.6.103",
+    "version": "0.6.103",
+    "date": "2026-12-19",
+    "summary": "Living Clay Storybook interactive engine + 3 flagship interactive picture books (Flag in the Fog, Mia Can Cook!, and Camp by the Pond!): tap-to-discover 16:9 scene hotspots, soft-clay prop-to-scene drag-and-drop rescues, inline story comprehension & micro-branch choices, rhythm & phonics magic locks, Interactive / Read-only mode toggle, shelf badges, and ?author=1 coordinate picker."
+  },
+  {
     "id": "v0.6.102",
     "version": "0.6.102",
     "date": "2026-12-19",
