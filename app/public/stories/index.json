@@ -192,5 +192,13 @@
     "pageCount": 24,
     "tag": "S3 · Winter",
     "interactive": true
+  },
+  {
+    "id": "garden-of-giant-pumpkins",
+    "title": "Garden of Giant Pumpkins!",
+    "titleZh": "巨型南瓜园！",
+    "pageCount": 24,
+    "tag": "S3 · Science",
+    "interactive": true
   }
 ]

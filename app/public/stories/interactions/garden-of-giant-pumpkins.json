@@ -1,0 +1,232 @@
+{
+  "storyId": "garden-of-giant-pumpkins",
+  "version": 1,
+  "pages": {
+    "P02": {
+      "hotspots": [
+        {
+          "id": "silver-trowel",
+          "x": 42,
+          "y": 78,
+          "r": 9,
+          "label": "trowel",
+          "word": "trowel",
+          "line": "Nan scoops soft soil with her shiny silver garden trowel!"
+        },
+        {
+          "id": "pumpkin-seed",
+          "x": 51,
+          "y": 84,
+          "r": 8,
+          "label": "seed",
+          "word": "seed",
+          "line": "One tiny cream pumpkin seed starts a giant garden adventure!"
+        }
+      ]
+    },
+    "P04": {
+      "hotspots": [
+        {
+          "id": "pink-worm",
+          "x": 49,
+          "y": 69,
+          "r": 12,
+          "label": "worm",
+          "word": "worm",
+          "line": "Wiggle, wiggle! The friendly pink worm keeps garden soil airy and healthy!"
+        },
+        {
+          "id": "red-radish",
+          "x": 78,
+          "y": 82,
+          "r": 11,
+          "label": "radish",
+          "word": "radish",
+          "line": "Crisp bright-red radishes grow right beside the pumpkin bed!"
+        }
+      ]
+    },
+    "P05": {
+      "hotspots": [
+        {
+          "id": "rain-barrel",
+          "x": 34,
+          "y": 61,
+          "r": 12,
+          "label": "barrel",
+          "word": "barrel",
+          "line": "The tall wooden barrel collects fresh clear rainwater from the roof!"
+        },
+        {
+          "id": "rain-puddle",
+          "x": 64,
+          "y": 85,
+          "r": 14,
+          "label": "puddle",
+          "word": "puddle",
+          "line": "Splash! Pup loves jumping through the sparkling garden puddle!"
+        }
+      ]
+    },
+    "P07": {
+      "hotspots": [
+        {
+          "id": "green-sprout",
+          "x": 49,
+          "y": 67,
+          "r": 11,
+          "label": "sprout",
+          "word": "sprout",
+          "line": "Pop! Two bright emerald leaves unfold on the brand-new sprout!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s26-p07-feed-sprout",
+        "prompt": "A bright green sprout popped up! What should Bramble mix into the soil to help it grow huge?",
+        "promptZh": "嫩绿的小芽破土而出啦！布兰布尔应该往土里拌入什么帮它长成巨型南瓜？",
+        "options": [
+          {
+            "id": "opt-compost",
+            "label": "Rich dark compost!",
+            "word": "compost",
+            "image": "images/garden-of-giant-pumpkins/words/compost.webp",
+            "correct": true,
+            "reaction": "Clever scientist! Rich compost and rainwater make garden plants thrive!"
+          },
+          {
+            "id": "opt-wheel",
+            "label": "A wooden wheel",
+            "word": "wheel",
+            "image": "images/garden-of-giant-pumpkins/words/wheel.webp",
+            "reaction": "Wheels are great for rolling later—sprouts need rich soil food first!"
+          },
+          {
+            "id": "opt-radish",
+            "label": "A red radish",
+            "word": "radish",
+            "image": "images/garden-of-giant-pumpkins/words/radish.webp",
+            "reaction": "Save the crunchy radishes for harvest day—try rich garden food!"
+          }
+        ]
+      }
+    },
+    "P12": {
+      "hotspots": [
+        {
+          "id": "giant-pumpkin",
+          "x": 56,
+          "y": 50,
+          "r": 18,
+          "label": "pumpkin",
+          "word": "pumpkin",
+          "line": "Whoa! That bright-orange pumpkin grew taller than Pup and the barrel!"
+        },
+        {
+          "id": "glass-greenhouse",
+          "x": 82,
+          "y": 40,
+          "r": 14,
+          "label": "greenhouse",
+          "word": "greenhouse",
+          "line": "Nan's sunny glass greenhouse helped kick off this super growth!"
+        }
+      ]
+    },
+    "P15": {
+      "hotspots": [
+        {
+          "id": "blue-bucket",
+          "x": 68,
+          "y": 86,
+          "r": 8,
+          "label": "bucket",
+          "word": "bucket",
+          "line": "Haha! The blue bucket looks tiny beside the colossal pumpkin!"
+        }
+      ],
+      "beat": {
+        "type": "prop-drag",
+        "id": "s26-p15-drag-wheel",
+        "prompt": "The giant pumpkin is way too heavy to lift! Drag the clever round part that helps roll heavy loads!",
+        "promptZh": "巨型南瓜太重抱不动啦！拖出能帮大家轻松省力滚动搬运的圆圆零件吧！",
+        "targetX": 68,
+        "targetY": 72,
+        "targetR": 16,
+        "targetLabel": "giant pumpkin",
+        "successLine": "Eureka! Sturdy wooden wheels can turn this giant pumpkin into a rolling wagon!",
+        "props": [
+          {
+            "id": "prop-wheel",
+            "label": "wheel",
+            "word": "wheel",
+            "image": "images/garden-of-giant-pumpkins/words/wheel.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-trowel",
+            "label": "trowel",
+            "word": "trowel",
+            "image": "images/garden-of-giant-pumpkins/words/trowel.webp"
+          },
+          {
+            "id": "prop-sprout",
+            "label": "sprout",
+            "word": "sprout",
+            "image": "images/garden-of-giant-pumpkins/words/sprout.webp"
+          }
+        ]
+      }
+    },
+    "P16": {
+      "hotspots": [
+        {
+          "id": "wooden-wheel",
+          "x": 55,
+          "y": 64,
+          "r": 14,
+          "label": "wheel",
+          "word": "wheel",
+          "line": "Good boy, Pup! Four sturdy spoked wooden wheels wait right by the greenhouse!"
+        }
+      ]
+    },
+    "P19": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s26-p19-roll-pumpkin",
+        "prompt": "Tap the giant orange pumpkin 3 times to roll it smoothly onto the wooden wagon frame!",
+        "promptZh": "点一点巨型大南瓜 3 下，和奶奶、布兰布尔一起把它滚上大木拖车！",
+        "targetX": 58,
+        "targetY": 46,
+        "targetR": 17,
+        "taps": 3,
+        "actionLabel": "Roll!",
+        "word": "pumpkin",
+        "successLine": "Heave-ho—roll, roll! The colossal pumpkin settles snugly on the wagon!"
+      }
+    },
+    "P22": {
+      "hotspots": [
+        {
+          "id": "harvest-wagon",
+          "x": 46,
+          "y": 66,
+          "r": 15,
+          "label": "wagon",
+          "word": "wagon",
+          "line": "Hooray! The giant pumpkin wagon rolls right into the cheering harvest square!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s26-p22-spell-seed",
+        "prompt": "What a giant harvest day! Spell the tiny golden treasure Nan saves for next spring!",
+        "promptZh": "多棒的大丰收日！拼出奶奶为明年春天留下的金色小种子单词吧！",
+        "word": "seed",
+        "image": "images/garden-of-giant-pumpkins/words/seed.webp",
+        "successLine": "S-E-E-D! Ten golden pumpkin seeds ready to sprout next spring!"
+      }
+    }
+  }
+}

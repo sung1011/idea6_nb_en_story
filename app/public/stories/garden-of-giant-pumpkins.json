@@ -1,0 +1,795 @@
+{
+  "id": "garden-of-giant-pumpkins",
+  "title": "Garden of Giant Pumpkins!",
+  "titleZh": "巨型南瓜园！",
+  "version": "v1",
+  "label": "故事 26",
+  "scene": "阳光斑驳的奶奶玻璃顶园艺温室、阶梯菜畦、雨水木桶、红木手推车与满园爬藤的金秋菜园（暖金与翠绿自然光 / 描边软陶）",
+  "structure": "秋日科学园艺实验（奶奶、帕普和陆龟园丁 Bramble 在玻璃温室种下两颗南瓜种子，用雨水桶和堆肥做成长对照实验，自然呈现过去进行时 was/were + -ing 与 while）→ 嫩芽破土、藤蔓疯狂蔓延，雨水桶组长出一颗比小手推车还大的超级巨型南瓜！→ 搞笑幸福烦恼：丰收节快到了，这颗巨无霸南瓜重得谁也抱不动，装不进普通水桶，甚至卡在菜园小径上！→ 科学巧思变身：Bramble 观察大木轮，大家把巨型南瓜安上四个结实木轮改造成“巨型南瓜丰收花车”，一路滚动载满萝卜和大家笑声驶向小镇共享丰收！",
+  "notes": "篇幅：24 页 · 每页英文 9–13 词、≤ 75 字符 · was/were + -ing 过去进行时 + while · 画面不写字 · 新课标 Season 3 Stage 2（Botanical Science Wonder）",
+  "source": "stories/garden-of-giant-pumpkins.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "Warm sunlight glowed inside Nan's glass **greenhouse** on Saturday morning.",
+      "zh": "周六清晨，温暖的阳光洒在奶奶的玻璃温室里。",
+      "pattern": "Warm sunlight glowed inside Nan's ___.",
+      "focusWord": "greenhouse",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "greenhouse（Season 3 · Science）",
+      "knowledge": "植物科学新场景；复合词 green + house",
+      "gloss": "温室",
+      "highlights": [
+        "greenhouse"
+      ],
+      "learnItems": [
+        {
+          "word": "greenhouse",
+          "gloss": "温室",
+          "image": "images/garden-of-giant-pumpkins/words/greenhouse.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p01.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p01-en.mp3",
+      "phrase": "Warm sunlight glowed inside Nan's glass greenhouse on Saturday morning.",
+      "phraseZh": "周六清晨，温暖的阳光洒在奶奶的玻璃温室里。"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "Nan was planting one tiny **pumpkin** **seed** with her silver **trowel**.",
+      "zh": "奶奶正用银色小园艺铲种下一颗小小的南瓜种子。",
+      "pattern": "___ was planting a ___ with her ___.",
+      "focusWord": "pumpkin · seed · trowel",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "pumpkin · seed · trowel（Season 3 · Science）",
+      "knowledge": "核心语法过去进行时 was planting；双音节 pumpkin / trowel",
+      "gloss": "南瓜",
+      "highlights": [
+        "pumpkin",
+        "seed",
+        "trowel"
+      ],
+      "learnItems": [
+        {
+          "word": "pumpkin",
+          "gloss": "南瓜",
+          "image": "images/garden-of-giant-pumpkins/words/pumpkin.webp"
+        },
+        {
+          "word": "seed",
+          "gloss": "种子",
+          "image": "images/garden-of-giant-pumpkins/words/seed.webp"
+        },
+        {
+          "word": "trowel",
+          "gloss": "园艺铲",
+          "image": "images/garden-of-giant-pumpkins/words/trowel.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p02.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p02-en.mp3",
+      "phrase": "Nan was planting one tiny pumpkin seed with her silver trowel.",
+      "phraseZh": "奶奶正用银色小园艺铲种下一颗小小的南瓜种子。"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "Wise tortoise Bramble wore a straw hat while mixing rich dark **compost**.",
+      "zh": "博学的陆龟布兰布尔戴着小草帽，一边拌着肥沃的黑堆肥。",
+      "pattern": "___ wore a hat while mixing ___.",
+      "focusWord": "compost",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "compost（Season 3 · Science）",
+      "knowledge": "新角色园丁陆龟 Bramble 登场；核心连词 while",
+      "gloss": "堆肥",
+      "highlights": [
+        "compost"
+      ],
+      "learnItems": [
+        {
+          "word": "compost",
+          "gloss": "堆肥",
+          "image": "images/garden-of-giant-pumpkins/words/compost.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p03.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p03-en.mp3",
+      "phrase": "Wise tortoise Bramble wore a straw hat while mixing rich dark compost.",
+      "phraseZh": "博学的陆龟布兰布尔戴着小草帽，一边拌着肥沃的黑堆肥。"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "A wiggly pink **worm** was helping loosen soil near the crisp red **radish**es!",
+      "zh": "一条扭来扭去的粉色小蚯蚓正帮忙在脆红萝卜旁松土呢！",
+      "pattern": "A ___ was helping near the ___!",
+      "focusWord": "worm · radish",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "worm · radish（Season 3 · Science）",
+      "knowledge": "生态园艺科普：蚯蚓松土；or 发 /ɜː/（worm）",
+      "gloss": "蚯蚓",
+      "highlights": [
+        "worm",
+        "radish"
+      ],
+      "learnItems": [
+        {
+          "word": "worm",
+          "gloss": "蚯蚓",
+          "image": "images/garden-of-giant-pumpkins/words/worm.webp"
+        },
+        {
+          "word": "radish",
+          "gloss": "萝卜",
+          "image": "images/garden-of-giant-pumpkins/words/radish.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p04.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p04-en.mp3",
+      "phrase": "A wiggly pink worm was helping loosen soil near the crisp red radishes!",
+      "phraseZh": "一条扭来扭去的粉色小蚯蚓正帮忙在脆红萝卜旁松土呢！"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "Pup was splashing in a rain **puddle** beside the tall wooden rain **barrel**!",
+      "zh": "帕普正踩在雨水大木桶旁的一洼雨水坑里溅水花！",
+      "pattern": "___ was splashing in a ___ beside the ___!",
+      "focusWord": "puddle · barrel",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "puddle · barrel（Season 3 · Science）",
+      "knowledge": "过去进行时 was splashing；-le 词尾（puddle / barrel）",
+      "gloss": "水洼",
+      "highlights": [
+        "puddle",
+        "barrel"
+      ],
+      "learnItems": [
+        {
+          "word": "puddle",
+          "gloss": "水洼",
+          "image": "images/garden-of-giant-pumpkins/words/puddle.webp"
+        },
+        {
+          "word": "barrel",
+          "gloss": "木桶",
+          "image": "images/garden-of-giant-pumpkins/words/barrel.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p05.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p05-en.mp3",
+      "phrase": "Pup was splashing in a rain puddle beside the tall wooden rain barrel!",
+      "phraseZh": "帕普正踩在雨水大木桶旁的一洼雨水坑里溅水花！"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "Nan filled a blue **bucket** from the rain **barrel** for their garden test.",
+      "zh": "奶奶从雨水桶里接满一蓝桶水，准备做他们的菜园成长实验。",
+      "pattern": "___ filled a ___ from the ___.",
+      "focusWord": "bucket · barrel",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "bucket · barrel（Season 3 · Science）",
+      "knowledge": "收集雨水环保概念；ck 组合（bucket）",
+      "gloss": "水桶",
+      "highlights": [
+        "bucket",
+        "barrel"
+      ],
+      "learnItems": [
+        {
+          "word": "bucket",
+          "gloss": "水桶",
+          "image": "images/garden-of-giant-pumpkins/words/bucket.webp"
+        },
+        {
+          "word": "barrel",
+          "gloss": "木桶",
+          "image": "images/garden-of-giant-pumpkins/words/barrel.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p06.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p06-en.mp3",
+      "phrase": "Nan filled a blue bucket from the rain barrel for their garden test.",
+      "phraseZh": "奶奶从雨水桶里接满一蓝桶水，准备做他们的菜园成长实验。"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "Soon a bright green **sprout** popped up while Bramble was taking notes!",
+      "zh": "很快，就在布兰布尔记笔记时，一颗嫩绿的小芽冒出来啦！",
+      "pattern": "A ___ popped up while ___ was taking notes!",
+      "focusWord": "sprout",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "sprout（Season 3 · Science）",
+      "knowledge": "经典句型：一般过去时 + while + 过去进行时；三辅音连缀 spr",
+      "gloss": "嫩芽",
+      "highlights": [
+        "sprout"
+      ],
+      "learnItems": [
+        {
+          "word": "sprout",
+          "gloss": "嫩芽",
+          "image": "images/garden-of-giant-pumpkins/words/sprout.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p07.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p07-en.mp3",
+      "phrase": "Soon a bright green sprout popped up while Bramble was taking notes!",
+      "phraseZh": "很快，就在布兰布尔记笔记时，一颗嫩绿的小芽冒出来啦！"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "Day by day, a curly green **vine** crept out of the **greenhouse** door!",
+      "zh": "一天又一天，一根卷卷的绿藤蔓悄悄爬出了温室门！",
+      "pattern": "A curly ___ crept out of the ___!",
+      "focusWord": "vine · greenhouse",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "vine · greenhouse（Season 3 · Science）",
+      "knowledge": "Magic E 词 vine；植物快速生长伏笔",
+      "gloss": "藤蔓",
+      "highlights": [
+        "vine",
+        "greenhouse"
+      ],
+      "learnItems": [
+        {
+          "word": "vine",
+          "gloss": "藤蔓",
+          "image": "images/garden-of-giant-pumpkins/words/vine.webp"
+        },
+        {
+          "word": "greenhouse",
+          "gloss": "温室",
+          "image": "images/garden-of-giant-pumpkins/words/greenhouse.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p08.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p08-en.mp3",
+      "phrase": "Day by day, a curly green vine crept out of the greenhouse door!",
+      "phraseZh": "一天又一天，一根卷卷的绿藤蔓悄悄爬出了温室门！"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "Pup was chasing butterflies while the **vine** grew thicker and longer!",
+      "zh": "就在帕普追蝴蝶的时候，藤蔓长得越来越粗、越来越长！",
+      "pattern": "___ was chasing butterflies while the ___ grew!",
+      "focusWord": "vine",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "vine（Season 3 · Science）",
+      "knowledge": "对比趣味画面：帕普玩耍 vs 藤蔓疯长",
+      "gloss": "藤蔓",
+      "highlights": [
+        "vine"
+      ],
+      "learnItems": [
+        {
+          "word": "vine",
+          "gloss": "藤蔓",
+          "image": "images/garden-of-giant-pumpkins/words/vine.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p09.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p09-en.mp3",
+      "phrase": "Pup was chasing butterflies while the vine grew thicker and longer!",
+      "phraseZh": "就在帕普追蝴蝶的时候，藤蔓长得越来越粗、越来越长！"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "One sunny morning, they saw a tiny orange **pumpkin** shining on the **vine**!",
+      "zh": "一个晴朗的早晨，他们看见藤蔓上闪耀着一颗橙色小南瓜！",
+      "pattern": "They saw a ___ shining on the ___!",
+      "focusWord": "pumpkin · vine",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "pumpkin · vine（Season 3 · Science）",
+      "knowledge": "果实初现",
+      "gloss": "南瓜",
+      "highlights": [
+        "pumpkin",
+        "vine"
+      ],
+      "learnItems": [
+        {
+          "word": "pumpkin",
+          "gloss": "南瓜",
+          "image": "images/garden-of-giant-pumpkins/words/pumpkin.webp"
+        },
+        {
+          "word": "vine",
+          "gloss": "藤蔓",
+          "image": "images/garden-of-giant-pumpkins/words/vine.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p10.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p10-en.mp3",
+      "phrase": "One sunny morning, they saw a tiny orange pumpkin shining on the vine!",
+      "phraseZh": "一个晴朗的早晨，他们看见藤蔓上闪耀着一颗橙色小南瓜！"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "Bramble added more **compost** while Nan poured another **bucket** of rain!",
+      "zh": "布兰布尔添上更多堆肥，同时奶奶又浇了一桶雨水！",
+      "pattern": "___ added ___ while ___ poured a ___!",
+      "focusWord": "compost · bucket",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "compost · bucket（Season 3 · Science）",
+      "knowledge": "科学实验变量：水 + 肥双效助力",
+      "gloss": "堆肥",
+      "highlights": [
+        "compost",
+        "bucket"
+      ],
+      "learnItems": [
+        {
+          "word": "compost",
+          "gloss": "堆肥",
+          "image": "images/garden-of-giant-pumpkins/words/compost.webp"
+        },
+        {
+          "word": "bucket",
+          "gloss": "水桶",
+          "image": "images/garden-of-giant-pumpkins/words/bucket.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p11.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p11-en.mp3",
+      "phrase": "Bramble added more compost while Nan poured another bucket of rain!",
+      "phraseZh": "布兰布尔添上更多堆肥，同时奶奶又浇了一桶雨水！"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "Whoa! The orange **pumpkin** grew bigger than a **barrel**—even bigger than Pup!",
+      "zh": "哇！大橙南瓜长得比雨水木桶还大——甚至比帕普还高大！",
+      "pattern": "The ___ grew bigger than a ___!",
+      "focusWord": "pumpkin · barrel",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "pumpkin · barrel（Season 3 · Science）",
+      "knowledge": "奇趣视觉奇观：比狗还大的巨型南瓜！",
+      "gloss": "南瓜",
+      "highlights": [
+        "pumpkin",
+        "barrel"
+      ],
+      "learnItems": [
+        {
+          "word": "pumpkin",
+          "gloss": "南瓜",
+          "image": "images/garden-of-giant-pumpkins/words/pumpkin.webp"
+        },
+        {
+          "word": "barrel",
+          "gloss": "木桶",
+          "image": "images/garden-of-giant-pumpkins/words/barrel.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p12.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p12-en.mp3",
+      "phrase": "Whoa! The orange pumpkin grew bigger than a barrel—even bigger than Pup!",
+      "phraseZh": "哇！大橙南瓜长得比雨水木桶还大——甚至比帕普还高大！"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "Now it was **harvest** day! Nan picked crunchy **radish**es with her **trowel**.",
+      "zh": "终于到了丰收日！奶奶用小园艺铲挖起脆生生的红萝卜。",
+      "pattern": "Now it was ___ day!",
+      "focusWord": "harvest · radish · trowel",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "harvest · radish · trowel（Season 3 · Science）",
+      "knowledge": "丰收节场景展开；ar 组合（harvest）",
+      "gloss": "丰收",
+      "highlights": [
+        "harvest",
+        "radish",
+        "trowel"
+      ],
+      "learnItems": [
+        {
+          "word": "harvest",
+          "gloss": "丰收",
+          "image": "images/garden-of-giant-pumpkins/words/harvest.webp"
+        },
+        {
+          "word": "radish",
+          "gloss": "萝卜",
+          "image": "images/garden-of-giant-pumpkins/words/radish.webp"
+        },
+        {
+          "word": "trowel",
+          "gloss": "园艺铲",
+          "image": "images/garden-of-giant-pumpkins/words/trowel.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p13.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p13-en.mp3",
+      "phrase": "Now it was harvest day! Nan picked crunchy radishes with her trowel.",
+      "phraseZh": "终于到了丰收日！奶奶用小园艺铲挖起脆生生的红萝卜。"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "Nan and Bramble were pushing hard, but the giant **pumpkin** would not budge!",
+      "zh": "奶奶和布兰布尔使劲推，可巨型南瓜纹丝不动！",
+      "pattern": "___ were pushing hard, but the ___ would not budge!",
+      "focusWord": "pumpkin",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "pumpkin（Season 3 · Science）",
+      "knowledge": "过去进行时复数 were pushing；幸福的烦恼冲突出现",
+      "gloss": "南瓜",
+      "highlights": [
+        "pumpkin"
+      ],
+      "learnItems": [
+        {
+          "word": "pumpkin",
+          "gloss": "南瓜",
+          "image": "images/garden-of-giant-pumpkins/words/pumpkin.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p14.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p14-en.mp3",
+      "phrase": "Nan and Bramble were pushing hard, but the giant pumpkin would not budge!",
+      "phraseZh": "奶奶和布兰布尔使劲推，可巨型南瓜纹丝不动！"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "\"Too heavy for a **bucket**, and too wide for my **wagon**!\" laughed Nan.",
+      "zh": "“水桶装不下，我的小拖车也太窄了！”奶奶忍不住笑起来。",
+      "pattern": "Too heavy for a ___, and too wide for a ___!",
+      "focusWord": "bucket · wagon",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "bucket · wagon（Season 3 · Science）",
+      "knowledge": "喜剧感难题；双音节 wagon",
+      "gloss": "水桶",
+      "highlights": [
+        "bucket",
+        "wagon"
+      ],
+      "learnItems": [
+        {
+          "word": "bucket",
+          "gloss": "水桶",
+          "image": "images/garden-of-giant-pumpkins/words/bucket.webp"
+        },
+        {
+          "word": "wagon",
+          "gloss": "拖车",
+          "image": "images/garden-of-giant-pumpkins/words/wagon.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p15.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p15-en.mp3",
+      "phrase": "\"Too heavy for a bucket, and too wide for my wagon!\" laughed Nan.",
+      "phraseZh": "“水桶装不下，我的小拖车也太窄了！”奶奶忍不住笑起来。"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "Pup barked by a round wooden **wheel** leaning next to the **greenhouse**!",
+      "zh": "帕普冲着靠在温室旁的一只圆圆大木轮汪汪叫起来！",
+      "pattern": "___ barked by a round ___!",
+      "focusWord": "wheel · greenhouse",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "wheel · greenhouse（Season 3 · Science）",
+      "knowledge": "物理灵感闪现：轮子省力原理！wh + ee（wheel）",
+      "gloss": "车轮",
+      "highlights": [
+        "wheel",
+        "greenhouse"
+      ],
+      "learnItems": [
+        {
+          "word": "wheel",
+          "gloss": "车轮",
+          "image": "images/garden-of-giant-pumpkins/words/wheel.webp"
+        },
+        {
+          "word": "greenhouse",
+          "gloss": "温室",
+          "image": "images/garden-of-giant-pumpkins/words/greenhouse.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p16.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p16-en.mp3",
+      "phrase": "Pup barked by a round wooden wheel leaning next to the greenhouse!",
+      "phraseZh": "帕普冲着靠在温室旁的一只圆圆大木轮汪汪叫起来！"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "\"Aha!\" cheered Bramble. \"We can build a giant **pumpkin** **wagon** on **wheel**s!\"",
+      "zh": "“啊哈！”布兰布尔欢呼，“我们可以给大南瓜装上轮子做成南瓜拖车！”",
+      "pattern": "We can build a ___ on ___!",
+      "focusWord": "pumpkin · wagon · wheel",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "pumpkin · wagon · wheel（Season 3 · Science）",
+      "knowledge": "创意工程解决方案：把难题直接变成载具！",
+      "gloss": "南瓜",
+      "highlights": [
+        "pumpkin",
+        "wagon",
+        "wheel"
+      ],
+      "learnItems": [
+        {
+          "word": "pumpkin",
+          "gloss": "南瓜",
+          "image": "images/garden-of-giant-pumpkins/words/pumpkin.webp"
+        },
+        {
+          "word": "wagon",
+          "gloss": "拖车",
+          "image": "images/garden-of-giant-pumpkins/words/wagon.webp"
+        },
+        {
+          "word": "wheel",
+          "gloss": "车轮",
+          "image": "images/garden-of-giant-pumpkins/words/wheel.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p17.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p17-en.mp3",
+      "phrase": "\"Aha!\" cheered Bramble. \"We can build a giant pumpkin wagon on wheels!\"",
+      "phraseZh": "“啊哈！”布兰布尔欢呼，“我们可以给大南瓜装上轮子做成南瓜拖车！”"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "While Pup was guarding the **radish** basket, Nan rolled four sturdy **wheel**s over.",
+      "zh": "就在帕普看守萝卜篮子时，奶奶滚来四个结实的大木轮。",
+      "pattern": "While ___ was guarding ___, Nan rolled ___ over.",
+      "focusWord": "radish · wheel",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "radish · wheel（Season 3 · Science）",
+      "knowledge": "While 引导过去进行时从句前置",
+      "gloss": "萝卜",
+      "highlights": [
+        "radish",
+        "wheel"
+      ],
+      "learnItems": [
+        {
+          "word": "radish",
+          "gloss": "萝卜",
+          "image": "images/garden-of-giant-pumpkins/words/radish.webp"
+        },
+        {
+          "word": "wheel",
+          "gloss": "车轮",
+          "image": "images/garden-of-giant-pumpkins/words/wheel.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p18.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p18-en.mp3",
+      "phrase": "While Pup was guarding the radish basket, Nan rolled four sturdy wheels over.",
+      "phraseZh": "就在帕普看守萝卜篮子时，奶奶滚来四个结实的大木轮。"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "Carefully they lifted the giant **pumpkin** onto a wide flat **wagon** frame!",
+      "zh": "他们齐心小心翼翼把巨型南瓜挪上了宽大平整的木拖车架！",
+      "pattern": "Carefully they lifted the ___ onto a ___!",
+      "focusWord": "pumpkin · wagon",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "pumpkin · wagon（Season 3 · Science）",
+      "knowledge": "齐心合力组装完成",
+      "gloss": "南瓜",
+      "highlights": [
+        "pumpkin",
+        "wagon"
+      ],
+      "learnItems": [
+        {
+          "word": "pumpkin",
+          "gloss": "南瓜",
+          "image": "images/garden-of-giant-pumpkins/words/pumpkin.webp"
+        },
+        {
+          "word": "wagon",
+          "gloss": "拖车",
+          "image": "images/garden-of-giant-pumpkins/words/wagon.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p19.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p19-en.mp3",
+      "phrase": "Carefully they lifted the giant pumpkin onto a wide flat wagon frame!",
+      "phraseZh": "他们齐心小心翼翼把巨型南瓜挪上了宽大平整的木拖车架！"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Roll, roll! The giant **pumpkin** **wagon** glided easily past every garden **puddle**!",
+      "zh": "咕噜噜！巨型南瓜车轻松滚过菜园里的每一处小水洼！",
+      "pattern": "The ___ glided easily past every ___!",
+      "focusWord": "pumpkin · wagon · puddle",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "pumpkin · wagon · puddle（Season 3 · Science）",
+      "knowledge": "物理省力瞬间，畅快无比",
+      "gloss": "南瓜",
+      "highlights": [
+        "pumpkin",
+        "wagon",
+        "puddle"
+      ],
+      "learnItems": [
+        {
+          "word": "pumpkin",
+          "gloss": "南瓜",
+          "image": "images/garden-of-giant-pumpkins/words/pumpkin.webp"
+        },
+        {
+          "word": "wagon",
+          "gloss": "拖车",
+          "image": "images/garden-of-giant-pumpkins/words/wagon.webp"
+        },
+        {
+          "word": "puddle",
+          "gloss": "水洼",
+          "image": "images/garden-of-giant-pumpkins/words/puddle.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p20.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p20-en.mp3",
+      "phrase": "Roll, roll! The giant pumpkin wagon glided easily past every garden puddle!",
+      "phraseZh": "咕噜噜！巨型南瓜车轻松滚过菜园里的每一处小水洼！"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "Even the tiny pink **worm** and green **sprout** waved as the **harvest** rolled by!",
+      "zh": "连粉色小蚯蚓和绿嫩芽都在微风中摆动，目送丰收车滚过！",
+      "pattern": "Even the ___ waved as the ___ rolled by!",
+      "focusWord": "worm · sprout · harvest",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "worm · sprout · harvest（Season 3 · Science）",
+      "knowledge": "童话感细节呼应开篇自然生命",
+      "gloss": "蚯蚓",
+      "highlights": [
+        "worm",
+        "sprout",
+        "harvest"
+      ],
+      "learnItems": [
+        {
+          "word": "worm",
+          "gloss": "蚯蚓",
+          "image": "images/garden-of-giant-pumpkins/words/worm.webp"
+        },
+        {
+          "word": "sprout",
+          "gloss": "嫩芽",
+          "image": "images/garden-of-giant-pumpkins/words/sprout.webp"
+        },
+        {
+          "word": "harvest",
+          "gloss": "丰收",
+          "image": "images/garden-of-giant-pumpkins/words/harvest.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p21.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p21-en.mp3",
+      "phrase": "Even the tiny pink worm and green sprout waved as the harvest rolled by!",
+      "phraseZh": "连粉色小蚯蚓和绿嫩芽都在微风中摆动，目送丰收车滚过！"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "Town friends were clapping wildly when the giant **pumpkin** arrived for **harvest**!",
+      "zh": "当巨型南瓜车驶进丰收广场时，全镇朋友们都热烈鼓掌！",
+      "pattern": "Friends were clapping when the ___ arrived!",
+      "focusWord": "pumpkin · harvest",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "pumpkin · harvest（Season 3 · Science）",
+      "knowledge": "热闹丰收分享高潮",
+      "gloss": "南瓜",
+      "highlights": [
+        "pumpkin",
+        "harvest"
+      ],
+      "learnItems": [
+        {
+          "word": "pumpkin",
+          "gloss": "南瓜",
+          "image": "images/garden-of-giant-pumpkins/words/pumpkin.webp"
+        },
+        {
+          "word": "harvest",
+          "gloss": "丰收",
+          "image": "images/garden-of-giant-pumpkins/words/harvest.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p22.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p22-en.mp3",
+      "phrase": "Town friends were clapping wildly when the giant pumpkin arrived for harvest!",
+      "phraseZh": "当巨型南瓜车驶进丰收广场时，全镇朋友们都热烈鼓掌！"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "Nan saved ten golden **seed**s from the **pumpkin** for next spring's **greenhouse**.",
+      "zh": "奶奶从大南瓜里留出十颗金色种子，准备明年春天在温室再种！",
+      "pattern": "Nan saved ten ___ for next spring's ___.",
+      "focusWord": "seed · pumpkin · greenhouse",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "seed · pumpkin · greenhouse（Season 3 · Science）",
+      "knowledge": "生命循环与科学传承闭环",
+      "gloss": "种子",
+      "highlights": [
+        "seed",
+        "pumpkin",
+        "greenhouse"
+      ],
+      "learnItems": [
+        {
+          "word": "seed",
+          "gloss": "种子",
+          "image": "images/garden-of-giant-pumpkins/words/seed.webp"
+        },
+        {
+          "word": "pumpkin",
+          "gloss": "南瓜",
+          "image": "images/garden-of-giant-pumpkins/words/pumpkin.webp"
+        },
+        {
+          "word": "greenhouse",
+          "gloss": "温室",
+          "image": "images/garden-of-giant-pumpkins/words/greenhouse.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p23.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p23-en.mp3",
+      "phrase": "Nan saved ten golden seeds from the pumpkin for next spring's greenhouse.",
+      "phraseZh": "奶奶从大南瓜里留出十颗金色种子，准备明年春天在温室再种！"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "With rain, **compost**, and clever **wheel**s, what a giant **harvest** day!",
+      "zh": "有了雨水、堆肥和巧妙的车轮，多么了不起的大丰收日！",
+      "pattern": "With ___, ___, and ___, what a giant ___ day!",
+      "focusWord": "compost · wheel · harvest",
+      "focusNote": "Season 3 · Science",
+      "focusRaw": "compost · wheel · harvest（Season 3 · Science）",
+      "knowledge": "全篇科学要素温暖收官",
+      "gloss": "堆肥",
+      "highlights": [
+        "compost",
+        "wheel",
+        "harvest"
+      ],
+      "learnItems": [
+        {
+          "word": "compost",
+          "gloss": "堆肥",
+          "image": "images/garden-of-giant-pumpkins/words/compost.webp"
+        },
+        {
+          "word": "wheel",
+          "gloss": "车轮",
+          "image": "images/garden-of-giant-pumpkins/words/wheel.webp"
+        },
+        {
+          "word": "harvest",
+          "gloss": "丰收",
+          "image": "images/garden-of-giant-pumpkins/words/harvest.webp"
+        }
+      ],
+      "image": "images/garden-of-giant-pumpkins/p24.webp",
+      "audioEn": "audio/garden-of-giant-pumpkins/p24-en.mp3",
+      "phrase": "With rain, compost, and clever wheels, what a giant harvest day!",
+      "phraseZh": "有了雨水、堆肥和巧妙的车轮，多么了不起的大丰收日！"
+    }
+  ],
+  "summarySkipWords": []
+}

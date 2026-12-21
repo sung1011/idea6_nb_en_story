@@ -527,6 +527,22 @@ export const STORY_WORD_GLOSS = {
   thermos: '保温瓶',
   shovel: '雪铲',
   beacon: '信标',
+  // Story 26: garden-of-giant-pumpkins
+  pumpkin: '南瓜',
+  sprout: '嫩芽',
+  vine: '藤蔓',
+  seed: '种子',
+  compost: '堆肥',
+  trowel: '园艺铲',
+  bucket: '水桶',
+  wheel: '车轮',
+  greenhouse: '温室',
+  radish: '萝卜',
+  worm: '蚯蚓',
+  puddle: '水洼',
+  barrel: '木桶',
+  harvest: '丰收',
+  wagon: '拖车',
 }
 
 const IRREGULAR_LEMMAS = {
@@ -823,6 +839,7 @@ const STORY_ORDER = [
   'echo-in-the-crystal-cave',
   'the-midnight-bakery-race',
   'snow-fox-express',
+  'garden-of-giant-pumpkins',
 ]
 const STORY_PAGE_COUNTS = {
   'flag-in-the-fog': 22,
@@ -850,6 +867,7 @@ const STORY_PAGE_COUNTS = {
   'echo-in-the-crystal-cave': 24,
   'the-midnight-bakery-race': 24,
   'snow-fox-express': 24,
+  'garden-of-giant-pumpkins': 24,
 }
 const STORY_TAGS = {
   'camp-by-the-pond': 'S2 · Blends',
@@ -871,6 +889,7 @@ const STORY_TAGS = {
   'echo-in-the-crystal-cave': 'S3 · Explore',
   'the-midnight-bakery-race': 'S3 · Cooking',
   'snow-fox-express': 'S3 · Winter',
+  'garden-of-giant-pumpkins': 'S3 · Science',
 }
 
 /** Story ids in index.json order. */
