@@ -1,0 +1,203 @@
+{
+  "storyId": "echo-in-the-crystal-cave",
+  "version": 1,
+  "pages": {
+    "P01": {
+      "hotspots": [
+        {
+          "id": "glowing-crystal",
+          "x": 77,
+          "y": 48,
+          "r": 14,
+          "label": "crystal",
+          "word": "crystal",
+          "line": "Shimmering turquoise and purple crystals light up the cavern!"
+        },
+        {
+          "id": "safety-helmet",
+          "x": 21,
+          "y": 41,
+          "r": 9,
+          "label": "helmet",
+          "word": "helmet",
+          "line": "We have to wear a safe yellow helmet inside the cave!"
+        }
+      ]
+    },
+    "P04": {
+      "hotspots": [
+        {
+          "id": "smooth-pebble",
+          "x": 46,
+          "y": 62,
+          "r": 8,
+          "label": "pebble",
+          "word": "pebble",
+          "line": "Mia offers a smooth glowing pebble to shy little Echo!"
+        },
+        {
+          "id": "green-moss",
+          "x": 51,
+          "y": 83,
+          "r": 12,
+          "label": "moss",
+          "word": "moss",
+          "line": "Soft bioluminescent green moss carpets the cave floor!"
+        }
+      ]
+    },
+    "P05": {
+      "hotspots": [
+        {
+          "id": "middle-tunnel",
+          "x": 46,
+          "y": 46,
+          "r": 13,
+          "label": "tunnel",
+          "word": "tunnel",
+          "line": "Three dark crystal tunnels split deep inside the mountain!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s23-p05-choose-echo",
+        "prompt": "Three dark tunnels split ahead! How can baby bat Echo find the right path?",
+        "promptZh": "前方分出三条幽暗隧道！小果蝠回声怎样才能听出正确的路？",
+        "options": [
+          {
+            "id": "opt-echo",
+            "label": "Send an echo!",
+            "word": "echo",
+            "image": "images/echo-in-the-crystal-cave/words/echo.webp",
+            "correct": true,
+            "reaction": "Clever! Echo sends a musical echo ringing through the middle arch!"
+          },
+          {
+            "id": "opt-moss",
+            "label": "Check the moss",
+            "word": "moss",
+            "image": "images/echo-in-the-crystal-cave/words/moss.webp",
+            "reaction": "Moss grows by every tunnel—try using Echo's super ears!"
+          },
+          {
+            "id": "opt-helmet",
+            "label": "Toss a helmet",
+            "word": "helmet",
+            "image": "images/echo-in-the-crystal-cave/words/helmet.webp",
+            "reaction": "Keep your safety helmet on! Think about bouncing sound!"
+          }
+        ]
+      }
+    },
+    "P07": {
+      "hotspots": [
+        {
+          "id": "cave-stream",
+          "x": 55,
+          "y": 76,
+          "r": 14,
+          "label": "stream",
+          "word": "stream",
+          "line": "A clear glowing turquoise stream—step carefully across each pebble!"
+        }
+      ]
+    },
+    "P10": {
+      "hotspots": [
+        {
+          "id": "pink-gem",
+          "x": 47,
+          "y": 81,
+          "r": 8,
+          "label": "gem",
+          "word": "gem",
+          "line": "Sparkle! A bright ruby-pink gem rests in the glowing moss!"
+        }
+      ]
+    },
+    "P14": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s23-p14-rainbow-prism",
+        "prompt": "Mia's torch beam is too narrow for the shadow! Drag what spreads light into a rainbow!",
+        "promptZh": "手电筒光束太窄照不亮阴影！拖出能把光折射成彩虹的科学道具！",
+        "targetX": 57,
+        "targetY": 36,
+        "targetR": 15,
+        "targetLabel": "torch beam",
+        "successLine": "Whoa! Rainbow light bursts through the prism and chases the shadow away!",
+        "props": [
+          {
+            "id": "prop-prism",
+            "label": "prism",
+            "word": "prism",
+            "image": "images/echo-in-the-crystal-cave/words/prism.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-pebble",
+            "label": "pebble",
+            "word": "pebble",
+            "image": "images/echo-in-the-crystal-cave/words/pebble.webp"
+          },
+          {
+            "id": "prop-moss",
+            "label": "moss",
+            "word": "moss",
+            "image": "images/echo-in-the-crystal-cave/words/moss.webp"
+          }
+        ]
+      }
+    },
+    "P17": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s23-p17-ring-chime",
+        "prompt": "Tap the hanging crystal chime 3 times to call Echo's family!",
+        "promptZh": "点一点垂挂的水晶风铃 3 下，用回声呼唤小回声的家人！",
+        "targetX": 59,
+        "targetY": 44,
+        "targetR": 14,
+        "taps": 3,
+        "actionLabel": "Chime!",
+        "word": "chime",
+        "successLine": "Ting-a-ling! Musical echoes ring high up to the crystal roost!"
+      }
+    },
+    "P18": {
+      "hotspots": [
+        {
+          "id": "bat-roost",
+          "x": 50,
+          "y": 32,
+          "r": 16,
+          "label": "roost",
+          "word": "roost",
+          "line": "Chirp, chirp! Echo's happy bat family answers from their crystal roost!"
+        }
+      ]
+    },
+    "P21": {
+      "hotspots": [
+        {
+          "id": "helmet-gem",
+          "x": 47,
+          "y": 64,
+          "r": 12,
+          "label": "helmet",
+          "word": "helmet",
+          "line": "Thank you! Mom Bat drops a sparkling turquoise gem into Ben's helmet!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s23-p21-spell-glow",
+        "prompt": "Echo is safe with Mom Bat! Spell the soft magic light of the crystal cave!",
+        "promptZh": "小回声和妈妈团聚啦！拼出水晶洞里温柔微光的单词吧！",
+        "word": "glow",
+        "image": "images/echo-in-the-crystal-cave/words/glow.webp",
+        "successLine": "G-L-O-W! A magical rainbow glow fills the friendly crystal cave!"
+      }
+    }
+  }
+}

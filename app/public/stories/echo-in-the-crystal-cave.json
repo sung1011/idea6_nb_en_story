@@ -1,0 +1,783 @@
+{
+  "id": "echo-in-the-crystal-cave",
+  "title": "Echo in the Crystal Cave!",
+  "titleZh": "水晶洞里的回声！",
+  "version": "v1",
+  "label": "故事 23",
+  "scene": "星词岛山腹深处如梦如幻的荧光水晶洞穴（紫水晶拱门、青绿荧光苔藓、清澈地下溪流与圆润踏石、高耸的彩虹水晶钟乳石大厅、折射虹光的天然棱镜台与洞顶荧光栖息地）（深紫与青绿荧光配暖黄探险灯光 / 描边软陶）",
+  "structure": "水晶洞穴地质探险（Mia、Ben 和青蛙戴好探险头盔打着手电进入水晶洞）→ 偶遇迷路小果蝠 Echo，发现前方出现三条幽暗岔路隧道，不知哪条通往洞顶栖息地（声学谜题开篇，呈现 have to / don't have to 与 across / through / inside）→ Echo 发出清脆叫声，奇妙的回声从中间的水晶隧道传回！大家踩着鹅卵石跨过地下荧光溪流，轻敲水晶钟乳石风铃并在苔藓边捡到神奇的透明棱镜与宝石 → 突发困境：前方高高岩架被巨大阴影笼罩，头盔微光太弱看不清路，Echo 不敢飞过黑影 → 光学与声学双解谜高潮：Mia 用手电照亮 Ben 举起的透明水晶棱镜，折射出绚丽彩虹光柱驱散阴影照亮高岩架，同时敲响水晶风铃发出回声信号，洞顶栖息地的果蝠家人们立刻齐声回应！→ 温暖重逢：Echo 飞回闪亮洞顶栖息地与家人团聚，大家在流光溢彩的水晶光晕中道别",
+  "notes": "篇幅：24 页 · 每页英文 9–13 词、≤ 75 字符 · have to / don't have to + across / through / inside · 画面不写字 · 新课标 Season 3 Stage 1（Geological & Acoustic Exploration）",
+  "source": "stories/echo-in-the-crystal-cave.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "Mia, Ben, and Frog explore a glowing **crystal** cavern under Star Island!",
+      "zh": "米娅、本和青蛙正在探险星词岛地下发光的水晶洞穴！",
+      "pattern": "___ explore a glowing ___ under Star Island!",
+      "focusWord": "crystal",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "crystal（Season 3 · Explore）",
+      "knowledge": "奇幻地下世界开篇；词尾 -al（crystal）",
+      "gloss": "水晶",
+      "highlights": [
+        "crystal"
+      ],
+      "learnItems": [
+        {
+          "word": "crystal",
+          "gloss": "水晶",
+          "image": "images/echo-in-the-crystal-cave/words/crystal.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p01.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p01-en.mp3",
+      "phrase": "Mia, Ben, and Frog explore a glowing crystal cavern under Star Island!",
+      "phraseZh": "米娅、本和青蛙正在探险星词岛地下发光的水晶洞穴！"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "\"We have to wear a safe **helmet** and bring a bright **torch**!\"",
+      "zh": "“我们必须戴好安全头盔，再带上一支明亮的手电筒！”",
+      "pattern": "We have to wear a ___ and bring a ___!",
+      "focusWord": "helmet · torch",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "helmet · torch（Season 3 · Explore）",
+      "knowledge": "核心语法 have to（必须）；探险安全意识；or 组合（torch）",
+      "gloss": "头盔",
+      "highlights": [
+        "helmet",
+        "torch"
+      ],
+      "learnItems": [
+        {
+          "word": "helmet",
+          "gloss": "头盔",
+          "image": "images/echo-in-the-crystal-cave/words/helmet.webp"
+        },
+        {
+          "word": "torch",
+          "gloss": "手电筒",
+          "image": "images/echo-in-the-crystal-cave/words/torch.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p02.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p02-en.mp3",
+      "phrase": "\"We have to wear a safe helmet and bring a bright torch!\"",
+      "phraseZh": "“我们必须戴好安全头盔，再带上一支明亮的手电筒！”"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "Inside the purple **tunnel**, a tiny shy bat flutters out of the **glow**!",
+      "zh": "在紫色隧道里，一只害羞的小蝙蝠从微光里扑扇着飞出来！",
+      "pattern": "Inside the ___, a tiny bat flutters out of the ___!",
+      "focusWord": "tunnel · glow",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "tunnel · glow（Season 3 · Explore）",
+      "knowledge": "空间介词 Inside；新伙伴小果蝠 Echo 登场；ow 长音（glow）",
+      "gloss": "隧道",
+      "highlights": [
+        "tunnel",
+        "glow"
+      ],
+      "learnItems": [
+        {
+          "word": "tunnel",
+          "gloss": "隧道",
+          "image": "images/echo-in-the-crystal-cave/words/tunnel.webp"
+        },
+        {
+          "word": "glow",
+          "gloss": "微光",
+          "image": "images/echo-in-the-crystal-cave/words/glow.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p03.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p03-en.mp3",
+      "phrase": "Inside the purple tunnel, a tiny shy bat flutters out of the glow!",
+      "phraseZh": "在紫色隧道里，一只害羞的小蝙蝠从微光里扑扇着飞出来！"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "Little Echo rests on soft green **moss** beside a smooth shiny **pebble**.",
+      "zh": "小回声停在柔软的绿苔藓上，身旁是一颗光滑闪亮的鹅卵石。",
+      "pattern": "___ rests on ___ beside a ___.",
+      "focusWord": "moss · pebble",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "moss · pebble（Season 3 · Explore）",
+      "knowledge": "生物荧光苔藓与光滑卵石；-le 词尾（pebble）",
+      "gloss": "苔藓",
+      "highlights": [
+        "moss",
+        "pebble"
+      ],
+      "learnItems": [
+        {
+          "word": "moss",
+          "gloss": "苔藓",
+          "image": "images/echo-in-the-crystal-cave/words/moss.webp"
+        },
+        {
+          "word": "pebble",
+          "gloss": "鹅卵石",
+          "image": "images/echo-in-the-crystal-cave/words/pebble.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p04.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p04-en.mp3",
+      "phrase": "Little Echo rests on soft green moss beside a smooth shiny pebble.",
+      "phraseZh": "小回声停在柔软的绿苔藓上，身旁是一颗光滑闪亮的鹅卵石。"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "Three dark **tunnel**s split ahead! Which path leads to Echo's high **roost**?",
+      "zh": "前方分出三条幽暗的隧道！哪条路才通向小回声高高的栖息地呢？",
+      "pattern": "Which path leads to ___?",
+      "focusWord": "tunnel · roost",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "tunnel · roost（Season 3 · Explore）",
+      "knowledge": "探险谜题确立：三条岔路如何定位方向；长 oo（roost）",
+      "gloss": "隧道",
+      "highlights": [
+        "tunnel",
+        "roost"
+      ],
+      "learnItems": [
+        {
+          "word": "tunnel",
+          "gloss": "隧道",
+          "image": "images/echo-in-the-crystal-cave/words/tunnel.webp"
+        },
+        {
+          "word": "roost",
+          "gloss": "栖息地",
+          "image": "images/echo-in-the-crystal-cave/words/roost.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p05.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p05-en.mp3",
+      "phrase": "Three dark tunnels split ahead! Which path leads to Echo's high roost?",
+      "phraseZh": "前方分出三条幽暗的隧道！哪条路才通向小回声高高的栖息地呢？"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "Squeak! Echo sends a musical **echo** through the middle **crystal** arch!",
+      "zh": "吱！小回声对着中间的水晶拱门发出了一串乐音般的回声！",
+      "pattern": "___ sends a musical ___ through the ___!",
+      "focusWord": "echo · crystal",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "echo · crystal（Season 3 · Explore）",
+      "knowledge": "空间介词 through；ch 发 /k/ 音（echo）；声学定位科学原理",
+      "gloss": "回声",
+      "highlights": [
+        "echo",
+        "crystal"
+      ],
+      "learnItems": [
+        {
+          "word": "echo",
+          "gloss": "回声",
+          "image": "images/echo-in-the-crystal-cave/words/echo.webp"
+        },
+        {
+          "word": "crystal",
+          "gloss": "水晶",
+          "image": "images/echo-in-the-crystal-cave/words/crystal.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p06.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p06-en.mp3",
+      "phrase": "Squeak! Echo sends a musical echo through the middle crystal arch!",
+      "phraseZh": "吱！小回声对着中间的水晶拱门发出了一串乐音般的回声！"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "Ahead flows a clear blue **stream**! We have to step across each **pebble**.",
+      "zh": "前面流淌着一条清澈的蓝溪流！我们得踩着每颗鹅卵石跨过去。",
+      "pattern": "We have to step across each ___.",
+      "focusWord": "stream · pebble",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "stream · pebble（Season 3 · Explore）",
+      "knowledge": "空间介词 across + have to 复现；三辅音连缀 str（stream）",
+      "gloss": "溪流",
+      "highlights": [
+        "stream",
+        "pebble"
+      ],
+      "learnItems": [
+        {
+          "word": "stream",
+          "gloss": "溪流",
+          "image": "images/echo-in-the-crystal-cave/words/stream.webp"
+        },
+        {
+          "word": "pebble",
+          "gloss": "鹅卵石",
+          "image": "images/echo-in-the-crystal-cave/words/pebble.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p07.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p07-en.mp3",
+      "phrase": "Ahead flows a clear blue stream! We have to step across each pebble.",
+      "phraseZh": "前面流淌着一条清澈的蓝溪流！我们得踩着每颗鹅卵石跨过去。"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "Frog does not have to balance—Frog hops right across the glowing **stream**!",
+      "zh": "青蛙根本不用小心找平衡——它一下就跳过了发光的溪流！",
+      "pattern": "___ does not have to ___—Frog hops across the ___!",
+      "focusWord": "stream",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "stream（Season 3 · Explore）",
+      "knowledge": "核心否定句型 does not have to（不必）与趣味角色反差",
+      "gloss": "溪流",
+      "highlights": [
+        "stream"
+      ],
+      "learnItems": [
+        {
+          "word": "stream",
+          "gloss": "溪流",
+          "image": "images/echo-in-the-crystal-cave/words/stream.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p08.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p08-en.mp3",
+      "phrase": "Frog does not have to balance—Frog hops right across the glowing stream!",
+      "phraseZh": "青蛙根本不用小心找平衡——它一下就跳过了发光的溪流！"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "Ting-a-ling! Mia taps a hanging **crystal** **chime** with a smooth **pebble**.",
+      "zh": "叮咚！米娅用一颗圆鹅卵石轻敲垂挂的水晶钟乳石风铃。",
+      "pattern": "___ taps a hanging ___ with a ___.",
+      "focusWord": "crystal · chime · pebble",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "crystal · chime · pebble（Season 3 · Explore）",
+      "knowledge": "洞穴声景奇观；Magic E 词 chime",
+      "gloss": "水晶",
+      "highlights": [
+        "crystal",
+        "chime",
+        "pebble"
+      ],
+      "learnItems": [
+        {
+          "word": "crystal",
+          "gloss": "水晶",
+          "image": "images/echo-in-the-crystal-cave/words/crystal.webp"
+        },
+        {
+          "word": "chime",
+          "gloss": "风铃",
+          "image": "images/echo-in-the-crystal-cave/words/chime.webp"
+        },
+        {
+          "word": "pebble",
+          "gloss": "鹅卵石",
+          "image": "images/echo-in-the-crystal-cave/words/pebble.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p09.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p09-en.mp3",
+      "phrase": "Ting-a-ling! Mia taps a hanging crystal chime with a smooth pebble.",
+      "phraseZh": "叮咚！米娅用一颗圆鹅卵石轻敲垂挂的水晶钟乳石风铃。"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "Ben spots a clear triangular **prism** and a pink **gem** in the **moss**.",
+      "zh": "本在苔藓里发现了一块透明三角棱镜和一颗粉色宝石。",
+      "pattern": "___ spots a ___ and a ___ in the ___.",
+      "focusWord": "prism · gem · moss",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "prism · gem · moss（Season 3 · Explore）",
+      "knowledge": "伏笔道具棱镜（prism）与软音 g（gem）",
+      "gloss": "棱镜",
+      "highlights": [
+        "prism",
+        "gem",
+        "moss"
+      ],
+      "learnItems": [
+        {
+          "word": "prism",
+          "gloss": "棱镜",
+          "image": "images/echo-in-the-crystal-cave/words/prism.webp"
+        },
+        {
+          "word": "gem",
+          "gloss": "宝石",
+          "image": "images/echo-in-the-crystal-cave/words/gem.webp"
+        },
+        {
+          "word": "moss",
+          "gloss": "苔藓",
+          "image": "images/echo-in-the-crystal-cave/words/moss.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p10.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p10-en.mp3",
+      "phrase": "Ben spots a clear triangular prism and a pink gem in the moss.",
+      "phraseZh": "本在苔藓里发现了一块透明三角棱镜和一颗粉色宝石。"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "Look up! Far above them rises a steep rocky **ledge** in deep **shadow**.",
+      "zh": "抬头看！在他们上方高处有一道笼罩在浓重阴影里的陡峭岩架。",
+      "pattern": "Far above them rises a ___ in deep ___.",
+      "focusWord": "ledge · shadow",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "ledge · shadow（Season 3 · Explore）",
+      "knowledge": "困境降临；-dge 组合（ledge）与 ow 长音（shadow）",
+      "gloss": "岩架",
+      "highlights": [
+        "ledge",
+        "shadow"
+      ],
+      "learnItems": [
+        {
+          "word": "ledge",
+          "gloss": "岩架",
+          "image": "images/echo-in-the-crystal-cave/words/ledge.webp"
+        },
+        {
+          "word": "shadow",
+          "gloss": "阴影",
+          "image": "images/echo-in-the-crystal-cave/words/shadow.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p11.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p11-en.mp3",
+      "phrase": "Look up! Far above them rises a steep rocky ledge in deep shadow.",
+      "phraseZh": "抬头看！在他们上方高处有一道笼罩在浓重阴影里的陡峭岩架。"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "\"My **torch** light is too narrow!\" sighs Mia. \"We cannot see the **ledge**!\"",
+      "zh": "“我的手电光束太窄了！”米娅叹气，“我们看不清高处的岩架！”",
+      "pattern": "My ___ is too narrow! We cannot see the ___!",
+      "focusWord": "torch · ledge",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "torch · ledge（Season 3 · Explore）",
+      "knowledge": "光学难题提出，需要把窄光束变成广角彩光",
+      "gloss": "手电筒",
+      "highlights": [
+        "torch",
+        "ledge"
+      ],
+      "learnItems": [
+        {
+          "word": "torch",
+          "gloss": "手电筒",
+          "image": "images/echo-in-the-crystal-cave/words/torch.webp"
+        },
+        {
+          "word": "ledge",
+          "gloss": "岩架",
+          "image": "images/echo-in-the-crystal-cave/words/ledge.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p12.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p12-en.mp3",
+      "phrase": "\"My torch light is too narrow!\" sighs Mia. \"We cannot see the ledge!\"",
+      "phraseZh": "“我的手电光束太窄了！”米娅叹气，“我们看不清高处的岩架！”"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "Echo shivers near the dark **shadow**. \"You do not have to be scared!\"",
+      "zh": "小回声在幽暗阴影旁微微发抖。“你不必害怕！”",
+      "pattern": "You do not have to be ___!",
+      "focusWord": "shadow",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "shadow（Season 3 · Explore）",
+      "knowledge": "do not have to 温暖安慰同伴",
+      "gloss": "阴影",
+      "highlights": [
+        "shadow"
+      ],
+      "learnItems": [
+        {
+          "word": "shadow",
+          "gloss": "阴影",
+          "image": "images/echo-in-the-crystal-cave/words/shadow.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p13.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p13-en.mp3",
+      "phrase": "Echo shivers near the dark shadow. \"You do not have to be scared!\"",
+      "phraseZh": "小回声在幽暗阴影旁微微发抖。“你不必害怕！”"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "Ben holds up the clear **prism**. \"Shine your **torch** right through this!\"",
+      "zh": "本举起透明的三角棱镜。“把你的手电光照穿它！”",
+      "pattern": "Shine your ___ right through this ___!",
+      "focusWord": "prism · torch",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "prism · torch（Season 3 · Explore）",
+      "knowledge": "光学科学破题：手电筒 + 棱镜折射！",
+      "gloss": "棱镜",
+      "highlights": [
+        "prism",
+        "torch"
+      ],
+      "learnItems": [
+        {
+          "word": "prism",
+          "gloss": "棱镜",
+          "image": "images/echo-in-the-crystal-cave/words/prism.webp"
+        },
+        {
+          "word": "torch",
+          "gloss": "手电筒",
+          "image": "images/echo-in-the-crystal-cave/words/torch.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p14.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p14-en.mp3",
+      "phrase": "Ben holds up the clear prism. \"Shine your torch right through this!\"",
+      "phraseZh": "本举起透明的三角棱镜。“把你的手电光照穿它！”"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "Whoa! Rainbow light spreads through the **prism** and paints the **shadow** bright!",
+      "zh": "哇！彩虹光透过棱镜散开，把整片阴影都点亮成了彩色！",
+      "pattern": "Rainbow light spreads through the ___!",
+      "focusWord": "prism · shadow",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "prism · shadow（Season 3 · Explore）",
+      "knowledge": "科学高光画面：棱镜分光驱散洞穴阴影",
+      "gloss": "棱镜",
+      "highlights": [
+        "prism",
+        "shadow"
+      ],
+      "learnItems": [
+        {
+          "word": "prism",
+          "gloss": "棱镜",
+          "image": "images/echo-in-the-crystal-cave/words/prism.webp"
+        },
+        {
+          "word": "shadow",
+          "gloss": "阴影",
+          "image": "images/echo-in-the-crystal-cave/words/shadow.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p15.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p15-en.mp3",
+      "phrase": "Whoa! Rainbow light spreads through the prism and paints the shadow bright!",
+      "phraseZh": "哇！彩虹光透过棱镜散开，把整片阴影都点亮成了彩色！"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "Sparkling purple **gem**s along the high **ledge** catch the rainbow **glow**!",
+      "zh": "高高岩架上闪亮的紫色宝石接住了绚丽的彩虹微光！",
+      "pattern": "Sparkling ___ along the ___ catch the ___!",
+      "focusWord": "gem · ledge · glow",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "gem · ledge · glow（Season 3 · Explore）",
+      "knowledge": "岩架之路彻底显现，视觉奇观层层递进",
+      "gloss": "宝石",
+      "highlights": [
+        "gem",
+        "ledge",
+        "glow"
+      ],
+      "learnItems": [
+        {
+          "word": "gem",
+          "gloss": "宝石",
+          "image": "images/echo-in-the-crystal-cave/words/gem.webp"
+        },
+        {
+          "word": "ledge",
+          "gloss": "岩架",
+          "image": "images/echo-in-the-crystal-cave/words/ledge.webp"
+        },
+        {
+          "word": "glow",
+          "gloss": "微光",
+          "image": "images/echo-in-the-crystal-cave/words/glow.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p16.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p16-en.mp3",
+      "phrase": "Sparkling purple gems along the high ledge catch the rainbow glow!",
+      "phraseZh": "高高岩架上闪亮的紫色宝石接住了绚丽的彩虹微光！"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "Mia taps the **crystal** **chime** three times to send a cheerful **echo**!",
+      "zh": "米娅轻轻敲响水晶风铃三下，发出一串欢快的回声！",
+      "pattern": "___ taps the ___ three times to send an ___!",
+      "focusWord": "crystal · chime · echo",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "crystal · chime · echo（Season 3 · Explore）",
+      "knowledge": "声学接力高潮：用风铃回声呼唤洞顶家族",
+      "gloss": "水晶",
+      "highlights": [
+        "crystal",
+        "chime",
+        "echo"
+      ],
+      "learnItems": [
+        {
+          "word": "crystal",
+          "gloss": "水晶",
+          "image": "images/echo-in-the-crystal-cave/words/crystal.webp"
+        },
+        {
+          "word": "chime",
+          "gloss": "风铃",
+          "image": "images/echo-in-the-crystal-cave/words/chime.webp"
+        },
+        {
+          "word": "echo",
+          "gloss": "回声",
+          "image": "images/echo-in-the-crystal-cave/words/echo.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p17.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p17-en.mp3",
+      "phrase": "Mia taps the crystal chime three times to send a cheerful echo!",
+      "phraseZh": "米娅轻轻敲响水晶风铃三下，发出一串欢快的回声！"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "Listen! Soft chirps bounce back from a bright **roost** high inside the cave!",
+      "zh": "听！温柔的啾啾声从洞穴高处明亮的栖息地回荡下来！",
+      "pattern": "Soft chirps bounce back from a ___ inside the cave!",
+      "focusWord": "roost",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "roost（Season 3 · Explore）",
+      "knowledge": "感人回响：果蝠妈妈与家人的回应传来",
+      "gloss": "栖息地",
+      "highlights": [
+        "roost"
+      ],
+      "learnItems": [
+        {
+          "word": "roost",
+          "gloss": "栖息地",
+          "image": "images/echo-in-the-crystal-cave/words/roost.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p18.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p18-en.mp3",
+      "phrase": "Listen! Soft chirps bounce back from a bright roost high inside the cave!",
+      "phraseZh": "听！温柔的啾啾声从洞穴高处明亮的栖息地回荡下来！"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "Echo's whole bat family swoops down from the **roost** into the rainbow **glow**!",
+      "zh": "小回声的整个果蝠家族从栖息地俯冲飞进彩虹光晕中！",
+      "pattern": "___ swoops down from the ___ into the ___!",
+      "focusWord": "roost · glow",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "roost · glow（Season 3 · Explore）",
+      "knowledge": "团聚高潮画面",
+      "gloss": "栖息地",
+      "highlights": [
+        "roost",
+        "glow"
+      ],
+      "learnItems": [
+        {
+          "word": "roost",
+          "gloss": "栖息地",
+          "image": "images/echo-in-the-crystal-cave/words/roost.webp"
+        },
+        {
+          "word": "glow",
+          "gloss": "微光",
+          "image": "images/echo-in-the-crystal-cave/words/glow.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p19.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p19-en.mp3",
+      "phrase": "Echo's whole bat family swoops down from the roost into the rainbow glow!",
+      "phraseZh": "小回声的整个果蝠家族从栖息地俯冲飞进彩虹光晕中！"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Tiny Echo hugs Mom Bat warmly right above the sparkling **crystal** **ledge**!",
+      "zh": "小小的回声在闪亮的水晶岩架上方紧紧抱住了蝙蝠妈妈！",
+      "pattern": "___ hugs ___ warmly above the ___!",
+      "focusWord": "crystal · ledge",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "crystal · ledge（Season 3 · Explore）",
+      "knowledge": "情感温暖释放",
+      "gloss": "水晶",
+      "highlights": [
+        "crystal",
+        "ledge"
+      ],
+      "learnItems": [
+        {
+          "word": "crystal",
+          "gloss": "水晶",
+          "image": "images/echo-in-the-crystal-cave/words/crystal.webp"
+        },
+        {
+          "word": "ledge",
+          "gloss": "岩架",
+          "image": "images/echo-in-the-crystal-cave/words/ledge.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p20.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p20-en.mp3",
+      "phrase": "Tiny Echo hugs Mom Bat warmly right above the sparkling crystal ledge!",
+      "phraseZh": "小小的回声在闪亮的水晶岩架上方紧紧抱住了蝙蝠妈妈！"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "Mom Bat drops a bright turquoise **gem** gently into Ben's yellow **helmet**!",
+      "zh": "蝙蝠妈妈把一颗亮晶晶的青绿宝石轻轻放进本的黄色头盔里！",
+      "pattern": "___ drops a ___ into ___!",
+      "focusWord": "gem · helmet",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "gem · helmet（Season 3 · Explore）",
+      "knowledge": "可爱的致谢礼物与头盔元素回扣",
+      "gloss": "宝石",
+      "highlights": [
+        "gem",
+        "helmet"
+      ],
+      "learnItems": [
+        {
+          "word": "gem",
+          "gloss": "宝石",
+          "image": "images/echo-in-the-crystal-cave/words/gem.webp"
+        },
+        {
+          "word": "helmet",
+          "gloss": "头盔",
+          "image": "images/echo-in-the-crystal-cave/words/helmet.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p21.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p21-en.mp3",
+      "phrase": "Mom Bat drops a bright turquoise gem gently into Ben's yellow helmet!",
+      "phraseZh": "蝙蝠妈妈把一颗亮晶晶的青绿宝石轻轻放进本的黄色头盔里！"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "\"We do not have to rush!\" smiles Mia. They follow the **glow** back across the **stream**.",
+      "zh": "“我们不必赶时间！”米娅笑道。他们顺着微光漫步跨回溪流。",
+      "pattern": "We do not have to rush! They follow the ___ across the ___.",
+      "focusWord": "glow · stream",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "glow · stream（Season 3 · Explore）",
+      "knowledge": "do not have to 与 across 综合复现",
+      "gloss": "微光",
+      "highlights": [
+        "glow",
+        "stream"
+      ],
+      "learnItems": [
+        {
+          "word": "glow",
+          "gloss": "微光",
+          "image": "images/echo-in-the-crystal-cave/words/glow.webp"
+        },
+        {
+          "word": "stream",
+          "gloss": "溪流",
+          "image": "images/echo-in-the-crystal-cave/words/stream.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p22.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p22-en.mp3",
+      "phrase": "\"We do not have to rush!\" smiles Mia. They follow the glow back across the stream.",
+      "phraseZh": "“我们不必赶时间！”米娅笑道。他们顺着微光漫步跨回溪流。"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "Out of the mossy **tunnel**, Frog leaps high while Mia clicks off her **torch**.",
+      "zh": "走出长满苔藓的隧道，青蛙高高跃起，米娅关掉了手电筒。",
+      "pattern": "Out of the ___, ___ leaps high while ___ clicks off her ___.",
+      "focusWord": "tunnel · torch",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "tunnel · torch（Season 3 · Explore）",
+      "knowledge": "重返阳光洞口，光影自然闭合",
+      "gloss": "隧道",
+      "highlights": [
+        "tunnel",
+        "torch"
+      ],
+      "learnItems": [
+        {
+          "word": "tunnel",
+          "gloss": "隧道",
+          "image": "images/echo-in-the-crystal-cave/words/tunnel.webp"
+        },
+        {
+          "word": "torch",
+          "gloss": "手电筒",
+          "image": "images/echo-in-the-crystal-cave/words/torch.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p23.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p23-en.mp3",
+      "phrase": "Out of the mossy tunnel, Frog leaps high while Mia clicks off her torch.",
+      "phraseZh": "走出长满苔藓的隧道，青蛙高高跃起，米娅关掉了手电筒。"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "A friendly **echo** drifts from the cave—thank you for helping Echo find his **roost**!",
+      "zh": "一声友好的回声从洞里飘出——谢谢你们帮小回声找到家！",
+      "pattern": "A friendly ___ drifts from the cave!",
+      "focusWord": "echo · roost",
+      "focusNote": "Season 3 · Explore",
+      "focusRaw": "echo · roost（Season 3 · Explore）",
+      "knowledge": "诗意余韵收尾，点题《水晶洞里的回声》",
+      "gloss": "回声",
+      "highlights": [
+        "echo",
+        "roost"
+      ],
+      "learnItems": [
+        {
+          "word": "echo",
+          "gloss": "回声",
+          "image": "images/echo-in-the-crystal-cave/words/echo.webp"
+        },
+        {
+          "word": "roost",
+          "gloss": "栖息地",
+          "image": "images/echo-in-the-crystal-cave/words/roost.webp"
+        }
+      ],
+      "image": "images/echo-in-the-crystal-cave/p24.webp",
+      "audioEn": "audio/echo-in-the-crystal-cave/p24-en.mp3",
+      "phrase": "A friendly echo drifts from the cave—thank you for helping Echo find his roost!",
+      "phraseZh": "一声友好的回声从洞里飘出——谢谢你们帮小回声找到家！"
+    }
+  ],
+  "summarySkipWords": []
+}

@@ -479,6 +479,22 @@ export const STORY_WORD_GLOSS = {
   drawer: '抽屉',
   spark: '火花',
   shelf: '架子',
+  // Story 23: echo-in-the-crystal-cave
+  crystal: '水晶',
+  echo: '回声',
+  tunnel: '隧道',
+  torch: '手电筒',
+  chime: '风铃',
+  stream: '溪流',
+  moss: '苔藓',
+  pebble: '鹅卵石',
+  helmet: '头盔',
+  prism: '棱镜',
+  gem: '宝石',
+  shadow: '阴影',
+  ledge: '岩架',
+  glow: '微光',
+  roost: '栖息地',
 }
 
 const IRREGULAR_LEMMAS = {
@@ -772,6 +788,7 @@ const STORY_ORDER = [
   'star-island-parade',
   'secret-of-the-lighthouse',
   'the-clockwork-owl',
+  'echo-in-the-crystal-cave',
 ]
 const STORY_PAGE_COUNTS = {
   'flag-in-the-fog': 22,
@@ -796,6 +813,7 @@ const STORY_PAGE_COUNTS = {
   'star-island-parade': 24,
   'secret-of-the-lighthouse': 24,
   'the-clockwork-owl': 24,
+  'echo-in-the-crystal-cave': 24,
 }
 const STORY_TAGS = {
   'camp-by-the-pond': 'S2 · Blends',
@@ -814,6 +832,7 @@ const STORY_TAGS = {
   'star-island-parade': 'S2 · Finale',
   'secret-of-the-lighthouse': 'S3 · Mystery',
   'the-clockwork-owl': 'S3 · Invention',
+  'echo-in-the-crystal-cave': 'S3 · Explore',
 }
 
 /** Story ids in index.json order. */

@@ -168,5 +168,13 @@
     "pageCount": 24,
     "tag": "S3 · Invention",
     "interactive": true
+  },
+  {
+    "id": "echo-in-the-crystal-cave",
+    "title": "Echo in the Crystal Cave!",
+    "titleZh": "水晶洞里的回声！",
+    "pageCount": 24,
+    "tag": "S3 · Explore",
+    "interactive": true
   }
 ]
