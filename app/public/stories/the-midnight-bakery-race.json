@@ -1,0 +1,757 @@
+{
+  "id": "the-midnight-bakery-race",
+  "title": "The Midnight Bakery Race!",
+  "titleZh": "午夜烘焙大赛！",
+  "version": "v1",
+  "label": "故事 24",
+  "scene": "星光闪耀、挂满暖黄灯串的黎明前石板路烘焙广场（两座对立的露天红砖烤炉、面粉飘扬的木操作台、黄铜计时器、金色奖杯领奖台与粉橘色黎明晨光）（深蓝星夜过渡到金粉日出 / 描边软陶）",
+  "structure": "星词岛午夜烘焙挑战赛拉开帷幕（立目标：在日出计时器响前烤出最棒的星词岛节庆面包赢取金奖杯）→ Cap 与 Figgy 一队、刺猬主厨 Chef Olive 独自一队展开友好竞赛，揉面、刷黄油、摆烤盘、扭椒盐卷饼（自然呈现 more / less / enough 与 before / after）→ 突发配方困境：离日出只剩半小时！Cap 队烤的莓果面包太酸糖不够，Olive 主厨队的椒盐卷饼烤盘太干缺少果香淋酱 → 暖心转折：与其各守配方不如创意联手！两队交换新鲜莓果、奶油糖霜与酥香面团，共同发明出“星光双味莓果花环面包” → 黎明计时器叮咚响起，两队携手捧起共享奖杯，请全镇早起的伙伴共品温热面包",
+  "notes": "篇幅：24 页 · 每页英文 9–13 词、≤ 75 字符 · more / less / enough + before / after · 画面不写字 · 新课标 Season 3 Stage 2（Culinary Competition & Collaboration）",
+  "source": "stories/the-midnight-bakery-race.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "Starlight shines above the warm stone square before sunrise—baking race night!",
+      "zh": "日出前，星光照耀在温暖的石板广场上——烘焙大赛之夜开始啦！",
+      "pattern": "Starlight shines above the ___ before sunrise!",
+      "focusWord": "oven",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "oven（Season 3 · Cooking）",
+      "knowledge": "黎明前午夜广场氛围开篇；before 时间介词",
+      "gloss": "烤箱",
+      "highlights": [],
+      "learnItems": [
+        {
+          "word": "oven",
+          "gloss": "烤箱",
+          "image": "images/the-midnight-bakery-race/words/oven.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p01.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p01-en.mp3",
+      "phrase": "Starlight shines above the warm stone square before sunrise—baking race night!",
+      "phraseZh": "日出前，星光照耀在温暖的石板广场上——烘焙大赛之夜开始啦！"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "Cap ties his clean cream **apron** beside a glowing red brick **oven**.",
+      "zh": "帽帽在发光的红砖烤箱旁系好干净的奶油围裙。",
+      "pattern": "___ ties his ___ beside a glowing ___.",
+      "focusWord": "apron · oven",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "apron · oven（Season 3 · Cooking）",
+      "knowledge": "烘焙主角 Cap 回归登场；开音节 apron",
+      "gloss": "围裙",
+      "highlights": [
+        "apron",
+        "oven"
+      ],
+      "learnItems": [
+        {
+          "word": "apron",
+          "gloss": "围裙",
+          "image": "images/the-midnight-bakery-race/words/apron.webp"
+        },
+        {
+          "word": "oven",
+          "gloss": "烤箱",
+          "image": "images/the-midnight-bakery-race/words/oven.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p02.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p02-en.mp3",
+      "phrase": "Cap ties his clean cream apron beside a glowing red brick oven.",
+      "phraseZh": "帽帽在发光的红砖烤箱旁系好干净的奶油围裙。"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "Figgy lifts a sparkling gold **trophy**. \"Let's win before sunrise, Cap!\"",
+      "zh": "菲吉指着闪亮的金色奖杯。“帽帽，我们在日出前赢下它吧！”",
+      "pattern": "Let's win before sunrise!",
+      "focusWord": "trophy",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "trophy（Season 3 · Cooking）",
+      "knowledge": "确立友好竞赛目标；ph 发 /f/ 音（trophy）",
+      "gloss": "奖杯",
+      "highlights": [
+        "trophy"
+      ],
+      "learnItems": [
+        {
+          "word": "trophy",
+          "gloss": "奖杯",
+          "image": "images/the-midnight-bakery-race/words/trophy.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p03.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p03-en.mp3",
+      "phrase": "Figgy lifts a sparkling gold trophy. \"Let's win before sunrise, Cap!\"",
+      "phraseZh": "菲吉指着闪亮的金色奖杯。“帽帽，我们在日出前赢下它吧！”"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "Across the square, clever Chef Olive checks her secret **recipe** book!",
+      "zh": "广场对面，聪明的奥利弗主厨正在翻看她的秘密食谱书！",
+      "pattern": "Across the square, ___ checks her ___ book!",
+      "focusWord": "recipe",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "recipe（Season 3 · Cooking）",
+      "knowledge": "新角色小刺猬主厨 Chef Olive 登场；词尾 e 发 /i/（recipe）",
+      "gloss": "食谱",
+      "highlights": [
+        "recipe"
+      ],
+      "learnItems": [
+        {
+          "word": "recipe",
+          "gloss": "食谱",
+          "image": "images/the-midnight-bakery-race/words/recipe.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p04.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p04-en.mp3",
+      "phrase": "Across the square, clever Chef Olive checks her secret recipe book!",
+      "phraseZh": "广场对面，聪明的奥利弗主厨正在翻看她的秘密食谱书！"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "Ding! The brass **timer** starts! Both teams dash to their wooden **tray**s!",
+      "zh": "叮！黄铜计时器启动啦！两支队伍飞奔向各自的木烤盘！",
+      "pattern": "The ___ starts! Both teams dash to their ___!",
+      "focusWord": "timer · tray",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "timer · tray（Season 3 · Cooking）",
+      "knowledge": "竞赛发令高能时刻；Magic E 派生的 timer 与 ay 组合 tray",
+      "gloss": "计时器",
+      "highlights": [
+        "timer",
+        "tray"
+      ],
+      "learnItems": [
+        {
+          "word": "timer",
+          "gloss": "计时器",
+          "image": "images/the-midnight-bakery-race/words/timer.webp"
+        },
+        {
+          "word": "tray",
+          "gloss": "烤盘",
+          "image": "images/the-midnight-bakery-race/words/tray.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p05.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p05-en.mp3",
+      "phrase": "Ding! The brass timer starts! Both teams dash to their wooden trays!",
+      "phraseZh": "叮！黄铜计时器启动啦！两支队伍飞奔向各自的木烤盘！"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "Poof! Figgy pours white **flour** into the whirring **mixer** bowl!",
+      "zh": "噗！菲吉把雪白的面粉倒进嗡嗡转的搅拌机碗里！",
+      "pattern": "___ pours ___ into the ___ bowl!",
+      "focusWord": "flour · mixer",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "flour · mixer（Season 3 · Cooking）",
+      "knowledge": "喜剧面粉飞扬场景；ou 组合（flour）与 -er 词尾（mixer）",
+      "gloss": "面粉",
+      "highlights": [
+        "flour",
+        "mixer"
+      ],
+      "learnItems": [
+        {
+          "word": "flour",
+          "gloss": "面粉",
+          "image": "images/the-midnight-bakery-race/words/flour.webp"
+        },
+        {
+          "word": "mixer",
+          "gloss": "搅拌机",
+          "image": "images/the-midnight-bakery-race/words/mixer.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p06.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p06-en.mp3",
+      "phrase": "Poof! Figgy pours white flour into the whirring mixer bowl!",
+      "phraseZh": "噗！菲吉把雪白的面粉倒进嗡嗡转的搅拌机碗里！"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "Cap adds soft yellow **butter** and sweet **sugar** before mixing the **dough**.",
+      "zh": "帽帽在搅拌面团前加入松软的黄油和甜甜的白糖。",
+      "pattern": "___ adds ___ and ___ before mixing the ___.",
+      "focusWord": "butter · sugar · dough",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "butter · sugar · dough（Season 3 · Cooking）",
+      "knowledge": "before + doing；静音 gh 组合（dough）",
+      "gloss": "黄油",
+      "highlights": [
+        "butter",
+        "sugar",
+        "dough"
+      ],
+      "learnItems": [
+        {
+          "word": "butter",
+          "gloss": "黄油",
+          "image": "images/the-midnight-bakery-race/words/butter.webp"
+        },
+        {
+          "word": "sugar",
+          "gloss": "糖",
+          "image": "images/the-midnight-bakery-race/words/sugar.webp"
+        },
+        {
+          "word": "dough",
+          "gloss": "面团",
+          "image": "images/the-midnight-bakery-race/words/dough.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p07.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p07-en.mp3",
+      "phrase": "Cap adds soft yellow butter and sweet sugar before mixing the dough.",
+      "phraseZh": "帽帽在搅拌面团前加入松软的黄油和甜甜的白糖。"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "Chef Olive twists warm golden **dough** into a neat curly **pretzel**!",
+      "zh": "奥利弗主厨把温热的金黄面团扭成一个精致的卷曲椒盐卷饼！",
+      "pattern": "___ twists ___ into a neat ___!",
+      "focusWord": "dough · pretzel",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "dough · pretzel（Season 3 · Cooking）",
+      "knowledge": "展现对手的高超手艺；多音节词 pretzel",
+      "gloss": "面团",
+      "highlights": [
+        "dough",
+        "pretzel"
+      ],
+      "learnItems": [
+        {
+          "word": "dough",
+          "gloss": "面团",
+          "image": "images/the-midnight-bakery-race/words/dough.webp"
+        },
+        {
+          "word": "pretzel",
+          "gloss": "椒盐卷饼",
+          "image": "images/the-midnight-bakery-race/words/pretzel.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p08.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p08-en.mp3",
+      "phrase": "Chef Olive twists warm golden dough into a neat curly pretzel!",
+      "phraseZh": "奥利弗主厨把温热的金黄面团扭成一个精致的卷曲椒盐卷饼！"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "Cap shapes a big round **berry** **loaf** on a shiny baking **tray**.",
+      "zh": "帽帽在闪亮的烤盘上捏出一个圆滚滚的大莓果面包。",
+      "pattern": "___ shapes a ___ on a shiny ___.",
+      "focusWord": "berry · loaf · tray",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "berry · loaf · tray（Season 3 · Cooking）",
+      "knowledge": "oa 长音组合（loaf）；词尾 y（berry）",
+      "gloss": "莓果",
+      "highlights": [
+        "berry",
+        "loaf",
+        "tray"
+      ],
+      "learnItems": [
+        {
+          "word": "berry",
+          "gloss": "莓果",
+          "image": "images/the-midnight-bakery-race/words/berry.webp"
+        },
+        {
+          "word": "loaf",
+          "gloss": "面包",
+          "image": "images/the-midnight-bakery-race/words/loaf.webp"
+        },
+        {
+          "word": "tray",
+          "gloss": "烤盘",
+          "image": "images/the-midnight-bakery-race/words/tray.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p09.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p09-en.mp3",
+      "phrase": "Cap shapes a big round berry loaf on a shiny baking tray.",
+      "phraseZh": "帽帽在闪亮的烤盘上捏出一个圆滚滚的大莓果面包。"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "After ten minutes, warm smells drift from each glowing brick **oven**!",
+      "zh": "十分钟后，香喷喷的烘焙气息从每一座发光的红砖烤箱里飘出来！",
+      "pattern": "After ten minutes, warm smells drift from each ___!",
+      "focusWord": "oven",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "oven（Season 3 · Cooking）",
+      "knowledge": "时间介词 After 表达进程推进",
+      "gloss": "烤箱",
+      "highlights": [
+        "oven"
+      ],
+      "learnItems": [
+        {
+          "word": "oven",
+          "gloss": "烤箱",
+          "image": "images/the-midnight-bakery-race/words/oven.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p10.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p10-en.mp3",
+      "phrase": "After ten minutes, warm smells drift from each glowing brick oven!",
+      "phraseZh": "十分钟后，香喷喷的烘焙气息从每一座发光的红砖烤箱里飘出来！"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "Wait! Figgy tastes a tiny **berry** crumb. \"Oops! Not enough **sugar**!\"",
+      "zh": "等等！菲吉尝了一小口莓果面包屑。“哎呀！糖放得不够！”",
+      "pattern": "Oops! Not enough ___!",
+      "focusWord": "berry · sugar",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "berry · sugar（Season 3 · Cooking）",
+      "knowledge": "核心量词 not enough（不够）；第一重配方瓶颈",
+      "gloss": "莓果",
+      "highlights": [
+        "berry",
+        "sugar"
+      ],
+      "learnItems": [
+        {
+          "word": "berry",
+          "gloss": "莓果",
+          "image": "images/the-midnight-bakery-race/words/berry.webp"
+        },
+        {
+          "word": "sugar",
+          "gloss": "糖",
+          "image": "images/the-midnight-bakery-race/words/sugar.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p11.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p11-en.mp3",
+      "phrase": "Wait! Figgy tastes a tiny berry crumb. \"Oops! Not enough sugar!\"",
+      "phraseZh": "等等！菲吉尝了一小口莓果面包屑。“哎呀！糖放得不够！”"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "Cap checks the jar—their team needs more **sugar** and sweet white **icing**!",
+      "zh": "帽帽查看罐子——他们队需要更多白糖和甜甜的白糖霜！",
+      "pattern": "Their team needs more ___ and ___!",
+      "focusWord": "sugar · icing",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "sugar · icing（Season 3 · Cooking）",
+      "knowledge": "核心量词 more；软音 c（icing）",
+      "gloss": "糖",
+      "highlights": [
+        "sugar",
+        "icing"
+      ],
+      "learnItems": [
+        {
+          "word": "sugar",
+          "gloss": "糖",
+          "image": "images/the-midnight-bakery-race/words/sugar.webp"
+        },
+        {
+          "word": "icing",
+          "gloss": "糖霜",
+          "image": "images/the-midnight-bakery-race/words/icing.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p12.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p12-en.mp3",
+      "phrase": "Cap checks the jar—their team needs more sugar and sweet white icing!",
+      "phraseZh": "帽帽查看罐子——他们队需要更多白糖和甜甜的白糖霜！"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "Across the square, Chef Olive sighs! Her **pretzel** **dough** has too little **butter**!",
+      "zh": "广场对面，奥利弗主厨叹了口气！她的卷饼面团黄油太少了！",
+      "pattern": "Her ___ has too little ___!",
+      "focusWord": "pretzel · dough · butter",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "pretzel · dough · butter（Season 3 · Cooking）",
+      "knowledge": "双线对称困境：对手队有糖和糖霜，但缺少黄油与莓果！",
+      "gloss": "椒盐卷饼",
+      "highlights": [
+        "pretzel",
+        "dough",
+        "butter"
+      ],
+      "learnItems": [
+        {
+          "word": "pretzel",
+          "gloss": "椒盐卷饼",
+          "image": "images/the-midnight-bakery-race/words/pretzel.webp"
+        },
+        {
+          "word": "dough",
+          "gloss": "面团",
+          "image": "images/the-midnight-bakery-race/words/dough.webp"
+        },
+        {
+          "word": "butter",
+          "gloss": "黄油",
+          "image": "images/the-midnight-bakery-race/words/butter.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p13.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p13-en.mp3",
+      "phrase": "Across the square, Chef Olive sighs! Her pretzel dough has too little butter!",
+      "phraseZh": "广场对面，奥利弗主厨叹了口气！她的卷饼面团黄油太少了！"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "The brass **timer** ticks louder—only fifteen minutes left before sunrise!",
+      "zh": "黄铜计时器滴答声更响了——离日出只剩十五分钟！",
+      "pattern": "Only fifteen minutes left before sunrise!",
+      "focusWord": "timer",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "timer（Season 3 · Cooking）",
+      "knowledge": "时间紧迫感拉满",
+      "gloss": "计时器",
+      "highlights": [
+        "timer"
+      ],
+      "learnItems": [
+        {
+          "word": "timer",
+          "gloss": "计时器",
+          "image": "images/the-midnight-bakery-race/words/timer.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p14.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p14-en.mp3",
+      "phrase": "The brass timer ticks louder—only fifteen minutes left before sunrise!",
+      "phraseZh": "黄铜计时器滴答声更响了——离日出只剩十五分钟！"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "Cap smiles and walks across with extra **butter** and sweet red **berry** jam!",
+      "zh": "帽帽微笑着端着多余的黄油和香甜红莓果走过广场！",
+      "pattern": "___ walks across with extra ___ and ___!",
+      "focusWord": "butter · berry",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "butter · berry（Season 3 · Cooking）",
+      "knowledge": "格局升华：化竞争为善意分享",
+      "gloss": "黄油",
+      "highlights": [
+        "butter",
+        "berry"
+      ],
+      "learnItems": [
+        {
+          "word": "butter",
+          "gloss": "黄油",
+          "image": "images/the-midnight-bakery-race/words/butter.webp"
+        },
+        {
+          "word": "berry",
+          "gloss": "莓果",
+          "image": "images/the-midnight-bakery-race/words/berry.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p15.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p15-en.mp3",
+      "phrase": "Cap smiles and walks across with extra butter and sweet red berry jam!",
+      "phraseZh": "帽帽微笑着端着多余的黄油和香甜红莓果走过广场！"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "\"Less worry, more teamwork!\" grins Chef Olive, sharing her creamy **icing** bowl!",
+      "zh": "“少一点焦虑，多一点合作！”奥利弗主厨咧嘴笑道，端出她的奶油糖霜碗！",
+      "pattern": "Less ___, more ___!",
+      "focusWord": "icing",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "icing（Season 3 · Cooking）",
+      "knowledge": "核心对比金句 Less worry, more teamwork!",
+      "gloss": "糖霜",
+      "highlights": [
+        "icing"
+      ],
+      "learnItems": [
+        {
+          "word": "icing",
+          "gloss": "糖霜",
+          "image": "images/the-midnight-bakery-race/words/icing.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p16.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p16-en.mp3",
+      "phrase": "\"Less worry, more teamwork!\" grins Chef Olive, sharing her creamy icing bowl!",
+      "phraseZh": "“少一点焦虑，多一点合作！”奥利弗主厨咧嘴笑道，端出她的奶油糖霜碗！"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "Together they write one brand-new **recipe** on Cap's dusty **flour** board!",
+      "zh": "他们一起在帽帽沾满面粉的木板上写下了一份全新食谱！",
+      "pattern": "Together they write one brand-new ___!",
+      "focusWord": "recipe · flour",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "recipe · flour（Season 3 · Cooking）",
+      "knowledge": "共创高光时刻：两队合体发明新甜品",
+      "gloss": "食谱",
+      "highlights": [
+        "recipe",
+        "flour"
+      ],
+      "learnItems": [
+        {
+          "word": "recipe",
+          "gloss": "食谱",
+          "image": "images/the-midnight-bakery-race/words/recipe.webp"
+        },
+        {
+          "word": "flour",
+          "gloss": "面粉",
+          "image": "images/the-midnight-bakery-race/words/flour.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p17.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p17-en.mp3",
+      "phrase": "Together they write one brand-new recipe on Cap's dusty flour board!",
+      "phraseZh": "他们一起在帽帽沾满面粉的木板上写下了一份全新食谱！"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "Figgy spins the **mixer** smoothly while Olive braids **dough** around the **loaf**!",
+      "zh": "菲吉平稳启动搅拌机，奥利弗围绕大面包编织椒盐卷饼花边！",
+      "pattern": "___ spins the ___ while ___ braids ___!",
+      "focusWord": "mixer · dough · loaf",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "mixer · dough · loaf（Season 3 · Cooking）",
+      "knowledge": "团队协作流水线，动感十足",
+      "gloss": "搅拌机",
+      "highlights": [
+        "mixer",
+        "dough",
+        "loaf"
+      ],
+      "learnItems": [
+        {
+          "word": "mixer",
+          "gloss": "搅拌机",
+          "image": "images/the-midnight-bakery-race/words/mixer.webp"
+        },
+        {
+          "word": "dough",
+          "gloss": "面团",
+          "image": "images/the-midnight-bakery-race/words/dough.webp"
+        },
+        {
+          "word": "loaf",
+          "gloss": "面包",
+          "image": "images/the-midnight-bakery-race/words/loaf.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p18.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p18-en.mp3",
+      "phrase": "Figgy spins the mixer smoothly while Olive braids dough around the loaf!",
+      "phraseZh": "菲吉平稳启动搅拌机，奥利弗围绕大面包编织椒盐卷饼花边！"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "Into the glowing **oven** slides one giant **tray**—just enough time left!",
+      "zh": "一只巨大的烤盘滑进发光的烤箱——时间刚刚好够！",
+      "pattern": "Into the ___ slides one giant ___—just enough time!",
+      "focusWord": "oven · tray",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "oven · tray（Season 3 · Cooking）",
+      "knowledge": "enough 的肯定句表达 just enough time",
+      "gloss": "烤箱",
+      "highlights": [
+        "oven",
+        "tray"
+      ],
+      "learnItems": [
+        {
+          "word": "oven",
+          "gloss": "烤箱",
+          "image": "images/the-midnight-bakery-race/words/oven.webp"
+        },
+        {
+          "word": "tray",
+          "gloss": "烤盘",
+          "image": "images/the-midnight-bakery-race/words/tray.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p19.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p19-en.mp3",
+      "phrase": "Into the glowing oven slides one giant tray—just enough time left!",
+      "phraseZh": "一只巨大的烤盘滑进发光的烤箱——时间刚刚好够！"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "DING! Golden sunrise glows as the brass **timer** rings right on cue!",
+      "zh": "叮！金色朝霞亮起，黄铜计时器恰好准时响起！",
+      "pattern": "Golden sunrise glows as the ___ rings!",
+      "focusWord": "timer",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "timer（Season 3 · Cooking）",
+      "knowledge": "黎明降临，压哨出炉！",
+      "gloss": "计时器",
+      "highlights": [
+        "timer"
+      ],
+      "learnItems": [
+        {
+          "word": "timer",
+          "gloss": "计时器",
+          "image": "images/the-midnight-bakery-race/words/timer.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p20.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p20-en.mp3",
+      "phrase": "DING! Golden sunrise glows as the brass timer rings right on cue!",
+      "phraseZh": "叮！金色朝霞亮起，黄铜计时器恰好准时响起！"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "Out comes a crispy **pretzel**-ring **loaf** drizzled with starry **icing**!",
+      "zh": "出炉的是一座淋着星空糖霜的酥脆卷饼花环大面包！",
+      "pattern": "Out comes a ___ drizzled with ___!",
+      "focusWord": "pretzel · loaf · icing",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "pretzel · loaf · icing（Season 3 · Cooking）",
+      "knowledge": "惊艳成品亮相：融合两队所长的创意作品",
+      "gloss": "椒盐卷饼",
+      "highlights": [
+        "pretzel",
+        "loaf",
+        "icing"
+      ],
+      "learnItems": [
+        {
+          "word": "pretzel",
+          "gloss": "椒盐卷饼",
+          "image": "images/the-midnight-bakery-race/words/pretzel.webp"
+        },
+        {
+          "word": "loaf",
+          "gloss": "面包",
+          "image": "images/the-midnight-bakery-race/words/loaf.webp"
+        },
+        {
+          "word": "icing",
+          "gloss": "糖霜",
+          "image": "images/the-midnight-bakery-race/words/icing.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p21.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p21-en.mp3",
+      "phrase": "Out comes a crispy pretzel-ring loaf drizzled with starry icing!",
+      "phraseZh": "出炉的是一座淋着星空糖霜的酥脆卷饼花环大面包！"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "Mia and Nan taste a warm slice! \"More, please! Best **recipe** ever!\"",
+      "zh": "米娅和奶奶尝了一片热面包！“请再来一片！史上最棒的食谱！”",
+      "pattern": "Best ___ ever!",
+      "focusWord": "recipe",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "recipe（Season 3 · Cooking）",
+      "knowledge": "评委与街坊试吃赞不绝口",
+      "gloss": "食谱",
+      "highlights": [
+        "recipe"
+      ],
+      "learnItems": [
+        {
+          "word": "recipe",
+          "gloss": "食谱",
+          "image": "images/the-midnight-bakery-race/words/recipe.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p22.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p22-en.mp3",
+      "phrase": "Mia and Nan taste a warm slice! \"More, please! Best recipe ever!\"",
+      "phraseZh": "米娅和奶奶尝了一片热面包！“请再来一片！史上最棒的食谱！”"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "Cap, Figgy, and Chef Olive lift the gold **trophy** together in dusty **apron**s!",
+      "zh": "帽帽、菲吉和奥利弗主厨穿着沾满面粉的围裙，一起高高举起金奖杯！",
+      "pattern": "___ lift the gold ___ together!",
+      "focusWord": "trophy · apron",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "trophy · apron（Season 3 · Cooking）",
+      "knowledge": "共享荣耀，传递合作共赢的温暖价值观",
+      "gloss": "奖杯",
+      "highlights": [
+        "trophy",
+        "apron"
+      ],
+      "learnItems": [
+        {
+          "word": "trophy",
+          "gloss": "奖杯",
+          "image": "images/the-midnight-bakery-race/words/trophy.webp"
+        },
+        {
+          "word": "apron",
+          "gloss": "围裙",
+          "image": "images/the-midnight-bakery-race/words/apron.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p23.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p23-en.mp3",
+      "phrase": "Cap, Figgy, and Chef Olive lift the gold trophy together in dusty aprons!",
+      "phraseZh": "帽帽、菲吉和奥利弗主厨穿着沾满面粉的围裙，一起高高举起金奖杯！"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "After the midnight race, everyone shares warm **loaf** slices under sunny skies!",
+      "zh": "午夜大赛结束后，大家在晴朗晨空下一起分享温暖的面包！",
+      "pattern": "After the ___, everyone shares warm ___!",
+      "focusWord": "loaf",
+      "focusNote": "Season 3 · Cooking",
+      "focusRaw": "loaf（Season 3 · Cooking）",
+      "knowledge": "after 与 P01 before 首尾呼应，圆满收官",
+      "gloss": "面包",
+      "highlights": [
+        "loaf"
+      ],
+      "learnItems": [
+        {
+          "word": "loaf",
+          "gloss": "面包",
+          "image": "images/the-midnight-bakery-race/words/loaf.webp"
+        }
+      ],
+      "image": "images/the-midnight-bakery-race/p24.webp",
+      "audioEn": "audio/the-midnight-bakery-race/p24-en.mp3",
+      "phrase": "After the midnight race, everyone shares warm loaf slices under sunny skies!",
+      "phraseZh": "午夜大赛结束后，大家在晴朗晨空下一起分享温暖的面包！"
+    }
+  ],
+  "summarySkipWords": []
+}

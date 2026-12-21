@@ -1,0 +1,214 @@
+{
+  "storyId": "the-midnight-bakery-race",
+  "version": 1,
+  "pages": {
+    "P02": {
+      "hotspots": [
+        {
+          "id": "brick-oven",
+          "x": 20,
+          "y": 52,
+          "r": 16,
+          "label": "oven",
+          "word": "oven",
+          "line": "A cozy fire crackles inside the glowing red brick oven!"
+        },
+        {
+          "id": "cream-apron",
+          "x": 47,
+          "y": 66,
+          "r": 10,
+          "label": "apron",
+          "word": "apron",
+          "line": "Cap ties his clean cream apron before baking!"
+        }
+      ]
+    },
+    "P04": {
+      "hotspots": [
+        {
+          "id": "recipe-book",
+          "x": 78,
+          "y": 74,
+          "r": 11,
+          "label": "recipe",
+          "word": "recipe",
+          "line": "Chef Olive reads her secret pretzel recipe under the moon!"
+        }
+      ]
+    },
+    "P06": {
+      "hotspots": [
+        {
+          "id": "whirring-mixer",
+          "x": 49,
+          "y": 64,
+          "r": 13,
+          "label": "mixer",
+          "word": "mixer",
+          "line": "Whirrr! The mint-green mixer spins smooth dough fast!"
+        },
+        {
+          "id": "flour-cloud",
+          "x": 38,
+          "y": 49,
+          "r": 11,
+          "label": "flour",
+          "word": "flour",
+          "line": "Poof! Snow-white flour puffs up like a funny bakery cloud!"
+        }
+      ]
+    },
+    "P08": {
+      "hotspots": [
+        {
+          "id": "curly-pretzel",
+          "x": 54,
+          "y": 72,
+          "r": 12,
+          "label": "pretzel",
+          "word": "pretzel",
+          "line": "Twist, twist! Chef Olive shapes a neat golden pretzel!"
+        }
+      ]
+    },
+    "P12": {
+      "hotspots": [
+        {
+          "id": "dream-icing",
+          "x": 82,
+          "y": 25,
+          "r": 11,
+          "label": "icing",
+          "word": "icing",
+          "line": "Yum! Figgy imagines swirling sweet white icing on top!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s24-p12-choose-sugar",
+        "prompt": "Oops! The berry loaf tastes too sour and the jar is empty! What does Cap's team need more of?",
+        "promptZh": "哎呀！莓果面包尝起来太酸了，罐子也空了！帽帽队需要更多什么？",
+        "options": [
+          {
+            "id": "opt-sugar",
+            "label": "More sugar!",
+            "word": "sugar",
+            "image": "images/the-midnight-bakery-race/words/sugar.webp",
+            "correct": true,
+            "reaction": "Spot on! Sweet sugar will balance the tart berries!"
+          },
+          {
+            "id": "opt-flour",
+            "label": "More flour",
+            "word": "flour",
+            "image": "images/the-midnight-bakery-race/words/flour.webp",
+            "reaction": "They have plenty of flour already—we need something sweet!"
+          },
+          {
+            "id": "opt-tray",
+            "label": "A shiny tray",
+            "word": "tray",
+            "image": "images/the-midnight-bakery-race/words/tray.webp",
+            "reaction": "The baking tray is ready—taste what's missing in the dough!"
+          }
+        ]
+      }
+    },
+    "P15": {
+      "hotspots": [
+        {
+          "id": "red-berry",
+          "x": 34,
+          "y": 57,
+          "r": 9,
+          "label": "berry",
+          "word": "berry",
+          "line": "Fresh juicy red berries to share across the square!"
+        }
+      ],
+      "beat": {
+        "type": "prop-drag",
+        "id": "s24-p15-share-butter",
+        "prompt": "Chef Olive's pretzel dough has too little butter! Drag butter to her table to team up!",
+        "promptZh": "奥利弗主厨的卷饼面团黄油太少了！把黄油拖到她的操作台一起合作吧！",
+        "targetX": 70,
+        "targetY": 62,
+        "targetR": 15,
+        "targetLabel": "Olive's table",
+        "successLine": "Hooray! Sharing butter turns rivals into one super baking team!",
+        "props": [
+          {
+            "id": "prop-butter",
+            "label": "butter",
+            "word": "butter",
+            "image": "images/the-midnight-bakery-race/words/butter.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-oven",
+            "label": "oven",
+            "word": "oven",
+            "image": "images/the-midnight-bakery-race/words/oven.webp"
+          },
+          {
+            "id": "prop-trophy",
+            "label": "trophy",
+            "word": "trophy",
+            "image": "images/the-midnight-bakery-race/words/trophy.webp"
+          }
+        ]
+      }
+    },
+    "P18": {
+      "hotspots": [
+        {
+          "id": "braided-loaf",
+          "x": 64,
+          "y": 76,
+          "r": 14,
+          "label": "loaf",
+          "word": "loaf",
+          "line": "What teamwork! Olive braids pretzel dough right around the berry loaf!"
+        }
+      ]
+    },
+    "P20": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s24-p20-ring-timer",
+        "prompt": "Sunrise is here! Tap the giant brass timer 3 times to finish the midnight race!",
+        "promptZh": "日出降临啦！点一点大黄铜计时器 3 下，准时结束午夜烘焙大赛！",
+        "targetX": 50,
+        "targetY": 48,
+        "targetR": 16,
+        "taps": 3,
+        "actionLabel": "Ding!",
+        "word": "timer",
+        "successLine": "DING-DING-DING! The starry berry pretzel loaf is baked right on time!"
+      }
+    },
+    "P23": {
+      "hotspots": [
+        {
+          "id": "gold-trophy",
+          "x": 51,
+          "y": 27,
+          "r": 14,
+          "label": "trophy",
+          "word": "trophy",
+          "line": "Three teammates lift the sparkling gold trophy together!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s24-p23-spell-loaf",
+        "prompt": "Both teams won by sharing! Spell the warm braided treat they baked together!",
+        "promptZh": "两队携手赢得冠军！拼出他们共同烤出的大面包单词吧！",
+        "word": "loaf",
+        "image": "images/the-midnight-bakery-race/words/loaf.webp",
+        "successLine": "L-O-A-F! Everyone cheers for the warm starry pretzel-berry loaf!"
+      }
+    }
+  }
+}

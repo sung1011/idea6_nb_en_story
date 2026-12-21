@@ -176,5 +176,13 @@
     "pageCount": 24,
     "tag": "S3 · Explore",
     "interactive": true
+  },
+  {
+    "id": "the-midnight-bakery-race",
+    "title": "The Midnight Bakery Race!",
+    "titleZh": "午夜烘焙大赛！",
+    "pageCount": 24,
+    "tag": "S3 · Cooking",
+    "interactive": true
   }
 ]

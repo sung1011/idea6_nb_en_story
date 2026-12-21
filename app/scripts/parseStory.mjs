@@ -495,6 +495,22 @@ export const STORY_WORD_GLOSS = {
   ledge: '岩架',
   glow: '微光',
   roost: '栖息地',
+  // Story 24: the-midnight-bakery-race
+  oven: '烤箱',
+  flour: '面粉',
+  dough: '面团',
+  apron: '围裙',
+  butter: '黄油',
+  sugar: '糖',
+  mixer: '搅拌机',
+  loaf: '面包',
+  pretzel: '椒盐卷饼',
+  berry: '莓果',
+  timer: '计时器',
+  tray: '烤盘',
+  icing: '糖霜',
+  recipe: '食谱',
+  trophy: '奖杯',
 }
 
 const IRREGULAR_LEMMAS = {
@@ -789,6 +805,7 @@ const STORY_ORDER = [
   'secret-of-the-lighthouse',
   'the-clockwork-owl',
   'echo-in-the-crystal-cave',
+  'the-midnight-bakery-race',
 ]
 const STORY_PAGE_COUNTS = {
   'flag-in-the-fog': 22,
@@ -814,6 +831,7 @@ const STORY_PAGE_COUNTS = {
   'secret-of-the-lighthouse': 24,
   'the-clockwork-owl': 24,
   'echo-in-the-crystal-cave': 24,
+  'the-midnight-bakery-race': 24,
 }
 const STORY_TAGS = {
   'camp-by-the-pond': 'S2 · Blends',
@@ -833,6 +851,7 @@ const STORY_TAGS = {
   'secret-of-the-lighthouse': 'S3 · Mystery',
   'the-clockwork-owl': 'S3 · Invention',
   'echo-in-the-crystal-cave': 'S3 · Explore',
+  'the-midnight-bakery-race': 'S3 · Cooking',
 }
 
 /** Story ids in index.json order. */
