@@ -184,5 +184,13 @@
     "pageCount": 24,
     "tag": "S3 · Cooking",
     "interactive": true
+  },
+  {
+    "id": "snow-fox-express",
+    "title": "Snow Fox Express!",
+    "titleZh": "雪狐特快列车！",
+    "pageCount": 24,
+    "tag": "S3 · Winter",
+    "interactive": true
   }
 ]

@@ -1,0 +1,717 @@
+{
+  "id": "snow-fox-express",
+  "title": "Snow Fox Express!",
+  "titleZh": "雪狐特快列车！",
+  "version": "v1",
+  "label": "故事 25",
+  "scene": "银装素裹的星词岛雪山脚缆车站、晶莹冰川峡谷、高空暖灯观景缆车、挂满冰柱的松林雪道与极光舞动的山顶气象小屋（清冷冰蓝雪景配暖橙车厢灯光与翠绿极光 / 描边软陶）",
+  "structure": "大雪封山，山顶气象木屋的闪烁信标发来消息：大雪堵住了门，天气研究员需要热汤和保暖毯 → Mia、莉莉护士与红尾狐穿上围巾手套、装好保温瓶热汤，乘高空观景缆车启程（自然呈现 if 条件句与 should / shouldn't）→ 缆车滑过发光冰川到达半山腰，小雪狐 Tundra 热情带路！拉起木雪橇穿过挂满冰柱的雪道 → 突发雪障：厚雪盖住了通往山顶木屋的最后一段路，雪橇滑不过去 → 齐心破雪：大家拿雪铲清雪，Tundra 灵巧探路，把热腾腾的浓汤和暖毛毯准时送进木屋 → 梦幻结局：绚丽绿紫色北极光在雪峰上空绽放，大家披着毛毯喝热汤赏极光",
+  "notes": "篇幅：24 页 · 每页英文 9–13 词、≤ 75 字符 · if 条件句 + should / shouldn't · 画面不写字 · 新课标 Season 3 Stage 2（Winter Mountain Delivery）",
+  "source": "stories/snow-fox-express.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "Silver winter **frost** sparkles over the high snowy **peak** on Star Island!",
+      "zh": "银白色的冬日寒霜在星词岛高高的雪峰上闪闪发光！",
+      "pattern": "Silver winter ___ sparkles over the ___!",
+      "focusWord": "frost · peak",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "frost · peak（Season 3 · Winter）",
+      "knowledge": "极地冬日新美学开篇；st 尾连缀（frost）与 ea 长音（peak）",
+      "gloss": "寒霜",
+      "highlights": [
+        "frost",
+        "peak"
+      ],
+      "learnItems": [
+        {
+          "word": "frost",
+          "gloss": "寒霜",
+          "image": "images/snow-fox-express/words/frost.webp"
+        },
+        {
+          "word": "peak",
+          "gloss": "山峰",
+          "image": "images/snow-fox-express/words/peak.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p01.webp",
+      "audioEn": "audio/snow-fox-express/p01-en.mp3",
+      "phrase": "Silver winter frost sparkles over the high snowy peak on Star Island!",
+      "phraseZh": "银白色的冬日寒霜在星词岛高高的雪峰上闪闪发光！"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "Blink! A warm red **beacon** flashes from the snowed-in mountain **cabin**!",
+      "zh": "一闪！山顶被大雪围住的木屋亮起了温暖的红色信标！",
+      "pattern": "A warm red ___ flashes from the ___!",
+      "focusWord": "beacon · cabin",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "beacon · cabin（Season 3 · Winter）",
+      "knowledge": "救援送暖任务触发；双音节词 beacon / cabin",
+      "gloss": "信标",
+      "highlights": [
+        "beacon",
+        "cabin"
+      ],
+      "learnItems": [
+        {
+          "word": "beacon",
+          "gloss": "信标",
+          "image": "images/snow-fox-express/words/beacon.webp"
+        },
+        {
+          "word": "cabin",
+          "gloss": "木屋",
+          "image": "images/snow-fox-express/words/cabin.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p02.webp",
+      "audioEn": "audio/snow-fox-express/p02-en.mp3",
+      "phrase": "Blink! A warm red beacon flashes from the snowed-in mountain cabin!",
+      "phraseZh": "一闪！山顶被大雪围住的木屋亮起了温暖的红色信标！"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "\"If snow blocks the road, we should bring warm **soup**!\" says Nurse Lily.",
+      "zh": "“如果大雪封了路，我们应该送些热汤上去！”莉莉护士说。",
+      "pattern": "If ___, we should bring ___!",
+      "focusWord": "soup",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "soup（Season 3 · Winter）",
+      "knowledge": "核心语法 if 条件句 + should 建议；ou 发长 /uː/（soup）",
+      "gloss": "热汤",
+      "highlights": [
+        "soup"
+      ],
+      "learnItems": [
+        {
+          "word": "soup",
+          "gloss": "热汤",
+          "image": "images/snow-fox-express/words/soup.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p03.webp",
+      "audioEn": "audio/snow-fox-express/p03-en.mp3",
+      "phrase": "\"If snow blocks the road, we should bring warm soup!\" says Nurse Lily.",
+      "phraseZh": "“如果大雪封了路，我们应该送些热汤上去！”莉莉护士说。"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "Mia pours steaming vegetable **soup** into a shiny red **thermos** flask.",
+      "zh": "米娅把热气腾腾的蔬菜浓汤倒进闪亮的红色保温瓶里。",
+      "pattern": "___ pours ___ into a shiny ___.",
+      "focusWord": "soup · thermos",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "soup · thermos（Season 3 · Winter）",
+      "knowledge": "保温科学常识；th 清音 + er（thermos）",
+      "gloss": "热汤",
+      "highlights": [
+        "soup",
+        "thermos"
+      ],
+      "learnItems": [
+        {
+          "word": "soup",
+          "gloss": "热汤",
+          "image": "images/snow-fox-express/words/soup.webp"
+        },
+        {
+          "word": "thermos",
+          "gloss": "保温瓶",
+          "image": "images/snow-fox-express/words/thermos.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p04.webp",
+      "audioEn": "audio/snow-fox-express/p04-en.mp3",
+      "phrase": "Mia pours steaming vegetable soup into a shiny red thermos flask.",
+      "phraseZh": "米娅把热气腾腾的蔬菜浓汤倒进闪亮的红色保温瓶里。"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "\"If it freezes outside, you should wear a warm **scarf** and **mitten**s!\"",
+      "zh": "“如果外面结冰了，你应该戴上暖和的围巾和连指手套！”",
+      "pattern": "If it freezes, you should wear a ___ and ___!",
+      "focusWord": "scarf · mitten",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "scarf · mitten（Season 3 · Winter）",
+      "knowledge": "冬日穿搭词汇；ar 组合（scarf）与双写 tt（mitten）",
+      "gloss": "围巾",
+      "highlights": [
+        "scarf",
+        "mitten"
+      ],
+      "learnItems": [
+        {
+          "word": "scarf",
+          "gloss": "围巾",
+          "image": "images/snow-fox-express/words/scarf.webp"
+        },
+        {
+          "word": "mitten",
+          "gloss": "连指手套",
+          "image": "images/snow-fox-express/words/mitten.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p05.webp",
+      "audioEn": "audio/snow-fox-express/p05-en.mp3",
+      "phrase": "\"If it freezes outside, you should wear a warm scarf and mittens!\"",
+      "phraseZh": "“如果外面结冰了，你应该戴上暖和的围巾和连指手套！”"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "Red Tip packs a soft plaid **blanket** and a sturdy snow **shovel**.",
+      "zh": "红尾狐装好一条柔软的格纹毛毯和一把结实的雪铲。",
+      "pattern": "___ packs a soft ___ and a sturdy ___.",
+      "focusWord": "blanket · shovel",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "blanket · shovel（Season 3 · Winter）",
+      "knowledge": "探险物资准备；bl 连缀（blanket）与 sh（shovel）",
+      "gloss": "毛毯",
+      "highlights": [
+        "blanket",
+        "shovel"
+      ],
+      "learnItems": [
+        {
+          "word": "blanket",
+          "gloss": "毛毯",
+          "image": "images/snow-fox-express/words/blanket.webp"
+        },
+        {
+          "word": "shovel",
+          "gloss": "雪铲",
+          "image": "images/snow-fox-express/words/shovel.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p06.webp",
+      "audioEn": "audio/snow-fox-express/p06-en.mp3",
+      "phrase": "Red Tip packs a soft plaid blanket and a sturdy snow shovel.",
+      "phraseZh": "红尾狐装好一条柔软的格纹毛毯和一把结实的雪铲。"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "They board the cozy mountain **cable** car glowing warmly above the pines!",
+      "zh": "他们登上高悬在松林上方、透着暖光的舒适高山缆车！",
+      "pattern": "They board the cozy ___ glowing above the pines!",
+      "focusWord": "cable",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "cable（Season 3 · Winter）",
+      "knowledge": "交通新载具高山缆车；-le 词尾（cable）",
+      "gloss": "缆绳",
+      "highlights": [
+        "cable"
+      ],
+      "learnItems": [
+        {
+          "word": "cable",
+          "gloss": "缆绳",
+          "image": "images/snow-fox-express/words/cable.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p07.webp",
+      "audioEn": "audio/snow-fox-express/p07-en.mp3",
+      "phrase": "They board the cozy mountain cable car glowing warmly above the pines!",
+      "phraseZh": "他们登上高悬在松林上方、透着暖光的舒适高山缆车！"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "Smoothly along the steel **cable**, they glide high over a blue **glacier**!",
+      "zh": "沿着钢缆平稳前行，他们从湛蓝的冰川上方高高滑过！",
+      "pattern": "Along the ___, they glide over a blue ___!",
+      "focusWord": "cable · glacier",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "cable · glacier（Season 3 · Winter）",
+      "knowledge": "壮丽冰川鸟瞰视角；gl 连缀（glacier）",
+      "gloss": "缆绳",
+      "highlights": [
+        "cable",
+        "glacier"
+      ],
+      "learnItems": [
+        {
+          "word": "cable",
+          "gloss": "缆绳",
+          "image": "images/snow-fox-express/words/cable.webp"
+        },
+        {
+          "word": "glacier",
+          "gloss": "冰川",
+          "image": "images/snow-fox-express/words/glacier.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p08.webp",
+      "audioEn": "audio/snow-fox-express/p08-en.mp3",
+      "phrase": "Smoothly along the steel cable, they glide high over a blue glacier!",
+      "phraseZh": "沿着钢缆平稳前行，他们从湛蓝的冰川上方高高滑过！"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "At the snow ridge, a fluffy white snow fox named Tundra pulls a **sled**!",
+      "zh": "在雪岭车站，一只名叫苔原的毛茸茸白雪狐拉着一台木雪橇！",
+      "pattern": "A fluffy snow fox pulls a ___!",
+      "focusWord": "sled",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "sled（Season 3 · Winter）",
+      "knowledge": "新角色北极小雪狐 Tundra 闪亮登场；sl 连缀（sled）",
+      "gloss": "雪橇",
+      "highlights": [
+        "sled"
+      ],
+      "learnItems": [
+        {
+          "word": "sled",
+          "gloss": "雪橇",
+          "image": "images/snow-fox-express/words/sled.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p09.webp",
+      "audioEn": "audio/snow-fox-express/p09-en.mp3",
+      "phrase": "At the snow ridge, a fluffy white snow fox named Tundra pulls a sled!",
+      "phraseZh": "在雪岭车站，一只名叫苔原的毛茸茸白雪狐拉着一台木雪橇！"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "Tundra wears a sky-blue **scarf** and grins! \"Hop onto my **sled**!\"",
+      "zh": "苔原系着一条天蓝围巾咧嘴笑起来！“快跳上我的雪橇吧！”",
+      "pattern": "Hop onto my ___!",
+      "focusWord": "scarf · sled",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "scarf · sled（Season 3 · Winter）",
+      "knowledge": "雪狐特快车正式发车",
+      "gloss": "围巾",
+      "highlights": [
+        "scarf",
+        "sled"
+      ],
+      "learnItems": [
+        {
+          "word": "scarf",
+          "gloss": "围巾",
+          "image": "images/snow-fox-express/words/scarf.webp"
+        },
+        {
+          "word": "sled",
+          "gloss": "雪橇",
+          "image": "images/snow-fox-express/words/sled.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p10.webp",
+      "audioEn": "audio/snow-fox-express/p10-en.mp3",
+      "phrase": "Tundra wears a sky-blue scarf and grins! \"Hop onto my sled!\"",
+      "phraseZh": "苔原系着一条天蓝围巾咧嘴笑起来！“快跳上我的雪橇吧！”"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "Whoosh! The wooden **sled** zips past sparkling trees hung with clear **icicle**s!",
+      "zh": "呼呼！木雪橇嗖地掠过挂满晶莹冰柱的闪亮松树！",
+      "pattern": "The ___ zips past trees hung with ___!",
+      "focusWord": "sled · icicle",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "sled · icicle（Season 3 · Winter）",
+      "knowledge": "速度感冬日穿行画面；软 c + -le（icicle）",
+      "gloss": "雪橇",
+      "highlights": [
+        "sled",
+        "icicle"
+      ],
+      "learnItems": [
+        {
+          "word": "sled",
+          "gloss": "雪橇",
+          "image": "images/snow-fox-express/words/sled.webp"
+        },
+        {
+          "word": "icicle",
+          "gloss": "冰柱",
+          "image": "images/snow-fox-express/words/icicle.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p11.webp",
+      "audioEn": "audio/snow-fox-express/p11-en.mp3",
+      "phrase": "Whoosh! The wooden sled zips past sparkling trees hung with clear icicles!",
+      "phraseZh": "呼呼！木雪橇嗖地掠过挂满晶莹冰柱的闪亮松树！"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "\"We should not go too close to tall **icicle**s!\" warns Nurse Lily gently.",
+      "zh": "“我们不应该离高高的冰柱太近！”莉莉护士温柔提醒。",
+      "pattern": "We should not go too close to ___!",
+      "focusWord": "icicle",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "icicle（Season 3 · Winter）",
+      "knowledge": "核心否定句型 should not（不应该）+ 冬日安全教育",
+      "gloss": "冰柱",
+      "highlights": [
+        "icicle"
+      ],
+      "learnItems": [
+        {
+          "word": "icicle",
+          "gloss": "冰柱",
+          "image": "images/snow-fox-express/words/icicle.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p12.webp",
+      "audioEn": "audio/snow-fox-express/p12-en.mp3",
+      "phrase": "\"We should not go too close to tall icicles!\" warns Nurse Lily gently.",
+      "phraseZh": "“我们不应该离高高的冰柱太近！”莉莉护士温柔提醒。"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "Oh no! Deep white snowdrift blocks the narrow trail to the **peak** **cabin**!",
+      "zh": "糟了！厚厚的白雪堆挡住了通往山顶木屋的窄雪道！",
+      "pattern": "Deep snow blocks the trail to the ___!",
+      "focusWord": "peak · cabin",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "peak · cabin（Season 3 · Winter）",
+      "knowledge": "雪山行程受阻冲突",
+      "gloss": "山峰",
+      "highlights": [
+        "peak",
+        "cabin"
+      ],
+      "learnItems": [
+        {
+          "word": "peak",
+          "gloss": "山峰",
+          "image": "images/snow-fox-express/words/peak.webp"
+        },
+        {
+          "word": "cabin",
+          "gloss": "木屋",
+          "image": "images/snow-fox-express/words/cabin.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p13.webp",
+      "audioEn": "audio/snow-fox-express/p13-en.mp3",
+      "phrase": "Oh no! Deep white snowdrift blocks the narrow trail to the peak cabin!",
+      "phraseZh": "糟了！厚厚的白雪堆挡住了通往山顶木屋的窄雪道！"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "The **sled** runners sink in thick **frost**—they cannot glide any farther!",
+      "zh": "雪橇滑板陷进了厚厚的霜雪里——再也滑不动啦！",
+      "pattern": "The ___ sinks in thick ___!",
+      "focusWord": "sled · frost",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "sled · frost（Season 3 · Winter）",
+      "knowledge": "困境具象化，呼应前文准备的雪铲",
+      "gloss": "雪橇",
+      "highlights": [
+        "sled",
+        "frost"
+      ],
+      "learnItems": [
+        {
+          "word": "sled",
+          "gloss": "雪橇",
+          "image": "images/snow-fox-express/words/sled.webp"
+        },
+        {
+          "word": "frost",
+          "gloss": "寒霜",
+          "image": "images/snow-fox-express/words/frost.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p14.webp",
+      "audioEn": "audio/snow-fox-express/p14-en.mp3",
+      "phrase": "The sled runners sink in thick frost—they cannot glide any farther!",
+      "phraseZh": "雪橇滑板陷进了厚厚的霜雪里——再也滑不动啦！"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "\"If we dig together, we will clear it fast!\" Mia grabs the **shovel**.",
+      "zh": "“如果我们一起挖，很快就能清出路来！”米娅抓起雪铲。",
+      "pattern": "If we ___, we will ___ fast!",
+      "focusWord": "shovel",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "shovel（Season 3 · Winter）",
+      "knowledge": "第一条件句 If we..., we will...；团队齐心破雪",
+      "gloss": "雪铲",
+      "highlights": [
+        "shovel"
+      ],
+      "learnItems": [
+        {
+          "word": "shovel",
+          "gloss": "雪铲",
+          "image": "images/snow-fox-express/words/shovel.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p15.webp",
+      "audioEn": "audio/snow-fox-express/p15-en.mp3",
+      "phrase": "\"If we dig together, we will clear it fast!\" Mia grabs the shovel.",
+      "phraseZh": "“如果我们一起挖，很快就能清出路来！”米娅抓起雪铲。"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "Scoop, toss! Mia's cozy **mitten**s stay warm as she digs beside Red Tip!",
+      "zh": "一铲一抛！米娅和红尾狐并肩铲雪，暖暖的连指手套一点不冷！",
+      "pattern": "___ stay warm as she digs beside ___!",
+      "focusWord": "mitten",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "mitten（Season 3 · Winter）",
+      "knowledge": "前后呼应保暖装备；团队协作氛围",
+      "gloss": "连指手套",
+      "highlights": [
+        "mitten"
+      ],
+      "learnItems": [
+        {
+          "word": "mitten",
+          "gloss": "连指手套",
+          "image": "images/snow-fox-express/words/mitten.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p16.webp",
+      "audioEn": "audio/snow-fox-express/p16-en.mp3",
+      "phrase": "Scoop, toss! Mia's cozy mittens stay warm as she digs beside Red Tip!",
+      "phraseZh": "一铲一抛！米娅和红尾狐并肩铲雪，暖暖的连指手套一点不冷！"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "Tundra sniffs a flat firm path around the **glacier** edge—way to go!",
+      "zh": "小雪狐苔原在冰川边缘嗅出一条平整结实的小道——太棒啦！",
+      "pattern": "___ finds a firm path around the ___!",
+      "focusWord": "glacier",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "glacier（Season 3 · Winter）",
+      "knowledge": "发挥北极雪狐的天生本领",
+      "gloss": "冰川",
+      "highlights": [
+        "glacier"
+      ],
+      "learnItems": [
+        {
+          "word": "glacier",
+          "gloss": "冰川",
+          "image": "images/snow-fox-express/words/glacier.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p17.webp",
+      "audioEn": "audio/snow-fox-express/p17-en.mp3",
+      "phrase": "Tundra sniffs a flat firm path around the glacier edge—way to go!",
+      "phraseZh": "小雪狐苔原在冰川边缘嗅出一条平整结实的小道——太棒啦！"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "Soon the glowing red **beacon** shines right above the cozy wooden **cabin**!",
+      "zh": "很快，发光的红信标就在温馨的木屋正上方闪耀啦！",
+      "pattern": "Soon the ___ shines above the ___!",
+      "focusWord": "beacon · cabin",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "beacon · cabin（Season 3 · Winter）",
+      "knowledge": "抵达终点在望",
+      "gloss": "信标",
+      "highlights": [
+        "beacon",
+        "cabin"
+      ],
+      "learnItems": [
+        {
+          "word": "beacon",
+          "gloss": "信标",
+          "image": "images/snow-fox-express/words/beacon.webp"
+        },
+        {
+          "word": "cabin",
+          "gloss": "木屋",
+          "image": "images/snow-fox-express/words/cabin.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p18.webp",
+      "audioEn": "audio/snow-fox-express/p18-en.mp3",
+      "phrase": "Soon the glowing red beacon shines right above the cozy wooden cabin!",
+      "phraseZh": "很快，发光的红信标就在温馨的木屋正上方闪耀啦！"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "Knock, knock! Grandpa Watcher opens the **cabin** door with a huge smile!",
+      "zh": "咚咚咚！守望老爷爷推开木屋门，露出了灿烂的笑容！",
+      "pattern": "___ opens the ___ door with a huge smile!",
+      "focusWord": "cabin",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "cabin（Season 3 · Winter）",
+      "knowledge": "暖心送达瞬间",
+      "gloss": "木屋",
+      "highlights": [
+        "cabin"
+      ],
+      "learnItems": [
+        {
+          "word": "cabin",
+          "gloss": "木屋",
+          "image": "images/snow-fox-express/words/cabin.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p19.webp",
+      "audioEn": "audio/snow-fox-express/p19-en.mp3",
+      "phrase": "Knock, knock! Grandpa Watcher opens the cabin door with a huge smile!",
+      "phraseZh": "咚咚咚！守望老爷爷推开木屋门，露出了灿烂的笑容！"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Mia unscrews the red **thermos** and pours hot **soup** into steaming bowls!",
+      "zh": "米娅拧开红保温瓶，把滚烫的浓汤倒进冒热气的碗里！",
+      "pattern": "___ opens the ___ and pours hot ___!",
+      "focusWord": "thermos · soup",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "thermos · soup（Season 3 · Winter）",
+      "knowledge": "温暖治愈核心画面",
+      "gloss": "保温瓶",
+      "highlights": [
+        "thermos",
+        "soup"
+      ],
+      "learnItems": [
+        {
+          "word": "thermos",
+          "gloss": "保温瓶",
+          "image": "images/snow-fox-express/words/thermos.webp"
+        },
+        {
+          "word": "soup",
+          "gloss": "热汤",
+          "image": "images/snow-fox-express/words/soup.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p20.webp",
+      "audioEn": "audio/snow-fox-express/p20-en.mp3",
+      "phrase": "Mia unscrews the red thermos and pours hot soup into steaming bowls!",
+      "phraseZh": "米娅拧开红保温瓶，把滚烫的浓汤倒进冒热气的碗里！"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "Nurse Lily wraps the soft plaid **blanket** around everyone by the warm fire.",
+      "zh": "莉莉护士在暖融融的炉火旁把柔软的格纹毛毯披在大家肩上。",
+      "pattern": "___ wraps the soft ___ around everyone.",
+      "focusWord": "blanket",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "blanket（Season 3 · Winter）",
+      "knowledge": "温馨室内休整",
+      "gloss": "毛毯",
+      "highlights": [
+        "blanket"
+      ],
+      "learnItems": [
+        {
+          "word": "blanket",
+          "gloss": "毛毯",
+          "image": "images/snow-fox-express/words/blanket.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p21.webp",
+      "audioEn": "audio/snow-fox-express/p21-en.mp3",
+      "phrase": "Nurse Lily wraps the soft plaid blanket around everyone by the warm fire.",
+      "phraseZh": "莉莉护士在暖融融的炉火旁把柔软的格纹毛毯披在大家肩上。"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "\"Look outside!\" gasps Tundra. Ribbons of green **aurora** dance over the **peak**!",
+      "zh": "“快看窗外！”苔原惊叹。翠绿色的极光丝带在雪峰上空起舞！",
+      "pattern": "Ribbons of green ___ dance over the ___!",
+      "focusWord": "aurora · peak",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "aurora · peak（Season 3 · Winter）",
+      "knowledge": "极光奇观视觉巅峰；多音节美词 aurora",
+      "gloss": "极光",
+      "highlights": [
+        "aurora",
+        "peak"
+      ],
+      "learnItems": [
+        {
+          "word": "aurora",
+          "gloss": "极光",
+          "image": "images/snow-fox-express/words/aurora.webp"
+        },
+        {
+          "word": "peak",
+          "gloss": "山峰",
+          "image": "images/snow-fox-express/words/peak.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p22.webp",
+      "audioEn": "audio/snow-fox-express/p22-en.mp3",
+      "phrase": "\"Look outside!\" gasps Tundra. Ribbons of green aurora dance over the peak!",
+      "phraseZh": "“快看窗外！”苔原惊叹。翠绿色的极光丝带在雪峰上空起舞！"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "Under the shimmering **aurora**, Red Tip and Tundra play softly in the snow!",
+      "zh": "在闪耀的极光下，红尾狐和白雪狐在雪地里轻快地嬉戏！",
+      "pattern": "Under the shimmering ___, ___ play in the snow!",
+      "focusWord": "aurora",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "aurora（Season 3 · Winter）",
+      "knowledge": "红白双狐雪夜同框治愈名场面",
+      "gloss": "极光",
+      "highlights": [
+        "aurora"
+      ],
+      "learnItems": [
+        {
+          "word": "aurora",
+          "gloss": "极光",
+          "image": "images/snow-fox-express/words/aurora.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p23.webp",
+      "audioEn": "audio/snow-fox-express/p23-en.mp3",
+      "phrase": "Under the shimmering aurora, Red Tip and Tundra play softly in the snow!",
+      "phraseZh": "在闪耀的极光下，红尾狐和白雪狐在雪地里轻快地嬉戏！"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "If winter snow falls again, the Snow Fox **sled** Express is always ready!",
+      "zh": "如果冬雪再次飘落，雪狐特快雪橇随时整装待发！",
+      "pattern": "If winter snow falls again, ___ is always ready!",
+      "focusWord": "sled",
+      "focusNote": "Season 3 · Winter",
+      "focusRaw": "sled（Season 3 · Winter）",
+      "knowledge": "if 条件句收官点题《雪狐特快列车》",
+      "gloss": "雪橇",
+      "highlights": [
+        "sled"
+      ],
+      "learnItems": [
+        {
+          "word": "sled",
+          "gloss": "雪橇",
+          "image": "images/snow-fox-express/words/sled.webp"
+        }
+      ],
+      "image": "images/snow-fox-express/p24.webp",
+      "audioEn": "audio/snow-fox-express/p24-en.mp3",
+      "phrase": "If winter snow falls again, the Snow Fox sled Express is always ready!",
+      "phraseZh": "如果冬雪再次飘落，雪狐特快雪橇随时整装待发！"
+    }
+  ],
+  "summarySkipWords": []
+}

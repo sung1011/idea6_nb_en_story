@@ -511,6 +511,22 @@ export const STORY_WORD_GLOSS = {
   icing: '糖霜',
   recipe: '食谱',
   trophy: '奖杯',
+  // Story 25: snow-fox-express
+  sled: '雪橇',
+  scarf: '围巾',
+  cabin: '木屋',
+  frost: '寒霜',
+  glacier: '冰川',
+  cable: '缆绳',
+  soup: '热汤',
+  mitten: '连指手套',
+  icicle: '冰柱',
+  aurora: '极光',
+  peak: '山峰',
+  blanket: '毛毯',
+  thermos: '保温瓶',
+  shovel: '雪铲',
+  beacon: '信标',
 }
 
 const IRREGULAR_LEMMAS = {
@@ -806,6 +822,7 @@ const STORY_ORDER = [
   'the-clockwork-owl',
   'echo-in-the-crystal-cave',
   'the-midnight-bakery-race',
+  'snow-fox-express',
 ]
 const STORY_PAGE_COUNTS = {
   'flag-in-the-fog': 22,
@@ -832,6 +849,7 @@ const STORY_PAGE_COUNTS = {
   'the-clockwork-owl': 24,
   'echo-in-the-crystal-cave': 24,
   'the-midnight-bakery-race': 24,
+  'snow-fox-express': 24,
 }
 const STORY_TAGS = {
   'camp-by-the-pond': 'S2 · Blends',
@@ -852,6 +870,7 @@ const STORY_TAGS = {
   'the-clockwork-owl': 'S3 · Invention',
   'echo-in-the-crystal-cave': 'S3 · Explore',
   'the-midnight-bakery-race': 'S3 · Cooking',
+  'snow-fox-express': 'S3 · Winter',
 }
 
 /** Story ids in index.json order. */

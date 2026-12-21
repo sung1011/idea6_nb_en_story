@@ -1,0 +1,228 @@
+{
+  "storyId": "snow-fox-express",
+  "version": 1,
+  "pages": {
+    "P02": {
+      "hotspots": [
+        {
+          "id": "roof-beacon",
+          "x": 39,
+          "y": 17,
+          "r": 10,
+          "label": "beacon",
+          "word": "beacon",
+          "line": "Blink, blink! The glowing red beacon calls for warm winter help!"
+        },
+        {
+          "id": "mountain-cabin",
+          "x": 45,
+          "y": 59,
+          "r": 16,
+          "label": "cabin",
+          "word": "cabin",
+          "line": "Deep fluffy snow surrounds the cozy wooden cabin on the peak!"
+        }
+      ]
+    },
+    "P04": {
+      "hotspots": [
+        {
+          "id": "steaming-soup",
+          "x": 41,
+          "y": 66,
+          "r": 11,
+          "label": "soup",
+          "word": "soup",
+          "line": "Yum! Hot golden vegetable soup smells cozy and delicious!"
+        },
+        {
+          "id": "red-thermos",
+          "x": 53,
+          "y": 67,
+          "r": 10,
+          "label": "thermos",
+          "word": "thermos",
+          "line": "The shiny red thermos keeps the soup piping hot all the way up!"
+        }
+      ]
+    },
+    "P08": {
+      "hotspots": [
+        {
+          "id": "cable-car",
+          "x": 36,
+          "y": 54,
+          "r": 16,
+          "label": "cable",
+          "word": "cable",
+          "line": "Smoothly along the steel cable, the cozy car glides over the trees!"
+        },
+        {
+          "id": "blue-glacier",
+          "x": 72,
+          "y": 58,
+          "r": 15,
+          "label": "glacier",
+          "word": "glacier",
+          "line": "Whoa! A shimmering turquoise glacier winds through the snowy valley!"
+        }
+      ]
+    },
+    "P09": {
+      "hotspots": [
+        {
+          "id": "wooden-sled",
+          "x": 20,
+          "y": 68,
+          "r": 12,
+          "label": "sled",
+          "word": "sled",
+          "line": "Tundra's sturdy wooden sled is ready for a snowy ridge ride!"
+        },
+        {
+          "id": "blue-scarf",
+          "x": 40,
+          "y": 62,
+          "r": 9,
+          "label": "scarf",
+          "word": "scarf",
+          "line": "Fluffy white Tundra wears a snug sky-blue knitted scarf!"
+        }
+      ]
+    },
+    "P12": {
+      "hotspots": [
+        {
+          "id": "cliff-icicles",
+          "x": 23,
+          "y": 24,
+          "r": 15,
+          "label": "icicle",
+          "word": "icicle",
+          "line": "Sparkling tall icicles hang along the snowy cliff overhang!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s25-p12-safe-icicles",
+        "prompt": "Tall icicles hang above the cliff trail! What should the team do to stay safe?",
+        "promptZh": "高高的冰柱挂在悬崖雪道上方！大家应该怎样做才安全？",
+        "options": [
+          {
+            "id": "opt-steer",
+            "label": "Steer the sled wide!",
+            "word": "sled",
+            "image": "images/snow-fox-express/words/sled.webp",
+            "correct": true,
+            "reaction": "Wise choice! We should not go too close to tall icicles!"
+          },
+          {
+            "id": "opt-icicle",
+            "label": "Tap the icicles",
+            "word": "icicle",
+            "image": "images/snow-fox-express/words/icicle.webp",
+            "reaction": "Whoa, careful! Tall icicles can fall—keep a safe distance!"
+          },
+          {
+            "id": "opt-mitten",
+            "label": "Take off mittens",
+            "word": "mitten",
+            "image": "images/snow-fox-express/words/mitten.webp",
+            "reaction": "Brrr! If it freezes outside, keep your warm mittens on!"
+          }
+        ]
+      }
+    },
+    "P14": {
+      "hotspots": [
+        {
+          "id": "plaid-blanket",
+          "x": 55,
+          "y": 52,
+          "r": 12,
+          "label": "blanket",
+          "word": "blanket",
+          "line": "The soft plaid blanket is strapped tightly on top of the stuck sled!"
+        }
+      ],
+      "beat": {
+        "type": "prop-drag",
+        "id": "s25-p14-drag-shovel",
+        "prompt": "Oh no! Thick frost and deep snow stuck the sled! Drag the tool Mia needs to clear the trail!",
+        "promptZh": "糟了！厚厚的霜雪把雪橇陷住了！拖出米娅用来清雪开路的工具吧！",
+        "targetX": 48,
+        "targetY": 74,
+        "targetR": 15,
+        "targetLabel": "snowdrift",
+        "successLine": "Awesome! With the sturdy snow shovel, they can dig right through!",
+        "props": [
+          {
+            "id": "prop-shovel",
+            "label": "shovel",
+            "word": "shovel",
+            "image": "images/snow-fox-express/words/shovel.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-soup",
+            "label": "soup",
+            "word": "soup",
+            "image": "images/snow-fox-express/words/soup.webp"
+          },
+          {
+            "id": "prop-scarf",
+            "label": "scarf",
+            "word": "scarf",
+            "image": "images/snow-fox-express/words/scarf.webp"
+          }
+        ]
+      }
+    },
+    "P15": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s25-p15-dig-snow",
+        "prompt": "Tap the tall white snowdrift 3 times to scoop a clear path up to the cabin!",
+        "promptZh": "点一点高高的雪堆 3 下，和米娅一起铲出通往木屋的路！",
+        "targetX": 25,
+        "targetY": 50,
+        "targetR": 18,
+        "taps": 3,
+        "actionLabel": "Scoop!",
+        "word": "shovel",
+        "successLine": "Scoop, toss, clear! Working together makes the snowdrift disappear!"
+      }
+    },
+    "P22": {
+      "hotspots": [
+        {
+          "id": "green-aurora",
+          "x": 39,
+          "y": 24,
+          "r": 16,
+          "label": "aurora",
+          "word": "aurora",
+          "line": "Shimmering ribbons of emerald-green aurora dance across the starry sky!"
+        },
+        {
+          "id": "snowy-peak",
+          "x": 37,
+          "y": 49,
+          "r": 12,
+          "label": "peak",
+          "word": "peak",
+          "line": "The high snowy mountain peak glows softly beneath the northern lights!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s25-p22-spell-sled",
+        "prompt": "Hot soup is served and the aurora is glowing! Spell the wooden winter ride Tundra pulled!",
+        "promptZh": "热汤送到、极光起舞啦！拼出小雪狐拉的木雪橇单词吧！",
+        "word": "sled",
+        "image": "images/snow-fox-express/words/sled.webp",
+        "successLine": "S-L-E-D! Three cheers for the Snow Fox Sled Express!"
+      }
+    }
+  }
+}
