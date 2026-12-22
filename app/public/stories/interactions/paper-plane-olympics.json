@@ -1,0 +1,221 @@
+{
+  "storyId": "paper-plane-olympics",
+  "version": 1,
+  "pages": {
+    "P02": {
+      "hotspots": [
+        {
+          "id": "coach-whistle",
+          "x": 36,
+          "y": 37,
+          "r": 9,
+          "label": "whistle",
+          "word": "whistle",
+          "line": "Tweet! Coach Jay blows his shiny silver whistle to start the games!"
+        },
+        {
+          "id": "origami-paper",
+          "x": 45,
+          "y": 47,
+          "r": 9,
+          "label": "paper",
+          "word": "paper",
+          "line": "Crisp colorful sheets of paper—ready to fold into flying gliders!"
+        }
+      ]
+    },
+    "P03": {
+      "hotspots": [
+        {
+          "id": "yellow-chalk",
+          "x": 35,
+          "y": 78,
+          "r": 9,
+          "label": "chalk",
+          "word": "chalk",
+          "line": "Ben draws bright straight launch marks with chunky yellow chalk!"
+        },
+        {
+          "id": "track-runway",
+          "x": 56,
+          "y": 84,
+          "r": 13,
+          "label": "runway",
+          "word": "runway",
+          "line": "Step right up to the long flat hilltop runway!"
+        }
+      ]
+    },
+    "P04": {
+      "hotspots": [
+        {
+          "id": "distant-target",
+          "x": 80,
+          "y": 34,
+          "r": 11,
+          "label": "target",
+          "word": "target",
+          "line": "Way down the grassy field sits the big red-and-white target ring!"
+        }
+      ]
+    },
+    "P07": {
+      "hotspots": [
+        {
+          "id": "nosedive-dart",
+          "x": 54,
+          "y": 77,
+          "r": 12,
+          "label": "dart",
+          "word": "dart",
+          "line": "Boing! Ben's narrow blue dart zipped fast, then nose-dived into the grass!"
+        },
+        {
+          "id": "hilltop-stadium",
+          "x": 88,
+          "y": 37,
+          "r": 12,
+          "label": "stadium",
+          "word": "stadium",
+          "line": "Friends cheer from the sunny hilltop stadium stands!"
+        }
+      ]
+    },
+    "P08": {
+      "hotspots": [
+        {
+          "id": "wood-ruler",
+          "x": 43,
+          "y": 69,
+          "r": 11,
+          "label": "ruler",
+          "word": "ruler",
+          "line": "Coach Jay measures each flight carefully with his wooden ruler!"
+        },
+        {
+          "id": "score-board",
+          "x": 52,
+          "y": 58,
+          "r": 10,
+          "label": "score",
+          "word": "score",
+          "line": "Only two stars so far—they can beat this score with smart folds!"
+        }
+      ]
+    },
+    "P13": {
+      "beat": {
+        "type": "choice",
+        "id": "s28-p13-choose-ruler",
+        "prompt": "Ben's dart nose-dived, Rat's flipped, and Mia's curved! What tool helps make both wings match evenly?",
+        "promptZh": "三架试飞纸飞机不是栽跟头就是拐弯！用什么工具能让两边机翼折得严丝合缝？",
+        "options": [
+          {
+            "id": "opt-ruler",
+            "label": "A wooden ruler!",
+            "word": "ruler",
+            "image": "images/paper-plane-olympics/words/ruler.webp",
+            "correct": true,
+            "reaction": "Clever engineer! Measuring with a ruler makes symmetric, steady wings!"
+          },
+          {
+            "id": "opt-chalk",
+            "label": "Yellow chalk",
+            "word": "chalk",
+            "image": "images/paper-plane-olympics/words/chalk.webp",
+            "reaction": "Chalk marks the runway—pick the tool that measures wing width!"
+          },
+          {
+            "id": "opt-medal",
+            "label": "A gold medal",
+            "word": "medal",
+            "image": "images/paper-plane-olympics/words/medal.webp",
+            "reaction": "Medals come after we ace the flight—pick the measuring tool first!"
+          }
+        ]
+      }
+    },
+    "P14": {
+      "hotspots": [
+        {
+          "id": "symmetric-fold",
+          "x": 44,
+          "y": 76,
+          "r": 12,
+          "label": "fold",
+          "word": "fold",
+          "line": "Crisp, matching folds on both wings help a glider fly straight!"
+        }
+      ],
+      "beat": {
+        "type": "prop-drag",
+        "id": "s28-p14-drag-ruler",
+        "prompt": "Help Mia check both wings of the Star Wing glider! Drag the measuring tool onto the paper wings!",
+        "promptZh": "帮米娅量准星翼滑翔机的两边机翼！把测量尺子拖到纸飞机翅膀上吧！",
+        "targetX": 43,
+        "targetY": 72,
+        "targetR": 15,
+        "targetLabel": "paper wings",
+        "successLine": "Spot on! Both wings match evenly—now add a tiny nose weight!",
+        "props": [
+          {
+            "id": "prop-ruler",
+            "label": "ruler",
+            "word": "ruler",
+            "image": "images/paper-plane-olympics/words/ruler.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-whistle",
+            "label": "whistle",
+            "word": "whistle",
+            "image": "images/paper-plane-olympics/words/whistle.webp"
+          },
+          {
+            "id": "prop-target",
+            "label": "target",
+            "word": "target",
+            "image": "images/paper-plane-olympics/words/target.webp"
+          }
+        ]
+      }
+    },
+    "P17": {
+      "hotspots": [
+        {
+          "id": "flying-glider",
+          "x": 82,
+          "y": 18,
+          "r": 12,
+          "label": "glider",
+          "word": "glider",
+          "line": "Whoosh! Their balanced Star Wing glider lifts smoothly into the breeze!"
+        }
+      ],
+      "beat": {
+        "type": "magic-taps",
+        "id": "s28-p17-boost-soar",
+        "prompt": "Tap the white-and-gold glider 3 times to catch the gentle breeze and soar higher and farther!",
+        "promptZh": "点一点起飞的星翼滑翔机 3 下，乘着微风越滑越高、飞向靶心！",
+        "targetX": 82,
+        "targetY": 18,
+        "targetR": 15,
+        "taps": 3,
+        "actionLabel": "Soar!",
+        "word": "soar",
+        "successLine": "WOOHOO! It catches the smooth breeze and glides across the whole stadium!"
+      }
+    },
+    "P21": {
+      "beat": {
+        "type": "magic-spell",
+        "id": "s28-p21-spell-soar",
+        "prompt": "Swish—right inside the red bullseye! Spell the word for gliding smoothly high in the sky!",
+        "promptZh": "唰——正中红白靶心！拼出“凌空翱翔”的英文单词吧！",
+        "word": "soar",
+        "image": "images/paper-plane-olympics/words/soar.webp",
+        "successLine": "S-O-A-R! Every try helped their Star Wing paper glider soar farther!"
+      }
+    }
+  }
+}

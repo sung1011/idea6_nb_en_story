@@ -559,6 +559,22 @@ export const STORY_WORD_GLOSS = {
   rudder: '船舵',
   parcel: '包裹',
   diver: '潜水员',
+  // Story 28: paper-plane-olympics
+  glider: '滑翔机',
+  fold: '折叠',
+  launch: '发射',
+  runway: '跑道',
+  breeze: '微风',
+  chalk: '粉笔',
+  medal: '奖牌',
+  whistle: '哨子',
+  stadium: '运动场',
+  paper: '纸',
+  dart: '飞镖',
+  target: '靶心',
+  ruler: '尺子',
+  score: '分数',
+  soar: '翱翔',
 }
 
 const IRREGULAR_LEMMAS = {
@@ -857,6 +873,7 @@ const STORY_ORDER = [
   'snow-fox-express',
   'garden-of-giant-pumpkins',
   'coral-reef-postal-boat',
+  'paper-plane-olympics',
 ]
 const STORY_PAGE_COUNTS = {
   'flag-in-the-fog': 22,
@@ -886,6 +903,7 @@ const STORY_PAGE_COUNTS = {
   'snow-fox-express': 24,
   'garden-of-giant-pumpkins': 24,
   'coral-reef-postal-boat': 24,
+  'paper-plane-olympics': 24,
 }
 const STORY_TAGS = {
   'camp-by-the-pond': 'S2 · Blends',
@@ -909,6 +927,7 @@ const STORY_TAGS = {
   'snow-fox-express': 'S3 · Winter',
   'garden-of-giant-pumpkins': 'S3 · Science',
   'coral-reef-postal-boat': 'S3 · Ocean',
+  'paper-plane-olympics': 'S3 · Sports',
 }
 
 /** Story ids in index.json order. */

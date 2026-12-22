@@ -1,0 +1,747 @@
+{
+  "id": "paper-plane-olympics",
+  "title": "Paper Plane Olympics!",
+  "titleZh": "纸飞机运动会！",
+  "version": "v1",
+  "label": "故事 28",
+  "scene": "微风拂面、彩旗飘扬的山顶阳光校园露天运动场（粉笔画出的跑道刻度线、折纸工作台、红白靶心圆环、裁判高台与风向标）（晴朗天蓝与阳光草绿 / 描边软陶）",
+  "structure": "纸飞机运动会开幕（蓝松鸦教练 Coach Jay 吹响哨子，大家比拼谁折的纸飞机飞得最远、最稳、飞越靶心，自然呈现 how far / how high 与 farther / higher）→ 试错搞笑三连击：第一轮 Ben 的尖头飞镖纸飞机冲得快却一头栽进草地；第二轮 Rat 的超大宽翼飞机被阵风吹得倒飞转圈逗笑全场；第三轮 Mia 折歪了一边翅膀，画了大圆弧飞回原地！→ 空气动力学破局：Coach Jay 拿直尺和粉笔带大家分析折痕对称、机翼微翘与顺风发射角度，三人联手折出“星翼滑翔机” → 决赛高光：迎着温柔清风轻轻一推，纸滑翔机高高滑翔越过全场直落红白靶心！三人共获闪亮金牌，在跑道上欢呼奔跑",
+  "notes": "篇幅：24 页 · 每页英文 9–13 词、≤ 75 字符 · how far / how high + farther / higher · 画面不写字 · 新课标 Season 3 Stage 3（Aerodynamics & Sports Trial-and-Error）",
+  "source": "stories/paper-plane-olympics.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "Bright flags wave across the breezy hilltop **stadium** on sports day!",
+      "zh": "运动会当天，彩旗在微风拂面的山顶运动场上飘扬！",
+      "pattern": "Bright flags wave across the ___!",
+      "focusWord": "stadium",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "stadium（Season 3 · Sports）",
+      "knowledge": "活力运动会新场景；多音节词 stadium",
+      "gloss": "运动场",
+      "highlights": [
+        "stadium"
+      ],
+      "learnItems": [
+        {
+          "word": "stadium",
+          "gloss": "运动场",
+          "image": "images/paper-plane-olympics/words/stadium.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p01.webp",
+      "audioEn": "audio/paper-plane-olympics/p01-en.mp3",
+      "phrase": "Bright flags wave across the breezy hilltop stadium on sports day!",
+      "phraseZh": "运动会当天，彩旗在微风拂面的山顶运动场上飘扬！"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "Tweet! Coach Jay blows his silver **whistle**! \"Welcome to **paper** plane day!\"",
+      "zh": "嘟——！蓝松鸦教练吹响银哨子！“欢迎来到纸飞机运动会！”",
+      "pattern": "___ blows his silver ___!",
+      "focusWord": "whistle · paper",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "whistle · paper（Season 3 · Sports）",
+      "knowledge": "新角色蓝松鸦教练 Coach Jay 登场；静音 t（whistle）",
+      "gloss": "哨子",
+      "highlights": [
+        "whistle",
+        "paper"
+      ],
+      "learnItems": [
+        {
+          "word": "whistle",
+          "gloss": "哨子",
+          "image": "images/paper-plane-olympics/words/whistle.webp"
+        },
+        {
+          "word": "paper",
+          "gloss": "纸",
+          "image": "images/paper-plane-olympics/words/paper.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p02.webp",
+      "audioEn": "audio/paper-plane-olympics/p02-en.mp3",
+      "phrase": "Tweet! Coach Jay blows his silver whistle! \"Welcome to paper plane day!\"",
+      "phraseZh": "嘟——！蓝松鸦教练吹响银哨子！“欢迎来到纸飞机运动会！”"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "Ben draws long white lines on the **runway** with bright yellow **chalk**.",
+      "zh": "本用亮黄色的粉笔在跑道上画出长长的白刻度线。",
+      "pattern": "___ draws lines on the ___ with ___.",
+      "focusWord": "runway · chalk",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "runway · chalk（Season 3 · Sports）",
+      "knowledge": "复合词 run + way；静音 l（chalk）",
+      "gloss": "跑道",
+      "highlights": [
+        "runway",
+        "chalk"
+      ],
+      "learnItems": [
+        {
+          "word": "runway",
+          "gloss": "跑道",
+          "image": "images/paper-plane-olympics/words/runway.webp"
+        },
+        {
+          "word": "chalk",
+          "gloss": "粉笔",
+          "image": "images/paper-plane-olympics/words/chalk.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p03.webp",
+      "audioEn": "audio/paper-plane-olympics/p03-en.mp3",
+      "phrase": "Ben draws long white lines on the runway with bright yellow chalk.",
+      "phraseZh": "本用亮黄色的粉笔在跑道上画出长长的白刻度线。"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "Far down the **runway** sits a big red-and-white **target** ring!",
+      "zh": "跑道尽头远远摆着一个大大的红白靶心圆环！",
+      "pattern": "Far down the ___ sits a big ___!",
+      "focusWord": "runway · target",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "runway · target（Season 3 · Sports）",
+      "knowledge": "确立清晰竞技目标；ar 组合（target）",
+      "gloss": "跑道",
+      "highlights": [
+        "runway",
+        "target"
+      ],
+      "learnItems": [
+        {
+          "word": "runway",
+          "gloss": "跑道",
+          "image": "images/paper-plane-olympics/words/runway.webp"
+        },
+        {
+          "word": "target",
+          "gloss": "靶心",
+          "image": "images/paper-plane-olympics/words/target.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p04.webp",
+      "audioEn": "audio/paper-plane-olympics/p04-en.mp3",
+      "phrase": "Far down the runway sits a big red-and-white target ring!",
+      "phraseZh": "跑道尽头远远摆着一个大大的红白靶心圆环！"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "\"How far can a folded **paper** plane fly?\" asks Mia with a grin.",
+      "zh": "“一架折出来的纸飞机到底能飞多远呢？”米娅咧嘴问。",
+      "pattern": "How far can a ___ fly?",
+      "focusWord": "paper",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "paper（Season 3 · Sports）",
+      "knowledge": "核心疑问句 How far...?（多远）",
+      "gloss": "纸",
+      "highlights": [
+        "paper"
+      ],
+      "learnItems": [
+        {
+          "word": "paper",
+          "gloss": "纸",
+          "image": "images/paper-plane-olympics/words/paper.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p05.webp",
+      "audioEn": "audio/paper-plane-olympics/p05-en.mp3",
+      "phrase": "\"How far can a folded paper plane fly?\" asks Mia with a grin.",
+      "phraseZh": "“一架折出来的纸飞机到底能飞多远呢？”米娅咧嘴问。"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "Ben makes a crisp sharp **fold** to build a fast narrow **dart** plane!",
+      "zh": "本压出利落的尖折痕，折出一架又尖又快的飞镖纸飞机！",
+      "pattern": "___ makes a crisp ___ to build a ___!",
+      "focusWord": "fold · dart",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "fold · dart（Season 3 · Sports）",
+      "knowledge": "-old 组合（fold）与 ar 组合（dart）",
+      "gloss": "折叠",
+      "highlights": [
+        "fold",
+        "dart"
+      ],
+      "learnItems": [
+        {
+          "word": "fold",
+          "gloss": "折叠",
+          "image": "images/paper-plane-olympics/words/fold.webp"
+        },
+        {
+          "word": "dart",
+          "gloss": "飞镖",
+          "image": "images/paper-plane-olympics/words/dart.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p06.webp",
+      "audioEn": "audio/paper-plane-olympics/p06-en.mp3",
+      "phrase": "Ben makes a crisp sharp fold to build a fast narrow dart plane!",
+      "phraseZh": "本压出利落的尖折痕，折出一架又尖又快的飞镖纸飞机！"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "Three, two, one—**launch**! Ben's **dart** zooms fast, then nose-dives early!",
+      "zh": "三、二、一——发射！本的飞镖嗖地冲出，却早早一头栽下去了！",
+      "pattern": "Three, two, one—___!",
+      "focusWord": "launch · dart",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "launch · dart（Season 3 · Sports）",
+      "knowledge": "试错喜剧第一弹；au 组合（launch）",
+      "gloss": "发射",
+      "highlights": [
+        "launch",
+        "dart"
+      ],
+      "learnItems": [
+        {
+          "word": "launch",
+          "gloss": "发射",
+          "image": "images/paper-plane-olympics/words/launch.webp"
+        },
+        {
+          "word": "dart",
+          "gloss": "飞镖",
+          "image": "images/paper-plane-olympics/words/dart.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p07.webp",
+      "audioEn": "audio/paper-plane-olympics/p07-en.mp3",
+      "phrase": "Three, two, one—launch! Ben's dart zooms fast, then nose-dives early!",
+      "phraseZh": "三、二、一——发射！本的飞镖嗖地冲出，却早早一头栽下去了！"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "Coach Jay checks the wooden **ruler** and writes a short **score** on the board.",
+      "zh": "蓝松鸦教练拿木直尺量了量，在记分板上记下短短的成绩。",
+      "pattern": "___ checks the ___ and writes the ___.",
+      "focusWord": "ruler · score",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "ruler · score（Season 3 · Sports）",
+      "knowledge": "测量科学思维；-ore 组合（score）",
+      "gloss": "尺子",
+      "highlights": [
+        "ruler",
+        "score"
+      ],
+      "learnItems": [
+        {
+          "word": "ruler",
+          "gloss": "尺子",
+          "image": "images/paper-plane-olympics/words/ruler.webp"
+        },
+        {
+          "word": "score",
+          "gloss": "分数",
+          "image": "images/paper-plane-olympics/words/score.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p08.webp",
+      "audioEn": "audio/paper-plane-olympics/p08-en.mp3",
+      "phrase": "Coach Jay checks the wooden ruler and writes a short score on the board.",
+      "phraseZh": "蓝松鸦教练拿木直尺量了量，在记分板上记下短短的成绩。"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "Next, Rat steps up to **launch** a huge wide **paper** **glider**!",
+      "zh": "接着，小老鼠走上前，发射一架超大的宽翼纸滑翔机！",
+      "pattern": "___ steps up to ___ a huge ___!",
+      "focusWord": "launch · paper · glider",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "launch · paper · glider（Season 3 · Sports）",
+      "knowledge": "滑翔机词汇 glider；对比飞镖与宽翼",
+      "gloss": "发射",
+      "highlights": [
+        "launch",
+        "paper",
+        "glider"
+      ],
+      "learnItems": [
+        {
+          "word": "launch",
+          "gloss": "发射",
+          "image": "images/paper-plane-olympics/words/launch.webp"
+        },
+        {
+          "word": "paper",
+          "gloss": "纸",
+          "image": "images/paper-plane-olympics/words/paper.webp"
+        },
+        {
+          "word": "glider",
+          "gloss": "滑翔机",
+          "image": "images/paper-plane-olympics/words/glider.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p09.webp",
+      "audioEn": "audio/paper-plane-olympics/p09-en.mp3",
+      "phrase": "Next, Rat steps up to launch a huge wide paper glider!",
+      "phraseZh": "接着，小老鼠走上前，发射一架超大的宽翼纸滑翔机！"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "Whoosh! A playful **breeze** flips Rat's wide **glider** in dizzy loops!",
+      "zh": "呼——！一阵调皮的微风把小老鼠的宽翼滑翔机吹得直翻跟头！",
+      "pattern": "A playful ___ flips the ___ in loops!",
+      "focusWord": "breeze · glider",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "breeze · glider（Season 3 · Sports）",
+      "knowledge": "试错喜剧第二弹；ee 长音（breeze）",
+      "gloss": "微风",
+      "highlights": [
+        "breeze",
+        "glider"
+      ],
+      "learnItems": [
+        {
+          "word": "breeze",
+          "gloss": "微风",
+          "image": "images/paper-plane-olympics/words/breeze.webp"
+        },
+        {
+          "word": "glider",
+          "gloss": "滑翔机",
+          "image": "images/paper-plane-olympics/words/glider.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p10.webp",
+      "audioEn": "audio/paper-plane-olympics/p10-en.mp3",
+      "phrase": "Whoosh! A playful breeze flips Rat's wide glider in dizzy loops!",
+      "phraseZh": "呼——！一阵调皮的微风把小老鼠的宽翼滑翔机吹得直翻跟头！"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "Haha! Rat's **glider** lands right back behind the **chalk** line!",
+      "zh": "哈哈！小老鼠的滑翔机竟然转了个圈落回粉笔线后面！",
+      "pattern": "___ lands right back behind the ___ line!",
+      "focusWord": "glider · chalk",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "glider · chalk（Season 3 · Sports）",
+      "knowledge": "轻松幽默的失败氛围，鼓励继续探索",
+      "gloss": "滑翔机",
+      "highlights": [
+        "glider",
+        "chalk"
+      ],
+      "learnItems": [
+        {
+          "word": "glider",
+          "gloss": "滑翔机",
+          "image": "images/paper-plane-olympics/words/glider.webp"
+        },
+        {
+          "word": "chalk",
+          "gloss": "粉笔",
+          "image": "images/paper-plane-olympics/words/chalk.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p11.webp",
+      "audioEn": "audio/paper-plane-olympics/p11-en.mp3",
+      "phrase": "Haha! Rat's glider lands right back behind the chalk line!",
+      "phraseZh": "哈哈！小老鼠的滑翔机竟然转了个圈落回粉笔线后面！"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "Mia tries her **fold** next—one side bends crooked, so it curves away!",
+      "zh": "接下来米娅试飞她的折纸——一边机翼折歪了，结果拐了大弯！",
+      "pattern": "One side bends crooked, so it curves away!",
+      "focusWord": "fold",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "fold（Season 3 · Sports）",
+      "knowledge": "试错喜剧第三弹：引出对称性原理",
+      "gloss": "折叠",
+      "highlights": [
+        "fold"
+      ],
+      "learnItems": [
+        {
+          "word": "fold",
+          "gloss": "折叠",
+          "image": "images/paper-plane-olympics/words/fold.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p12.webp",
+      "audioEn": "audio/paper-plane-olympics/p12-en.mp3",
+      "phrase": "Mia tries her fold next—one side bends crooked, so it curves away!",
+      "phraseZh": "接下来米娅试飞她的折纸——一边机翼折歪了，结果拐了大弯！"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "\"Don't give up!\" chirps Coach Jay, tapping his **whistle**. \"Let's test why!\"",
+      "zh": "“别放弃！”蓝松鸦教练轻拍哨子鸣叫道，“我们来研究为什么！”",
+      "pattern": "Don't give up! Let's test why!",
+      "focusWord": "whistle",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "whistle（Season 3 · Sports）",
+      "knowledge": "成长型思维与科学试错精神",
+      "gloss": "哨子",
+      "highlights": [
+        "whistle"
+      ],
+      "learnItems": [
+        {
+          "word": "whistle",
+          "gloss": "哨子",
+          "image": "images/paper-plane-olympics/words/whistle.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p13.webp",
+      "audioEn": "audio/paper-plane-olympics/p13-en.mp3",
+      "phrase": "\"Don't give up!\" chirps Coach Jay, tapping his whistle. \"Let's test why!\"",
+      "phraseZh": "“别放弃！”蓝松鸦教练轻拍哨子鸣叫道，“我们来研究为什么！”"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "Mia measures both wings with the wooden **ruler** so every **fold** matches!",
+      "zh": "米娅用木直尺量准两边机翼，让每一道折痕都严丝合缝！",
+      "pattern": "___ measures both wings with the ___!",
+      "focusWord": "ruler · fold",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "ruler · fold（Season 3 · Sports）",
+      "knowledge": "工程改进第一步：对称测量",
+      "gloss": "尺子",
+      "highlights": [
+        "ruler",
+        "fold"
+      ],
+      "learnItems": [
+        {
+          "word": "ruler",
+          "gloss": "尺子",
+          "image": "images/paper-plane-olympics/words/ruler.webp"
+        },
+        {
+          "word": "fold",
+          "gloss": "折叠",
+          "image": "images/paper-plane-olympics/words/fold.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p14.webp",
+      "audioEn": "audio/paper-plane-olympics/p14-en.mp3",
+      "phrase": "Mia measures both wings with the wooden ruler so every fold matches!",
+      "phraseZh": "米娅用木直尺量准两边机翼，让每一道折痕都严丝合缝！"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "Ben adds a tiny folded nose weight to stop the **glider** from flipping!",
+      "zh": "本在机头加了一道小小折层配重，防止滑翔机被风吹翻！",
+      "pattern": "___ adds a weight to stop the ___ from flipping!",
+      "focusWord": "glider",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "glider（Season 3 · Sports）",
+      "knowledge": "工程改进第二步：重心平衡",
+      "gloss": "滑翔机",
+      "highlights": [
+        "glider"
+      ],
+      "learnItems": [
+        {
+          "word": "glider",
+          "gloss": "滑翔机",
+          "image": "images/paper-plane-olympics/words/glider.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p15.webp",
+      "audioEn": "audio/paper-plane-olympics/p15-en.mp3",
+      "phrase": "Ben adds a tiny folded nose weight to stop the glider from flipping!",
+      "phraseZh": "本在机头加了一道小小折层配重，防止滑翔机被风吹翻！"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "Rat feels the gentle **breeze**! \"Aim flat, not too high, when you **launch**!\"",
+      "zh": "小老鼠感受着温柔的微风！“发射时要平推，不要扔太高！”",
+      "pattern": "Aim flat when you ___!",
+      "focusWord": "breeze · launch",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "breeze · launch（Season 3 · Sports）",
+      "knowledge": "工程改进第三步：顺风与发射倾角",
+      "gloss": "微风",
+      "highlights": [
+        "breeze",
+        "launch"
+      ],
+      "learnItems": [
+        {
+          "word": "breeze",
+          "gloss": "微风",
+          "image": "images/paper-plane-olympics/words/breeze.webp"
+        },
+        {
+          "word": "launch",
+          "gloss": "发射",
+          "image": "images/paper-plane-olympics/words/launch.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p16.webp",
+      "audioEn": "audio/paper-plane-olympics/p16-en.mp3",
+      "phrase": "Rat feels the gentle breeze! \"Aim flat, not too high, when you launch!\"",
+      "phraseZh": "小老鼠感受着温柔的微风！“发射时要平推，不要扔太高！”"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "Ready on the **runway**! All three friends cheer as Mia releases the **glider**!",
+      "zh": "跑道上准备就绪！三位伙伴齐声欢呼，米娅平稳推飞滑翔机！",
+      "pattern": "Ready on the ___!",
+      "focusWord": "runway · glider",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "runway · glider（Season 3 · Sports）",
+      "knowledge": "决赛发射高燃瞬间",
+      "gloss": "跑道",
+      "highlights": [
+        "runway",
+        "glider"
+      ],
+      "learnItems": [
+        {
+          "word": "runway",
+          "gloss": "跑道",
+          "image": "images/paper-plane-olympics/words/runway.webp"
+        },
+        {
+          "word": "glider",
+          "gloss": "滑翔机",
+          "image": "images/paper-plane-olympics/words/glider.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p17.webp",
+      "audioEn": "audio/paper-plane-olympics/p17-en.mp3",
+      "phrase": "Ready on the runway! All three friends cheer as Mia releases the glider!",
+      "phraseZh": "跑道上准备就绪！三位伙伴齐声欢呼，米娅平稳推飞滑翔机！"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "Catching the smooth **breeze**, the **paper** plane begins to **soar** higher and higher!",
+      "zh": "乘着平稳的微风，纸飞机越滑越高、凌空翱翔！",
+      "pattern": "Catching the ___, it begins to ___ higher and higher!",
+      "focusWord": "breeze · paper · soar",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "breeze · paper · soar（Season 3 · Sports）",
+      "knowledge": "核心比较级 higher and higher；oar 组合（soar）",
+      "gloss": "微风",
+      "highlights": [
+        "breeze",
+        "paper",
+        "soar"
+      ],
+      "learnItems": [
+        {
+          "word": "breeze",
+          "gloss": "微风",
+          "image": "images/paper-plane-olympics/words/breeze.webp"
+        },
+        {
+          "word": "paper",
+          "gloss": "纸",
+          "image": "images/paper-plane-olympics/words/paper.webp"
+        },
+        {
+          "word": "soar",
+          "gloss": "翱翔",
+          "image": "images/paper-plane-olympics/words/soar.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p18.webp",
+      "audioEn": "audio/paper-plane-olympics/p18-en.mp3",
+      "phrase": "Catching the smooth breeze, the paper plane begins to soar higher and higher!",
+      "phraseZh": "乘着平稳的微风，纸飞机越滑越高、凌空翱翔！"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "\"How high it flies! How far it goes!\" cheers the whole **stadium**!",
+      "zh": "“它飞得真高！飞得真远！”整个运动场沸腾欢呼！",
+      "pattern": "How high it flies! How far it goes!",
+      "focusWord": "stadium",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "stadium（Season 3 · Sports）",
+      "knowledge": "How high / How far 感叹句高潮呼应",
+      "gloss": "运动场",
+      "highlights": [
+        "stadium"
+      ],
+      "learnItems": [
+        {
+          "word": "stadium",
+          "gloss": "运动场",
+          "image": "images/paper-plane-olympics/words/stadium.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p19.webp",
+      "audioEn": "audio/paper-plane-olympics/p19-en.mp3",
+      "phrase": "\"How high it flies! How far it goes!\" cheers the whole stadium!",
+      "phraseZh": "“它飞得真高！飞得真远！”整个运动场沸腾欢呼！"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Farther than the **dart**, farther than every try—it glides toward the **target**!",
+      "zh": "比飞镖飞得更远，比每一次试飞都更远——它滑向了红白靶心！",
+      "pattern": "Farther than ___, it glides toward the ___!",
+      "focusWord": "dart · target",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "dart · target（Season 3 · Sports）",
+      "knowledge": "核心比较级 farther than",
+      "gloss": "飞镖",
+      "highlights": [
+        "dart",
+        "target"
+      ],
+      "learnItems": [
+        {
+          "word": "dart",
+          "gloss": "飞镖",
+          "image": "images/paper-plane-olympics/words/dart.webp"
+        },
+        {
+          "word": "target",
+          "gloss": "靶心",
+          "image": "images/paper-plane-olympics/words/target.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p20.webp",
+      "audioEn": "audio/paper-plane-olympics/p20-en.mp3",
+      "phrase": "Farther than the dart, farther than every try—it glides toward the target!",
+      "phraseZh": "比飞镖飞得更远，比每一次试飞都更远——它滑向了红白靶心！"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "Swish! The sleek **glider** touches down softly right inside the red **target**!",
+      "zh": "唰！流线型滑翔机轻盈地稳稳落在红色靶心正中央！",
+      "pattern": "The ___ touches down right inside the ___!",
+      "focusWord": "glider · target",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "glider · target（Season 3 · Sports）",
+      "knowledge": "命中靶心巅峰时刻",
+      "gloss": "滑翔机",
+      "highlights": [
+        "glider",
+        "target"
+      ],
+      "learnItems": [
+        {
+          "word": "glider",
+          "gloss": "滑翔机",
+          "image": "images/paper-plane-olympics/words/glider.webp"
+        },
+        {
+          "word": "target",
+          "gloss": "靶心",
+          "image": "images/paper-plane-olympics/words/target.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p21.webp",
+      "audioEn": "audio/paper-plane-olympics/p21-en.mp3",
+      "phrase": "Swish! The sleek glider touches down softly right inside the red target!",
+      "phraseZh": "唰！流线型滑翔机轻盈地稳稳落在红色靶心正中央！"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "Tweet! Coach Jay holds up the top **score**—the highest flight all day!",
+      "zh": "嘟——！蓝松鸦教练高高举起最高分牌——全场最远纪录！",
+      "pattern": "Coach Jay holds up the top ___!",
+      "focusWord": "score",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "score（Season 3 · Sports）",
+      "knowledge": "收获努力与科学思考的回报",
+      "gloss": "分数",
+      "highlights": [
+        "score"
+      ],
+      "learnItems": [
+        {
+          "word": "score",
+          "gloss": "分数",
+          "image": "images/paper-plane-olympics/words/score.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p22.webp",
+      "audioEn": "audio/paper-plane-olympics/p22-en.mp3",
+      "phrase": "Tweet! Coach Jay holds up the top score—the highest flight all day!",
+      "phraseZh": "嘟——！蓝松鸦教练高高举起最高分牌——全场最远纪录！"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "Coach Jay hangs a shiny gold **medal** around Mia, Ben, and Rat!",
+      "zh": "蓝松鸦教练给米娅、本和小老鼠挂上闪亮的金色奖牌！",
+      "pattern": "Coach Jay hangs a shiny ___ around them!",
+      "focusWord": "medal",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "medal（Season 3 · Sports）",
+      "knowledge": "荣耀领奖时刻；-al 词尾（medal）",
+      "gloss": "奖牌",
+      "highlights": [
+        "medal"
+      ],
+      "learnItems": [
+        {
+          "word": "medal",
+          "gloss": "奖牌",
+          "image": "images/paper-plane-olympics/words/medal.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p23.webp",
+      "audioEn": "audio/paper-plane-olympics/p23-en.mp3",
+      "phrase": "Coach Jay hangs a shiny gold medal around Mia, Ben, and Rat!",
+      "phraseZh": "蓝松鸦教练给米娅、本和小老鼠挂上闪亮的金色奖牌！"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "Every try helped them **soar** farther! What a joyful **stadium** day!",
+      "zh": "每一次试错都帮他们飞得更远！多么欢快的运动会日！",
+      "pattern": "Every try helped them ___ farther!",
+      "focusWord": "soar · stadium",
+      "focusNote": "Season 3 · Sports",
+      "focusRaw": "soar · stadium（Season 3 · Sports）",
+      "knowledge": "温暖励志收尾：试错让梦想起飞",
+      "gloss": "翱翔",
+      "highlights": [
+        "soar",
+        "stadium"
+      ],
+      "learnItems": [
+        {
+          "word": "soar",
+          "gloss": "翱翔",
+          "image": "images/paper-plane-olympics/words/soar.webp"
+        },
+        {
+          "word": "stadium",
+          "gloss": "运动场",
+          "image": "images/paper-plane-olympics/words/stadium.webp"
+        }
+      ],
+      "image": "images/paper-plane-olympics/p24.webp",
+      "audioEn": "audio/paper-plane-olympics/p24-en.mp3",
+      "phrase": "Every try helped them soar farther! What a joyful stadium day!",
+      "phraseZh": "每一次试错都帮他们飞得更远！多么欢快的运动会日！"
+    }
+  ],
+  "summarySkipWords": []
+}

@@ -208,5 +208,13 @@
     "pageCount": 24,
     "tag": "S3 · Ocean",
     "interactive": true
+  },
+  {
+    "id": "paper-plane-olympics",
+    "title": "Paper Plane Olympics!",
+    "titleZh": "纸飞机运动会！",
+    "pageCount": 24,
+    "tag": "S3 · Sports",
+    "interactive": true
   }
 ]
