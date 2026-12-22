@@ -575,6 +575,22 @@ export const STORY_WORD_GLOSS = {
   ruler: '尺子',
   score: '分数',
   soar: '翱翔',
+  // Story 29: shadow-puppet-theater
+  puppet: '木偶',
+  curtain: '帷幕',
+  sheet: '床单',
+  thunder: '雷声',
+  storm: '暴风雨',
+  candle: '蜡烛',
+  dragon: '龙',
+  kitten: '小猫',
+  applause: '掌声',
+  script: '剧本',
+  screen: '幕布',
+  mask: '面具',
+  magic: '魔力',
+  pillow: '枕头',
+  encore: '安可',
 }
 
 const IRREGULAR_LEMMAS = {
@@ -874,6 +890,7 @@ const STORY_ORDER = [
   'garden-of-giant-pumpkins',
   'coral-reef-postal-boat',
   'paper-plane-olympics',
+  'shadow-puppet-theater',
 ]
 const STORY_PAGE_COUNTS = {
   'flag-in-the-fog': 22,
@@ -904,6 +921,7 @@ const STORY_PAGE_COUNTS = {
   'garden-of-giant-pumpkins': 24,
   'coral-reef-postal-boat': 24,
   'paper-plane-olympics': 24,
+  'shadow-puppet-theater': 24,
 }
 const STORY_TAGS = {
   'camp-by-the-pond': 'S2 · Blends',
@@ -928,6 +946,7 @@ const STORY_TAGS = {
   'garden-of-giant-pumpkins': 'S3 · Science',
   'coral-reef-postal-boat': 'S3 · Ocean',
   'paper-plane-olympics': 'S3 · Sports',
+  'shadow-puppet-theater': 'S3 · Theater',
 }
 
 /** Story ids in index.json order. */

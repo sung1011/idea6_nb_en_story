@@ -1,0 +1,760 @@
+{
+  "id": "shadow-puppet-theater",
+  "title": "Shadow Puppet Theater!",
+  "titleZh": "皮影小剧场！",
+  "version": "v1",
+  "label": "故事 29",
+  "scene": "夏日雷雨夜的温馨木屋客厅（窗外雨丝与电闪、室内拉起的洁白床单幕布、抱枕观众席、温暖摇曳的玻璃烛灯与跃然幕上的巨龙皮影传奇）（深蓝暴雨窗景配剧场琥珀暖光剪影 / 描边软陶）",
+  "structure": "温馨家庭电影夜突遇夏日雷雨全村停电！电视黑屏了，大家本来有点失落（自然呈现 might / may 推测与生动过去时叙事）→ 意外发现：黑白小猫 Shadow 凑近桌上的暖烛光，墙上立刻投出一只像小狮子般的巨大猫影！→ 创意爆发：停电夜反而可能变成最棒的剧场！大家挂起白床单当幕布、摆好软抱枕、用卡纸剪出喷火龙与勇敢小羊皮影、写下简短剧本 → 戏中戏高潮：幕后爸爸妈妈配雷声与掌声，米娅操控可爱喷火龙皮影，小猫 Shadow 意外钻进光束客串“巨型月亮猫”逗得大家大笑鼓掌，齐喊安可！→ 圆满尾声：雷雨停歇、灯光亮起，大家却舍不得散场，还要再演一场皮影安可秀",
+  "notes": "篇幅：24 页 · 每页英文 9–13 词、≤ 75 字符 · might / may 创意推测 + 故事过去时 · 画面不写字 · 新课标 Season 3 Stage 3（Rainy-Night Theater Meta-Tale）",
+  "source": "stories/shadow-puppet-theater.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "Boom! Loud summer **thunder** rolled across the dark rainy **storm** sky!",
+      "zh": "轰隆！响亮的夏日雷声滚过漆黑多雨的暴风雨夜空！",
+      "pattern": "Loud ___ rolled across the dark ___ sky!",
+      "focusWord": "thunder · storm",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "thunder · storm（Season 3 · Theater）",
+      "knowledge": "雷雨夜居家悬念开篇；th 清音（thunder）与 or（storm）",
+      "gloss": "雷声",
+      "highlights": [
+        "thunder",
+        "storm"
+      ],
+      "learnItems": [
+        {
+          "word": "thunder",
+          "gloss": "雷声",
+          "image": "images/shadow-puppet-theater/words/thunder.webp"
+        },
+        {
+          "word": "storm",
+          "gloss": "暴风雨",
+          "image": "images/shadow-puppet-theater/words/storm.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p01.webp",
+      "audioEn": "audio/shadow-puppet-theater/p01-en.mp3",
+      "phrase": "Boom! Loud summer thunder rolled across the dark rainy storm sky!",
+      "phraseZh": "轰隆！响亮的夏日雷声滚过漆黑多雨的暴风雨夜空！"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "Flicker—pop! The cottage lights went out during the big **storm**!",
+      "zh": "闪了一闪——啪！大暴风雨让小屋的电灯全灭啦！",
+      "pattern": "The lights went out during the ___!",
+      "focusWord": "storm",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "storm（Season 3 · Theater）",
+      "knowledge": "突发状况：停电导致电影夜泡汤",
+      "gloss": "暴风雨",
+      "highlights": [
+        "storm"
+      ],
+      "learnItems": [
+        {
+          "word": "storm",
+          "gloss": "暴风雨",
+          "image": "images/shadow-puppet-theater/words/storm.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p02.webp",
+      "audioEn": "audio/shadow-puppet-theater/p02-en.mp3",
+      "phrase": "Flicker—pop! The cottage lights went out during the big storm!",
+      "phraseZh": "闪了一闪——啪！大暴风雨让小屋的电灯全灭啦！"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "\"Oh no! The movie night might be over!\" sighed Mia on her soft **pillow**.",
+      "zh": "“糟了！电影夜可能泡汤了！”米娅靠在软抱枕上叹气。",
+      "pattern": "The movie night might be ___!",
+      "focusWord": "pillow",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "pillow（Season 3 · Theater）",
+      "knowledge": "核心情态动词 might（可能）；ow 长音（pillow）",
+      "gloss": "枕头",
+      "highlights": [
+        "pillow"
+      ],
+      "learnItems": [
+        {
+          "word": "pillow",
+          "gloss": "枕头",
+          "image": "images/shadow-puppet-theater/words/pillow.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p03.webp",
+      "audioEn": "audio/shadow-puppet-theater/p03-en.mp3",
+      "phrase": "\"Oh no! The movie night might be over!\" sighed Mia on her soft pillow.",
+      "phraseZh": "“糟了！电影夜可能泡汤了！”米娅靠在软抱枕上叹气。"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "Dad lit a safe glass **candle** jar that filled the room with warm **magic**!",
+      "zh": "爸爸点亮一只安全的玻璃蜡烛罐，温暖的魔力光辉洒满客厅！",
+      "pattern": "Dad lit a safe ___ that filled the room with ___!",
+      "focusWord": "candle · magic",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "candle · magic（Season 3 · Theater）",
+      "knowledge": "光影氛围转折；-le 词尾（candle）与软音 g（magic）",
+      "gloss": "蜡烛",
+      "highlights": [
+        "candle",
+        "magic"
+      ],
+      "learnItems": [
+        {
+          "word": "candle",
+          "gloss": "蜡烛",
+          "image": "images/shadow-puppet-theater/words/candle.webp"
+        },
+        {
+          "word": "magic",
+          "gloss": "魔力",
+          "image": "images/shadow-puppet-theater/words/magic.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p04.webp",
+      "audioEn": "audio/shadow-puppet-theater/p04-en.mp3",
+      "phrase": "Dad lit a safe glass candle jar that filled the room with warm magic!",
+      "phraseZh": "爸爸点亮一只安全的玻璃蜡烛罐，温暖的魔力光辉洒满客厅！"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "Suddenly, tuxedo **kitten** Shadow stepped in front of the glowing **candle**!",
+      "zh": "突然，燕尾服小猫影子走到发光的蜡烛前面！",
+      "pattern": "Suddenly, ___ stepped in front of the ___!",
+      "focusWord": "kitten · candle",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "kitten · candle（Season 3 · Theater）",
+      "knowledge": "新角色黑白燕尾服小猫 Shadow 登场；双写 tt（kitten）",
+      "gloss": "小猫",
+      "highlights": [
+        "kitten",
+        "candle"
+      ],
+      "learnItems": [
+        {
+          "word": "kitten",
+          "gloss": "小猫",
+          "image": "images/shadow-puppet-theater/words/kitten.webp"
+        },
+        {
+          "word": "candle",
+          "gloss": "蜡烛",
+          "image": "images/shadow-puppet-theater/words/candle.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p05.webp",
+      "audioEn": "audio/shadow-puppet-theater/p05-en.mp3",
+      "phrase": "Suddenly, tuxedo kitten Shadow stepped in front of the glowing candle!",
+      "phraseZh": "突然，燕尾服小猫影子走到发光的蜡烛前面！"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "Whoa! A giant fuzzy **kitten** shape danced across the cottage wall!",
+      "zh": "哇！一只巨大的毛茸茸小猫剪影在小屋墙上跳起舞来！",
+      "pattern": "A giant ___ danced across the wall!",
+      "focusWord": "kitten",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "kitten（Season 3 · Theater）",
+      "knowledge": "灵感火花迸发：光影放大的奇妙效果",
+      "gloss": "小猫",
+      "highlights": [
+        "kitten"
+      ],
+      "learnItems": [
+        {
+          "word": "kitten",
+          "gloss": "小猫",
+          "image": "images/shadow-puppet-theater/words/kitten.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p06.webp",
+      "audioEn": "audio/shadow-puppet-theater/p06-en.mp3",
+      "phrase": "Whoa! A giant fuzzy kitten shape danced across the cottage wall!",
+      "phraseZh": "哇！一只巨大的毛茸茸小猫剪影在小屋墙上跳起舞来！"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "\"Wait! We may make our own shadow **puppet** show!\" cheered Mia!",
+      "zh": "“等等！我们也许可以自己办一场皮影木偶戏！”米娅欢呼！",
+      "pattern": "We may make our own ___ show!",
+      "focusWord": "puppet",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "puppet（Season 3 · Theater）",
+      "knowledge": "核心情态动词 may 表创意提议；双写 pp（puppet）",
+      "gloss": "木偶",
+      "highlights": [
+        "puppet"
+      ],
+      "learnItems": [
+        {
+          "word": "puppet",
+          "gloss": "木偶",
+          "image": "images/shadow-puppet-theater/words/puppet.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p07.webp",
+      "audioEn": "audio/shadow-puppet-theater/p07-en.mp3",
+      "phrase": "\"Wait! We may make our own shadow puppet show!\" cheered Mia!",
+      "phraseZh": "“等等！我们也许可以自己办一场皮影木偶戏！”米娅欢呼！"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "Mom hung a clean white **sheet** between two chairs as a glowing **screen**!",
+      "zh": "妈妈在两把椅子之间挂起一条洁白床单当发光幕布！",
+      "pattern": "Mom hung a white ___ as a glowing ___!",
+      "focusWord": "sheet · screen",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "sheet · screen（Season 3 · Theater）",
+      "knowledge": "巧手搭建客厅皮影剧场；ee 长音（sheet / screen）",
+      "gloss": "床单",
+      "highlights": [
+        "sheet",
+        "screen"
+      ],
+      "learnItems": [
+        {
+          "word": "sheet",
+          "gloss": "床单",
+          "image": "images/shadow-puppet-theater/words/sheet.webp"
+        },
+        {
+          "word": "screen",
+          "gloss": "幕布",
+          "image": "images/shadow-puppet-theater/words/screen.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p08.webp",
+      "audioEn": "audio/shadow-puppet-theater/p08-en.mp3",
+      "phrase": "Mom hung a clean white sheet between two chairs as a glowing screen!",
+      "phraseZh": "妈妈在两把椅子之间挂起一条洁白床单当发光幕布！"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "Dad draped two cozy red blankets beside the **screen** like a real **curtain**!",
+      "zh": "爸爸在幕布两侧垂挂两条温馨红毯子，就像真正的剧场帷幕！",
+      "pattern": "Dad draped blankets like a real ___!",
+      "focusWord": "screen · curtain",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "screen · curtain（Season 3 · Theater）",
+      "knowledge": "仪式感剧场布置；ur 组合（curtain）",
+      "gloss": "幕布",
+      "highlights": [
+        "screen",
+        "curtain"
+      ],
+      "learnItems": [
+        {
+          "word": "screen",
+          "gloss": "幕布",
+          "image": "images/shadow-puppet-theater/words/screen.webp"
+        },
+        {
+          "word": "curtain",
+          "gloss": "帷幕",
+          "image": "images/shadow-puppet-theater/words/curtain.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p09.webp",
+      "audioEn": "audio/shadow-puppet-theater/p09-en.mp3",
+      "phrase": "Dad draped two cozy red blankets beside the screen like a real curtain!",
+      "phraseZh": "爸爸在幕布两侧垂挂两条温馨红毯子，就像真正的剧场帷幕！"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "Mia drew a playful paper **dragon** **puppet** and a starry paper **mask**!",
+      "zh": "米娅剪出一只爱玩的纸喷火龙皮影和一个星形纸面具！",
+      "pattern": "Mia made a ___ and a paper ___!",
+      "focusWord": "dragon · puppet · mask",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "dragon · puppet · mask（Season 3 · Theater）",
+      "knowledge": "戏中戏道具制作；dr 连缀（dragon）与 sk（mask）",
+      "gloss": "龙",
+      "highlights": [
+        "dragon",
+        "puppet",
+        "mask"
+      ],
+      "learnItems": [
+        {
+          "word": "dragon",
+          "gloss": "龙",
+          "image": "images/shadow-puppet-theater/words/dragon.webp"
+        },
+        {
+          "word": "puppet",
+          "gloss": "木偶",
+          "image": "images/shadow-puppet-theater/words/puppet.webp"
+        },
+        {
+          "word": "mask",
+          "gloss": "面具",
+          "image": "images/shadow-puppet-theater/words/mask.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p10.webp",
+      "audioEn": "audio/shadow-puppet-theater/p10-en.mp3",
+      "phrase": "Mia drew a playful paper dragon puppet and a starry paper mask!",
+      "phraseZh": "米娅剪出一只爱玩的纸喷火龙皮影和一个星形纸面具！"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "Together they planned a funny little **script** for Lamb and the **dragon**!",
+      "zh": "大家一起为小羊羔和喷火龙编排了一段搞笑小剧本！",
+      "pattern": "Together they planned a funny ___!",
+      "focusWord": "script · dragon",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "script · dragon（Season 3 · Theater）",
+      "knowledge": "三辅音连缀 scr（script）",
+      "gloss": "剧本",
+      "highlights": [
+        "script",
+        "dragon"
+      ],
+      "learnItems": [
+        {
+          "word": "script",
+          "gloss": "剧本",
+          "image": "images/shadow-puppet-theater/words/script.webp"
+        },
+        {
+          "word": "dragon",
+          "gloss": "龙",
+          "image": "images/shadow-puppet-theater/words/dragon.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p11.webp",
+      "audioEn": "audio/shadow-puppet-theater/p11-en.mp3",
+      "phrase": "Together they planned a funny little script for Lamb and the dragon!",
+      "phraseZh": "大家一起为小羊羔和喷火龙编排了一段搞笑小剧本！"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "Lamb sat proudly on a fluffy **pillow** while Mom opened the red **curtain**!",
+      "zh": "小羊羔神气地坐在蓬松抱枕上，妈妈缓缓拉开了红帷幕！",
+      "pattern": "___ sat on a ___ while Mom opened the ___!",
+      "focusWord": "pillow · curtain",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "pillow · curtain（Season 3 · Theater）",
+      "knowledge": "大幕拉开，好戏开场！",
+      "gloss": "枕头",
+      "highlights": [
+        "pillow",
+        "curtain"
+      ],
+      "learnItems": [
+        {
+          "word": "pillow",
+          "gloss": "枕头",
+          "image": "images/shadow-puppet-theater/words/pillow.webp"
+        },
+        {
+          "word": "curtain",
+          "gloss": "帷幕",
+          "image": "images/shadow-puppet-theater/words/curtain.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p12.webp",
+      "audioEn": "audio/shadow-puppet-theater/p12-en.mp3",
+      "phrase": "Lamb sat proudly on a fluffy pillow while Mom opened the red curtain!",
+      "phraseZh": "小羊羔神气地坐在蓬松抱枕上，妈妈缓缓拉开了红帷幕！"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "Behind the bright **sheet**, Mia lifted the friendly **dragon** near the **candle**!",
+      "zh": "在明亮的白床单后面，米娅把友善的喷火龙举到烛光旁！",
+      "pattern": "Behind the ___, Mia lifted the ___!",
+      "focusWord": "sheet · dragon · candle",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "sheet · dragon · candle（Season 3 · Theater）",
+      "knowledge": "幕后光影揭秘视角",
+      "gloss": "床单",
+      "highlights": [
+        "sheet",
+        "dragon",
+        "candle"
+      ],
+      "learnItems": [
+        {
+          "word": "sheet",
+          "gloss": "床单",
+          "image": "images/shadow-puppet-theater/words/sheet.webp"
+        },
+        {
+          "word": "dragon",
+          "gloss": "龙",
+          "image": "images/shadow-puppet-theater/words/dragon.webp"
+        },
+        {
+          "word": "candle",
+          "gloss": "蜡烛",
+          "image": "images/shadow-puppet-theater/words/candle.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p13.webp",
+      "audioEn": "audio/shadow-puppet-theater/p13-en.mp3",
+      "phrase": "Behind the bright sheet, Mia lifted the friendly dragon near the candle!",
+      "phraseZh": "在明亮的白床单后面，米娅把友善的喷火龙举到烛光旁！"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "\"A shy **dragon** might look scary, yet he only wants a friend!\" read Dad.",
+      "zh": "“害羞的小龙也许看起来吓人，其实他只是想交朋友！”爸爸念着台词。",
+      "pattern": "A shy ___ might look scary, yet he wants a friend!",
+      "focusWord": "dragon",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "dragon（Season 3 · Theater）",
+      "knowledge": "戏中戏温暖主题 + might 表达转折推测",
+      "gloss": "龙",
+      "highlights": [
+        "dragon"
+      ],
+      "learnItems": [
+        {
+          "word": "dragon",
+          "gloss": "龙",
+          "image": "images/shadow-puppet-theater/words/dragon.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p14.webp",
+      "audioEn": "audio/shadow-puppet-theater/p14-en.mp3",
+      "phrase": "\"A shy dragon might look scary, yet he only wants a friend!\" read Dad.",
+      "phraseZh": "“害羞的小龙也许看起来吓人，其实他只是想交朋友！”爸爸念着台词。"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "On the glowing **screen**, the giant **dragon** puppet bowed softly to little Lamb!",
+      "zh": "在发光的幕布上，巨大的喷火龙皮影温柔地向小羊鞠了一躬！",
+      "pattern": "On the ___, the ___ bowed softly!",
+      "focusWord": "screen · dragon",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "screen · dragon（Season 3 · Theater）",
+      "knowledge": "充满童话浪漫感的幕前皮影视角",
+      "gloss": "幕布",
+      "highlights": [
+        "screen",
+        "dragon"
+      ],
+      "learnItems": [
+        {
+          "word": "screen",
+          "gloss": "幕布",
+          "image": "images/shadow-puppet-theater/words/screen.webp"
+        },
+        {
+          "word": "dragon",
+          "gloss": "龙",
+          "image": "images/shadow-puppet-theater/words/dragon.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p15.webp",
+      "audioEn": "audio/shadow-puppet-theater/p15-en.mp3",
+      "phrase": "On the glowing screen, the giant dragon puppet bowed softly to little Lamb!",
+      "phraseZh": "在发光的幕布上，巨大的喷火龙皮影温柔地向小羊鞠了一躬！"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "Outside, **thunder** rumbled—just like real theater **magic** sound effects!",
+      "zh": "窗外雷声隆隆响起——听起来就像真正的剧场魔力音效！",
+      "pattern": "Outside, ___ rumbled like real ___!",
+      "focusWord": "thunder · magic",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "thunder · magic（Season 3 · Theater）",
+      "knowledge": "把吓人的雷声变成舞台音效，化解孩子对打雷的恐惧！",
+      "gloss": "雷声",
+      "highlights": [
+        "thunder",
+        "magic"
+      ],
+      "learnItems": [
+        {
+          "word": "thunder",
+          "gloss": "雷声",
+          "image": "images/shadow-puppet-theater/words/thunder.webp"
+        },
+        {
+          "word": "magic",
+          "gloss": "魔力",
+          "image": "images/shadow-puppet-theater/words/magic.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p16.webp",
+      "audioEn": "audio/shadow-puppet-theater/p16-en.mp3",
+      "phrase": "Outside, thunder rumbled—just like real theater magic sound effects!",
+      "phraseZh": "窗外雷声隆隆响起——听起来就像真正的剧场魔力音效！"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "Wait! Playful **kitten** Shadow leaped right behind the **sheet** after the stick!",
+      "zh": "等等！爱玩的小猫影子为了追木棍，一跃跳进了白床单后面！",
+      "pattern": "Playful ___ leaped right behind the ___!",
+      "focusWord": "kitten · sheet",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "kitten · sheet（Season 3 · Theater）",
+      "knowledge": "搞笑即兴插曲：小猫意外抢戏！",
+      "gloss": "小猫",
+      "highlights": [
+        "kitten",
+        "sheet"
+      ],
+      "learnItems": [
+        {
+          "word": "kitten",
+          "gloss": "小猫",
+          "image": "images/shadow-puppet-theater/words/kitten.webp"
+        },
+        {
+          "word": "sheet",
+          "gloss": "床单",
+          "image": "images/shadow-puppet-theater/words/sheet.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p17.webp",
+      "audioEn": "audio/shadow-puppet-theater/p17-en.mp3",
+      "phrase": "Wait! Playful kitten Shadow leaped right behind the sheet after the stick!",
+      "phraseZh": "等等！爱玩的小猫影子为了追木棍，一跃跳进了白床单后面！"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "On the **screen** appeared a giant silly **kitten** chasing the flying **dragon**!",
+      "zh": "幕布上顿时出现了一只滑稽的巨型小猫在追飞翔的喷火龙！",
+      "pattern": "On the ___ appeared a giant silly ___!",
+      "focusWord": "screen · kitten · dragon",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "screen · kitten · dragon（Season 3 · Theater）",
+      "knowledge": "全场爆笑名场面",
+      "gloss": "幕布",
+      "highlights": [
+        "screen",
+        "kitten",
+        "dragon"
+      ],
+      "learnItems": [
+        {
+          "word": "screen",
+          "gloss": "幕布",
+          "image": "images/shadow-puppet-theater/words/screen.webp"
+        },
+        {
+          "word": "kitten",
+          "gloss": "小猫",
+          "image": "images/shadow-puppet-theater/words/kitten.webp"
+        },
+        {
+          "word": "dragon",
+          "gloss": "龙",
+          "image": "images/shadow-puppet-theater/words/dragon.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p18.webp",
+      "audioEn": "audio/shadow-puppet-theater/p18-en.mp3",
+      "phrase": "On the screen appeared a giant silly kitten chasing the flying dragon!",
+      "phraseZh": "幕布上顿时出现了一只滑稽的巨型小猫在追飞翔的喷火龙！"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "Mia laughed and changed the **script**! \"The brave Moon **Kitten** saves the day!\"",
+      "zh": "米娅大笑着顺势改了剧本！“勇敢的月亮小猫来救场啦！”",
+      "pattern": "Mia laughed and changed the ___!",
+      "focusWord": "script · kitten",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "script · kitten（Season 3 · Theater）",
+      "knowledge": "展现即兴创造力与幽默感",
+      "gloss": "剧本",
+      "highlights": [
+        "script",
+        "Kitten"
+      ],
+      "learnItems": [
+        {
+          "word": "script",
+          "gloss": "剧本",
+          "image": "images/shadow-puppet-theater/words/script.webp"
+        },
+        {
+          "word": "kitten",
+          "gloss": "小猫",
+          "image": "images/shadow-puppet-theater/words/kitten.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p19.webp",
+      "audioEn": "audio/shadow-puppet-theater/p19-en.mp3",
+      "phrase": "Mia laughed and changed the script! \"The brave Moon Kitten saves the day!\"",
+      "phraseZh": "米娅大笑着顺势改了剧本！“勇敢的月亮小猫来救场啦！”"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Mia wore her star **mask** as the **puppet** dragon and kitten danced together!",
+      "zh": "米娅戴上星星面具，让皮影龙和小猫在幕布上一起欢快起舞！",
+      "pattern": "Mia wore her ___ as they danced together!",
+      "focusWord": "mask · puppet",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "mask · puppet（Season 3 · Theater）",
+      "knowledge": "欢乐收官演出高潮",
+      "gloss": "面具",
+      "highlights": [
+        "mask",
+        "puppet"
+      ],
+      "learnItems": [
+        {
+          "word": "mask",
+          "gloss": "面具",
+          "image": "images/shadow-puppet-theater/words/mask.webp"
+        },
+        {
+          "word": "puppet",
+          "gloss": "木偶",
+          "image": "images/shadow-puppet-theater/words/puppet.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p20.webp",
+      "audioEn": "audio/shadow-puppet-theater/p20-en.mp3",
+      "phrase": "Mia wore her star mask as the puppet dragon and kitten danced together!",
+      "phraseZh": "米娅戴上星星面具，让皮影龙和小猫在幕布上一起欢快起舞！"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "Clap, clap, clap! Warm **applause** filled the cozy cottage! \"Bravo!\"",
+      "zh": "啪啪啪！热烈的掌声充满了温馨小屋！“太精彩啦！”",
+      "pattern": "Warm ___ filled the cozy cottage!",
+      "focusWord": "applause",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "applause（Season 3 · Theater）",
+      "knowledge": "au 组合（applause）；收获观众喝彩",
+      "gloss": "掌声",
+      "highlights": [
+        "applause"
+      ],
+      "learnItems": [
+        {
+          "word": "applause",
+          "gloss": "掌声",
+          "image": "images/shadow-puppet-theater/words/applause.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p21.webp",
+      "audioEn": "audio/shadow-puppet-theater/p21-en.mp3",
+      "phrase": "Clap, clap, clap! Warm applause filled the cozy cottage! \"Bravo!\"",
+      "phraseZh": "啪啪啪！热烈的掌声充满了温馨小屋！“太精彩啦！”"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "\"**Encore**, **encore**!\" bleated Lamb, bouncing happily on the soft **pillow**!",
+      "zh": "“再来一个！再来一个！”小羊羔在软抱枕上欢快蹦跳着咩咩叫！",
+      "pattern": "Encore, encore!",
+      "focusWord": "encore · pillow",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "encore · pillow（Season 3 · Theater）",
+      "knowledge": "戏剧文化高频词 encore（安可/再来一曲）",
+      "gloss": "安可",
+      "highlights": [
+        "Encore",
+        "encore",
+        "pillow"
+      ],
+      "learnItems": [
+        {
+          "word": "encore",
+          "gloss": "安可",
+          "image": "images/shadow-puppet-theater/words/encore.webp"
+        },
+        {
+          "word": "pillow",
+          "gloss": "枕头",
+          "image": "images/shadow-puppet-theater/words/pillow.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p22.webp",
+      "audioEn": "audio/shadow-puppet-theater/p22-en.mp3",
+      "phrase": "\"Encore, encore!\" bleated Lamb, bouncing happily on the soft pillow!",
+      "phraseZh": "“再来一个！再来一个！”小羊羔在软抱枕上欢快蹦跳着咩咩叫！"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "Click! The **storm** passed and the house lights turned back on brightly!",
+      "zh": "咔哒！暴风雨过去了，家里的电灯重新明亮地亮了起来！",
+      "pattern": "The ___ passed and the lights turned back on!",
+      "focusWord": "storm",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "storm（Season 3 · Theater）",
+      "knowledge": "停电结束，但创意快乐延续",
+      "gloss": "暴风雨",
+      "highlights": [
+        "storm"
+      ],
+      "learnItems": [
+        {
+          "word": "storm",
+          "gloss": "暴风雨",
+          "image": "images/shadow-puppet-theater/words/storm.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p23.webp",
+      "audioEn": "audio/shadow-puppet-theater/p23-en.mp3",
+      "phrase": "Click! The storm passed and the house lights turned back on brightly!",
+      "phraseZh": "咔哒！暴风雨过去了，家里的电灯重新明亮地亮了起来！"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "\"May we keep the **curtain** up for one more **encore**?\" grinned everyone!",
+      "zh": "“我们可以留着帷幕再演一场安可秀吗？”大家全都咧嘴笑了！",
+      "pattern": "May we keep the ___ up for one more ___?",
+      "focusWord": "curtain · encore",
+      "focusNote": "Season 3 · Theater",
+      "focusRaw": "curtain · encore（Season 3 · Theater）",
+      "knowledge": "May we...? 礼貌请求收尾，停电夜变成最难忘的魔法夜",
+      "gloss": "帷幕",
+      "highlights": [
+        "curtain",
+        "encore"
+      ],
+      "learnItems": [
+        {
+          "word": "curtain",
+          "gloss": "帷幕",
+          "image": "images/shadow-puppet-theater/words/curtain.webp"
+        },
+        {
+          "word": "encore",
+          "gloss": "安可",
+          "image": "images/shadow-puppet-theater/words/encore.webp"
+        }
+      ],
+      "image": "images/shadow-puppet-theater/p24.webp",
+      "audioEn": "audio/shadow-puppet-theater/p24-en.mp3",
+      "phrase": "\"May we keep the curtain up for one more encore?\" grinned everyone!",
+      "phraseZh": "“我们可以留着帷幕再演一场安可秀吗？”大家全都咧嘴笑了！"
+    }
+  ],
+  "summarySkipWords": []
+}

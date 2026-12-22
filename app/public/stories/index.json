@@ -216,5 +216,13 @@
     "pageCount": 24,
     "tag": "S3 · Sports",
     "interactive": true
+  },
+  {
+    "id": "shadow-puppet-theater",
+    "title": "Shadow Puppet Theater!",
+    "titleZh": "皮影小剧场！",
+    "pageCount": 24,
+    "tag": "S3 · Theater",
+    "interactive": true
   }
 ]
