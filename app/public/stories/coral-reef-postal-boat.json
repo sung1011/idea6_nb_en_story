@@ -1,0 +1,747 @@
+{
+  "id": "coral-reef-postal-boat",
+  "title": "Coral Reef Postal Boat!",
+  "titleZh": "珊瑚礁邮递船！",
+  "version": "v1",
+  "label": "故事 27",
+  "scene": "阳光穿透清澈碧蓝热带海水的五彩珊瑚礁水域、明黄色玻璃底海底邮递船、摇曳海带林、贝壳信箱与海洋生物村庄（清透绿松石与珊瑚粉海洋光影 / 描边软陶）",
+  "structure": "海底邮递日启航（Ben 与小螃蟹乘着橘色章鱼邮差 Otto 的玻璃底邮递船，要给珊瑚礁四位海洋邻居投递防水信件与包裹，自然呈现 who / which / where 定语从句与 already / yet）→ 第一站海马信箱、第二站海带林海豚信箱、第三站海星礁石信箱都顺利投递完成！→ 神秘第四件包裹：最后一个带闪亮珍珠封蜡的包裹上地址被海水冲糊了，只留下一个海洋谜语（“送给住在珊瑚拱门下、轻轻合着贝壳守护明珠的朋友”）→ 推理寻访：Ben 掌舵穿过海带林，在珊瑚拱门下找到温柔的大牡蛎，Otto 亲手送出珍贵包裹，原来是海星寄来的珍珠生日贺卡！→ 欢快海底返航：海豚伴游跃出水面，珊瑚礁所有海洋邻居挥手致谢",
+  "notes": "篇幅：24 页 · 每页英文 9–13 词、≤ 75 字符 · who / which / where 定语从句 + already / yet · 画面不写字 · 新课标 Season 3 Stage 3（Underwater Delivery & Riddles）",
+  "source": "stories/coral-reef-postal-boat.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "Bright sunbeams dance across the clear blue **coral** reef this morning!",
+      "zh": "今天清晨，明亮的阳光在清澈湛蓝的珊瑚礁上跳跃起舞！",
+      "pattern": "Bright sunbeams dance across the ___!",
+      "focusWord": "coral",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "coral（Season 3 · Ocean）",
+      "knowledge": "热带海洋碧蓝美学开篇；双音节 coral",
+      "gloss": "珊瑚",
+      "highlights": [
+        "coral"
+      ],
+      "learnItems": [
+        {
+          "word": "coral",
+          "gloss": "珊瑚",
+          "image": "images/coral-reef-postal-boat/words/coral.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p01.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p01-en.mp3",
+      "phrase": "Bright sunbeams dance across the clear blue coral reef this morning!",
+      "phraseZh": "今天清晨，明亮的阳光在清澈湛蓝的珊瑚礁上跳跃起舞！"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "Ben meets Otto, the cheerful orange **octopus** who runs the reef post!",
+      "zh": "本见到了奥托——那只管理珊瑚礁邮政的快乐橘色章鱼！",
+      "pattern": "Ben meets Otto, the ___ who runs the reef post!",
+      "focusWord": "octopus",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "octopus（Season 3 · Ocean）",
+      "knowledge": "新角色章鱼邮差 Otto 登场；核心语法 who 定语从句",
+      "gloss": "章鱼",
+      "highlights": [
+        "octopus"
+      ],
+      "learnItems": [
+        {
+          "word": "octopus",
+          "gloss": "章鱼",
+          "image": "images/coral-reef-postal-boat/words/octopus.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p02.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p02-en.mp3",
+      "phrase": "Ben meets Otto, the cheerful orange octopus who runs the reef post!",
+      "phraseZh": "本见到了奥托——那只管理珊瑚礁邮政的快乐橘色章鱼！"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "Otto puts a waterproof **stamp** on each bright **envelope** with eight arms!",
+      "zh": "奥托挥动八只腕足，飞快地给每只亮色信封贴上防水邮票！",
+      "pattern": "___ puts a ___ on each ___!",
+      "focusWord": "stamp · envelope",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "stamp · envelope（Season 3 · Ocean）",
+      "knowledge": "八腕同步盖戳喜剧细节；st/mp 连缀（stamp）",
+      "gloss": "邮票",
+      "highlights": [
+        "stamp",
+        "envelope"
+      ],
+      "learnItems": [
+        {
+          "word": "stamp",
+          "gloss": "邮票",
+          "image": "images/coral-reef-postal-boat/words/stamp.webp"
+        },
+        {
+          "word": "envelope",
+          "gloss": "信封",
+          "image": "images/coral-reef-postal-boat/words/envelope.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p03.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p03-en.mp3",
+      "phrase": "Otto puts a waterproof stamp on each bright envelope with eight arms!",
+      "phraseZh": "奥托挥动八只腕足，飞快地给每只亮色信封贴上防水邮票！"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "Crab holds a yellow glass boat which has a shiny wooden **rudder**.",
+      "zh": "小螃蟹稳住一艘装有闪亮木船舵的黄色玻璃底小船。",
+      "pattern": "___ holds a boat which has a ___.",
+      "focusWord": "rudder",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "rudder（Season 3 · Ocean）",
+      "knowledge": "核心语法 which 定语从句；航海词 rudder",
+      "gloss": "船舵",
+      "highlights": [
+        "rudder"
+      ],
+      "learnItems": [
+        {
+          "word": "rudder",
+          "gloss": "船舵",
+          "image": "images/coral-reef-postal-boat/words/rudder.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p04.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p04-en.mp3",
+      "phrase": "Crab holds a yellow glass boat which has a shiny wooden rudder.",
+      "phraseZh": "小螃蟹稳住一艘装有闪亮木船舵的黄色玻璃底小船。"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "\"Have we packed every **letter** and **parcel** yet?\" asks Ben happily.",
+      "zh": "“我们已经把每一封信和包裹都装好了吗？”本开心地问。",
+      "pattern": "Have we packed every ___ and ___ yet?",
+      "focusWord": "letter · parcel",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "letter · parcel（Season 3 · Ocean）",
+      "knowledge": "核心语法 yet 用于疑问句；软音 c（parcel）",
+      "gloss": "信件",
+      "highlights": [
+        "letter",
+        "parcel"
+      ],
+      "learnItems": [
+        {
+          "word": "letter",
+          "gloss": "信件",
+          "image": "images/coral-reef-postal-boat/words/letter.webp"
+        },
+        {
+          "word": "parcel",
+          "gloss": "包裹",
+          "image": "images/coral-reef-postal-boat/words/parcel.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p05.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p05-en.mp3",
+      "phrase": "\"Have we packed every letter and parcel yet?\" asks Ben happily.",
+      "phraseZh": "“我们已经把每一封信和包裹都装好了吗？”本开心地问。"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "\"Yes! I have already sorted four stops!\" grins the busy **octopus**.",
+      "zh": "“是的！我已经分拣好四个投递站啦！”忙碌的小章鱼笑道。",
+      "pattern": "I have already sorted four stops!",
+      "focusWord": "octopus",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "octopus（Season 3 · Ocean）",
+      "knowledge": "核心语法 already 与现在完成时启蒙",
+      "gloss": "章鱼",
+      "highlights": [
+        "octopus"
+      ],
+      "learnItems": [
+        {
+          "word": "octopus",
+          "gloss": "章鱼",
+          "image": "images/coral-reef-postal-boat/words/octopus.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p06.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p06-en.mp3",
+      "phrase": "\"Yes! I have already sorted four stops!\" grins the busy octopus.",
+      "phraseZh": "“是的！我已经分拣好四个投递站啦！”忙碌的小章鱼笑道。"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "Through the glass boat floor, they spot a tiny **seahorse** by pink **coral**!",
+      "zh": "透过玻璃船底，他们看见粉红珊瑚旁有一只小小海马！",
+      "pattern": "They spot a tiny ___ by pink ___!",
+      "focusWord": "seahorse · coral",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "seahorse · coral（Season 3 · Ocean）",
+      "knowledge": "玻璃底船新奇视角；复合词 sea + horse",
+      "gloss": "海马",
+      "highlights": [
+        "seahorse",
+        "coral"
+      ],
+      "learnItems": [
+        {
+          "word": "seahorse",
+          "gloss": "海马",
+          "image": "images/coral-reef-postal-boat/words/seahorse.webp"
+        },
+        {
+          "word": "coral",
+          "gloss": "珊瑚",
+          "image": "images/coral-reef-postal-boat/words/coral.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p07.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p07-en.mp3",
+      "phrase": "Through the glass boat floor, they spot a tiny seahorse by pink coral!",
+      "phraseZh": "透过玻璃船底，他们看见粉红珊瑚旁有一只小小海马！"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "Stop one! Otto slips a blue **letter** into the shell **mailbox** neatly.",
+      "zh": "第一站！奥托利落地把蓝色信件投进贝壳邮箱里。",
+      "pattern": "Otto slips a ___ into the ___.",
+      "focusWord": "letter · mailbox",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "letter · mailbox（Season 3 · Ocean）",
+      "knowledge": "复合词 mail + box；第一站顺利送达",
+      "gloss": "信件",
+      "highlights": [
+        "letter",
+        "mailbox"
+      ],
+      "learnItems": [
+        {
+          "word": "letter",
+          "gloss": "信件",
+          "image": "images/coral-reef-postal-boat/words/letter.webp"
+        },
+        {
+          "word": "mailbox",
+          "gloss": "邮箱",
+          "image": "images/coral-reef-postal-boat/words/mailbox.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p08.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p08-en.mp3",
+      "phrase": "Stop one! Otto slips a blue letter into the shell mailbox neatly.",
+      "phraseZh": "第一站！奥托利落地把蓝色信件投进贝壳邮箱里。"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "Next, Ben steers the **rudder** toward tall green **kelp** swaying underwater.",
+      "zh": "接着，本转动船舵，驶向水下摇曳的高高绿海带林。",
+      "pattern": "___ steers the ___ toward tall green ___.",
+      "focusWord": "rudder · kelp",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "rudder · kelp（Season 3 · Ocean）",
+      "knowledge": "海洋森林生态场景；lp 尾连缀（kelp）",
+      "gloss": "船舵",
+      "highlights": [
+        "rudder",
+        "kelp"
+      ],
+      "learnItems": [
+        {
+          "word": "rudder",
+          "gloss": "船舵",
+          "image": "images/coral-reef-postal-boat/words/rudder.webp"
+        },
+        {
+          "word": "kelp",
+          "gloss": "海带",
+          "image": "images/coral-reef-postal-boat/words/kelp.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p09.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p09-en.mp3",
+      "phrase": "Next, Ben steers the rudder toward tall green kelp swaying underwater.",
+      "phraseZh": "接着，本转动船舵，驶向水下摇曳的高高绿海带林。"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "Splash! A playful **dolphin** leaps right where the **kelp** forest opens!",
+      "zh": "哗啦！一只爱玩的海豚正好在海带林敞开的地方跃出水面！",
+      "pattern": "A playful ___ leaps where the ___ opens!",
+      "focusWord": "dolphin · kelp",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "dolphin · kelp（Season 3 · Ocean）",
+      "knowledge": "核心语法 where 地点状语/定语从句；ph 发 /f/（dolphin）",
+      "gloss": "海豚",
+      "highlights": [
+        "dolphin",
+        "kelp"
+      ],
+      "learnItems": [
+        {
+          "word": "dolphin",
+          "gloss": "海豚",
+          "image": "images/coral-reef-postal-boat/words/dolphin.webp"
+        },
+        {
+          "word": "kelp",
+          "gloss": "海带",
+          "image": "images/coral-reef-postal-boat/words/kelp.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p10.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p10-en.mp3",
+      "phrase": "Splash! A playful dolphin leaps right where the kelp forest opens!",
+      "phraseZh": "哗啦！一只爱玩的海豚正好在海带林敞开的地方跃出水面！"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "Stop two! The happy **dolphin** catches a waterproof **envelope** with a cheer!",
+      "zh": "第二站！开心的海豚欢呼着稳稳接住一只防水信封！",
+      "pattern": "The ___ catches an ___ with a cheer!",
+      "focusWord": "dolphin · envelope",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "dolphin · envelope（Season 3 · Ocean）",
+      "knowledge": "活泼互动投递场景",
+      "gloss": "海豚",
+      "highlights": [
+        "dolphin",
+        "envelope"
+      ],
+      "learnItems": [
+        {
+          "word": "dolphin",
+          "gloss": "海豚",
+          "image": "images/coral-reef-postal-boat/words/dolphin.webp"
+        },
+        {
+          "word": "envelope",
+          "gloss": "信封",
+          "image": "images/coral-reef-postal-boat/words/envelope.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p11.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p11-en.mp3",
+      "phrase": "Stop two! The happy dolphin catches a waterproof envelope with a cheer!",
+      "phraseZh": "第二站！开心的海豚欢呼着稳稳接住一只防水信封！"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "Soon a friendly **diver** waves from a rock where a red **starfish** rests!",
+      "zh": "很快，一位友善的潜水员从红海星歇息的礁石旁向他们挥手！",
+      "pattern": "A friendly ___ waves where a ___ rests!",
+      "focusWord": "diver · starfish",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "diver · starfish（Season 3 · Ocean）",
+      "knowledge": "职业词 diver 与复合词 star + fish",
+      "gloss": "潜水员",
+      "highlights": [
+        "diver",
+        "starfish"
+      ],
+      "learnItems": [
+        {
+          "word": "diver",
+          "gloss": "潜水员",
+          "image": "images/coral-reef-postal-boat/words/diver.webp"
+        },
+        {
+          "word": "starfish",
+          "gloss": "海星",
+          "image": "images/coral-reef-postal-boat/words/starfish.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p12.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p12-en.mp3",
+      "phrase": "Soon a friendly diver waves from a rock where a red starfish rests!",
+      "phraseZh": "很快，一位友善的潜水员从红海星歇息的礁石旁向他们挥手！"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "Stop three! Crab hands the **starfish** a postcard with a coral **stamp**.",
+      "zh": "第三站！小螃蟹把一张贴着珊瑚邮票的明信片递给红海星。",
+      "pattern": "___ hands the ___ a postcard with a ___.",
+      "focusWord": "starfish · stamp",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "starfish · stamp（Season 3 · Ocean）",
+      "knowledge": "三站已送达，铺垫最后一站的谜题",
+      "gloss": "海星",
+      "highlights": [
+        "starfish",
+        "stamp"
+      ],
+      "learnItems": [
+        {
+          "word": "starfish",
+          "gloss": "海星",
+          "image": "images/coral-reef-postal-boat/words/starfish.webp"
+        },
+        {
+          "word": "stamp",
+          "gloss": "邮票",
+          "image": "images/coral-reef-postal-boat/words/stamp.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p13.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p13-en.mp3",
+      "phrase": "Stop three! Crab hands the starfish a postcard with a coral stamp.",
+      "phraseZh": "第三站！小螃蟹把一张贴着珊瑚邮票的明信片递给红海星。"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "Wait! One shiny **parcel** is not delivered yet—the name washed away!",
+      "zh": "等等！还有一只闪亮包裹还没送出——收件人名字被海水冲糊了！",
+      "pattern": "One ___ is not delivered yet!",
+      "focusWord": "parcel",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "parcel（Season 3 · Ocean）",
+      "knowledge": "not...yet 否定用法；谜语悬念出现",
+      "gloss": "包裹",
+      "highlights": [
+        "parcel"
+      ],
+      "learnItems": [
+        {
+          "word": "parcel",
+          "gloss": "包裹",
+          "image": "images/coral-reef-postal-boat/words/parcel.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p14.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p14-en.mp3",
+      "phrase": "Wait! One shiny parcel is not delivered yet—the name washed away!",
+      "phraseZh": "等等！还有一只闪亮包裹还没送出——收件人名字被海水冲糊了！"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "Look! A tiny round **pearl** seal sparkles on the mysterious **parcel** ribbon!",
+      "zh": "看！神秘包裹的丝带上闪耀着一枚圆圆的小珍珠封章！",
+      "pattern": "A tiny round ___ seal sparkles on the ___!",
+      "focusWord": "pearl · parcel",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "pearl · parcel（Season 3 · Ocean）",
+      "knowledge": "推理线索出现；ear 发 /ɜː/（pearl）",
+      "gloss": "珍珠",
+      "highlights": [
+        "pearl",
+        "parcel"
+      ],
+      "learnItems": [
+        {
+          "word": "pearl",
+          "gloss": "珍珠",
+          "image": "images/coral-reef-postal-boat/words/pearl.webp"
+        },
+        {
+          "word": "parcel",
+          "gloss": "包裹",
+          "image": "images/coral-reef-postal-boat/words/parcel.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p15.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p15-en.mp3",
+      "phrase": "Look! A tiny round pearl seal sparkles on the mysterious parcel ribbon!",
+      "phraseZh": "看！神秘包裹的丝带上闪耀着一枚圆圆的小珍珠封章！"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "\"Who is the ocean friend who guards a shiny **pearl**?\" asks Ben.",
+      "zh": "“哪位海洋朋友专门守护闪亮的珍珠呢？”本问。",
+      "pattern": "Who is the friend who guards a ___?",
+      "focusWord": "pearl",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "pearl（Season 3 · Ocean）",
+      "knowledge": "who 定语从句用于趣味谜语推理",
+      "gloss": "珍珠",
+      "highlights": [
+        "pearl"
+      ],
+      "learnItems": [
+        {
+          "word": "pearl",
+          "gloss": "珍珠",
+          "image": "images/coral-reef-postal-boat/words/pearl.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p16.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p16-en.mp3",
+      "phrase": "\"Who is the ocean friend who guards a shiny pearl?\" asks Ben.",
+      "phraseZh": "“哪位海洋朋友专门守护闪亮的珍珠呢？”本问。"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "\"An **oyster**!\" cheers Crab. \"I know the **coral** arch where she lives!\"",
+      "zh": "“是牡蛎！”小螃蟹欢呼，“我知道她住在哪个珊瑚拱门下！”",
+      "pattern": "I know the ___ where she lives!",
+      "focusWord": "oyster · coral",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "oyster · coral（Season 3 · Ocean）",
+      "knowledge": "oi/oy 双元音（oyster）与 where 定语从句",
+      "gloss": "牡蛎",
+      "highlights": [
+        "oyster",
+        "coral"
+      ],
+      "learnItems": [
+        {
+          "word": "oyster",
+          "gloss": "牡蛎",
+          "image": "images/coral-reef-postal-boat/words/oyster.webp"
+        },
+        {
+          "word": "coral",
+          "gloss": "珊瑚",
+          "image": "images/coral-reef-postal-boat/words/coral.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p17.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p17-en.mp3",
+      "phrase": "\"An oyster!\" cheers Crab. \"I know the coral arch where she lives!\"",
+      "phraseZh": "“是牡蛎！”小螃蟹欢呼，“我知道她住在哪个珊瑚拱门下！”"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "Ben turns the **rudder** smoothly to the quiet arch where **kelp** glows.",
+      "zh": "本平稳转动船舵，驶向海带泛着微光的宁静珊瑚拱门。",
+      "pattern": "___ turns the ___ to the arch where ___ glows.",
+      "focusWord": "rudder · kelp",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "rudder · kelp（Season 3 · Ocean）",
+      "knowledge": "寻访推进",
+      "gloss": "船舵",
+      "highlights": [
+        "rudder",
+        "kelp"
+      ],
+      "learnItems": [
+        {
+          "word": "rudder",
+          "gloss": "船舵",
+          "image": "images/coral-reef-postal-boat/words/rudder.webp"
+        },
+        {
+          "word": "kelp",
+          "gloss": "海带",
+          "image": "images/coral-reef-postal-boat/words/kelp.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p18.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p18-en.mp3",
+      "phrase": "Ben turns the rudder smoothly to the quiet arch where kelp glows.",
+      "phraseZh": "本平稳转动船舵，驶向海带泛着微光的宁静珊瑚拱门。"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "Below the glass floor sits a gentle **oyster** beside a pink **mailbox**!",
+      "zh": "玻璃船底下方，一只温柔的大牡蛎正坐在粉色贝壳邮箱旁！",
+      "pattern": "Below sits a gentle ___ beside a ___!",
+      "focusWord": "oyster · mailbox",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "oyster · mailbox（Season 3 · Ocean）",
+      "knowledge": "谜底揭晓：找到收件人！",
+      "gloss": "牡蛎",
+      "highlights": [
+        "oyster",
+        "mailbox"
+      ],
+      "learnItems": [
+        {
+          "word": "oyster",
+          "gloss": "牡蛎",
+          "image": "images/coral-reef-postal-boat/words/oyster.webp"
+        },
+        {
+          "word": "mailbox",
+          "gloss": "邮箱",
+          "image": "images/coral-reef-postal-boat/words/mailbox.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p19.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p19-en.mp3",
+      "phrase": "Below the glass floor sits a gentle oyster beside a pink mailbox!",
+      "phraseZh": "玻璃船底下方，一只温柔的大牡蛎正坐在粉色贝壳邮箱旁！"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Otto dives down gently like a **diver** and delivers the special **parcel**!",
+      "zh": "奥托像潜水员一样轻巧潜下去，亲手送出这份特别的包裹！",
+      "pattern": "___ dives gently like a ___ and delivers the ___!",
+      "focusWord": "diver · parcel",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "diver · parcel（Season 3 · Ocean）",
+      "knowledge": "章鱼邮差大显身手",
+      "gloss": "潜水员",
+      "highlights": [
+        "diver",
+        "parcel"
+      ],
+      "learnItems": [
+        {
+          "word": "diver",
+          "gloss": "潜水员",
+          "image": "images/coral-reef-postal-boat/words/diver.webp"
+        },
+        {
+          "word": "parcel",
+          "gloss": "包裹",
+          "image": "images/coral-reef-postal-boat/words/parcel.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p20.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p20-en.mp3",
+      "phrase": "Otto dives down gently like a diver and delivers the special parcel!",
+      "phraseZh": "奥托像潜水员一样轻巧潜下去，亲手送出这份特别的包裹！"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "The **oyster** opens her shell—inside lies a birthday card from **starfish**!",
+      "zh": "大牡蛎轻轻张开贝壳——包裹里竟是红海星寄来的生日贺卡！",
+      "pattern": "The ___ opens her shell—inside lies a card from ___!",
+      "focusWord": "oyster · starfish",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "oyster · starfish（Season 3 · Ocean）",
+      "knowledge": "温暖情感反转，串联前文第三站的海星朋友",
+      "gloss": "牡蛎",
+      "highlights": [
+        "oyster",
+        "starfish"
+      ],
+      "learnItems": [
+        {
+          "word": "oyster",
+          "gloss": "牡蛎",
+          "image": "images/coral-reef-postal-boat/words/oyster.webp"
+        },
+        {
+          "word": "starfish",
+          "gloss": "海星",
+          "image": "images/coral-reef-postal-boat/words/starfish.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p21.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p21-en.mp3",
+      "phrase": "The oyster opens her shell—inside lies a birthday card from starfish!",
+      "phraseZh": "大牡蛎轻轻张开贝壳——包裹里竟是红海星寄来的生日贺卡！"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "Grateful **oyster** gives Otto a glowing **pearl** pin for his postal cap!",
+      "zh": "感激的大牡蛎送给奥托一枚发光珍珠徽章别在他的邮差帽上！",
+      "pattern": "___ gives Otto a glowing ___ pin!",
+      "focusWord": "oyster · pearl",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "oyster · pearl（Season 3 · Ocean）",
+      "knowledge": "温馨回礼",
+      "gloss": "牡蛎",
+      "highlights": [
+        "oyster",
+        "pearl"
+      ],
+      "learnItems": [
+        {
+          "word": "oyster",
+          "gloss": "牡蛎",
+          "image": "images/coral-reef-postal-boat/words/oyster.webp"
+        },
+        {
+          "word": "pearl",
+          "gloss": "珍珠",
+          "image": "images/coral-reef-postal-boat/words/pearl.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p22.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p22-en.mp3",
+      "phrase": "Grateful oyster gives Otto a glowing pearl pin for his postal cap!",
+      "phraseZh": "感激的大牡蛎送给奥托一枚发光珍珠徽章别在他的邮差帽上！"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "\"All four stops are already done!\" cheers Ben as the **dolphin** leaps beside them!",
+      "zh": "“四个站点全都送完啦！”本欢呼，海豚在船边欢快跃起伴游！",
+      "pattern": "All four stops are already done!",
+      "focusWord": "dolphin",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "dolphin（Season 3 · Ocean）",
+      "knowledge": "already 呼应完成使命，畅快伴游",
+      "gloss": "海豚",
+      "highlights": [
+        "dolphin"
+      ],
+      "learnItems": [
+        {
+          "word": "dolphin",
+          "gloss": "海豚",
+          "image": "images/coral-reef-postal-boat/words/dolphin.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p23.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p23-en.mp3",
+      "phrase": "\"All four stops are already done!\" cheers Ben as the dolphin leaps beside them!",
+      "phraseZh": "“四个站点全都送完啦！”本欢呼，海豚在船边欢快跃起伴游！"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "**Seahorse**, **oyster**, and **coral** friends wave—best postal boat on Star Island!",
+      "zh": "海马、牡蛎和珊瑚朋友们齐声挥手——星词岛最棒的邮递船！",
+      "pattern": "Best postal boat on Star Island!",
+      "focusWord": "seahorse · oyster · coral",
+      "focusNote": "Season 3 · Ocean",
+      "focusRaw": "seahorse · oyster · coral（Season 3 · Ocean）",
+      "knowledge": "海洋大团圆欢快收尾",
+      "gloss": "海马",
+      "highlights": [
+        "Seahorse",
+        "oyster",
+        "coral"
+      ],
+      "learnItems": [
+        {
+          "word": "seahorse",
+          "gloss": "海马",
+          "image": "images/coral-reef-postal-boat/words/seahorse.webp"
+        },
+        {
+          "word": "oyster",
+          "gloss": "牡蛎",
+          "image": "images/coral-reef-postal-boat/words/oyster.webp"
+        },
+        {
+          "word": "coral",
+          "gloss": "珊瑚",
+          "image": "images/coral-reef-postal-boat/words/coral.webp"
+        }
+      ],
+      "image": "images/coral-reef-postal-boat/p24.webp",
+      "audioEn": "audio/coral-reef-postal-boat/p24-en.mp3",
+      "phrase": "Seahorse, oyster, and coral friends wave—best postal boat on Star Island!",
+      "phraseZh": "海马、牡蛎和珊瑚朋友们齐声挥手——星词岛最棒的邮递船！"
+    }
+  ],
+  "summarySkipWords": []
+}

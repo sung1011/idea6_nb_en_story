@@ -1,0 +1,243 @@
+{
+  "storyId": "coral-reef-postal-boat",
+  "version": 1,
+  "pages": {
+    "P03": {
+      "hotspots": [
+        {
+          "id": "busy-octopus",
+          "x": 37,
+          "y": 40,
+          "r": 15,
+          "label": "octopus",
+          "word": "octopus",
+          "line": "Busy Otto uses all eight curly arms to sort reef mail super fast!"
+        },
+        {
+          "id": "shell-stamp",
+          "x": 50,
+          "y": 27,
+          "r": 8,
+          "label": "stamp",
+          "word": "stamp",
+          "line": "Stick, stick! Every waterproof reef letter gets a cute shell stamp!"
+        },
+        {
+          "id": "table-letter",
+          "x": 39,
+          "y": 79,
+          "r": 10,
+          "label": "letter",
+          "word": "letter",
+          "line": "Colorful waterproof letters are stacked and ready for delivery!"
+        }
+      ]
+    },
+    "P04": {
+      "hotspots": [
+        {
+          "id": "wooden-rudder",
+          "x": 86,
+          "y": 67,
+          "r": 12,
+          "label": "rudder",
+          "word": "rudder",
+          "line": "Turn the shiny wooden rudder to steer the yellow postal boat smoothly!"
+        }
+      ]
+    },
+    "P07": {
+      "hotspots": [
+        {
+          "id": "golden-seahorse",
+          "x": 46,
+          "y": 73,
+          "r": 11,
+          "label": "seahorse",
+          "word": "seahorse",
+          "line": "Look down through the glass floor—a tiny golden seahorse waves hello!"
+        },
+        {
+          "id": "pink-coral",
+          "x": 61,
+          "y": 77,
+          "r": 11,
+          "label": "coral",
+          "word": "coral",
+          "line": "Bright pink coral branches sway beneath the sunny turquoise waves!"
+        }
+      ]
+    },
+    "P08": {
+      "hotspots": [
+        {
+          "id": "shell-mailbox",
+          "x": 20,
+          "y": 44,
+          "r": 12,
+          "label": "mailbox",
+          "word": "mailbox",
+          "line": "Stop one! Otto slides the blue letter neatly into the pink shell mailbox!"
+        }
+      ]
+    },
+    "P11": {
+      "hotspots": [
+        {
+          "id": "yellow-envelope",
+          "x": 65,
+          "y": 50,
+          "r": 9,
+          "label": "envelope",
+          "word": "envelope",
+          "line": "Catch! Otto tosses a sunny yellow waterproof envelope across the waves!"
+        },
+        {
+          "id": "happy-dolphin",
+          "x": 79,
+          "y": 49,
+          "r": 15,
+          "label": "dolphin",
+          "word": "dolphin",
+          "line": "Splash and cheer! The playful dolphin catches Stop Two's mail mid-leap!"
+        }
+      ]
+    },
+    "P12": {
+      "hotspots": [
+        {
+          "id": "red-starfish",
+          "x": 21,
+          "y": 65,
+          "r": 10,
+          "label": "starfish",
+          "word": "starfish",
+          "line": "A cheerful bright-red starfish rests on the sun-warmed reef rock!"
+        },
+        {
+          "id": "friendly-diver",
+          "x": 39,
+          "y": 69,
+          "r": 12,
+          "label": "diver",
+          "word": "diver",
+          "line": "Ahoy! A friendly diver in a teal wetsuit waves beside Stop Three!"
+        }
+      ]
+    },
+    "P16": {
+      "hotspots": [
+        {
+          "id": "clue-pearl",
+          "x": 41,
+          "y": 23,
+          "r": 11,
+          "label": "pearl",
+          "word": "pearl",
+          "line": "Aha! That tiny shimmering pearl seal is the secret clue!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s27-p16-riddle-oyster",
+        "prompt": "The address washed away, leaving a sparkling pearl seal! Which ocean friend guards a shiny pearl?",
+        "promptZh": "收件人名字被海水冲糊了，只留下一枚珍珠封章！哪位海洋朋友守护闪亮的珍珠呢？",
+        "options": [
+          {
+            "id": "opt-oyster",
+            "label": "A gentle oyster!",
+            "word": "oyster",
+            "image": "images/coral-reef-postal-boat/words/oyster.webp",
+            "correct": true,
+            "reaction": "Spot on! An oyster guards a glowing pearl inside her ruffled shell!"
+          },
+          {
+            "id": "opt-seahorse",
+            "label": "A tiny seahorse",
+            "word": "seahorse",
+            "image": "images/coral-reef-postal-boat/words/seahorse.webp",
+            "reaction": "Seahorses already got Stop One—who hides a shiny pearl inside a shell?"
+          },
+          {
+            "id": "opt-dolphin",
+            "label": "A playful dolphin",
+            "word": "dolphin",
+            "image": "images/coral-reef-postal-boat/words/dolphin.webp",
+            "reaction": "Dolphins leap above the kelp—think of the friend inside a pearly shell!"
+          }
+        ]
+      }
+    },
+    "P19": {
+      "hotspots": [
+        {
+          "id": "gentle-oyster",
+          "x": 45,
+          "y": 79,
+          "r": 12,
+          "label": "oyster",
+          "word": "oyster",
+          "line": "Found her! Gentle Oyster smiles beneath the glowing pink coral arch!"
+        }
+      ],
+      "beat": {
+        "type": "prop-drag",
+        "id": "s27-p19-deliver-parcel",
+        "prompt": "We found Oyster's pink coral mailbox under the boat! Drag the special gift down to deliver it!",
+        "promptZh": "在船底找到牡蛎的粉色邮箱啦！把系着粉丝带的特别包裹拖下去送给她吧！",
+        "targetX": 54,
+        "targetY": 80,
+        "targetR": 15,
+        "targetLabel": "Oyster's mailbox",
+        "successLine": "Splash! Otto dives gently down with the pearl-sealed parcel!",
+        "props": [
+          {
+            "id": "prop-parcel",
+            "label": "parcel",
+            "word": "parcel",
+            "image": "images/coral-reef-postal-boat/words/parcel.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-kelp",
+            "label": "kelp",
+            "word": "kelp",
+            "image": "images/coral-reef-postal-boat/words/kelp.webp"
+          },
+          {
+            "id": "prop-rudder",
+            "label": "rudder",
+            "word": "rudder",
+            "image": "images/coral-reef-postal-boat/words/rudder.webp"
+          }
+        ]
+      }
+    },
+    "P20": {
+      "beat": {
+        "type": "magic-taps",
+        "id": "s27-p20-tap-parcel",
+        "prompt": "Tap the sea-blue parcel 3 times to hand Oyster her birthday surprise!",
+        "promptZh": "点一点蓝色的丝带包裹 3 下，把生日惊喜亲手递给大牡蛎吧！",
+        "targetX": 57,
+        "targetY": 57,
+        "targetR": 13,
+        "taps": 3,
+        "actionLabel": "Deliver!",
+        "word": "parcel",
+        "successLine": "Pop! Inside lies a joyful birthday card sent by her friend Starfish!"
+      }
+    },
+    "P22": {
+      "beat": {
+        "type": "magic-spell",
+        "id": "s27-p22-spell-pearl",
+        "prompt": "Grateful Oyster pins a glowing thank-you treasure on Otto's cap! Spell this shiny ocean gem!",
+        "promptZh": "感激的大牡蛎送给奥托一枚发光的海洋宝珠别在帽子上！拼出这个单词吧！",
+        "word": "pearl",
+        "image": "images/coral-reef-postal-boat/words/pearl.webp",
+        "successLine": "P-E-A-R-L! Otto's new pearl pin sparkles all the way home!"
+      }
+    }
+  }
+}

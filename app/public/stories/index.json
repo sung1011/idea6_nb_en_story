@@ -200,5 +200,13 @@
     "pageCount": 24,
     "tag": "S3 · Science",
     "interactive": true
+  },
+  {
+    "id": "coral-reef-postal-boat",
+    "title": "Coral Reef Postal Boat!",
+    "titleZh": "珊瑚礁邮递船！",
+    "pageCount": 24,
+    "tag": "S3 · Ocean",
+    "interactive": true
   }
 ]

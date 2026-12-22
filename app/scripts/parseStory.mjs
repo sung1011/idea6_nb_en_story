@@ -543,6 +543,22 @@ export const STORY_WORD_GLOSS = {
   barrel: '木桶',
   harvest: '丰收',
   wagon: '拖车',
+  // Story 27: coral-reef-postal-boat
+  coral: '珊瑚',
+  octopus: '章鱼',
+  letter: '信件',
+  stamp: '邮票',
+  mailbox: '邮箱',
+  kelp: '海带',
+  dolphin: '海豚',
+  starfish: '海星',
+  oyster: '牡蛎',
+  pearl: '珍珠',
+  envelope: '信封',
+  seahorse: '海马',
+  rudder: '船舵',
+  parcel: '包裹',
+  diver: '潜水员',
 }
 
 const IRREGULAR_LEMMAS = {
@@ -840,6 +856,7 @@ const STORY_ORDER = [
   'the-midnight-bakery-race',
   'snow-fox-express',
   'garden-of-giant-pumpkins',
+  'coral-reef-postal-boat',
 ]
 const STORY_PAGE_COUNTS = {
   'flag-in-the-fog': 22,
@@ -868,6 +885,7 @@ const STORY_PAGE_COUNTS = {
   'the-midnight-bakery-race': 24,
   'snow-fox-express': 24,
   'garden-of-giant-pumpkins': 24,
+  'coral-reef-postal-boat': 24,
 }
 const STORY_TAGS = {
   'camp-by-the-pond': 'S2 · Blends',
@@ -890,6 +908,7 @@ const STORY_TAGS = {
   'the-midnight-bakery-race': 'S3 · Cooking',
   'snow-fox-express': 'S3 · Winter',
   'garden-of-giant-pumpkins': 'S3 · Science',
+  'coral-reef-postal-boat': 'S3 · Ocean',
 }
 
 /** Story ids in index.json order. */
