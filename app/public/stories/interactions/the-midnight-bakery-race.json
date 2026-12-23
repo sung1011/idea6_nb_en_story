@@ -6,8 +6,8 @@
       "hotspots": [
         {
           "id": "brick-oven",
-          "x": 20,
-          "y": 52,
+          "x": 21,
+          "y": 50,
           "r": 16,
           "label": "oven",
           "word": "oven",
@@ -15,8 +15,8 @@
         },
         {
           "id": "cream-apron",
-          "x": 47,
-          "y": 66,
+          "x": 52,
+          "y": 64,
           "r": 10,
           "label": "apron",
           "word": "apron",
@@ -28,9 +28,9 @@
       "hotspots": [
         {
           "id": "recipe-book",
-          "x": 78,
-          "y": 74,
-          "r": 11,
+          "x": 61,
+          "y": 80,
+          "r": 12,
           "label": "recipe",
           "word": "recipe",
           "line": "Chef Olive reads her secret pretzel recipe under the moon!"
@@ -41,8 +41,8 @@
       "hotspots": [
         {
           "id": "whirring-mixer",
-          "x": 49,
-          "y": 64,
+          "x": 52,
+          "y": 68,
           "r": 13,
           "label": "mixer",
           "word": "mixer",
@@ -50,9 +50,9 @@
         },
         {
           "id": "flour-cloud",
-          "x": 38,
-          "y": 49,
-          "r": 11,
+          "x": 50,
+          "y": 26,
+          "r": 13,
           "label": "flour",
           "word": "flour",
           "line": "Poof! Snow-white flour puffs up like a funny bakery cloud!"
@@ -63,8 +63,8 @@
       "hotspots": [
         {
           "id": "curly-pretzel",
-          "x": 54,
-          "y": 72,
+          "x": 49,
+          "y": 82,
           "r": 12,
           "label": "pretzel",
           "word": "pretzel",
@@ -76,9 +76,9 @@
       "hotspots": [
         {
           "id": "dream-icing",
-          "x": 82,
-          "y": 25,
-          "r": 11,
+          "x": 83,
+          "y": 23,
+          "r": 12,
           "label": "icing",
           "word": "icing",
           "line": "Yum! Figgy imagines swirling sweet white icing on top!"
@@ -119,9 +119,9 @@
       "hotspots": [
         {
           "id": "red-berry",
-          "x": 34,
-          "y": 57,
-          "r": 9,
+          "x": 27,
+          "y": 71,
+          "r": 10,
           "label": "berry",
           "word": "berry",
           "line": "Fresh juicy red berries to share across the square!"
@@ -132,7 +132,7 @@
         "id": "s24-p15-share-butter",
         "prompt": "Chef Olive's pretzel dough has too little butter! Drag butter to her table to team up!",
         "promptZh": "奥利弗主厨的卷饼面团黄油太少了！把黄油拖到她的操作台一起合作吧！",
-        "targetX": 70,
+        "targetX": 72,
         "targetY": 62,
         "targetR": 15,
         "targetLabel": "Olive's table",
@@ -164,8 +164,8 @@
       "hotspots": [
         {
           "id": "braided-loaf",
-          "x": 64,
-          "y": 76,
+          "x": 72,
+          "y": 78,
           "r": 14,
           "label": "loaf",
           "word": "loaf",
@@ -180,7 +180,7 @@
         "prompt": "Sunrise is here! Tap the giant brass timer 3 times to finish the midnight race!",
         "promptZh": "日出降临啦！点一点大黄铜计时器 3 下，准时结束午夜烘焙大赛！",
         "targetX": 50,
-        "targetY": 48,
+        "targetY": 54,
         "targetR": 16,
         "taps": 3,
         "actionLabel": "Ding!",
@@ -192,8 +192,8 @@
       "hotspots": [
         {
           "id": "gold-trophy",
-          "x": 51,
-          "y": 27,
+          "x": 50,
+          "y": 24,
           "r": 14,
           "label": "trophy",
           "word": "trophy",
