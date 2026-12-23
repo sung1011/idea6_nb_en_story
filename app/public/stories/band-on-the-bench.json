@@ -33,6 +33,7 @@
       ],
       "image": "images/band-on-the-bench/p01.webp",
       "audioEn": "audio/band-on-the-bench/p01-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p01-zh.mp3",
       "phrase": "Mia, Cap, and Figgy meet by the sunny river bank.",
       "phraseZh": "米娅、帽帽和菲吉在阳光明媚的河岸边相聚。"
     },
@@ -65,6 +66,7 @@
       ],
       "image": "images/band-on-the-bench/p02.webp",
       "audioEn": "audio/band-on-the-bench/p02-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p02-zh.mp3",
       "phrase": "\"Come sit on the bench! Time for park lunch!\"",
       "phraseZh": "“快坐到长椅上吧！公园午餐时间到！”"
     },
@@ -97,6 +99,7 @@
       ],
       "image": "images/band-on-the-bench/p03.webp",
       "audioEn": "audio/band-on-the-bench/p03-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p03-zh.mp3",
       "phrase": "Figgy wears a king crown and a shiny gold ring.",
       "phraseZh": "菲吉戴着国王小王冠和一枚闪亮的金戒指。"
     },
@@ -123,6 +126,7 @@
       ],
       "image": "images/band-on-the-bench/p04.webp",
       "audioEn": "audio/band-on-the-bench/p04-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p04-zh.mp3",
       "phrase": "\"What is Cap doing?\" Cap is by the park sink.",
       "phraseZh": "“帽帽在做什么？”帽帽在公园水槽旁边。"
     },
@@ -155,6 +159,7 @@
       ],
       "image": "images/band-on-the-bench/p05.webp",
       "audioEn": "audio/band-on-the-bench/p05-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p05-zh.mp3",
       "phrase": "Cap washes cups at the sink with his silver whisk.",
       "phraseZh": "帽帽拿着银色打蛋器在水槽边洗杯子。"
     },
@@ -182,6 +187,7 @@
       ],
       "image": "images/band-on-the-bench/p06.webp",
       "audioEn": "audio/band-on-the-bench/p06-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p06-zh.mp3",
       "phrase": "\"What is Figgy doing?\" Figgy is swinging on a swing!",
       "phraseZh": "“菲吉在做什么？”菲吉正在秋千上荡秋千呢！"
     },
@@ -220,6 +226,7 @@
       ],
       "image": "images/band-on-the-bench/p07.webp",
       "audioEn": "audio/band-on-the-bench/p07-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p07-zh.mp3",
       "phrase": "Mia sets out lunch on the bench: crunchy chips!",
       "phraseZh": "米娅把午餐摆在长椅上：香脆的薯条！"
     },
@@ -258,6 +265,7 @@
       ],
       "image": "images/band-on-the-bench/p08.webp",
       "audioEn": "audio/band-on-the-bench/p08-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p08-zh.mp3",
       "phrase": "Cap spins his whisk to make a frothy pink drink.",
       "phraseZh": "帽帽转起打蛋器，调出冒泡的粉色饮料。"
     },
@@ -290,6 +298,7 @@
       ],
       "image": "images/band-on-the-bench/p09.webp",
       "audioEn": "audio/band-on-the-bench/p09-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p09-zh.mp3",
       "phrase": "\"Which drink is yours?\" \"The pink one!\" says Figgy.",
       "phraseZh": "“哪一杯饮料是你的？”“粉色的那杯！”菲吉说。"
     },
@@ -328,6 +337,7 @@
       ],
       "image": "images/band-on-the-bench/p10.webp",
       "audioEn": "audio/band-on-the-bench/p10-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p10-zh.mp3",
       "phrase": "Figgy is drinking! A pink dot hits her chin!",
       "phraseZh": "菲吉正在大口喝饮料！一点粉色奶泡沾在了下巴上！"
     },
@@ -360,6 +370,7 @@
       ],
       "image": "images/band-on-the-bench/p11.webp",
       "audioEn": "audio/band-on-the-bench/p11-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p11-zh.mp3",
       "phrase": "\"Who is that?\" A tiny yellow chick hops near the bench!",
       "phraseZh": "“那是谁呀？”一只嫩黄小鸡蹦到了长椅旁！"
     },
@@ -392,6 +403,7 @@
       ],
       "image": "images/band-on-the-bench/p12.webp",
       "audioEn": "audio/band-on-the-bench/p12-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p12-zh.mp3",
       "phrase": "Mia gives the little chick a tiny crunchy chip.",
       "phraseZh": "米娅递给小黄鸡一根小小的香脆薯条。"
     },
@@ -418,6 +430,7 @@
       ],
       "image": "images/band-on-the-bench/p13.webp",
       "audioEn": "audio/band-on-the-bench/p13-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p13-zh.mp3",
       "phrase": "Oops! Figgy waves, and her gold ring rolls away!",
       "phraseZh": "哎呀！菲吉一挥手，金戒指咕噜噜滚走了！"
     },
@@ -450,6 +463,7 @@
       ],
       "image": "images/band-on-the-bench/p14.webp",
       "audioEn": "audio/band-on-the-bench/p14-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p14-zh.mp3",
       "phrase": "\"Where is my ring?\" Figgy rubs her chin in worry.",
       "phraseZh": "“我的戒指在哪里？”菲吉摸着下巴发愁起来。"
     },
@@ -476,6 +490,7 @@
       ],
       "image": "images/band-on-the-bench/p15.webp",
       "audioEn": "audio/band-on-the-bench/p15-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p15-zh.mp3",
       "phrase": "\"Which way did it go?\" They look by the swing.",
       "phraseZh": "“它往哪边滚了？”大家跑到秋千旁四处找。"
     },
@@ -514,6 +529,7 @@
       ],
       "image": "images/band-on-the-bench/p16.webp",
       "audioEn": "audio/band-on-the-bench/p16-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p16-zh.mp3",
       "phrase": "Look! The chick flaps each wing down the bank!",
       "phraseZh": "快看！小黄鸡扑闪着两只小翅膀冲下河岸！"
     },
@@ -546,6 +562,7 @@
       ],
       "image": "images/band-on-the-bench/p17.webp",
       "audioEn": "audio/band-on-the-bench/p17-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p17-zh.mp3",
       "phrase": "\"What is the chick doing?\" It spots the gold ring!",
       "phraseZh": "“小黄鸡在做什么？”它发现了那枚金戒指！"
     },
@@ -584,6 +601,7 @@
       ],
       "image": "images/band-on-the-bench/p18.webp",
       "audioEn": "audio/band-on-the-bench/p18-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p18-zh.mp3",
       "phrase": "The chick taps the ring with one little wing.",
       "phraseZh": "小黄鸡用一只小翅膀轻轻拍了拍金戒指。"
     },
@@ -616,6 +634,7 @@
       ],
       "image": "images/band-on-the-bench/p19.webp",
       "audioEn": "audio/band-on-the-bench/p19-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p19-zh.mp3",
       "phrase": "Mia hands the ring to king Figgy. \"Thank you!\"",
       "phraseZh": "米娅把戒指还给国王菲吉。“谢谢你呀！”"
     },
@@ -648,6 +667,7 @@
       ],
       "image": "images/band-on-the-bench/p20.webp",
       "audioEn": "audio/band-on-the-bench/p20-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p20-zh.mp3",
       "phrase": "\"Come sing in our band, little chick!\" says Cap.",
       "phraseZh": "“快来我们的小乐队一起唱歌吧，小黄鸡！”帽帽说。"
     },
@@ -692,6 +712,7 @@
       ],
       "image": "images/band-on-the-bench/p21.webp",
       "audioEn": "audio/band-on-the-bench/p21-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p21-zh.mp3",
       "phrase": "They have chips and pink drinks for lunch!",
       "phraseZh": "大家开心地吃薯条、喝粉色饮料，享用公园午餐！"
     },
@@ -718,6 +739,7 @@
       ],
       "image": "images/band-on-the-bench/p22.webp",
       "audioEn": "audio/band-on-the-bench/p22-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p22-zh.mp3",
       "phrase": "\"What is Cap doing?\" Cap taps a whisk beat!",
       "phraseZh": "“帽帽在做什么？”帽帽用打蛋器敲出欢快节拍！"
     },
@@ -756,6 +778,7 @@
       ],
       "image": "images/band-on-the-bench/p23.webp",
       "audioEn": "audio/band-on-the-bench/p23-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p23-zh.mp3",
       "phrase": "Mia is singing! The king pig claps on the bench!",
       "phraseZh": "米娅正在唱歌！国王小猪在长椅上打拍子鼓掌！"
     },
@@ -794,6 +817,7 @@
       ],
       "image": "images/band-on-the-bench/p24.webp",
       "audioEn": "audio/band-on-the-bench/p24-en.mp3",
+      "audioZh": "audio/band-on-the-bench/p24-zh.mp3",
       "phrase": "The chick is singing too! What a happy river bank!",
       "phraseZh": "小黄鸡也在欢快地唱歌呢！多快乐的河岸呀！"
     }

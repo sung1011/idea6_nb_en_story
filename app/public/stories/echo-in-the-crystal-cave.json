@@ -33,6 +33,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p01.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p01-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p01-zh.mp3",
       "phrase": "Mia, Ben, and Frog explore a glowing crystal cavern under Star Island!",
       "phraseZh": "米娅、本和青蛙正在探险星词岛地下发光的水晶洞穴！"
     },
@@ -65,6 +66,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p02.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p02-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p02-zh.mp3",
       "phrase": "\"We have to wear a safe helmet and bring a bright torch!\"",
       "phraseZh": "“我们必须戴好安全头盔，再带上一支明亮的手电筒！”"
     },
@@ -97,6 +99,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p03.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p03-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p03-zh.mp3",
       "phrase": "Inside the purple tunnel, a tiny shy bat flutters out of the glow!",
       "phraseZh": "在紫色隧道里，一只害羞的小蝙蝠从微光里扑扇着飞出来！"
     },
@@ -129,6 +132,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p04.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p04-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p04-zh.mp3",
       "phrase": "Little Echo rests on soft green moss beside a smooth shiny pebble.",
       "phraseZh": "小回声停在柔软的绿苔藓上，身旁是一颗光滑闪亮的鹅卵石。"
     },
@@ -161,6 +165,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p05.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p05-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p05-zh.mp3",
       "phrase": "Three dark tunnels split ahead! Which path leads to Echo's high roost?",
       "phraseZh": "前方分出三条幽暗的隧道！哪条路才通向小回声高高的栖息地呢？"
     },
@@ -193,6 +198,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p06.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p06-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p06-zh.mp3",
       "phrase": "Squeak! Echo sends a musical echo through the middle crystal arch!",
       "phraseZh": "吱！小回声对着中间的水晶拱门发出了一串乐音般的回声！"
     },
@@ -225,6 +231,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p07.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p07-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p07-zh.mp3",
       "phrase": "Ahead flows a clear blue stream! We have to step across each pebble.",
       "phraseZh": "前面流淌着一条清澈的蓝溪流！我们得踩着每颗鹅卵石跨过去。"
     },
@@ -251,6 +258,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p08.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p08-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p08-zh.mp3",
       "phrase": "Frog does not have to balance—Frog hops right across the glowing stream!",
       "phraseZh": "青蛙根本不用小心找平衡——它一下就跳过了发光的溪流！"
     },
@@ -289,6 +297,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p09.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p09-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p09-zh.mp3",
       "phrase": "Ting-a-ling! Mia taps a hanging crystal chime with a smooth pebble.",
       "phraseZh": "叮咚！米娅用一颗圆鹅卵石轻敲垂挂的水晶钟乳石风铃。"
     },
@@ -327,6 +336,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p10.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p10-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p10-zh.mp3",
       "phrase": "Ben spots a clear triangular prism and a pink gem in the moss.",
       "phraseZh": "本在苔藓里发现了一块透明三角棱镜和一颗粉色宝石。"
     },
@@ -359,6 +369,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p11.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p11-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p11-zh.mp3",
       "phrase": "Look up! Far above them rises a steep rocky ledge in deep shadow.",
       "phraseZh": "抬头看！在他们上方高处有一道笼罩在浓重阴影里的陡峭岩架。"
     },
@@ -391,6 +402,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p12.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p12-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p12-zh.mp3",
       "phrase": "\"My torch light is too narrow!\" sighs Mia. \"We cannot see the ledge!\"",
       "phraseZh": "“我的手电光束太窄了！”米娅叹气，“我们看不清高处的岩架！”"
     },
@@ -417,6 +429,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p13.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p13-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p13-zh.mp3",
       "phrase": "Echo shivers near the dark shadow. \"You do not have to be scared!\"",
       "phraseZh": "小回声在幽暗阴影旁微微发抖。“你不必害怕！”"
     },
@@ -449,6 +462,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p14.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p14-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p14-zh.mp3",
       "phrase": "Ben holds up the clear prism. \"Shine your torch right through this!\"",
       "phraseZh": "本举起透明的三角棱镜。“把你的手电光照穿它！”"
     },
@@ -481,6 +495,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p15.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p15-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p15-zh.mp3",
       "phrase": "Whoa! Rainbow light spreads through the prism and paints the shadow bright!",
       "phraseZh": "哇！彩虹光透过棱镜散开，把整片阴影都点亮成了彩色！"
     },
@@ -519,6 +534,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p16.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p16-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p16-zh.mp3",
       "phrase": "Sparkling purple gems along the high ledge catch the rainbow glow!",
       "phraseZh": "高高岩架上闪亮的紫色宝石接住了绚丽的彩虹微光！"
     },
@@ -557,6 +573,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p17.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p17-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p17-zh.mp3",
       "phrase": "Mia taps the crystal chime three times to send a cheerful echo!",
       "phraseZh": "米娅轻轻敲响水晶风铃三下，发出一串欢快的回声！"
     },
@@ -583,6 +600,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p18.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p18-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p18-zh.mp3",
       "phrase": "Listen! Soft chirps bounce back from a bright roost high inside the cave!",
       "phraseZh": "听！温柔的啾啾声从洞穴高处明亮的栖息地回荡下来！"
     },
@@ -615,6 +633,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p19.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p19-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p19-zh.mp3",
       "phrase": "Echo's whole bat family swoops down from the roost into the rainbow glow!",
       "phraseZh": "小回声的整个果蝠家族从栖息地俯冲飞进彩虹光晕中！"
     },
@@ -647,6 +666,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p20.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p20-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p20-zh.mp3",
       "phrase": "Tiny Echo hugs Mom Bat warmly right above the sparkling crystal ledge!",
       "phraseZh": "小小的回声在闪亮的水晶岩架上方紧紧抱住了蝙蝠妈妈！"
     },
@@ -679,6 +699,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p21.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p21-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p21-zh.mp3",
       "phrase": "Mom Bat drops a bright turquoise gem gently into Ben's yellow helmet!",
       "phraseZh": "蝙蝠妈妈把一颗亮晶晶的青绿宝石轻轻放进本的黄色头盔里！"
     },
@@ -711,6 +732,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p22.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p22-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p22-zh.mp3",
       "phrase": "\"We do not have to rush!\" smiles Mia. They follow the glow back across the stream.",
       "phraseZh": "“我们不必赶时间！”米娅笑道。他们顺着微光漫步跨回溪流。"
     },
@@ -743,6 +765,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p23.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p23-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p23-zh.mp3",
       "phrase": "Out of the mossy tunnel, Frog leaps high while Mia clicks off her torch.",
       "phraseZh": "走出长满苔藓的隧道，青蛙高高跃起，米娅关掉了手电筒。"
     },
@@ -775,6 +798,7 @@
       ],
       "image": "images/echo-in-the-crystal-cave/p24.webp",
       "audioEn": "audio/echo-in-the-crystal-cave/p24-en.mp3",
+      "audioZh": "audio/echo-in-the-crystal-cave/p24-zh.mp3",
       "phrase": "A friendly echo drifts from the cave—thank you for helping Echo find his roost!",
       "phraseZh": "一声友好的回声从洞里飘出——谢谢你们帮小回声找到家！"
     }

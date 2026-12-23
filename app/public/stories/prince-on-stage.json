@@ -33,6 +33,7 @@
       ],
       "image": "images/prince-on-stage/p01.webp",
       "audioEn": "audio/prince-on-stage/p01-en.mp3",
+      "audioZh": "audio/prince-on-stage/p01-zh.mp3",
       "phrase": "Mia and Ben set up a bright stage at the market.",
       "phraseZh": "米娅和本在集市上搭起了一座亮堂堂的小舞台。"
     },
@@ -65,6 +66,7 @@
       ],
       "image": "images/prince-on-stage/p02.webp",
       "audioEn": "audio/prince-on-stage/p02-en.mp3",
+      "audioZh": "audio/prince-on-stage/p02-zh.mp3",
       "phrase": "\"These are snacks!\" says Cat. Warm rice and sweet orange!",
       "phraseZh": "“这些是点心！”橘猫说。热腾腾的米饭和甜甜的橙子！"
     },
@@ -97,6 +99,7 @@
       ],
       "image": "images/prince-on-stage/p03.webp",
       "audioEn": "audio/prince-on-stage/p03-en.mp3",
+      "audioZh": "audio/prince-on-stage/p03-zh.mp3",
       "phrase": "\"Those are cups of juice with cold ice!\" says Ben.",
       "phraseZh": "“那些是加了冰块的果汁杯！”本说。"
     },
@@ -129,6 +132,7 @@
       ],
       "image": "images/prince-on-stage/p04.webp",
       "audioEn": "audio/prince-on-stage/p04-en.mp3",
+      "audioZh": "audio/prince-on-stage/p04-zh.mp3",
       "phrase": "Mia cuts a bright slice of orange for the cast.",
       "phraseZh": "米娅为小演员们切了一片亮澄澄的橙子。"
     },
@@ -161,6 +165,7 @@
       ],
       "image": "images/prince-on-stage/p05.webp",
       "audioEn": "audio/prince-on-stage/p05-en.mp3",
+      "audioZh": "audio/prince-on-stage/p05-zh.mp3",
       "phrase": "Mia opens a huge storybook page. \"Once upon a time...\"",
       "phraseZh": "米娅翻开一张巨大的故事书页。“很久很久以前……”"
     },
@@ -193,6 +198,7 @@
       ],
       "image": "images/prince-on-stage/p06.webp",
       "audioEn": "audio/prince-on-stage/p06-en.mp3",
+      "audioZh": "audio/prince-on-stage/p06-zh.mp3",
       "phrase": "Look in front of the stage! A toy prince bows!",
       "phraseZh": "快看舞台前面！一个小王子木偶鞠躬啦！"
     },
@@ -219,6 +225,7 @@
       ],
       "image": "images/prince-on-stage/p07.webp",
       "audioEn": "audio/prince-on-stage/p07-en.mp3",
+      "audioZh": "audio/prince-on-stage/p07-zh.mp3",
       "phrase": "\"One mouse? No, two mice!\" laughs Ben. Look at them!",
       "phraseZh": "“一只老鼠？不对，是两只小老鼠！”本笑着说。快看它们！"
     },
@@ -245,6 +252,7 @@
       ],
       "image": "images/prince-on-stage/p08.webp",
       "audioEn": "audio/prince-on-stage/p08-en.mp3",
+      "audioZh": "audio/prince-on-stage/p08-zh.mp3",
       "phrase": "\"These are tiny mice!\" They sit in front of Cat.",
       "phraseZh": "“这些是小小老鼠！”它们乖乖坐在橘猫前面。"
     },
@@ -277,6 +285,7 @@
       ],
       "image": "images/prince-on-stage/p09.webp",
       "audioEn": "audio/prince-on-stage/p09-en.mp3",
+      "audioZh": "audio/prince-on-stage/p09-zh.mp3",
       "phrase": "Rat peeks from behind the stage. His face looks eager!",
       "phraseZh": "老鼠拉特从舞台后面探出头，脸上满是期待！"
     },
@@ -315,6 +324,7 @@
       ],
       "image": "images/prince-on-stage/p10.webp",
       "audioEn": "audio/prince-on-stage/p10-en.mp3",
+      "audioZh": "audio/prince-on-stage/p10-zh.mp3",
       "phrase": "Rat wants to be the prince and dance on stage!",
       "phraseZh": "拉特想当小王子，在舞台上跳舞！"
     },
@@ -347,6 +357,7 @@
       ],
       "image": "images/prince-on-stage/p11.webp",
       "audioEn": "audio/prince-on-stage/p11-en.mp3",
+      "audioZh": "audio/prince-on-stage/p11-zh.mp3",
       "phrase": "Oh no! Rat grabs the prince and starts a fast race!",
       "phraseZh": "糟了！拉特一把抱走王子木偶，跑起一场大追逐！"
     },
@@ -373,6 +384,7 @@
       ],
       "image": "images/prince-on-stage/p12.webp",
       "audioEn": "audio/prince-on-stage/p12-en.mp3",
+      "audioZh": "audio/prince-on-stage/p12-zh.mp3",
       "phrase": "\"Give it back, Rat!\" shouts Ben. What a wild race!",
       "phraseZh": "“快还回来，拉特！”本大喊。好一场热闹的追逐赛！"
     },
@@ -405,6 +417,7 @@
       ],
       "image": "images/prince-on-stage/p13.webp",
       "audioEn": "audio/prince-on-stage/p13-en.mp3",
+      "audioZh": "audio/prince-on-stage/p13-zh.mp3",
       "phrase": "Rat runs between the rice bowl and the juice jug!",
       "phraseZh": "拉特从米饭碗和果汁壶之间飞快穿过！"
     },
@@ -437,6 +450,7 @@
       ],
       "image": "images/prince-on-stage/p14.webp",
       "audioEn": "audio/prince-on-stage/p14-en.mp3",
+      "audioZh": "audio/prince-on-stage/p14-zh.mp3",
       "phrase": "Plop! Cold ice drops right on Rat's funny face!",
       "phraseZh": "啪嗒！一块冰凉的小冰块正好掉在拉特滑稽的脸上！"
     },
@@ -469,6 +483,7 @@
       ],
       "image": "images/prince-on-stage/p15.webp",
       "audioEn": "audio/prince-on-stage/p15-en.mp3",
+      "audioZh": "audio/prince-on-stage/p15-zh.mp3",
       "phrase": "Brr! Rat hops straight into a huge prop cage!",
       "phraseZh": "好冷呀！拉特一跳直接蹦进了一个巨大的道具笼子里！"
     },
@@ -501,6 +516,7 @@
       ],
       "image": "images/prince-on-stage/p16.webp",
       "audioEn": "audio/prince-on-stage/p16-en.mp3",
+      "audioZh": "audio/prince-on-stage/p16-zh.mp3",
       "phrase": "\"Help! I have no space in this cage!\" squeaks Rat.",
       "phraseZh": "“救命呀！我在这笼子里没有空间啦！”拉特吱吱叫。"
     },
@@ -533,6 +549,7 @@
       ],
       "image": "images/prince-on-stage/p17.webp",
       "audioEn": "audio/prince-on-stage/p17-en.mp3",
+      "audioZh": "audio/prince-on-stage/p17-zh.mp3",
       "phrase": "The two mice squeeze between the bars of the cage!",
       "phraseZh": "两只小老鼠从笼子栏杆之间钻进去安慰他！"
     },
@@ -565,6 +582,7 @@
       ],
       "image": "images/prince-on-stage/p18.webp",
       "audioEn": "audio/prince-on-stage/p18-en.mp3",
+      "audioZh": "audio/prince-on-stage/p18-zh.mp3",
       "phrase": "Mia opens the cage. \"There is space for you, Rat!\"",
       "phraseZh": "米娅打开笼门。“舞台上有给你的空间哦，拉特！”"
     },
@@ -591,6 +609,7 @@
       ],
       "image": "images/prince-on-stage/p19.webp",
       "audioEn": "audio/prince-on-stage/p19-en.mp3",
+      "audioZh": "audio/prince-on-stage/p19-zh.mp3",
       "phrase": "\"You can live in our story! Turn the page!\" smiles Mia.",
       "phraseZh": "“你可以住进我们的故事里！翻开下一页吧！”米娅笑着说。"
     },
@@ -623,6 +642,7 @@
       ],
       "image": "images/prince-on-stage/p20.webp",
       "audioEn": "audio/prince-on-stage/p20-en.mp3",
+      "audioZh": "audio/prince-on-stage/p20-zh.mp3",
       "phrase": "Rat grins! He holds the prince in front of the page.",
       "phraseZh": "拉特咧嘴大笑！他把小王子木偶举在故事书页前。"
     },
@@ -661,6 +681,7 @@
       ],
       "image": "images/prince-on-stage/p21.webp",
       "audioEn": "audio/prince-on-stage/p21-en.mp3",
+      "audioZh": "audio/prince-on-stage/p21-zh.mp3",
       "phrase": "Behind the stage, Ben claps. Now the prince dances!",
       "phraseZh": "本在舞台后面拍手打节拍。现在小王子跳起舞啦！"
     },
@@ -693,6 +714,7 @@
       ],
       "image": "images/prince-on-stage/p22.webp",
       "audioEn": "audio/prince-on-stage/p22-en.mp3",
+      "audioZh": "audio/prince-on-stage/p22-zh.mp3",
       "phrase": "The two mice dance happily between Mia and Cat!",
       "phraseZh": "两只小老鼠在米娅和橘猫之间开心地跳起舞来！"
     },
@@ -737,6 +759,7 @@
       ],
       "image": "images/prince-on-stage/p23.webp",
       "audioEn": "audio/prince-on-stage/p23-en.mp3",
+      "audioZh": "audio/prince-on-stage/p23-zh.mp3",
       "phrase": "They share warm rice, cold juice, and an orange slice!",
       "phraseZh": "大家一起分享热米饭、冰果汁还有甜甜的橙子片！"
     },
@@ -769,6 +792,7 @@
       ],
       "image": "images/prince-on-stage/p24.webp",
       "audioEn": "audio/prince-on-stage/p24-en.mp3",
+      "audioZh": "audio/prince-on-stage/p24-zh.mp3",
       "phrase": "\"Those are our stars!\" cheers Cat. Every face has a huge smile!",
       "phraseZh": "“那些都是我们的大明星！”橘猫欢呼。每张脸上都挂着大大的笑容！"
     }

@@ -50,6 +50,7 @@ export function pageWarmUrls(page: StoryPage): string[] {
   const urls = [
     mediaUrl(page.image),
     mediaUrl(page.audioEn),
+    mediaUrl(page.audioZh),
     timingsRel ? mediaUrl(timingsRel) : '',
   ]
   for (const item of page.learnItems ?? []) {

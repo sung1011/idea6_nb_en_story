@@ -39,6 +39,7 @@
       ],
       "image": "images/snow-fox-express/p01.webp",
       "audioEn": "audio/snow-fox-express/p01-en.mp3",
+      "audioZh": "audio/snow-fox-express/p01-zh.mp3",
       "phrase": "Silver winter frost sparkles over the high snowy peak on Star Island!",
       "phraseZh": "银白色的冬日寒霜在星词岛高高的雪峰上闪闪发光！"
     },
@@ -71,6 +72,7 @@
       ],
       "image": "images/snow-fox-express/p02.webp",
       "audioEn": "audio/snow-fox-express/p02-en.mp3",
+      "audioZh": "audio/snow-fox-express/p02-zh.mp3",
       "phrase": "Blink! A warm red beacon flashes from the snowed-in mountain cabin!",
       "phraseZh": "一闪！山顶被大雪围住的木屋亮起了温暖的红色信标！"
     },
@@ -97,6 +99,7 @@
       ],
       "image": "images/snow-fox-express/p03.webp",
       "audioEn": "audio/snow-fox-express/p03-en.mp3",
+      "audioZh": "audio/snow-fox-express/p03-zh.mp3",
       "phrase": "\"If snow blocks the road, we should bring warm soup!\" says Nurse Lily.",
       "phraseZh": "“如果大雪封了路，我们应该送些热汤上去！”莉莉护士说。"
     },
@@ -129,6 +132,7 @@
       ],
       "image": "images/snow-fox-express/p04.webp",
       "audioEn": "audio/snow-fox-express/p04-en.mp3",
+      "audioZh": "audio/snow-fox-express/p04-zh.mp3",
       "phrase": "Mia pours steaming vegetable soup into a shiny red thermos flask.",
       "phraseZh": "米娅把热气腾腾的蔬菜浓汤倒进闪亮的红色保温瓶里。"
     },
@@ -161,6 +165,7 @@
       ],
       "image": "images/snow-fox-express/p05.webp",
       "audioEn": "audio/snow-fox-express/p05-en.mp3",
+      "audioZh": "audio/snow-fox-express/p05-zh.mp3",
       "phrase": "\"If it freezes outside, you should wear a warm scarf and mittens!\"",
       "phraseZh": "“如果外面结冰了，你应该戴上暖和的围巾和连指手套！”"
     },
@@ -193,6 +198,7 @@
       ],
       "image": "images/snow-fox-express/p06.webp",
       "audioEn": "audio/snow-fox-express/p06-en.mp3",
+      "audioZh": "audio/snow-fox-express/p06-zh.mp3",
       "phrase": "Red Tip packs a soft plaid blanket and a sturdy snow shovel.",
       "phraseZh": "红尾狐装好一条柔软的格纹毛毯和一把结实的雪铲。"
     },
@@ -219,6 +225,7 @@
       ],
       "image": "images/snow-fox-express/p07.webp",
       "audioEn": "audio/snow-fox-express/p07-en.mp3",
+      "audioZh": "audio/snow-fox-express/p07-zh.mp3",
       "phrase": "They board the cozy mountain cable car glowing warmly above the pines!",
       "phraseZh": "他们登上高悬在松林上方、透着暖光的舒适高山缆车！"
     },
@@ -251,6 +258,7 @@
       ],
       "image": "images/snow-fox-express/p08.webp",
       "audioEn": "audio/snow-fox-express/p08-en.mp3",
+      "audioZh": "audio/snow-fox-express/p08-zh.mp3",
       "phrase": "Smoothly along the steel cable, they glide high over a blue glacier!",
       "phraseZh": "沿着钢缆平稳前行，他们从湛蓝的冰川上方高高滑过！"
     },
@@ -277,6 +285,7 @@
       ],
       "image": "images/snow-fox-express/p09.webp",
       "audioEn": "audio/snow-fox-express/p09-en.mp3",
+      "audioZh": "audio/snow-fox-express/p09-zh.mp3",
       "phrase": "At the snow ridge, a fluffy white snow fox named Tundra pulls a sled!",
       "phraseZh": "在雪岭车站，一只名叫苔原的毛茸茸白雪狐拉着一台木雪橇！"
     },
@@ -309,6 +318,7 @@
       ],
       "image": "images/snow-fox-express/p10.webp",
       "audioEn": "audio/snow-fox-express/p10-en.mp3",
+      "audioZh": "audio/snow-fox-express/p10-zh.mp3",
       "phrase": "Tundra wears a sky-blue scarf and grins! \"Hop onto my sled!\"",
       "phraseZh": "苔原系着一条天蓝围巾咧嘴笑起来！“快跳上我的雪橇吧！”"
     },
@@ -341,6 +351,7 @@
       ],
       "image": "images/snow-fox-express/p11.webp",
       "audioEn": "audio/snow-fox-express/p11-en.mp3",
+      "audioZh": "audio/snow-fox-express/p11-zh.mp3",
       "phrase": "Whoosh! The wooden sled zips past sparkling trees hung with clear icicles!",
       "phraseZh": "呼呼！木雪橇嗖地掠过挂满晶莹冰柱的闪亮松树！"
     },
@@ -367,6 +378,7 @@
       ],
       "image": "images/snow-fox-express/p12.webp",
       "audioEn": "audio/snow-fox-express/p12-en.mp3",
+      "audioZh": "audio/snow-fox-express/p12-zh.mp3",
       "phrase": "\"We should not go too close to tall icicles!\" warns Nurse Lily gently.",
       "phraseZh": "“我们不应该离高高的冰柱太近！”莉莉护士温柔提醒。"
     },
@@ -399,6 +411,7 @@
       ],
       "image": "images/snow-fox-express/p13.webp",
       "audioEn": "audio/snow-fox-express/p13-en.mp3",
+      "audioZh": "audio/snow-fox-express/p13-zh.mp3",
       "phrase": "Oh no! Deep white snowdrift blocks the narrow trail to the peak cabin!",
       "phraseZh": "糟了！厚厚的白雪堆挡住了通往山顶木屋的窄雪道！"
     },
@@ -431,6 +444,7 @@
       ],
       "image": "images/snow-fox-express/p14.webp",
       "audioEn": "audio/snow-fox-express/p14-en.mp3",
+      "audioZh": "audio/snow-fox-express/p14-zh.mp3",
       "phrase": "The sled runners sink in thick frost—they cannot glide any farther!",
       "phraseZh": "雪橇滑板陷进了厚厚的霜雪里——再也滑不动啦！"
     },
@@ -457,6 +471,7 @@
       ],
       "image": "images/snow-fox-express/p15.webp",
       "audioEn": "audio/snow-fox-express/p15-en.mp3",
+      "audioZh": "audio/snow-fox-express/p15-zh.mp3",
       "phrase": "\"If we dig together, we will clear it fast!\" Mia grabs the shovel.",
       "phraseZh": "“如果我们一起挖，很快就能清出路来！”米娅抓起雪铲。"
     },
@@ -483,6 +498,7 @@
       ],
       "image": "images/snow-fox-express/p16.webp",
       "audioEn": "audio/snow-fox-express/p16-en.mp3",
+      "audioZh": "audio/snow-fox-express/p16-zh.mp3",
       "phrase": "Scoop, toss! Mia's cozy mittens stay warm as she digs beside Red Tip!",
       "phraseZh": "一铲一抛！米娅和红尾狐并肩铲雪，暖暖的连指手套一点不冷！"
     },
@@ -509,6 +525,7 @@
       ],
       "image": "images/snow-fox-express/p17.webp",
       "audioEn": "audio/snow-fox-express/p17-en.mp3",
+      "audioZh": "audio/snow-fox-express/p17-zh.mp3",
       "phrase": "Tundra sniffs a flat firm path around the glacier edge—way to go!",
       "phraseZh": "小雪狐苔原在冰川边缘嗅出一条平整结实的小道——太棒啦！"
     },
@@ -541,6 +558,7 @@
       ],
       "image": "images/snow-fox-express/p18.webp",
       "audioEn": "audio/snow-fox-express/p18-en.mp3",
+      "audioZh": "audio/snow-fox-express/p18-zh.mp3",
       "phrase": "Soon the glowing red beacon shines right above the cozy wooden cabin!",
       "phraseZh": "很快，发光的红信标就在温馨的木屋正上方闪耀啦！"
     },
@@ -567,6 +585,7 @@
       ],
       "image": "images/snow-fox-express/p19.webp",
       "audioEn": "audio/snow-fox-express/p19-en.mp3",
+      "audioZh": "audio/snow-fox-express/p19-zh.mp3",
       "phrase": "Knock, knock! Grandpa Watcher opens the cabin door with a huge smile!",
       "phraseZh": "咚咚咚！守望老爷爷推开木屋门，露出了灿烂的笑容！"
     },
@@ -599,6 +618,7 @@
       ],
       "image": "images/snow-fox-express/p20.webp",
       "audioEn": "audio/snow-fox-express/p20-en.mp3",
+      "audioZh": "audio/snow-fox-express/p20-zh.mp3",
       "phrase": "Mia unscrews the red thermos and pours hot soup into steaming bowls!",
       "phraseZh": "米娅拧开红保温瓶，把滚烫的浓汤倒进冒热气的碗里！"
     },
@@ -625,6 +645,7 @@
       ],
       "image": "images/snow-fox-express/p21.webp",
       "audioEn": "audio/snow-fox-express/p21-en.mp3",
+      "audioZh": "audio/snow-fox-express/p21-zh.mp3",
       "phrase": "Nurse Lily wraps the soft plaid blanket around everyone by the warm fire.",
       "phraseZh": "莉莉护士在暖融融的炉火旁把柔软的格纹毛毯披在大家肩上。"
     },
@@ -657,6 +678,7 @@
       ],
       "image": "images/snow-fox-express/p22.webp",
       "audioEn": "audio/snow-fox-express/p22-en.mp3",
+      "audioZh": "audio/snow-fox-express/p22-zh.mp3",
       "phrase": "\"Look outside!\" gasps Tundra. Ribbons of green aurora dance over the peak!",
       "phraseZh": "“快看窗外！”苔原惊叹。翠绿色的极光丝带在雪峰上空起舞！"
     },
@@ -683,6 +705,7 @@
       ],
       "image": "images/snow-fox-express/p23.webp",
       "audioEn": "audio/snow-fox-express/p23-en.mp3",
+      "audioZh": "audio/snow-fox-express/p23-zh.mp3",
       "phrase": "Under the shimmering aurora, Red Tip and Tundra play softly in the snow!",
       "phraseZh": "在闪耀的极光下，红尾狐和白雪狐在雪地里轻快地嬉戏！"
     },
@@ -709,6 +732,7 @@
       ],
       "image": "images/snow-fox-express/p24.webp",
       "audioEn": "audio/snow-fox-express/p24-en.mp3",
+      "audioZh": "audio/snow-fox-express/p24-zh.mp3",
       "phrase": "If winter snow falls again, the Snow Fox sled Express is always ready!",
       "phraseZh": "如果冬雪再次飘落，雪狐特快雪橇随时整装待发！"
     }

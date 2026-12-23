@@ -3,7 +3,7 @@ import hashes from 'virtual:media-manifest'
 import type { StoryPage } from '@/types/story'
 import { asWordCues, followWordAt, type WordCue } from '@/utils/followCue'
 import { mediaUrl } from '@/utils/mediaUrl'
-import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
+import { pickBestZhVoice, resetSystemTts, speakSystemTts, zhClipHash } from '@/utils/systemTts'
 import { useVoiceSpeed } from '@/composables/useVoiceSpeed'
 
 export type SpeechLang = 'en' | 'zh'
@@ -147,8 +147,10 @@ function systemSpeak(
   const utter = new SpeechSynthesisUtterance(text)
   if (lang === 'zh') {
     utter.lang = 'zh-CN'
-    utter.rate = 1
+    utter.rate = 0.96
     utter.pitch = 1
+    const zhVoice = pickBestZhVoice()
+    if (zhVoice) utter.voice = zhVoice
   } else if (device) {
     utter.lang = 'en-US'
     utter.rate = Math.max(MIN_SPEECH_RATE, rate)
@@ -295,6 +297,27 @@ export function usePageSpeech(page: Ref<StoryPage | undefined>) {
     playingPhrase.value = null
   }
 
+  function zhClipAudioSrc(text: string): string {
+    const clean = plainSpeakText(text)
+    if (!clean) return ''
+    const rel = `audio/zh-clips/${zhClipHash(clean)}.mp3`
+    return hashes[rel] ? mediaUrl(rel) : ''
+  }
+
+  function speakZhText(
+    spokenZh: string,
+    token: number,
+    onDone: () => void,
+    options: PlayOptions = {},
+  ) {
+    const src = zhClipAudioSrc(spokenZh)
+    if (src) {
+      playFile(src, spokenZh, 'zh', token, onDone, 1, options)
+      return
+    }
+    systemSpeak(spokenZh, 'zh', token, onDone, 1, true)
+  }
+
   function playLine(lang: SpeechLang, options: PlayOptions = {}) {
     const current = page.value
     if (!current) return
@@ -320,6 +343,19 @@ export function usePageSpeech(page: Ref<StoryPage | undefined>) {
       clearPlaying(token)
     }
     if (lang === 'zh') {
+      const zhFile = String(current.audioZh || '').trim()
+      if (zhFile) {
+        playFile(mediaUrl(zhFile), text, 'zh', token, done, 1, {
+          ...options,
+          onBlocked: blocked,
+          onSilentFail: skip,
+        })
+        return
+      }
+      if (options.silent) {
+        skip()
+        return
+      }
       systemSpeak(text, 'zh', token, done, 1, true)
       return
     }
@@ -400,7 +436,7 @@ export function usePageSpeech(page: Ref<StoryPage | undefined>) {
         phraseGapTimer = 0
         if (seq !== token) return
         playingLang.value = 'zh'
-        systemSpeak(spokenZh, 'zh', token, done, 1, true)
+        speakZhText(spokenZh, token, done)
       }, PHRASE_GAP_MS)
     }
     const src = wordAudioSrc(spokenEn)
@@ -422,6 +458,10 @@ export function usePageSpeech(page: Ref<StoryPage | undefined>) {
     followIndex.value = null
     playingPhrase.value = null
     const done = () => clearPlaying(token)
+    if (lang === 'zh') {
+      speakZhText(spoken, token, done)
+      return
+    }
     systemSpeak(spoken, lang, token, done, 1, true)
   }
 
@@ -467,7 +507,7 @@ export function usePageSpeech(page: Ref<StoryPage | undefined>) {
       phraseGapTimer = window.setTimeout(() => {
         phraseGapTimer = 0
         if (seq !== token) return
-        systemSpeak(spokenZh, 'zh', token, done, 1, true)
+        speakZhText(spokenZh, token, done)
       }, PHRASE_GAP_MS)
     }
     const src = phraseAudioSrc(spokenEn)

@@ -33,6 +33,7 @@
       ],
       "image": "images/a-lot-of-dots/p01.webp",
       "audioEn": "audio/a-lot-of-dots/p01-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p01-zh.mp3",
       "phrase": "runs up",
       "phraseZh": "跑上去"
     },
@@ -59,6 +60,7 @@
       ],
       "image": "images/a-lot-of-dots/p02.webp",
       "audioEn": "audio/a-lot-of-dots/p02-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p02-zh.mp3",
       "phrase": "the gold cup",
       "phraseZh": "金奖杯"
     },
@@ -97,6 +99,7 @@
       ],
       "image": "images/a-lot-of-dots/p03.webp",
       "audioEn": "audio/a-lot-of-dots/p03-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p03-zh.mp3",
       "phrase": "yellow wig",
       "phraseZh": "黄色假发"
     },
@@ -135,6 +138,7 @@
       ],
       "image": "images/a-lot-of-dots/p04.webp",
       "audioEn": "audio/a-lot-of-dots/p04-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p04-zh.mp3",
       "phrase": "a lot of pens",
       "phraseZh": "好多彩笔"
     },
@@ -161,6 +165,7 @@
       ],
       "image": "images/a-lot-of-dots/p05.webp",
       "audioEn": "audio/a-lot-of-dots/p05-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p05-zh.mp3",
       "phrase": "on Mia's table",
       "phraseZh": "在米娅的桌子上"
     },
@@ -199,6 +204,7 @@
       ],
       "image": "images/a-lot-of-dots/p06.webp",
       "audioEn": "audio/a-lot-of-dots/p06-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p06-zh.mp3",
       "phrase": "holds up her pad",
       "phraseZh": "举起她的画本"
     },
@@ -231,6 +237,7 @@
       ],
       "image": "images/a-lot-of-dots/p07.webp",
       "audioEn": "audio/a-lot-of-dots/p07-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p07-zh.mp3",
       "phrase": "Pup jumps!",
       "phraseZh": "小狗扑过去！"
     },
@@ -263,6 +270,7 @@
       ],
       "image": "images/a-lot-of-dots/p08.webp",
       "audioEn": "audio/a-lot-of-dots/p08-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p08-zh.mp3",
       "phrase": "Oh no!",
       "phraseZh": "糟了！"
     },
@@ -281,6 +289,7 @@
       "learnItems": [],
       "image": "images/a-lot-of-dots/p09.webp",
       "audioEn": "audio/a-lot-of-dots/p09-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p09-zh.mp3",
       "phrase": "a lot of dots",
       "phraseZh": "好多点点"
     },
@@ -307,6 +316,7 @@
       ],
       "image": "images/a-lot-of-dots/p10.webp",
       "audioEn": "audio/a-lot-of-dots/p10-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p10-zh.mp3",
       "phrase": "not a lot of time",
       "phraseZh": "时间不多了"
     },
@@ -339,6 +349,7 @@
       ],
       "image": "images/a-lot-of-dots/p11.webp",
       "audioEn": "audio/a-lot-of-dots/p11-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p11-zh.mp3",
       "phrase": "All the pens are out",
       "phraseZh": "所有彩笔都倒出来"
     },
@@ -372,6 +383,7 @@
       ],
       "image": "images/a-lot-of-dots/p12.webp",
       "audioEn": "audio/a-lot-of-dots/p12-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p12-zh.mp3",
       "phrase": "The pin is out!",
       "phraseZh": "图钉掉了！"
     },
@@ -398,6 +410,7 @@
       ],
       "image": "images/a-lot-of-dots/p13.webp",
       "audioEn": "audio/a-lot-of-dots/p13-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p13-zh.mp3",
       "phrase": "a yellow cab",
       "phraseZh": "小黄出租车"
     },
@@ -416,6 +429,7 @@
       "learnItems": [],
       "image": "images/a-lot-of-dots/p14.webp",
       "audioEn": "audio/a-lot-of-dots/p14-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p14-zh.mp3",
       "phrase": "hop up",
       "phraseZh": "跳上去"
     },
@@ -455,6 +469,7 @@
       ],
       "image": "images/a-lot-of-dots/p15.webp",
       "audioEn": "audio/a-lot-of-dots/p15-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p15-zh.mp3",
       "phrase": "Get the twig, Pup!",
       "phraseZh": "小狗，拿树枝！"
     },
@@ -494,6 +509,7 @@
       ],
       "image": "images/a-lot-of-dots/p16.webp",
       "audioEn": "audio/a-lot-of-dots/p16-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p16-zh.mp3",
       "phrase": "with a twig",
       "phraseZh": "用小树枝"
     },
@@ -521,6 +537,7 @@
       ],
       "image": "images/a-lot-of-dots/p17.webp",
       "audioEn": "audio/a-lot-of-dots/p17-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p17-zh.mp3",
       "phrase": "A lot of rocks!",
       "phraseZh": "好多好多石头！"
     },
@@ -554,6 +571,7 @@
       ],
       "image": "images/a-lot-of-dots/p18.webp",
       "audioEn": "audio/a-lot-of-dots/p18-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p18-zh.mp3",
       "phrase": "More dots!",
       "phraseZh": "再多点点！"
     },
@@ -592,6 +610,7 @@
       ],
       "image": "images/a-lot-of-dots/p19.webp",
       "audioEn": "audio/a-lot-of-dots/p19-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p19-zh.mp3",
       "phrase": "pats paint",
       "phraseZh": "拍上颜料"
     },
@@ -624,6 +643,7 @@
       ],
       "image": "images/a-lot-of-dots/p20.webp",
       "audioEn": "audio/a-lot-of-dots/p20-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p20-zh.mp3",
       "phrase": "red sock",
       "phraseZh": "红袜子"
     },
@@ -650,6 +670,7 @@
       ],
       "image": "images/a-lot-of-dots/p21.webp",
       "audioEn": "audio/a-lot-of-dots/p21-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p21-zh.mp3",
       "phrase": "Time is up",
       "phraseZh": "时间到了"
     },
@@ -681,6 +702,7 @@
       ],
       "image": "images/a-lot-of-dots/p22.webp",
       "audioEn": "audio/a-lot-of-dots/p22-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p22-zh.mp3",
       "phrase": "Is it a pup?",
       "phraseZh": "是小狗？"
     },
@@ -713,6 +735,7 @@
       ],
       "image": "images/a-lot-of-dots/p23.webp",
       "audioEn": "audio/a-lot-of-dots/p23-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p23-zh.mp3",
       "phrase": "the gold cup",
       "phraseZh": "金奖杯"
     },
@@ -739,6 +762,7 @@
       ],
       "image": "images/a-lot-of-dots/p24.webp",
       "audioEn": "audio/a-lot-of-dots/p24-en.mp3",
+      "audioZh": "audio/a-lot-of-dots/p24-zh.mp3",
       "phrase": "All the figs are out",
       "phraseZh": "无花果全倒出来了"
     }

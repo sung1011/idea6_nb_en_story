@@ -172,7 +172,7 @@ export default defineConfig({
               cacheName: 'story-audio-cache-first-v0.6.28',
               rangeRequests: true,
               expiration: {
-                maxEntries: 1000,
+                maxEntries: 3000,
                 maxAgeSeconds: 60 * 60 * 24 * 30,
               },
               cacheableResponse: {

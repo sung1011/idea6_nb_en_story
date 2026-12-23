@@ -39,6 +39,7 @@
       ],
       "image": "images/shadow-puppet-theater/p01.webp",
       "audioEn": "audio/shadow-puppet-theater/p01-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p01-zh.mp3",
       "phrase": "Boom! Loud summer thunder rolled across the dark rainy storm sky!",
       "phraseZh": "轰隆！响亮的夏日雷声滚过漆黑多雨的暴风雨夜空！"
     },
@@ -65,6 +66,7 @@
       ],
       "image": "images/shadow-puppet-theater/p02.webp",
       "audioEn": "audio/shadow-puppet-theater/p02-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p02-zh.mp3",
       "phrase": "Flicker—pop! The cottage lights went out during the big storm!",
       "phraseZh": "闪了一闪——啪！大暴风雨让小屋的电灯全灭啦！"
     },
@@ -91,6 +93,7 @@
       ],
       "image": "images/shadow-puppet-theater/p03.webp",
       "audioEn": "audio/shadow-puppet-theater/p03-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p03-zh.mp3",
       "phrase": "\"Oh no! The movie night might be over!\" sighed Mia on her soft pillow.",
       "phraseZh": "“糟了！电影夜可能泡汤了！”米娅靠在软抱枕上叹气。"
     },
@@ -123,6 +126,7 @@
       ],
       "image": "images/shadow-puppet-theater/p04.webp",
       "audioEn": "audio/shadow-puppet-theater/p04-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p04-zh.mp3",
       "phrase": "Dad lit a safe glass candle jar that filled the room with warm magic!",
       "phraseZh": "爸爸点亮一只安全的玻璃蜡烛罐，温暖的魔力光辉洒满客厅！"
     },
@@ -155,6 +159,7 @@
       ],
       "image": "images/shadow-puppet-theater/p05.webp",
       "audioEn": "audio/shadow-puppet-theater/p05-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p05-zh.mp3",
       "phrase": "Suddenly, tuxedo kitten Shadow stepped in front of the glowing candle!",
       "phraseZh": "突然，燕尾服小猫影子走到发光的蜡烛前面！"
     },
@@ -181,6 +186,7 @@
       ],
       "image": "images/shadow-puppet-theater/p06.webp",
       "audioEn": "audio/shadow-puppet-theater/p06-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p06-zh.mp3",
       "phrase": "Whoa! A giant fuzzy kitten shape danced across the cottage wall!",
       "phraseZh": "哇！一只巨大的毛茸茸小猫剪影在小屋墙上跳起舞来！"
     },
@@ -207,6 +213,7 @@
       ],
       "image": "images/shadow-puppet-theater/p07.webp",
       "audioEn": "audio/shadow-puppet-theater/p07-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p07-zh.mp3",
       "phrase": "\"Wait! We may make our own shadow puppet show!\" cheered Mia!",
       "phraseZh": "“等等！我们也许可以自己办一场皮影木偶戏！”米娅欢呼！"
     },
@@ -239,6 +246,7 @@
       ],
       "image": "images/shadow-puppet-theater/p08.webp",
       "audioEn": "audio/shadow-puppet-theater/p08-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p08-zh.mp3",
       "phrase": "Mom hung a clean white sheet between two chairs as a glowing screen!",
       "phraseZh": "妈妈在两把椅子之间挂起一条洁白床单当发光幕布！"
     },
@@ -271,6 +279,7 @@
       ],
       "image": "images/shadow-puppet-theater/p09.webp",
       "audioEn": "audio/shadow-puppet-theater/p09-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p09-zh.mp3",
       "phrase": "Dad draped two cozy red blankets beside the screen like a real curtain!",
       "phraseZh": "爸爸在幕布两侧垂挂两条温馨红毯子，就像真正的剧场帷幕！"
     },
@@ -309,6 +318,7 @@
       ],
       "image": "images/shadow-puppet-theater/p10.webp",
       "audioEn": "audio/shadow-puppet-theater/p10-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p10-zh.mp3",
       "phrase": "Mia drew a playful paper dragon puppet and a starry paper mask!",
       "phraseZh": "米娅剪出一只爱玩的纸喷火龙皮影和一个星形纸面具！"
     },
@@ -341,6 +351,7 @@
       ],
       "image": "images/shadow-puppet-theater/p11.webp",
       "audioEn": "audio/shadow-puppet-theater/p11-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p11-zh.mp3",
       "phrase": "Together they planned a funny little script for Lamb and the dragon!",
       "phraseZh": "大家一起为小羊羔和喷火龙编排了一段搞笑小剧本！"
     },
@@ -373,6 +384,7 @@
       ],
       "image": "images/shadow-puppet-theater/p12.webp",
       "audioEn": "audio/shadow-puppet-theater/p12-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p12-zh.mp3",
       "phrase": "Lamb sat proudly on a fluffy pillow while Mom opened the red curtain!",
       "phraseZh": "小羊羔神气地坐在蓬松抱枕上，妈妈缓缓拉开了红帷幕！"
     },
@@ -411,6 +423,7 @@
       ],
       "image": "images/shadow-puppet-theater/p13.webp",
       "audioEn": "audio/shadow-puppet-theater/p13-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p13-zh.mp3",
       "phrase": "Behind the bright sheet, Mia lifted the friendly dragon near the candle!",
       "phraseZh": "在明亮的白床单后面，米娅把友善的喷火龙举到烛光旁！"
     },
@@ -437,6 +450,7 @@
       ],
       "image": "images/shadow-puppet-theater/p14.webp",
       "audioEn": "audio/shadow-puppet-theater/p14-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p14-zh.mp3",
       "phrase": "\"A shy dragon might look scary, yet he only wants a friend!\" read Dad.",
       "phraseZh": "“害羞的小龙也许看起来吓人，其实他只是想交朋友！”爸爸念着台词。"
     },
@@ -469,6 +483,7 @@
       ],
       "image": "images/shadow-puppet-theater/p15.webp",
       "audioEn": "audio/shadow-puppet-theater/p15-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p15-zh.mp3",
       "phrase": "On the glowing screen, the giant dragon puppet bowed softly to little Lamb!",
       "phraseZh": "在发光的幕布上，巨大的喷火龙皮影温柔地向小羊鞠了一躬！"
     },
@@ -501,6 +516,7 @@
       ],
       "image": "images/shadow-puppet-theater/p16.webp",
       "audioEn": "audio/shadow-puppet-theater/p16-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p16-zh.mp3",
       "phrase": "Outside, thunder rumbled—just like real theater magic sound effects!",
       "phraseZh": "窗外雷声隆隆响起——听起来就像真正的剧场魔力音效！"
     },
@@ -533,6 +549,7 @@
       ],
       "image": "images/shadow-puppet-theater/p17.webp",
       "audioEn": "audio/shadow-puppet-theater/p17-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p17-zh.mp3",
       "phrase": "Wait! Playful kitten Shadow leaped right behind the sheet after the stick!",
       "phraseZh": "等等！爱玩的小猫影子为了追木棍，一跃跳进了白床单后面！"
     },
@@ -571,6 +588,7 @@
       ],
       "image": "images/shadow-puppet-theater/p18.webp",
       "audioEn": "audio/shadow-puppet-theater/p18-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p18-zh.mp3",
       "phrase": "On the screen appeared a giant silly kitten chasing the flying dragon!",
       "phraseZh": "幕布上顿时出现了一只滑稽的巨型小猫在追飞翔的喷火龙！"
     },
@@ -603,6 +621,7 @@
       ],
       "image": "images/shadow-puppet-theater/p19.webp",
       "audioEn": "audio/shadow-puppet-theater/p19-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p19-zh.mp3",
       "phrase": "Mia laughed and changed the script! \"The brave Moon Kitten saves the day!\"",
       "phraseZh": "米娅大笑着顺势改了剧本！“勇敢的月亮小猫来救场啦！”"
     },
@@ -635,6 +654,7 @@
       ],
       "image": "images/shadow-puppet-theater/p20.webp",
       "audioEn": "audio/shadow-puppet-theater/p20-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p20-zh.mp3",
       "phrase": "Mia wore her star mask as the puppet dragon and kitten danced together!",
       "phraseZh": "米娅戴上星星面具，让皮影龙和小猫在幕布上一起欢快起舞！"
     },
@@ -661,6 +681,7 @@
       ],
       "image": "images/shadow-puppet-theater/p21.webp",
       "audioEn": "audio/shadow-puppet-theater/p21-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p21-zh.mp3",
       "phrase": "Clap, clap, clap! Warm applause filled the cozy cottage! \"Bravo!\"",
       "phraseZh": "啪啪啪！热烈的掌声充满了温馨小屋！“太精彩啦！”"
     },
@@ -694,6 +715,7 @@
       ],
       "image": "images/shadow-puppet-theater/p22.webp",
       "audioEn": "audio/shadow-puppet-theater/p22-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p22-zh.mp3",
       "phrase": "\"Encore, encore!\" bleated Lamb, bouncing happily on the soft pillow!",
       "phraseZh": "“再来一个！再来一个！”小羊羔在软抱枕上欢快蹦跳着咩咩叫！"
     },
@@ -720,6 +742,7 @@
       ],
       "image": "images/shadow-puppet-theater/p23.webp",
       "audioEn": "audio/shadow-puppet-theater/p23-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p23-zh.mp3",
       "phrase": "Click! The storm passed and the house lights turned back on brightly!",
       "phraseZh": "咔哒！暴风雨过去了，家里的电灯重新明亮地亮了起来！"
     },
@@ -752,6 +775,7 @@
       ],
       "image": "images/shadow-puppet-theater/p24.webp",
       "audioEn": "audio/shadow-puppet-theater/p24-en.mp3",
+      "audioZh": "audio/shadow-puppet-theater/p24-zh.mp3",
       "phrase": "\"May we keep the curtain up for one more encore?\" grinned everyone!",
       "phraseZh": "“我们可以留着帷幕再演一场安可秀吗？”大家全都咧嘴笑了！"
     }

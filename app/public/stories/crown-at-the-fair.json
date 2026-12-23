@@ -39,6 +39,7 @@
       ],
       "image": "images/crown-at-the-fair/p01.webp",
       "audioEn": "audio/crown-at-the-fair/p01-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p01-zh.mp3",
       "phrase": "White clouds float above Nan's cozy house. Today is fair day!",
       "phraseZh": "朵朵白云飘在奶奶温馨的小屋上空。今天是丰收节！"
     },
@@ -65,6 +66,7 @@
       ],
       "image": "images/crown-at-the-fair/p02.webp",
       "audioEn": "audio/crown-at-the-fair/p02-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p02-zh.mp3",
       "phrase": "There are sweet stalls and a shiny gold crown on display.",
       "phraseZh": "集市上有甜甜的小摊，还有一顶闪亮的金色皇冠在展示。"
     },
@@ -97,6 +99,7 @@
       ],
       "image": "images/crown-at-the-fair/p03.webp",
       "audioEn": "audio/crown-at-the-fair/p03-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p03-zh.mp3",
       "phrase": "Cap is baking warm bread. Pup lifts one happy paw!",
       "phraseZh": "帽帽正在烤热腾腾的面包。帕普开心地举起一只小爪子！"
     },
@@ -129,6 +132,7 @@
       ],
       "image": "images/crown-at-the-fair/p04.webp",
       "audioEn": "audio/crown-at-the-fair/p04-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p04-zh.mp3",
       "phrase": "Ben is a cheerful boy. He likes to draw fair signs.",
       "phraseZh": "本是个爱笑的男孩。他喜欢画集市招牌。"
     },
@@ -161,6 +165,7 @@
       ],
       "image": "images/crown-at-the-fair/p05.webp",
       "audioEn": "audio/crown-at-the-fair/p05-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p05-zh.mp3",
       "phrase": "Mia has a shiny coin. She buys a small wooden toy.",
       "phraseZh": "米娅有一枚闪亮的硬币。她买了一辆小木头玩具车。"
     },
@@ -199,6 +204,7 @@
       ],
       "image": "images/crown-at-the-fair/p06.webp",
       "audioEn": "audio/crown-at-the-fair/p06-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p06-zh.mp3",
       "phrase": "Next to the house, a gentle cow munches golden straw.",
       "phraseZh": "小屋旁边，一头温和的奶牛正嚼着金黄的稻草。"
     },
@@ -225,6 +231,7 @@
       ],
       "image": "images/crown-at-the-fair/p07.webp",
       "audioEn": "audio/crown-at-the-fair/p07-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p07-zh.mp3",
       "phrase": "There are bright flowers growing in the soft brown soil.",
       "phraseZh": "松软的棕色泥土里盛开着鲜艳的花朵。"
     },
@@ -257,6 +264,7 @@
       ],
       "image": "images/crown-at-the-fair/p08.webp",
       "audioEn": "audio/crown-at-the-fair/p08-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p08-zh.mp3",
       "phrase": "Nan smiles because Mia wears a bright feather on her head.",
       "phraseZh": "奶奶笑了，因为米娅头上插着一根漂亮的羽毛。"
     },
@@ -289,6 +297,7 @@
       ],
       "image": "images/crown-at-the-fair/p09.webp",
       "audioEn": "audio/crown-at-the-fair/p09-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p09-zh.mp3",
       "phrase": "Suddenly, a tiny mouse peeks out of the golden straw!",
       "phraseZh": "突然，一只小小老鼠从金黄的稻草堆里探出头来！"
     },
@@ -321,6 +330,7 @@
       ],
       "image": "images/crown-at-the-fair/p10.webp",
       "audioEn": "audio/crown-at-the-fair/p10-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p10-zh.mp3",
       "phrase": "The mouse is sniffing Cap's warm bread on the table.",
       "phraseZh": "小老鼠正在桌上嗅着帽帽刚烤好的热面包。"
     },
@@ -359,6 +369,7 @@
       ],
       "image": "images/crown-at-the-fair/p11.webp",
       "audioEn": "audio/crown-at-the-fair/p11-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p11-zh.mp3",
       "phrase": "Oops! The mouse bumps the gold crown into the soil!",
       "phraseZh": "哎呀！小老鼠不小心把金色皇冠碰进了泥土里！"
     },
@@ -397,6 +408,7 @@
       ],
       "image": "images/crown-at-the-fair/p12.webp",
       "audioEn": "audio/crown-at-the-fair/p12-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p12-zh.mp3",
       "phrase": "A breeze lifts the crown's feather up toward a white cloud!",
       "phraseZh": "一阵微风吹起皇冠上的羽毛，飘向了天上的白云！"
     },
@@ -429,6 +441,7 @@
       ],
       "image": "images/crown-at-the-fair/p13.webp",
       "audioEn": "audio/crown-at-the-fair/p13-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p13-zh.mp3",
       "phrase": "\"Oh no!\" says Mia. \"The crown has soil on it now!\"",
       "phraseZh": "“糟了！”米娅说。“皇冠上现在沾满泥土了！”"
     },
@@ -461,6 +474,7 @@
       ],
       "image": "images/crown-at-the-fair/p14.webp",
       "audioEn": "audio/crown-at-the-fair/p14-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p14-zh.mp3",
       "phrase": "\"We can fix it!\" says the boy. \"Where is the feather?\"",
       "phraseZh": "“我们能修好它！”男孩说。“羽毛去哪儿了？”"
     },
@@ -499,6 +513,7 @@
       ],
       "image": "images/crown-at-the-fair/p15.webp",
       "audioEn": "audio/crown-at-the-fair/p15-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p15-zh.mp3",
       "phrase": "Pup taps the cow's straw with his paw. Look right there!",
       "phraseZh": "帕普用爪子轻轻拍了拍奶牛的稻草。快看就在那儿！"
     },
@@ -531,6 +546,7 @@
       ],
       "image": "images/crown-at-the-fair/p16.webp",
       "audioEn": "audio/crown-at-the-fair/p16-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p16-zh.mp3",
       "phrase": "The bright feather landed safely beside the gentle cow!",
       "phraseZh": "那根漂亮的羽毛安稳地落在了温和的奶牛旁边！"
     },
@@ -569,6 +585,7 @@
       ],
       "image": "images/crown-at-the-fair/p17.webp",
       "audioEn": "audio/crown-at-the-fair/p17-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p17-zh.mp3",
       "phrase": "The shy mouse rolled a shiny coin to Pup's little toy.",
       "phraseZh": "害羞的小老鼠把一枚亮晶晶的硬币滚到帕普的小玩具车旁。"
     },
@@ -601,6 +618,7 @@
       ],
       "image": "images/crown-at-the-fair/p18.webp",
       "audioEn": "audio/crown-at-the-fair/p18-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p18-zh.mp3",
       "phrase": "Cap gave the mouse some bread because it wanted to help.",
       "phraseZh": "帽帽给了小老鼠一小块面包，因为它也想帮上忙。"
     },
@@ -639,6 +657,7 @@
       ],
       "image": "images/crown-at-the-fair/p19.webp",
       "audioEn": "audio/crown-at-the-fair/p19-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p19-zh.mp3",
       "phrase": "Mia cleaned the soil, and Ben added fresh straw and the feather.",
       "phraseZh": "米娅擦净泥土，本添上新鲜稻草并插回漂亮羽毛。"
     },
@@ -671,6 +690,7 @@
       ],
       "image": "images/crown-at-the-fair/p20.webp",
       "audioEn": "audio/crown-at-the-fair/p20-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p20-zh.mp3",
       "phrase": "Pup pulled the toy cart back to Nan's house with pride.",
       "phraseZh": "帕普骄傲地拉着小玩具车回到奶奶的小屋门前。"
     },
@@ -703,6 +723,7 @@
       ],
       "image": "images/crown-at-the-fair/p21.webp",
       "audioEn": "audio/crown-at-the-fair/p21-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p21-zh.mp3",
       "phrase": "Mia placed the sparkling crown right on Nan's head!",
       "phraseZh": "米娅把闪亮的丰收皇冠稳稳戴在奶奶头上！"
     },
@@ -729,6 +750,7 @@
       ],
       "image": "images/crown-at-the-fair/p22.webp",
       "audioEn": "audio/crown-at-the-fair/p22-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p22-zh.mp3",
       "phrase": "\"You are our queen because you love us!\" cheered the boy.",
       "phraseZh": "“你是我们的女王，因为你最爱我们啦！”男孩欢呼道。"
     },
@@ -767,6 +789,7 @@
       ],
       "image": "images/crown-at-the-fair/p23.webp",
       "audioEn": "audio/crown-at-the-fair/p23-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p23-zh.mp3",
       "phrase": "Ben likes drawing Nan, Cap, Pup, the cow, and the mouse.",
       "phraseZh": "本喜欢把奶奶、帽帽、帕普、奶牛和小老鼠都画下来。"
     },
@@ -799,6 +822,7 @@
       ],
       "image": "images/crown-at-the-fair/p24.webp",
       "audioEn": "audio/crown-at-the-fair/p24-en.mp3",
+      "audioZh": "audio/crown-at-the-fair/p24-zh.mp3",
       "phrase": "Everyone laughed under the sunny clouds! Pup waved his paw goodbye.",
       "phraseZh": "大家在晴朗的白云下开怀大笑！帕普挥着小爪子说再见。"
     }

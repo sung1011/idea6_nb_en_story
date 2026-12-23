@@ -40,7 +40,9 @@ export function storyIdFromMediaUrl(rawUrl: string): string | null {
     const pathname = rawUrl.includes('://') ? new URL(rawUrl).pathname : rawUrl.split('?')[0] ?? rawUrl
     const match = pathname.match(/\/(?:images|audio)\/([^/]+)\//)
     const bucket = match?.[1]
-    if (!bucket || bucket === 'phrases') return null
+    if (!bucket || bucket === 'phrases' || bucket === 'zh-clips' || bucket === 'island' || bucket === 'trophies') {
+      return null
+    }
     return bucket
   } catch {
     return null

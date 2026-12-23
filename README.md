@@ -72,7 +72,7 @@ python3 -m pip install edge-tts
 npm run gen-tts
 ```
 
-需要本机有 `ffmpeg`（脚本会压成单声道 24kHz / 40kbps）。强制全部重录加 `--force`：`npm run gen-tts -- --force`。生成后 JSON 的 `audioEn` 会写成 `audio/<story-id>/p01-en.mp3`。中文、单词和短句不生成 mp3，阅读器用系统 `speechSynthesis`（英文 `en-US`；中文只设 `lang=zh-CN`，不指定 voice，走设备默认中文声，rate 1 / pitch 1）。
+需要本机有 `ffmpeg`（脚本会压成单声道 24kHz）。强制全部重录加 `--force`：`npm run gen-tts -- --force`。英文页级朗读用 `en-US-AriaNeural`（`-15%`）写入 `audio/<story-id>/p01-en.mp3`；中文页级朗读、词卡中文释义与短句中文翻译用微软神经网络女声 `zh-CN-XiaoxiaoNeural`（`-8%`）预生成 `audio/<story-id>/p01-zh.mp3` 与 `audio/zh-clips/<hash>.mp3`（`npm run gen-zh-tts`），离线未缓存时自动择优回退至设备最自然的中文语音。
 
 英文慢读跟读时间轴（Edge TTS `WordBoundary`，写入 `audio/<story-id>/timings.json`）。若新合成的英文 mp3 时长与现有文件相差不超过 120ms 则保留旧文件：
 
@@ -91,12 +91,13 @@ node scripts/genEnTimings.mjs
 | `docs/characters.md` | 角色一致性规则、角色表与画图提示前缀 |
 | `docs/characters/` | Mia / Ben / Rat / Cub / Bug / Mom Leopard 角色参考图 |
 | `docs/story-schema.md` | 页字段说明（en / zh / pattern / phrase / image / audioEn 等） |
-| `app/scripts/parseStory.mjs` | Markdown → JSON（有画稿/英文 mp3 时写入 `image` / `audioEn`，并保留故事 JSON 里的 `phrase` / `phraseZh`） |
+| `app/scripts/parseStory.mjs` | Markdown → JSON（有画稿/中英文 mp3 时写入 `image` / `audioEn` / `audioZh`，并保留故事 JSON 里的 `phrase` / `phraseZh`） |
 | `app/scripts/mediaManifest.mjs` | 给 `images/`、`audio/`、`games/` 与 `models/` 算内容哈希，构建时打进 JS |
 | `app/scripts/blender/render_island_map.py` | Blender 4.0 Cycles 脚本：渲染 2.5D 软陶星词岛主岛地图（S1–S2 白昼/日落）并投影 20 个地标坐标 |
 | `app/scripts/blender/render_island_s3.py` | Blender 4.0 Cycles 脚本：渲染 2.5D 软陶星海秘境岛地图（S3 白昼/日落）并投影 9 个地标坐标 |
 | `app/scripts/blender/build_trophies.py` | Blender 4.0 脚本：生成全 29 座专属 3D 黏土故事奖杯（`.glb`）与棚拍缩略图 |
 | `app/scripts/genStoryTts.mjs` | 按故事 JSON 调 edge-tts 生成页级英文 mp3 |
+| `app/scripts/genZhTts.py` | 按故事 JSON 调 edge-tts (`zh-CN-XiaoxiaoNeural`) 生成全部中文页/词义/短句 mp3 |
 | `app/scripts/genEnTimings.mjs` | 用 Aria `-15%` 的 WordBoundary 生成 `audio/<story-id>/timings.json` |
 | `app/public/stories/flag-in-the-fog.json` | Flag in the Fog 阅读器 JSON |
 | `app/public/stories/spot-the-cub.json` | Spot the Cub 阅读器 JSON |

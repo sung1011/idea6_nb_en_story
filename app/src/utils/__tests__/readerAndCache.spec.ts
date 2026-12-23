@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { classifySwipe } from '@/composables/useReaderNav'
 import { parseEnSegments } from '@/utils/parseEn'
 import { phonicsSpeakCue, segmentPhonics } from '@/utils/phonics'
+import { zhClipHash } from '@/utils/systemTts'
 import {
   MAX_CACHED_STORIES,
   storyIdFromMediaUrl,
@@ -53,8 +54,18 @@ describe('storyCacheLru', () => {
       storyIdFromMediaUrl('https://sung1011.github.io/idea6_nb_en_story/audio/phrases/a-red-flag.mp3?v=123'),
     ).toBeNull()
     expect(
+      storyIdFromMediaUrl('https://sung1011.github.io/idea6_nb_en_story/audio/zh-clips/1a2b3c4d.mp3?v=123'),
+    ).toBeNull()
+    expect(
       storyIdFromMediaUrl('https://sung1011.github.io/idea6_nb_en_story/games/wormhole-orchard/audio/flag.mp3'),
     ).toBeNull()
+  })
+
+  it('computes deterministic 8-hex zhClipHash for Chinese glosses and phrases', () => {
+    const h = zhClipHash('大雾里的小红旗')
+    expect(h).toMatch(/^[0-9a-f]{8}$/)
+    expect(zhClipHash('大雾里的小红旗')).toBe(h)
+    expect(zhClipHash('大雾里的小红旗')).not.toBe(zhClipHash('池塘边露营'))
   })
 })
 

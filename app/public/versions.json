@@ -1,5 +1,11 @@
 [
   {
+    "id": "v0.6.117",
+    "version": "0.6.117",
+    "date": "2026-12-23",
+    "summary": "Replaced robotic browser speechSynthesis Chinese (CN) playback with warm neural Mandarin narration (zh-CN-XiaoxiaoNeural -8%) across all 694 story pages and 1,112 unique word glosses & phrase translations, with page-level preloading, expanded audio cache limits, and smarter natural-voice fallback when offline."
+  },
+  {
     "id": "v0.6.116",
     "version": "0.6.116",
     "date": "2026-12-23",

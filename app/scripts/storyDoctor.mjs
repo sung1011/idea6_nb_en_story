@@ -54,6 +54,9 @@ function main() {
       if (!existsNonEmpty(page.audioEn)) {
         issues.push(`${slug} ${page.id}: missing English audio (${page.audioEn})`)
       }
+      if (String(page.zh || '').trim() && !existsNonEmpty(page.audioZh)) {
+        issues.push(`${slug} ${page.id}: missing Chinese audio (${page.audioZh})`)
+      }
       if (hasTimings && (!Array.isArray(timings[page.id]) || timings[page.id].length === 0)) {
         issues.push(`${slug} ${page.id}: missing word cues in ${timingsFile}`)
       }
