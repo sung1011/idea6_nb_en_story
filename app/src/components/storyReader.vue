@@ -1,8 +1,10 @@
 <script setup lang="ts">
 import { computed, onUnmounted, ref, toRef, watch } from 'vue'
+import hashes from 'virtual:media-manifest'
 import type { LearnItem, Story, StoryPhrase } from '@/types/story'
 import type { StoryIndexEntry } from '@/types/storyIndex'
 import { markStoryCompleted, recordStoryVisit } from '@/utils/mastery'
+import { mediaUrl } from '@/utils/mediaUrl'
 import { parseEnSegments } from '@/utils/parseEn'
 import { useStoryProgress } from '@/composables/useStoryProgress'
 import { usePageSpeech } from '@/composables/usePageSpeech'
@@ -17,7 +19,6 @@ import PageInteractive from './pageInteractive.vue'
 import GlossPanel from './glossPanel.vue'
 import AppSettings from './appSettings.vue'
 import StorySummary from './storySummary.vue'
-import StorySwitcher from './storySwitcher.vue'
 import EchoRecorder from './echoRecorder.vue'
 import CorrectBurst from './correctBurst.vue'
 import ArtInteractionOverlay from './artInteractionOverlay.vue'
@@ -29,7 +30,6 @@ const props = defineProps<{
 }>()
 
 const emit = defineEmits<{
-  select: [id: string]
   practice: []
   reviewWeak: []
   island: []
@@ -37,6 +37,17 @@ const emit = defineEmits<{
 }>()
 
 const storyId = computed(() => props.story.id)
+const currentStoryIndex = computed(() => {
+  const idx = props.stories.findIndex((item) => item.id === props.story.id)
+  return idx === -1 ? 0 : idx
+})
+const currentStoryLabel = computed(() => `${currentStoryIndex.value + 1}. ${props.story.title}`)
+const currentCoverSrc = computed(() => {
+  const thumb = `images/${props.story.id}/cover-sm.webp`
+  if (hashes[thumb]) return mediaUrl(thumb)
+  const fallback = `images/${props.story.id}/p01.webp`
+  return hashes[fallback] ? mediaUrl(fallback) : ''
+})
 const pageCount = computed(() => props.story.pageCount || props.story.pages.length)
 const { pageIndex, ready, next, prev, restart } = useStoryProgress(props.story.id, pageCount.value)
 const onSummary = ref(false)
@@ -60,14 +71,13 @@ const {
 const { cancelAuto } = useAutoRead(page, onSummary, ready, playLine, stop)
 
 const authorMode = isAuthorMode()
-const { interactiveEnabled, toggleInteractive } = useInteractiveMode()
+const { interactiveEnabled } = useInteractiveMode()
 const storyHasInteractive = computed(() => {
   const entry = props.stories.find((s) => s.id === props.story.id)
   return Boolean(entry?.interactive)
 })
 
 const {
-  hasInteractions,
   currentInteraction,
   currentBeat,
   currentBeatSolved,
@@ -282,31 +292,28 @@ onUnmounted(() => {
   >
     <header class="top">
       <div class="top-row">
-        <StorySwitcher
-          :stories="stories"
-          :current-id="story.id"
-          @select="emit('select', $event)"
-        />
+        <button
+          type="button"
+          class="island-picker tap"
+          aria-label="Open Star Word Island to choose a story"
+          title="Explore Star Word Island & choose a story"
+          @click="openIsland"
+        >
+          <img
+            v-if="currentCoverSrc"
+            :src="currentCoverSrc"
+            alt=""
+            class="picker-cover"
+          />
+          <span class="picker-meta">
+            <span class="picker-kicker">🗺️ Island</span>
+            <span class="picker-title">{{ currentStoryLabel }}</span>
+          </span>
+        </button>
         <div class="top-actions">
-          <button type="button" class="nav-chip island-btn tap" aria-label="Island Map" title="Explore Star Word Island Map" @click="openIsland">
-            <span class="chip-emoji" aria-hidden="true">🗺️</span>
-            <span class="chip-label">Island</span>
-          </button>
           <button type="button" class="nav-chip trophy-btn tap" aria-label="3D Trophies" title="3D Clay Trophy Room" @click="openTrophies(story.id)">
             <span class="chip-emoji" aria-hidden="true">🏆</span>
             <span class="chip-label">3D</span>
-          </button>
-          <button
-            v-if="storyHasInteractive || hasInteractions"
-            type="button"
-            class="interactive-pill tap"
-            :class="{ on: interactiveEnabled }"
-            :aria-pressed="interactiveEnabled"
-            aria-label="Toggle interactive story mode"
-            @click="toggleInteractive"
-          >
-            <span aria-hidden="true">{{ interactiveEnabled ? '✨' : '📖' }}</span>
-            <span>{{ interactiveEnabled ? 'Interactive' : 'Read only' }}</span>
           </button>
           <button type="button" class="practice-btn tap" aria-label="Games" @click="openPractice">
             <svg class="game-icon" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
@@ -570,6 +577,85 @@ onUnmounted(() => {
   gap: 10px;
 }
 
+.island-picker {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  max-width: min(360px, calc(100% - 170px));
+  min-height: 44px;
+  padding: 4px 13px 4px 5px;
+  border: 2.5px solid var(--outline);
+  border-radius: 999px;
+  background: linear-gradient(180deg, #e5f7f4 0%, #bde7e0 100%);
+  color: var(--teal-dark);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.72),
+    0 3px 0 var(--outline);
+  transition: transform 90ms ease, box-shadow 90ms ease, filter 120ms ease;
+}
+
+.island-picker:hover {
+  filter: brightness(1.03);
+}
+
+.island-picker:active {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.72),
+    0 1px 0 var(--outline);
+}
+
+.picker-cover {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--outline);
+  background: var(--sand);
+}
+
+.picker-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.1;
+}
+
+.picker-kicker {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #1c5f56;
+}
+
+.picker-title {
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (max-width: 540px) {
+  .island-picker {
+    padding: 4px 11px 4px 5px;
+  }
+
+  .picker-title {
+    display: none;
+  }
+
+  .picker-kicker {
+    font-size: 0.86rem;
+  }
+}
+
 .top-actions {
   display: flex;
   align-items: center;
@@ -595,11 +681,6 @@ onUnmounted(() => {
   transition: transform 90ms ease, box-shadow 90ms ease, filter 120ms ease;
 }
 
-.nav-chip.island-btn {
-  background: linear-gradient(180deg, #dff6f3 0%, #a5e0d8 100%);
-  color: var(--teal-dark);
-}
-
 .nav-chip.trophy-btn {
   background: linear-gradient(180deg, #fff6cf 0%, #f5d36c 100%);
   color: #6b4108;
@@ -621,50 +702,13 @@ onUnmounted(() => {
   line-height: 1;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 640px) {
   .nav-chip {
     padding: 0 10px;
   }
 
   .nav-chip .chip-label {
     display: none;
-  }
-}
-
-.interactive-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  min-height: 44px;
-  padding: 0 13px;
-  border: 2.5px solid var(--outline);
-  border-radius: 999px;
-  background: #f8f0dd;
-  color: #5b4d38;
-  font: inherit;
-  font-size: 0.86rem;
-  font-weight: 800;
-  box-shadow: 0 3px 0 var(--outline);
-  cursor: pointer;
-  transition: transform 90ms ease, background 120ms ease;
-}
-
-.interactive-pill.on {
-  background: linear-gradient(180deg, #e7fbf5 0%, #b5ece0 100%);
-  color: #164941;
-}
-
-.interactive-pill:active {
-  transform: translateY(2px);
-  box-shadow: 0 1px 0 var(--outline);
-}
-
-@media (max-width: 560px) {
-  .interactive-pill span:last-child {
-    display: none;
-  }
-  .interactive-pill {
-    padding: 0 11px;
   }
 }
 

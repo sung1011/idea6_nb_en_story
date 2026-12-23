@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue'
+import hashes from 'virtual:media-manifest'
 import type { StoryIndexEntry } from '@/types/storyIndex'
 import { mediaUrl } from '@/utils/mediaUrl'
 import { getStoryProgress, getStoryTotalStars } from '@/utils/mastery'
@@ -12,6 +13,7 @@ const GAME_IDS = [
   'star-slingshot',
   'word-rain-basket',
   'sub-treasure-claw',
+  'phonics-tile-builder',
 ]
 
 export interface IslandLandmark {
@@ -36,7 +38,7 @@ const emit = defineEmits<{
 
 const landmarks = ref<IslandLandmark[]>([])
 const lighting = ref<'day' | 'sunset'>('day')
-const seasonFilter = ref<'all' | 1 | 2>('all')
+const seasonFilter = ref<'all' | 1 | 2 | 3>('all')
 const focusedId = ref(props.currentStoryId || '')
 const zoom = ref(1)
 const panX = ref(0)
@@ -44,9 +46,29 @@ const panY = ref(0)
 const dragging = ref(false)
 let dragStart: { x: number; y: number; px: number; py: number } | null = null
 
-const storyMap = computed(() => {
-  const m = new Map<string, StoryIndexEntry>()
-  for (const s of props.stories) m.set(s.id, s)
+function seasonFor(story: StoryIndexEntry, idx: number): 1 | 2 | 3 {
+  const tag = (story.tag ?? '').trim()
+  if (tag.startsWith('S3')) return 3
+  if (tag.startsWith('S2')) return 2
+  if (idx < 6) return 1
+  if (idx < 20) return 2
+  return 3
+}
+
+function coverSrc(id: string): string {
+  const sm = `images/${id}/cover-sm.webp`
+  if (hashes[sm]) return mediaUrl(sm)
+  const p1 = `images/${id}/p01.webp`
+  return hashes[p1] ? mediaUrl(p1) : ''
+}
+
+function hasTrophyFor(id: string): boolean {
+  return Boolean(hashes[`images/trophies/${id}.webp`])
+}
+
+const landmarkById = computed(() => {
+  const m = new Map<string, IslandLandmark>()
+  for (const lm of landmarks.value) m.set(lm.id, lm)
   return m
 })
 
@@ -54,39 +76,68 @@ const mapImageUrl = computed(() =>
   mediaUrl(lighting.value === 'day' ? 'images/island/map-day.webp' : 'images/island/map-sunset.webp') ?? '',
 )
 
-const enrichedLandmarks = computed(() =>
-  landmarks.value.map((lm) => {
-    const story = storyMap.value.get(lm.id)
-    const prog = getStoryProgress(lm.id, story?.pageCount)
-    const stars = getStoryTotalStars(lm.id, GAME_IDS)
+/** Unified catalog across ALL stories (Season 1 + Season 2 + Season 3+). */
+const allStories = computed(() =>
+  props.stories.map((story, idx) => {
+    const lm = landmarkById.value.get(story.id)
+    const prog = getStoryProgress(story.id, story.pageCount)
+    const stars = getStoryTotalStars(story.id, GAME_IDS)
+    const season = seasonFor(story, idx)
     return {
-      ...lm,
-      title: story?.title ?? lm.zone,
-      titleZh: story?.titleZh ?? '',
-      coverThumb: mediaUrl(`images/${lm.id}/cover-sm.webp`) ?? mediaUrl(`images/${lm.id}/p01.webp`) ?? '',
+      index: idx + 1,
+      id: story.id,
+      season,
+      tag: story.tag ?? (season === 1 ? 'S1 · Starter' : `S${season}`),
+      zone: lm?.zone ?? (story.tag ? story.tag.replace(/^S\d+\s*·\s*/, '') : `Island #${idx + 1}`),
+      title: story.title,
+      titleZh: story.titleZh ?? '',
+      coverThumb: coverSrc(story.id),
       completed: prog.completed,
       percent: prog.percent,
       starsEarned: stars.earned,
       starsMax: stars.max,
-      isCurrent: lm.id === props.currentStoryId,
+      isCurrent: story.id === props.currentStoryId,
+      hasTrophy: hasTrophyFor(story.id),
+      x: lm?.x,
+      y: lm?.y,
     }
   }),
 )
 
+const seasonCounts = computed(() => {
+  let s1 = 0
+  let s2 = 0
+  let s3 = 0
+  for (const item of allStories.value) {
+    if (item.season === 1) s1 += 1
+    else if (item.season === 2) s2 += 1
+    else s3 += 1
+  }
+  return { all: allStories.value.length, s1, s2, s3 }
+})
+
+/** Landmarks pinned onto the 2.5D Blender diorama (S1 + S2). */
 const visibleLandmarks = computed(() => {
-  if (seasonFilter.value === 'all') return enrichedLandmarks.value
-  return enrichedLandmarks.value.filter((lm) => lm.season === seasonFilter.value)
+  const pinned = allStories.value.filter((item) => item.x != null && item.y != null)
+  if (seasonFilter.value === 'all' || seasonFilter.value === 3) return pinned
+  return pinned.filter((item) => item.season === seasonFilter.value)
 })
 
-const completedCount = computed(() => enrichedLandmarks.value.filter((lm) => lm.completed).length)
+/** Cards displayed in the Storybooks Shelf below (supports S1, S2, AND S3!). */
+const shelfStories = computed(() => {
+  if (seasonFilter.value === 'all') return allStories.value
+  return allStories.value.filter((item) => item.season === seasonFilter.value)
+})
 
-const focusedLandmark = computed(() => {
-  const list = enrichedLandmarks.value
+const completedCount = computed(() => allStories.value.filter((item) => item.completed).length)
+
+const focusedStory = computed(() => {
+  const list = allStories.value
   if (!list.length) return null
-  return list.find((lm) => lm.id === focusedId.value) ?? list.find((lm) => lm.isCurrent) ?? list[0] ?? null
+  return list.find((item) => item.id === focusedId.value) ?? list.find((item) => item.isCurrent) ?? list[0] ?? null
 })
 
-/** Smooth SVG trail connecting landmarks in story order (percentage space 0..100). */
+/** Subtle SVG trail shimmer connecting S1-S20 landmarks on the diorama. */
 const trailPathD = computed(() => {
   const pts = visibleLandmarks.value
   if (pts.length < 2) return ''
@@ -94,8 +145,8 @@ const trailPathD = computed(() => {
   for (let i = 1; i < pts.length; i += 1) {
     const prev = pts[i - 1]!
     const curr = pts[i]!
-    const mx = ((prev.x + curr.x) / 2).toFixed(2)
-    const my = ((prev.y + curr.y) / 2).toFixed(2)
+    const mx = (((prev.x ?? 0) + (curr.x ?? 0)) / 2).toFixed(2)
+    const my = (((prev.y ?? 0) + (curr.y ?? 0)) / 2).toFixed(2)
     d += ` Q ${prev.x} ${prev.y}, ${mx} ${my}`
   }
   const last = pts[pts.length - 1]!
@@ -144,8 +195,18 @@ function onPointerUp() {
 }
 
 function selectPin(id: string) {
+  if (focusedId.value === id) {
+    playSparklePop()
+    emit('selectStory', id)
+    return
+  }
   focusedId.value = id
   playSparklePop()
+}
+
+function openFromShelf(id: string) {
+  playSparklePop()
+  emit('selectStory', id)
 }
 
 function toggleLighting() {
@@ -163,7 +224,6 @@ onMounted(async () => {
         if (Array.isArray(data) && data.length) {
           landmarks.value = data
           if (!focusedId.value) focusedId.value = props.currentStoryId || data[0]!.id
-          return
         }
       }
     }
@@ -180,12 +240,12 @@ onMounted(async () => {
         <div class="left-nav">
           <button type="button" class="nav-pill" @click="emit('back')">
             <span aria-hidden="true">←</span>
-            <span>Story</span>
+            <span>Back</span>
           </button>
           <button
             type="button"
             class="nav-pill trophy-jump"
-            @click="emit('openTrophy', focusedLandmark?.id || currentStoryId)"
+            @click="emit('openTrophy', focusedStory?.hasTrophy ? focusedStory.id : 'flag-in-the-fog')"
           >
             <span aria-hidden="true">🏆</span>
             <span>3D Trophies</span>
@@ -204,27 +264,28 @@ onMounted(async () => {
             <span>{{ lighting === 'day' ? 'Sunlit Day' : 'Golden Sunset' }}</span>
           </button>
 
-          <div class="season-pills" role="tablist" aria-label="Filter island zones by season">
-            <button type="button" class="s-pill" :class="{ active: seasonFilter === 'all' }" @click="seasonFilter = 'all'">All</button>
+          <div class="season-pills" role="tablist" aria-label="Filter stories by season">
+            <button type="button" class="s-pill" :class="{ active: seasonFilter === 'all' }" @click="seasonFilter = 'all'">All ({{ seasonCounts.all }})</button>
             <button type="button" class="s-pill" :class="{ active: seasonFilter === 1 }" @click="seasonFilter = 1">S1</button>
             <button type="button" class="s-pill" :class="{ active: seasonFilter === 2 }" @click="seasonFilter = 2">S2</button>
+            <button v-if="seasonCounts.s3 > 0" type="button" class="s-pill" :class="{ active: seasonFilter === 3 }" @click="seasonFilter = 3">S3 ({{ seasonCounts.s3 }})</button>
           </div>
         </div>
       </div>
 
       <div class="title-strip">
         <div>
-          <h1>Star Word Island <span class="zh-sub">· 星词岛 2.5D 黏土探索地图</span></h1>
-          <p class="subtitle">Tap any sculpted landmark to preview its storybook, jump right in, or inspect its 3D clay trophy.</p>
+          <h1>Star Word Island <span class="zh-sub">· 星词岛选故事</span></h1>
+          <p class="subtitle">Tap a 3D landmark to preview (tap again to read), or pick any story card below across Seasons 1–3.</p>
         </div>
         <div class="progress-chip">
-          <span>🏝️ {{ completedCount }} / {{ landmarks.length || 20 }} Explored</span>
+          <span>🏝️ {{ completedCount }} / {{ allStories.length }} Read</span>
         </div>
       </div>
     </header>
 
-    <!-- 2.5D Blender Clay Diorama + Side Preview Grid -->
-    <div class="island-stage-grid">
+    <!-- 2.5D Blender Clay Diorama + Side Preview Grid (hidden only when focused exclusively on S3 shelf) -->
+    <div v-if="seasonFilter !== 3" class="island-stage-grid">
       <div
         class="diorama-frame"
         :class="{ 'is-zoomed': zoom > 1.01, 'is-dragging': dragging }"
@@ -265,7 +326,7 @@ onMounted(async () => {
             :class="{
               completed: lm.completed,
               current: lm.isCurrent,
-              focused: focusedLandmark?.id === lm.id,
+              focused: focusedStory?.id === lm.id,
               s1: lm.season === 1,
               s2: lm.season === 2,
             }"
@@ -287,49 +348,90 @@ onMounted(async () => {
         </div>
       </div>
 
-      <!-- Focused Landmark Preview Card -->
-      <aside v-if="focusedLandmark" class="preview-card">
+      <!-- Focused Story Preview Card -->
+      <aside v-if="focusedStory" class="preview-card">
         <div class="preview-cover">
           <img
-            v-if="focusedLandmark.coverThumb"
-            :src="focusedLandmark.coverThumb"
-            :alt="focusedLandmark.title"
+            v-if="focusedStory.coverThumb"
+            :src="focusedStory.coverThumb"
+            :alt="focusedStory.title"
           />
-          <span class="cover-tag">Story {{ focusedLandmark.index }} · {{ focusedLandmark.zone }}</span>
+          <span class="cover-tag">Story {{ focusedStory.index }} · {{ focusedStory.zone }}</span>
         </div>
 
         <div class="preview-info">
           <div class="preview-head">
-            <h2>{{ focusedLandmark.title }}</h2>
-            <span v-if="focusedLandmark.titleZh" class="preview-zh">{{ focusedLandmark.titleZh }}</span>
+            <h2>{{ focusedStory.title }}</h2>
+            <span v-if="focusedStory.titleZh" class="preview-zh">{{ focusedStory.titleZh }}</span>
           </div>
 
           <div class="preview-stats">
-            <span class="stat-pill" :class="{ done: focusedLandmark.completed }">
-              {{ focusedLandmark.completed ? '✓ Completed · 已读完' : `Progress ${focusedLandmark.percent}%` }}
+            <span class="stat-pill" :class="{ done: focusedStory.completed }">
+              {{ focusedStory.completed ? '✓ Completed · 已读完' : `Progress ${focusedStory.percent}%` }}
             </span>
-            <span class="stat-pill stars">★ {{ focusedLandmark.starsEarned }} / {{ focusedLandmark.starsMax }} Stars</span>
-            <span v-if="focusedLandmark.isCurrent" class="stat-pill current">📍 Mia is here</span>
+            <span class="stat-pill stars">★ {{ focusedStory.starsEarned }} / {{ focusedStory.starsMax }}</span>
+            <span v-if="focusedStory.isCurrent" class="stat-pill current">📍 Reading</span>
           </div>
 
           <div class="preview-actions">
             <button
               type="button"
               class="read-btn"
-              @click="emit('selectStory', focusedLandmark.id)"
+              @click="emit('selectStory', focusedStory.id)"
             >
               <span>Open Storybook · 开始阅读</span>
             </button>
             <button
+              v-if="focusedStory.hasTrophy"
               type="button"
               class="trophy-btn"
-              @click="emit('openTrophy', focusedLandmark.id)"
+              @click="emit('openTrophy', focusedStory.id)"
             >
               <span>🏆 Spin 3D Trophy</span>
             </button>
           </div>
         </div>
       </aside>
+    </div>
+
+    <!-- Full Storybooks Grid (1-tap story selection across S1, S2, and S3!) -->
+    <div class="shelf-section">
+      <div class="shelf-head">
+        <h2>
+          {{ seasonFilter === 3 ? 'Season 3 · New Horizon Stories' : 'All Storybooks' }}
+          <span class="zh-sub">· 点击直接打开绘本 ({{ shelfStories.length }})</span>
+        </h2>
+      </div>
+
+      <div class="story-shelf-grid">
+        <button
+          v-for="item in shelfStories"
+          :key="item.id"
+          type="button"
+          class="story-card"
+          :class="{
+            current: item.isCurrent,
+            completed: item.completed,
+            s3: item.season === 3,
+          }"
+          @click="openFromShelf(item.id)"
+        >
+          <div class="card-thumb">
+            <img v-if="item.coverThumb" :src="item.coverThumb" :alt="item.title" loading="lazy" />
+            <span class="card-num">#{{ item.index }}</span>
+            <span v-if="item.isCurrent" class="card-flag current">Reading</span>
+            <span v-else-if="item.completed" class="card-flag done">★ Done</span>
+            <span v-else class="card-flag season">{{ item.tag }}</span>
+          </div>
+          <div class="card-body">
+            <strong class="card-title">{{ item.title }}</strong>
+            <span v-if="item.titleZh" class="card-zh">{{ item.titleZh }}</span>
+            <span class="card-bar" aria-hidden="true">
+              <span class="card-fill" :style="{ width: `${item.percent}%` }" />
+            </span>
+          </div>
+        </button>
+      </div>
     </div>
   </section>
 </template>
@@ -780,6 +882,151 @@ h1 {
 .read-btn:active,
 .trophy-btn:active {
   transform: translateY(2px);
+}
+
+/* ---------- Full Storybooks Shelf ---------- */
+.shelf-section {
+  margin-top: 22px;
+}
+
+.shelf-head {
+  margin-bottom: 12px;
+}
+
+.shelf-head h2 {
+  margin: 0;
+  color: var(--teal-dark);
+  font-size: 1.16rem;
+  font-weight: 800;
+}
+
+.story-shelf-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(176px, 1fr));
+  gap: 12px;
+}
+
+.story-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 0;
+  border-radius: 20px;
+  border: 2.5px solid var(--outline);
+  background: linear-gradient(180deg, #ffffff 0%, #faf1de 100%);
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  box-shadow: 0 4px 0 rgba(43, 60, 56, 0.22);
+  transition: transform 110ms ease, box-shadow 110ms ease, border-color 140ms ease;
+}
+
+.story-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 rgba(43, 60, 56, 0.22);
+}
+
+.story-card:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 rgba(43, 60, 56, 0.22);
+}
+
+.story-card.current {
+  border-color: var(--coral-dark);
+  box-shadow: 0 0 0 3px rgba(226, 104, 75, 0.24), 0 4px 0 var(--coral-dark);
+}
+
+.card-thumb {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background: var(--sand);
+  overflow: hidden;
+  border-bottom: 2px solid rgba(43, 60, 56, 0.14);
+}
+
+.card-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-num {
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: rgba(43, 60, 56, 0.82);
+  color: #fffdf5;
+  font-size: 0.7rem;
+  font-weight: 800;
+}
+
+.card-flag {
+  position: absolute;
+  top: 7px;
+  right: 7px;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  border: 1.5px solid rgba(43, 60, 56, 0.22);
+}
+
+.card-flag.current {
+  background: #ffe0d6;
+  color: var(--coral-dark);
+}
+
+.card-flag.done {
+  background: #fff3b8;
+  color: #6b4108;
+}
+
+.card-flag.season {
+  background: rgba(255, 252, 243, 0.92);
+  color: var(--teal-dark);
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 9px 10px 10px;
+}
+
+.card-title {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.card-zh {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--muted);
+  line-height: 1.2;
+}
+
+.card-bar {
+  display: block;
+  width: 100%;
+  height: 5px;
+  margin-top: 6px;
+  border-radius: 999px;
+  background: rgba(43, 60, 56, 0.12);
+  overflow: hidden;
+}
+
+.card-fill {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--teal) 0%, #f2b733 100%);
 }
 
 @keyframes beacon-ring {

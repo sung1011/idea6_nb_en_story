@@ -355,7 +355,6 @@ onUnmounted(() => {
       :key="`${story.id}:${readerGen}`"
       :story="story"
       :stories="catalog"
-      @select="selectStory"
       @practice="openPractice"
       @review-weak="openWeakReview"
       @island="openIsland"

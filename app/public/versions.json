@@ -1,5 +1,11 @@
 [
   {
+    "id": "v0.6.115",
+    "version": "0.6.115",
+    "date": "2026-12-22",
+    "summary": "Streamlined reader header UX: replaced the top-left story dropdown with a tactile Island Story Picker button that opens Star Word Island (now supporting all 29 Season 1–3 stories with a 1-tap story shelf below the 2.5D diorama), and moved the Interactive story toggle exclusively into Settings."
+  },
+  {
     "id": "v0.6.114",
     "version": "0.6.114",
     "date": "2026-12-22",

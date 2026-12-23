@@ -272,7 +272,7 @@ onUnmounted(() => {
           </button>
         </div>
         <div class="auto-read">
-          <p class="setting-label">Interactive stories</p>
+          <p class="setting-label">✨ Interactive stories</p>
           <button
             type="button"
             class="switch"
