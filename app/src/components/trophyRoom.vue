@@ -14,6 +14,7 @@ const GAME_IDS = [
   'star-slingshot',
   'word-rain-basket',
   'sub-treasure-claw',
+  'phonics-tile-builder',
 ]
 
 export interface TrophyEntry {
@@ -29,6 +30,7 @@ export interface TrophyEntry {
 const props = defineProps<{
   stories: StoryIndexEntry[]
   initialTrophyId?: string
+  returnLabel?: string
 }>()
 
 const emit = defineEmits<{
@@ -38,7 +40,7 @@ const emit = defineEmits<{
 }>()
 
 const catalog = ref<TrophyEntry[]>([])
-const seasonFilter = ref<'all' | 1 | 2>('all')
+const seasonFilter = ref<'all' | 1 | 2 | 3>('all')
 const selectedId = ref(props.initialTrophyId || '')
 
 const storyMap = computed(() => {
@@ -71,6 +73,18 @@ const enriched = computed(() =>
     }
   }),
 )
+
+const seasonCounts = computed(() => {
+  let s1 = 0
+  let s2 = 0
+  let s3 = 0
+  for (const item of enriched.value) {
+    if (item.season === 1) s1 += 1
+    else if (item.season === 2) s2 += 1
+    else s3 += 1
+  }
+  return { s1, s2, s3 }
+})
 
 const filtered = computed(() => {
   if (seasonFilter.value === 'all') return enriched.value
@@ -134,7 +148,7 @@ onMounted(async () => {
     id: s.id,
     name: s.title,
     nameZh: s.titleZh || s.title,
-    season: idx < 6 ? 1 : 2,
+    season: idx < 6 ? 1 : idx < 20 ? 2 : 3,
     model: `models/trophies/${s.id}.glb`,
     thumb: `images/trophies/${s.id}.webp`,
   }))
@@ -150,11 +164,16 @@ onMounted(async () => {
       <div class="room-nav">
         <button type="button" class="nav-pill back" @click="emit('back')">
           <span aria-hidden="true">←</span>
-          <span>Story</span>
+          <span>{{ returnLabel || 'Island' }}</span>
         </button>
-        <button type="button" class="nav-pill map-jump" @click="emit('openIsland')">
-          <span aria-hidden="true">🗺️</span>
-          <span>Island Map</span>
+        <button
+          v-if="returnLabel === 'Story'"
+          type="button"
+          class="nav-pill map-jump"
+          @click="emit('openIsland')"
+        >
+          <span aria-hidden="true">🏝️</span>
+          <span>Island Home</span>
         </button>
       </div>
 
@@ -165,7 +184,7 @@ onMounted(async () => {
         </div>
         <div class="collected-badge" aria-live="polite">
           <span class="badge-star" aria-hidden="true">★</span>
-          <span>{{ unlockedCount }} / {{ enriched.length || 20 }} Collected</span>
+          <span>{{ unlockedCount }} / {{ enriched.length || 29 }} Collected</span>
         </div>
       </div>
     </header>
@@ -224,9 +243,9 @@ onMounted(async () => {
       </aside>
     </div>
 
-    <!-- Cabinet Filters & 20-Slot Shelf -->
+    <!-- Cabinet Filters & 29-Slot Shelf -->
     <div class="shelf-head">
-      <h2>Trophy Cabinet <span class="zh-sub">· 全部 20 座奖杯</span></h2>
+      <h2>Trophy Cabinet <span class="zh-sub">· 全部 {{ enriched.length || 29 }} 座奖杯</span></h2>
       <div class="filter-pills" role="tablist" aria-label="Filter trophies by season">
         <button
           type="button"
@@ -239,13 +258,20 @@ onMounted(async () => {
           class="filter-pill"
           :class="{ active: seasonFilter === 1 }"
           @click="seasonFilter = 1"
-        >Season 1 (6)</button>
+        >Season 1 ({{ seasonCounts.s1 || 6 }})</button>
         <button
           type="button"
           class="filter-pill"
           :class="{ active: seasonFilter === 2 }"
           @click="seasonFilter = 2"
-        >Season 2 (14)</button>
+        >Season 2 ({{ seasonCounts.s2 || 14 }})</button>
+        <button
+          v-if="seasonCounts.s3 > 0"
+          type="button"
+          class="filter-pill"
+          :class="{ active: seasonFilter === 3 }"
+          @click="seasonFilter = 3"
+        >Season 3 ({{ seasonCounts.s3 }})</button>
       </div>
     </div>
 

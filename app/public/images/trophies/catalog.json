@@ -178,5 +178,86 @@
     "season": 2,
     "model": "models/trophies/star-island-parade.glb",
     "thumb": "images/trophies/star-island-parade.webp"
+  },
+  {
+    "index": 21,
+    "id": "secret-of-the-lighthouse",
+    "name": "Beacon Lighthouse",
+    "nameZh": "海角灯塔奖杯",
+    "season": 3,
+    "model": "models/trophies/secret-of-the-lighthouse.glb",
+    "thumb": "images/trophies/secret-of-the-lighthouse.webp"
+  },
+  {
+    "index": 22,
+    "id": "the-clockwork-owl",
+    "name": "Clockwork Brass Owl",
+    "nameZh": "发条猫头鹰奖杯",
+    "season": 3,
+    "model": "models/trophies/the-clockwork-owl.glb",
+    "thumb": "images/trophies/the-clockwork-owl.webp"
+  },
+  {
+    "index": 23,
+    "id": "echo-in-the-crystal-cave",
+    "name": "Crystal Echo Cluster",
+    "nameZh": "水晶回声簇奖杯",
+    "season": 3,
+    "model": "models/trophies/echo-in-the-crystal-cave.glb",
+    "thumb": "images/trophies/echo-in-the-crystal-cave.webp"
+  },
+  {
+    "index": 24,
+    "id": "the-midnight-bakery-race",
+    "name": "Midnight Croissant",
+    "nameZh": "午夜羊角包奖杯",
+    "season": 3,
+    "model": "models/trophies/the-midnight-bakery-race.glb",
+    "thumb": "images/trophies/the-midnight-bakery-race.webp"
+  },
+  {
+    "index": 25,
+    "id": "snow-fox-express",
+    "name": "Snow Fox Express",
+    "nameZh": "雪狐特快列车奖杯",
+    "season": 3,
+    "model": "models/trophies/snow-fox-express.glb",
+    "thumb": "images/trophies/snow-fox-express.webp"
+  },
+  {
+    "index": 26,
+    "id": "garden-of-giant-pumpkins",
+    "name": "Giant Prize Pumpkin",
+    "nameZh": "巨型金南瓜奖杯",
+    "season": 3,
+    "model": "models/trophies/garden-of-giant-pumpkins.glb",
+    "thumb": "images/trophies/garden-of-giant-pumpkins.webp"
+  },
+  {
+    "index": 27,
+    "id": "coral-reef-postal-boat",
+    "name": "Coral Postal Boat",
+    "nameZh": "珊瑚邮递船奖杯",
+    "season": 3,
+    "model": "models/trophies/coral-reef-postal-boat.glb",
+    "thumb": "images/trophies/coral-reef-postal-boat.webp"
+  },
+  {
+    "index": 28,
+    "id": "paper-plane-olympics",
+    "name": "Champion Paper Plane",
+    "nameZh": "冠军纸飞机奖杯",
+    "season": 3,
+    "model": "models/trophies/paper-plane-olympics.glb",
+    "thumb": "images/trophies/paper-plane-olympics.webp"
+  },
+  {
+    "index": 29,
+    "id": "shadow-puppet-theater",
+    "name": "Shadow Puppet Stage",
+    "nameZh": "皮影戏舞台奖杯",
+    "season": 3,
+    "model": "models/trophies/shadow-puppet-theater.glb",
+    "thumb": "images/trophies/shadow-puppet-theater.webp"
   }
 ]

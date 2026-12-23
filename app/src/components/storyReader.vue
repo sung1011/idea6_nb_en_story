@@ -1,10 +1,8 @@
 <script setup lang="ts">
 import { computed, onUnmounted, ref, toRef, watch } from 'vue'
-import hashes from 'virtual:media-manifest'
 import type { LearnItem, Story, StoryPhrase } from '@/types/story'
 import type { StoryIndexEntry } from '@/types/storyIndex'
 import { markStoryCompleted, recordStoryVisit } from '@/utils/mastery'
-import { mediaUrl } from '@/utils/mediaUrl'
 import { parseEnSegments } from '@/utils/parseEn'
 import { useStoryProgress } from '@/composables/useStoryProgress'
 import { usePageSpeech } from '@/composables/usePageSpeech'
@@ -37,17 +35,6 @@ const emit = defineEmits<{
 }>()
 
 const storyId = computed(() => props.story.id)
-const currentStoryIndex = computed(() => {
-  const idx = props.stories.findIndex((item) => item.id === props.story.id)
-  return idx === -1 ? 0 : idx
-})
-const currentStoryLabel = computed(() => `${currentStoryIndex.value + 1}. ${props.story.title}`)
-const currentCoverSrc = computed(() => {
-  const thumb = `images/${props.story.id}/cover-sm.webp`
-  if (hashes[thumb]) return mediaUrl(thumb)
-  const fallback = `images/${props.story.id}/p01.webp`
-  return hashes[fallback] ? mediaUrl(fallback) : ''
-})
 const pageCount = computed(() => props.story.pageCount || props.story.pages.length)
 const { pageIndex, ready, next, prev, restart } = useStoryProgress(props.story.id, pageCount.value)
 const onSummary = ref(false)
@@ -294,21 +281,14 @@ onUnmounted(() => {
       <div class="top-row">
         <button
           type="button"
-          class="island-picker tap"
-          aria-label="Open Star Word Island to choose a story"
-          title="Explore Star Word Island & choose a story"
+          class="island-home-btn tap"
+          aria-label="Back to Star Word Island home"
+          title="Back to Star Word Island"
           @click="openIsland"
         >
-          <img
-            v-if="currentCoverSrc"
-            :src="currentCoverSrc"
-            alt=""
-            class="picker-cover"
-          />
-          <span class="picker-meta">
-            <span class="picker-kicker">🗺️ Island</span>
-            <span class="picker-title">{{ currentStoryLabel }}</span>
-          </span>
+          <span class="home-arrow" aria-hidden="true">←</span>
+          <span class="home-emoji" aria-hidden="true">🏝️</span>
+          <span class="home-label">Island</span>
         </button>
         <div class="top-actions">
           <button type="button" class="nav-chip trophy-btn tap" aria-label="3D Trophies" title="3D Clay Trophy Room" @click="openTrophies(story.id)">
@@ -577,20 +557,19 @@ onUnmounted(() => {
   gap: 10px;
 }
 
-.island-picker {
+.island-home-btn {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
-  min-width: 0;
-  max-width: min(360px, calc(100% - 170px));
+  gap: 6px;
   min-height: 44px;
-  padding: 4px 13px 4px 5px;
+  padding: 0 15px 0 12px;
   border: 2.5px solid var(--outline);
   border-radius: 999px;
   background: linear-gradient(180deg, #e5f7f4 0%, #bde7e0 100%);
   color: var(--teal-dark);
   font: inherit;
-  text-align: left;
+  font-size: 0.94rem;
+  font-weight: 800;
   cursor: pointer;
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.72),
@@ -598,62 +577,25 @@ onUnmounted(() => {
   transition: transform 90ms ease, box-shadow 90ms ease, filter 120ms ease;
 }
 
-.island-picker:hover {
+.island-home-btn:hover {
   filter: brightness(1.03);
 }
 
-.island-picker:active {
+.island-home-btn:active {
   transform: translateY(2px);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.72),
     0 1px 0 var(--outline);
 }
 
-.picker-cover {
-  width: 36px;
-  height: 36px;
-  flex-shrink: 0;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 2px solid var(--outline);
-  background: var(--sand);
+.home-arrow {
+  font-size: 1rem;
+  line-height: 1;
 }
 
-.picker-meta {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  line-height: 1.1;
-}
-
-.picker-kicker {
-  font-size: 0.7rem;
-  font-weight: 800;
-  letter-spacing: 0.02em;
-  color: #1c5f56;
-}
-
-.picker-title {
-  font-size: 0.88rem;
-  font-weight: 800;
-  color: var(--ink);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-@media (max-width: 540px) {
-  .island-picker {
-    padding: 4px 11px 4px 5px;
-  }
-
-  .picker-title {
-    display: none;
-  }
-
-  .picker-kicker {
-    font-size: 0.86rem;
-  }
+.home-emoji {
+  font-size: 1.02rem;
+  line-height: 1;
 }
 
 .top-actions {

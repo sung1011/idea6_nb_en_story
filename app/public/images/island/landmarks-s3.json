@@ -1,0 +1,74 @@
+[
+  {
+    "index": 21,
+    "id": "secret-of-the-lighthouse",
+    "season": 3,
+    "zone": "Lighthouse Point",
+    "x": 15.7,
+    "y": 29.98
+  },
+  {
+    "index": 22,
+    "id": "the-clockwork-owl",
+    "season": 3,
+    "zone": "Clockwork Workshop",
+    "x": 19.89,
+    "y": 55.88
+  },
+  {
+    "index": 23,
+    "id": "echo-in-the-crystal-cave",
+    "season": 3,
+    "zone": "Crystal Cave",
+    "x": 37.11,
+    "y": 26.26
+  },
+  {
+    "index": 24,
+    "id": "the-midnight-bakery-race",
+    "season": 3,
+    "zone": "Midnight Bakery",
+    "x": 42.78,
+    "y": 53.64
+  },
+  {
+    "index": 25,
+    "id": "snow-fox-express",
+    "season": 3,
+    "zone": "Snow Fox Peak",
+    "x": 56.41,
+    "y": 23.66
+  },
+  {
+    "index": 26,
+    "id": "garden-of-giant-pumpkins",
+    "season": 3,
+    "zone": "Pumpkin Garden",
+    "x": 61.61,
+    "y": 58.93
+  },
+  {
+    "index": 27,
+    "id": "coral-reef-postal-boat",
+    "season": 3,
+    "zone": "Coral Post Bay",
+    "x": 79.4,
+    "y": 65.0
+  },
+  {
+    "index": 28,
+    "id": "paper-plane-olympics",
+    "season": 3,
+    "zone": "Windy Hilltop",
+    "x": 76.2,
+    "y": 29.38
+  },
+  {
+    "index": 29,
+    "id": "shadow-puppet-theater",
+    "season": 3,
+    "zone": "Puppet Theater",
+    "x": 88.29,
+    "y": 47.48
+  }
+]

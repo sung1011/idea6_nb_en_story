@@ -11,6 +11,7 @@ const props = defineProps<{
   storyId: string
   fallbackStoryId?: string
   stories: StoryIndexEntry[]
+  returnLabel?: string
 }>()
 
 const emit = defineEmits<{
@@ -73,8 +74,13 @@ onMounted(async () => {
 <template>
   <section class="games">
     <header class="bar">
-      <button type="button" class="back tap" aria-label="Back to story" @click="emit('back')">
-        ← Story
+      <button
+        type="button"
+        class="back tap"
+        :aria-label="`Back to ${returnLabel || 'Story'}`"
+        @click="emit('back')"
+      >
+        ← {{ returnLabel || 'Story' }}
       </button>
       <div class="titles">
         <h1>Star Word Games</h1>

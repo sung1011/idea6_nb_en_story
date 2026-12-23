@@ -5,6 +5,7 @@ import type { StoryIndexEntry } from '@/types/storyIndex'
 import { mediaUrl } from '@/utils/mediaUrl'
 import { getStoryProgress, getStoryTotalStars } from '@/utils/mastery'
 import { playSparklePop } from '@/utils/correctChime'
+import AppSettings from './appSettings.vue'
 
 const GAME_IDS = [
   'wormhole-orchard',
@@ -25,18 +26,22 @@ export interface IslandLandmark {
   y: number
 }
 
+type IslandKey = 'main' | 's3'
+
 const props = defineProps<{
   stories: StoryIndexEntry[]
   currentStoryId: string
 }>()
 
 const emit = defineEmits<{
-  back: []
   selectStory: [storyId: string]
   openTrophy: [storyId: string]
+  practice: []
+  reviewWeak: []
 }>()
 
-const landmarks = ref<IslandLandmark[]>([])
+const mainLandmarks = ref<IslandLandmark[]>([])
+const s3Landmarks = ref<IslandLandmark[]>([])
 const lighting = ref<'day' | 'sunset'>('day')
 const seasonFilter = ref<'all' | 1 | 2 | 3>('all')
 const focusedId = ref(props.currentStoryId || '')
@@ -55,6 +60,14 @@ function seasonFor(story: StoryIndexEntry, idx: number): 1 | 2 | 3 {
   return 3
 }
 
+function initialIsland(): IslandKey {
+  const idx = props.stories.findIndex((s) => s.id === props.currentStoryId)
+  if (idx >= 0 && seasonFor(props.stories[idx]!, idx) === 3) return 's3'
+  return 'main'
+}
+
+const activeIsland = ref<IslandKey>(initialIsland())
+
 function coverSrc(id: string): string {
   const sm = `images/${id}/cover-sm.webp`
   if (hashes[sm]) return mediaUrl(sm)
@@ -67,16 +80,38 @@ function hasTrophyFor(id: string): boolean {
 }
 
 const landmarkById = computed(() => {
-  const m = new Map<string, IslandLandmark>()
-  for (const lm of landmarks.value) m.set(lm.id, lm)
+  const m = new Map<string, IslandLandmark & { island: IslandKey }>()
+  for (const lm of mainLandmarks.value) m.set(lm.id, { ...lm, island: 'main' })
+  for (const lm of s3Landmarks.value) m.set(lm.id, { ...lm, island: 's3' })
   return m
 })
 
-const mapImageUrl = computed(() =>
-  mediaUrl(lighting.value === 'day' ? 'images/island/map-day.webp' : 'images/island/map-sunset.webp') ?? '',
+const hasS3Map = computed(() => Boolean(hashes['images/island/map-s3-day.webp']))
+
+const mapImageUrl = computed(() => {
+  if (activeIsland.value === 's3' && hasS3Map.value) {
+    return (
+      mediaUrl(
+        lighting.value === 'day'
+          ? 'images/island/map-s3-day.webp'
+          : 'images/island/map-s3-sunset.webp',
+      ) ?? ''
+    )
+  }
+  return (
+    mediaUrl(
+      lighting.value === 'day' ? 'images/island/map-day.webp' : 'images/island/map-sunset.webp',
+    ) ?? ''
+  )
+})
+
+const mapAlt = computed(() =>
+  activeIsland.value === 's3'
+    ? 'Starlight Horizon Island Season 3 3D clay diorama map'
+    : 'Star Word Island Seasons 1 and 2 3D clay diorama map',
 )
 
-/** Unified catalog across ALL stories (Season 1 + Season 2 + Season 3+). */
+/** Unified catalog across ALL 29 stories (Season 1 + Season 2 + Season 3). */
 const allStories = computed(() =>
   props.stories.map((story, idx) => {
     const lm = landmarkById.value.get(story.id)
@@ -87,6 +122,8 @@ const allStories = computed(() =>
       index: idx + 1,
       id: story.id,
       season,
+      island: (season === 3 ? 's3' : 'main') as IslandKey,
+      pageCount: story.pageCount || 24,
       tag: story.tag ?? (season === 1 ? 'S1 · Starter' : `S${season}`),
       zone: lm?.zone ?? (story.tag ? story.tag.replace(/^S\d+\s*·\s*/, '') : `Island #${idx + 1}`),
       title: story.title,
@@ -94,6 +131,8 @@ const allStories = computed(() =>
       coverThumb: coverSrc(story.id),
       completed: prog.completed,
       percent: prog.percent,
+      storedPage: prog.storedPage,
+      maxPage: prog.maxPage,
       starsEarned: stars.earned,
       starsMax: stars.max,
       isCurrent: story.id === props.currentStoryId,
@@ -116,14 +155,42 @@ const seasonCounts = computed(() => {
   return { all: allStories.value.length, s1, s2, s3 }
 })
 
-/** Landmarks pinned onto the 2.5D Blender diorama (S1 + S2). */
-const visibleLandmarks = computed(() => {
-  const pinned = allStories.value.filter((item) => item.x != null && item.y != null)
-  if (seasonFilter.value === 'all' || seasonFilter.value === 3) return pinned
-  return pinned.filter((item) => item.season === seasonFilter.value)
+/** Hero Continue Reading target (last-read story & exact saved page, or Story 1 for first-timers). */
+const continueStory = computed(() => {
+  const list = allStories.value
+  if (!list.length) return null
+  return list.find((item) => item.id === props.currentStoryId) ?? list[0] ?? null
 })
 
-/** Cards displayed in the Storybooks Shelf below (supports S1, S2, AND S3!). */
+const continueCtaLabel = computed(() => {
+  const s = continueStory.value
+  if (!s) return 'Start Reading · 开始阅读'
+  if (s.completed) return 'Read Again · 再读一遍'
+  if (s.storedPage > 1 || s.maxPage > 1) {
+    const pg = Math.max(1, s.storedPage)
+    return `Continue · 继续第 ${pg} 页`
+  }
+  return 'Start Reading · 开始阅读'
+})
+
+const continueProgressLabel = computed(() => {
+  const s = continueStory.value
+  if (!s) return ''
+  if (s.completed) return '★ Completed · 已读完'
+  if (s.storedPage > 1 || s.maxPage > 1) {
+    return `Page ${Math.max(1, s.storedPage)} / ${s.pageCount}`
+  }
+  return `${s.pageCount} pages · 新冒险`
+})
+
+/** Landmarks pinned onto the currently selected 2.5D Blender diorama (Island 1 or Island 2). */
+const visibleLandmarks = computed(() =>
+  allStories.value.filter(
+    (item) => item.island === activeIsland.value && item.x != null && item.y != null,
+  ),
+)
+
+/** Cards displayed in the Storybooks Shelf below (supports All, S1, S2, and S3). */
 const shelfStories = computed(() => {
   if (seasonFilter.value === 'all') return allStories.value
   return allStories.value.filter((item) => item.season === seasonFilter.value)
@@ -134,10 +201,16 @@ const completedCount = computed(() => allStories.value.filter((item) => item.com
 const focusedStory = computed(() => {
   const list = allStories.value
   if (!list.length) return null
-  return list.find((item) => item.id === focusedId.value) ?? list.find((item) => item.isCurrent) ?? list[0] ?? null
+  return (
+    list.find((item) => item.id === focusedId.value) ??
+    visibleLandmarks.value.find((item) => item.isCurrent) ??
+    visibleLandmarks.value[0] ??
+    list[0] ??
+    null
+  )
 })
 
-/** Subtle SVG trail shimmer connecting S1-S20 landmarks on the diorama. */
+/** Subtle SVG trail shimmer connecting landmarks on the active diorama. */
 const trailPathD = computed(() => {
   const pts = visibleLandmarks.value
   if (pts.length < 2) return ''
@@ -170,6 +243,27 @@ function resetView() {
   zoom.value = 1
   panX.value = 0
   panY.value = 0
+}
+
+function switchIsland(next: IslandKey) {
+  if (activeIsland.value === next) return
+  activeIsland.value = next
+  resetView()
+  const onIsland = allStories.value.filter((item) => item.island === next)
+  if (!onIsland.some((item) => item.id === focusedId.value)) {
+    const pick = onIsland.find((item) => item.isCurrent) ?? onIsland[0]
+    if (pick) focusedId.value = pick.id
+  }
+  playSparklePop()
+}
+
+function setShelfFilter(next: 'all' | 1 | 2 | 3) {
+  seasonFilter.value = next
+  if (next === 3 && activeIsland.value !== 's3' && hasS3Map.value) {
+    switchIsland('s3')
+  } else if ((next === 1 || next === 2) && activeIsland.value !== 'main') {
+    switchIsland('main')
+  }
 }
 
 function onPointerDown(event: PointerEvent) {
@@ -214,81 +308,162 @@ function toggleLighting() {
   playSparklePop()
 }
 
-onMounted(async () => {
+async function fetchLandmarks(path: string): Promise<IslandLandmark[]> {
+  const url = mediaUrl(path)
+  if (!url) return []
   try {
-    const url = mediaUrl('images/island/landmarks.json')
-    if (url) {
-      const res = await fetch(url)
-      if (res.ok) {
-        const data = (await res.json()) as IslandLandmark[]
-        if (Array.isArray(data) && data.length) {
-          landmarks.value = data
-          if (!focusedId.value) focusedId.value = props.currentStoryId || data[0]!.id
-        }
-      }
-    }
+    const res = await fetch(url)
+    if (!res.ok) return []
+    const data = (await res.json()) as IslandLandmark[]
+    return Array.isArray(data) ? data : []
   } catch {
-    /* ignore */
+    return []
+  }
+}
+
+onMounted(async () => {
+  const [mainData, s3Data] = await Promise.all([
+    fetchLandmarks('images/island/landmarks.json'),
+    fetchLandmarks('images/island/landmarks-s3.json'),
+  ])
+  mainLandmarks.value = mainData
+  s3Landmarks.value = s3Data
+  if (!focusedId.value) {
+    focusedId.value = props.currentStoryId || mainData[0]?.id || s3Data[0]?.id || ''
   }
 })
 </script>
 
 <template>
-  <section class="island-page" aria-label="Star Word Island 2.5D Explorer">
-    <header class="map-top">
-      <div class="map-nav-row">
-        <div class="left-nav">
-          <button type="button" class="nav-pill" @click="emit('back')">
-            <span aria-hidden="true">←</span>
-            <span>Back</span>
-          </button>
-          <button
-            type="button"
-            class="nav-pill trophy-jump"
-            @click="emit('openTrophy', focusedStory?.hasTrophy ? focusedStory.id : 'flag-in-the-fog')"
-          >
-            <span aria-hidden="true">🏆</span>
-            <span>3D Trophies</span>
-          </button>
+  <section class="island-page" aria-label="Star Word Island Home">
+    <!-- Home Top Bar -->
+    <header class="home-header">
+      <div class="brand-block">
+        <span class="brand-star" aria-hidden="true">★</span>
+        <div class="brand-text">
+          <h1>Star Word Island <span class="zh-sub">· 星词岛</span></h1>
+          <p class="subtitle">
+            <span>🏝️ {{ completedCount }} / {{ allStories.length }} Stories Read</span>
+            <span class="dot-sep" aria-hidden="true">·</span>
+            <span>Tap a 3D landmark or pick any storybook below</span>
+          </p>
         </div>
+      </div>
 
-        <div class="right-controls">
-          <button
-            type="button"
-            class="nav-pill light-toggle"
-            :class="lighting"
-            @click="toggleLighting"
-            :aria-label="lighting === 'day' ? 'Switch to golden sunset map' : 'Switch to sunlit day map'"
-          >
-            <span aria-hidden="true">{{ lighting === 'day' ? '☀️' : '🌅' }}</span>
-            <span>{{ lighting === 'day' ? 'Sunlit Day' : 'Golden Sunset' }}</span>
-          </button>
+      <div class="home-actions">
+        <button
+          type="button"
+          class="top-chip trophy-chip tap"
+          aria-label="3D Clay Trophies"
+          title="3D Clay Trophy Room"
+          @click="emit('openTrophy', focusedStory?.id || currentStoryId || 'flag-in-the-fog')"
+        >
+          <span class="chip-emoji" aria-hidden="true">🏆</span>
+          <span class="chip-label">3D</span>
+        </button>
 
-          <div class="season-pills" role="tablist" aria-label="Filter stories by season">
-            <button type="button" class="s-pill" :class="{ active: seasonFilter === 'all' }" @click="seasonFilter = 'all'">All ({{ seasonCounts.all }})</button>
-            <button type="button" class="s-pill" :class="{ active: seasonFilter === 1 }" @click="seasonFilter = 1">S1</button>
-            <button type="button" class="s-pill" :class="{ active: seasonFilter === 2 }" @click="seasonFilter = 2">S2</button>
-            <button v-if="seasonCounts.s3 > 0" type="button" class="s-pill" :class="{ active: seasonFilter === 3 }" @click="seasonFilter = 3">S3 ({{ seasonCounts.s3 }})</button>
+        <button
+          type="button"
+          class="games-btn tap"
+          aria-label="Star Word Games"
+          @click="emit('practice')"
+        >
+          <svg class="game-icon" viewBox="0 0 20 20" width="16" height="16" aria-hidden="true">
+            <path
+              fill="currentColor"
+              d="M10 1.6 12.3 6.5l5.4.7-3.9 3.8.9 5.4L10 13.8l-4.7 2.6.9-5.4-3.9-3.8 5.4-.7L10 1.6Z"
+            />
+          </svg>
+          <span>Games</span>
+        </button>
+
+        <AppSettings @review-weak="emit('reviewWeak')" />
+      </div>
+    </header>
+
+    <!-- Continue Reading Hero Card -->
+    <div v-if="continueStory" class="continue-banner">
+      <div class="continue-left">
+        <div class="continue-thumb">
+          <img
+            v-if="continueStory.coverThumb"
+            :src="continueStory.coverThumb"
+            :alt="continueStory.title"
+          />
+          <span class="continue-num">#{{ continueStory.index }}</span>
+        </div>
+        <div class="continue-meta">
+          <span class="continue-kicker">
+            {{ continueStory.maxPage > 1 || continueStory.completed ? 'CONTINUE READING · 继续阅读' : 'NEXT ADVENTURE · 开启绘本之旅' }}
+          </span>
+          <div class="continue-title-row">
+            <strong class="continue-title">{{ continueStory.title }}</strong>
+            <span v-if="continueStory.titleZh" class="continue-zh">{{ continueStory.titleZh }}</span>
+          </div>
+          <div class="continue-pills">
+            <span class="stat-pill" :class="{ done: continueStory.completed }">{{ continueProgressLabel }}</span>
+            <span class="stat-pill stars">★ {{ continueStory.starsEarned }} / {{ continueStory.starsMax }}</span>
           </div>
         </div>
       </div>
 
-      <div class="title-strip">
-        <div>
-          <h1>Star Word Island <span class="zh-sub">· 星词岛选故事</span></h1>
-          <p class="subtitle">Tap a 3D landmark to preview (tap again to read), or pick any story card below across Seasons 1–3.</p>
-        </div>
-        <div class="progress-chip">
-          <span>🏝️ {{ completedCount }} / {{ allStories.length }} Read</span>
-        </div>
-      </div>
-    </header>
+      <button
+        type="button"
+        class="continue-cta tap"
+        @click="openFromShelf(continueStory.id)"
+      >
+        <span class="play-tri" aria-hidden="true">{{ continueStory.completed ? '↻' : '▶' }}</span>
+        <span>{{ continueCtaLabel }}</span>
+      </button>
+    </div>
 
-    <!-- 2.5D Blender Clay Diorama + Side Preview Grid (hidden only when focused exclusively on S3 shelf) -->
-    <div v-if="seasonFilter !== 3" class="island-stage-grid">
+    <!-- Dual-Island Switcher & Day/Sunset Lighting Controls -->
+    <div class="island-toolbar">
+      <div class="island-switcher" role="tablist" aria-label="Choose island world">
+        <button
+          type="button"
+          role="tab"
+          :aria-selected="activeIsland === 'main'"
+          class="island-tab"
+          :class="{ active: activeIsland === 'main' }"
+          @click="switchIsland('main')"
+        >
+          <span aria-hidden="true">🏝️</span>
+          <span>Star Word Island</span>
+          <span class="tab-badge">S1–S2 · #1–20</span>
+        </button>
+        <button
+          v-if="hasS3Map && seasonCounts.s3 > 0"
+          type="button"
+          role="tab"
+          :aria-selected="activeIsland === 's3'"
+          class="island-tab s3-tab"
+          :class="{ active: activeIsland === 's3' }"
+          @click="switchIsland('s3')"
+        >
+          <span aria-hidden="true">✨</span>
+          <span>Starlight Horizon</span>
+          <span class="tab-badge">S3 · #21–29</span>
+        </button>
+      </div>
+
+      <button
+        type="button"
+        class="nav-pill light-toggle"
+        :class="lighting"
+        @click="toggleLighting"
+        :aria-label="lighting === 'day' ? 'Switch to golden sunset map' : 'Switch to sunlit day map'"
+      >
+        <span aria-hidden="true">{{ lighting === 'day' ? '☀️' : '🌅' }}</span>
+        <span>{{ lighting === 'day' ? 'Sunlit Day' : 'Golden Sunset' }}</span>
+      </button>
+    </div>
+
+    <!-- 2.5D Blender Clay Diorama + Side Preview Grid -->
+    <div class="island-stage-grid">
       <div
         class="diorama-frame"
-        :class="{ 'is-zoomed': zoom > 1.01, 'is-dragging': dragging }"
+        :class="{ 'is-zoomed': zoom > 1.01, 'is-dragging': dragging, 'is-s3': activeIsland === 's3' }"
         @pointerdown="onPointerDown"
         @pointermove="onPointerMove"
         @pointerup="onPointerUp"
@@ -299,9 +474,10 @@ onMounted(async () => {
           <img
             v-if="mapImageUrl"
             :src="mapImageUrl"
-            alt="Star Word Island 3D clay diorama map"
+            :alt="mapAlt"
             class="diorama-img"
             draggable="false"
+            fetchpriority="high"
           />
 
           <!-- Subtle golden trail shimmer complementing Blender's 3D clay stepping stones -->
@@ -310,14 +486,14 @@ onMounted(async () => {
               v-if="trailPathD"
               :d="trailPathD"
               fill="none"
-              stroke="rgba(255, 245, 200, 0.45)"
-              stroke-width="0.45"
+              :stroke="activeIsland === 's3' ? 'rgba(235, 224, 255, 0.55)' : 'rgba(255, 245, 200, 0.45)'"
+              stroke-width="0.48"
               stroke-linecap="round"
               stroke-dasharray="0.9 1.6"
             />
           </svg>
 
-          <!-- 20 Projected Story Landmarks -->
+          <!-- Projected Story Landmarks -->
           <button
             v-for="lm in visibleLandmarks"
             :key="lm.id"
@@ -329,6 +505,7 @@ onMounted(async () => {
               focused: focusedStory?.id === lm.id,
               s1: lm.season === 1,
               s2: lm.season === 2,
+              s3: lm.season === 3,
             }"
             :style="{ left: `${lm.x}%`, top: `${lm.y}%` }"
             :aria-label="`Story ${lm.index}: ${lm.title}`"
@@ -394,13 +571,19 @@ onMounted(async () => {
       </aside>
     </div>
 
-    <!-- Full Storybooks Grid (1-tap story selection across S1, S2, and S3!) -->
+    <!-- Full Storybooks Grid (1-tap story selection across S1, S2, and S3) -->
     <div class="shelf-section">
       <div class="shelf-head">
         <h2>
-          {{ seasonFilter === 3 ? 'Season 3 · New Horizon Stories' : 'All Storybooks' }}
+          All Storybooks
           <span class="zh-sub">· 点击直接打开绘本 ({{ shelfStories.length }})</span>
         </h2>
+        <div class="season-pills" role="tablist" aria-label="Filter storybooks by season">
+          <button type="button" class="s-pill" :class="{ active: seasonFilter === 'all' }" @click="setShelfFilter('all')">All ({{ seasonCounts.all }})</button>
+          <button type="button" class="s-pill" :class="{ active: seasonFilter === 1 }" @click="setShelfFilter(1)">S1 ({{ seasonCounts.s1 }})</button>
+          <button type="button" class="s-pill" :class="{ active: seasonFilter === 2 }" @click="setShelfFilter(2)">S2 ({{ seasonCounts.s2 }})</button>
+          <button v-if="seasonCounts.s3 > 0" type="button" class="s-pill" :class="{ active: seasonFilter === 3 }" @click="setShelfFilter(3)">S3 ({{ seasonCounts.s3 }})</button>
+        </div>
       </div>
 
       <div class="story-shelf-grid">
@@ -440,53 +623,372 @@ onMounted(async () => {
 .island-page {
   max-width: 1120px;
   margin: 0 auto;
-  padding: 6px 4px 28px;
+  padding: 2px 4px 28px;
 }
 
-.map-top {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  margin-bottom: 14px;
-}
-
-.map-nav-row {
+/* ---------- Home Header ---------- */
+.home-header {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
+  gap: 12px;
+  margin-bottom: 14px;
 }
 
-.left-nav,
-.right-controls {
+.brand-block {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+
+.brand-star {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  border: 2.5px solid var(--outline);
+  background: radial-gradient(circle at 35% 30%, #fffbe0 0%, #f7cb59 58%, #df9822 100%);
+  color: #fff;
+  font-size: 1.4rem;
+  box-shadow: 0 3px 0 var(--outline);
+}
+
+.brand-text {
+  min-width: 0;
+}
+
+h1 {
+  margin: 0;
+  color: var(--teal-dark);
+  font-size: clamp(1.32rem, 3vw, 1.82rem);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.zh-sub {
+  color: var(--muted);
+  font-size: 0.78em;
+  font-weight: 700;
+}
+
+.subtitle {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 600;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  gap: 5px;
+}
+
+.dot-sep {
+  opacity: 0.55;
+}
+
+.home-actions {
+  display: flex;
+  align-items: center;
   gap: 8px;
+  flex-shrink: 0;
+}
+
+.top-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  padding: 0 13px 0 10px;
+  border: 2.5px solid var(--outline);
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    0 3px 0 var(--outline);
+  transition: transform 90ms ease, box-shadow 90ms ease, filter 120ms ease;
+}
+
+.top-chip.trophy-chip {
+  background: linear-gradient(180deg, #fff6cf 0%, #f5d36c 100%);
+  color: #6b4108;
+}
+
+.top-chip:hover {
+  filter: brightness(1.03);
+}
+
+.top-chip:active {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    0 1px 0 var(--outline);
+}
+
+.chip-emoji {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.games-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 15px 0 12px;
+  border: 2.5px solid var(--outline);
+  border-radius: 999px;
+  background: linear-gradient(180deg, #ff8668 0%, var(--coral) 100%);
+  color: #fff;
+  font: inherit;
+  font-size: 0.94rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  text-shadow: 0 1px 0 rgba(130, 36, 16, 0.35);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    0 3px 0 var(--outline);
+  cursor: pointer;
+  transition: transform 90ms ease, box-shadow 90ms ease, filter 120ms ease;
+}
+
+.games-btn:hover {
+  filter: brightness(1.04);
+}
+
+.games-btn:active {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    0 1px 0 var(--outline);
+}
+
+.game-icon {
+  color: #ffe89e;
+  filter: drop-shadow(0 1px 0 rgba(120, 36, 12, 0.35));
+  flex-shrink: 0;
+}
+
+/* ---------- Continue Reading Hero Card ---------- */
+.continue-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 16px;
+  margin-bottom: 14px;
+  border-radius: 24px;
+  border: 2.5px solid var(--outline);
+  background: linear-gradient(135deg, #fffefb 0%, #fbf0da 65%, #f5e6c8 100%);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.9),
+    0 5px 0 rgba(43, 60, 56, 0.22);
+}
+
+.continue-left {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+  flex: 1 1 320px;
+}
+
+.continue-thumb {
+  position: relative;
+  width: 96px;
+  aspect-ratio: 16 / 10;
+  flex-shrink: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 2px solid var(--outline);
+  background: var(--sand);
+}
+
+.continue-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.continue-num {
+  position: absolute;
+  top: 4px;
+  left: 5px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(43, 60, 56, 0.85);
+  color: #fffdf5;
+  font-size: 0.66rem;
+  font-weight: 800;
+}
+
+.continue-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.continue-kicker {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: var(--teal-dark);
+}
+
+.continue-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.continue-title {
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.continue-zh {
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.continue-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.continue-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 20px;
+  border-radius: 17px;
+  border: 2.5px solid var(--outline);
+  background: linear-gradient(180deg, #ff8869 0%, #df6245 100%);
+  color: #fff;
+  font: inherit;
+  font-size: 0.96rem;
+  font-weight: 800;
+  text-shadow: 0 1px 0 rgba(120, 32, 12, 0.35);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    0 4px 0 var(--outline);
+  cursor: pointer;
+  transition: transform 90ms ease, box-shadow 90ms ease, filter 120ms ease;
+}
+
+.continue-cta:hover {
+  filter: brightness(1.04);
+}
+
+.continue-cta:active {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    0 1px 0 var(--outline);
+}
+
+.play-tri {
+  font-size: 0.9rem;
+}
+
+/* ---------- Dual-Island Switcher Toolbar ---------- */
+.island-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.island-switcher {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 4px;
+  border-radius: 999px;
+  border: 2.5px solid var(--outline);
+  background: #fffdf7;
+  box-shadow: 0 3px 0 rgba(43, 60, 56, 0.22);
+}
+
+.island-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 0 13px;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.island-tab:hover:not(.active) {
+  background: rgba(126, 200, 192, 0.2);
+}
+
+.island-tab.active {
+  background: linear-gradient(180deg, #6cc2b8 0%, #4ba39a 100%);
+  color: #fff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.island-tab.s3-tab.active {
+  background: linear-gradient(180deg, #8b74d6 0%, #654eb5 100%);
+  color: #fff;
+}
+
+.tab-badge {
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: rgba(43, 60, 56, 0.1);
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.island-tab.active .tab-badge {
+  background: rgba(255, 255, 255, 0.24);
+  color: #fff;
 }
 
 .nav-pill {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  min-height: 36px;
-  padding: 0 13px;
+  min-height: 38px;
+  padding: 0 14px;
   border-radius: 999px;
   border: 2.5px solid var(--outline);
   background: linear-gradient(180deg, #ffffff 0%, #f7edda 100%);
   color: var(--ink);
   font: inherit;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
   font-weight: 800;
   cursor: pointer;
   box-shadow: 0 3px 0 rgba(43, 60, 56, 0.35);
   transition: transform 100ms ease;
-}
-
-.nav-pill.trophy-jump {
-  background: linear-gradient(180deg, #fff5cc 0%, #f6d573 100%);
-  color: #6b4108;
 }
 
 .nav-pill.light-toggle.sunset {
@@ -500,71 +1002,6 @@ onMounted(async () => {
 
 .nav-pill:active {
   transform: translateY(2px);
-}
-
-.season-pills {
-  display: inline-flex;
-  padding: 2px;
-  border-radius: 999px;
-  border: 2px solid var(--outline);
-  background: #fffdf7;
-}
-
-.s-pill {
-  min-height: 28px;
-  padding: 0 10px;
-  border: none;
-  border-radius: 999px;
-  background: transparent;
-  color: var(--muted);
-  font: inherit;
-  font-size: 0.78rem;
-  font-weight: 800;
-  cursor: pointer;
-}
-
-.s-pill.active {
-  background: var(--teal);
-  color: #fff;
-}
-
-.title-strip {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 10px;
-}
-
-h1 {
-  margin: 0;
-  color: var(--teal-dark);
-  font-size: clamp(1.36rem, 3vw, 1.88rem);
-  font-weight: 800;
-  line-height: 1.15;
-}
-
-.zh-sub {
-  color: var(--muted);
-  font-size: 0.78em;
-  font-weight: 700;
-}
-
-.subtitle {
-  margin: 3px 0 0;
-  color: var(--muted);
-  font-size: 0.88rem;
-  font-weight: 600;
-}
-
-.progress-chip {
-  padding: 6px 13px;
-  border-radius: 999px;
-  border: 2px solid var(--outline);
-  background: #dff5f2;
-  color: var(--teal-dark);
-  font-size: 0.86rem;
-  font-weight: 800;
 }
 
 /* ---------- 2.5D Diorama Frame ---------- */
@@ -592,6 +1029,10 @@ h1 {
   background: #87d1d6;
   box-shadow: 0 8px 0 rgba(43, 60, 56, 0.25);
   user-select: none;
+}
+
+.diorama-frame.is-s3 {
+  background: #67a9d4;
 }
 
 .diorama-frame.is-zoomed {
@@ -672,6 +1113,11 @@ h1 {
 .landmark-pin.s1 .pin-badge {
   background: linear-gradient(180deg, #e5f7f4 0%, #9ad9d0 100%);
   color: var(--teal-dark);
+}
+
+.landmark-pin.s3 .pin-badge {
+  background: linear-gradient(180deg, #f3efff 0%, #cbbcf6 100%);
+  color: #3f2d73;
 }
 
 .landmark-pin.completed .pin-badge {
@@ -890,6 +1336,11 @@ h1 {
 }
 
 .shelf-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
   margin-bottom: 12px;
 }
 
@@ -898,6 +1349,32 @@ h1 {
   color: var(--teal-dark);
   font-size: 1.16rem;
   font-weight: 800;
+}
+
+.season-pills {
+  display: inline-flex;
+  padding: 2px;
+  border-radius: 999px;
+  border: 2px solid var(--outline);
+  background: #fffdf7;
+}
+
+.s-pill {
+  min-height: 28px;
+  padding: 0 10px;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.78rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.s-pill.active {
+  background: var(--teal);
+  color: #fff;
 }
 
 .story-shelf-grid {
@@ -1041,6 +1518,22 @@ h1 {
 }
 
 @media (max-width: 640px) {
+  .top-chip {
+    padding: 0 10px;
+  }
+
+  .top-chip .chip-label {
+    display: none;
+  }
+
+  .continue-cta {
+    width: 100%;
+  }
+
+  .tab-badge {
+    display: none;
+  }
+
   .pin-badge {
     width: 24px;
     height: 24px;

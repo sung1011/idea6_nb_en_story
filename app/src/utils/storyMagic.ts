@@ -51,6 +51,15 @@ const STORY_ATMOSPHERES: Record<string, StoryAtmosphere> = {
   'crown-at-the-fair': { kind: 'petals', label: 'Golden Leaves', tint: '#f4b956' },
   'castle-on-the-cliff': { kind: 'mist', label: 'Cliff Breeze', tint: '#d7e6f0' },
   'star-island-parade': { kind: 'confetti', label: 'Parade Confetti', tint: '#f2785c' },
+  'secret-of-the-lighthouse': { kind: 'sparkles', label: 'Lighthouse Beam', tint: '#ffe37a' },
+  'the-clockwork-owl': { kind: 'sparkles', label: 'Brass Sparks', tint: '#f2b857' },
+  'echo-in-the-crystal-cave': { kind: 'fireflies', label: 'Crystal Shimmer', tint: '#84e0e8' },
+  'the-midnight-bakery-race': { kind: 'sparkles', label: 'Sugar Dust', tint: '#ffd699' },
+  'snow-fox-express': { kind: 'mist', label: 'Snow Flurries', tint: '#e6f4fc' },
+  'garden-of-giant-pumpkins': { kind: 'petals', label: 'Autumn Leaves', tint: '#f29a4b' },
+  'coral-reef-postal-boat': { kind: 'rain-sun', label: 'Reef Bubbles', tint: '#79d4e0' },
+  'paper-plane-olympics': { kind: 'confetti', label: 'Hilltop Gusts', tint: '#92d5f5' },
+  'shadow-puppet-theater': { kind: 'fireflies', label: 'Candlelight Glow', tint: '#ffcf6e' },
 }
 
 export function getStoryAtmosphere(storyId: string): StoryAtmosphere {

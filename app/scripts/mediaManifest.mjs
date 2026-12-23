@@ -3,7 +3,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 
 const MEDIA_EXT = new Set(['.webp', '.png', '.jpg', '.jpeg', '.mp3', '.glb'])
-const MANIFEST_JSON_NAMES = new Set(['timings.json', 'landmarks.json', 'catalog.json'])
+const MANIFEST_JSON_NAMES = new Set(['timings.json', 'landmarks.json', 'landmarks-s3.json', 'catalog.json'])
 
 /**
  * Map public-relative paths (e.g. audio/spot-the-cub/p18-en.mp3) to the first

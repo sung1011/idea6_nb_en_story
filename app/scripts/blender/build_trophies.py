@@ -44,8 +44,17 @@ TROPHIES = [
     {"id": "rain-train-to-the-beach", "name": "Coastal Rain Train",  "nameZh": "海滩小火车奖杯",   "season": 2},
     {"id": "moonlight-pie-camp",      "name": "Moonlit Berry Pie",   "nameZh": "月光果派奖杯",     "season": 2},
     {"id": "crown-at-the-fair",       "name": "Harvest Feather Crown","nameZh": "丰收羽毛皇冠奖杯", "season": 2},
-    {"id": "castle-on-the-cliff",     "name": "Cliff Stone Castle",  "nameZh": "悬崖石堡奖杯",     "season": 2},
-    {"id": "star-island-parade",      "name": "Rainbow Parade Arch", "nameZh": "星词岛彩虹拱门",   "season": 2},
+    {"id": "castle-on-the-cliff",      "name": "Cliff Stone Castle",    "nameZh": "悬崖石堡奖杯",     "season": 2},
+    {"id": "star-island-parade",       "name": "Rainbow Parade Arch",   "nameZh": "星词岛彩虹拱门",   "season": 2},
+    {"id": "secret-of-the-lighthouse", "name": "Beacon Lighthouse",     "nameZh": "海角灯塔奖杯",     "season": 3},
+    {"id": "the-clockwork-owl",        "name": "Clockwork Brass Owl",   "nameZh": "发条猫头鹰奖杯",   "season": 3},
+    {"id": "echo-in-the-crystal-cave", "name": "Crystal Echo Cluster",  "nameZh": "水晶回声簇奖杯",   "season": 3},
+    {"id": "the-midnight-bakery-race", "name": "Midnight Croissant",    "nameZh": "午夜羊角包奖杯",   "season": 3},
+    {"id": "snow-fox-express",         "name": "Snow Fox Express",      "nameZh": "雪狐特快列车奖杯", "season": 3},
+    {"id": "garden-of-giant-pumpkins", "name": "Giant Prize Pumpkin",   "nameZh": "巨型金南瓜奖杯",   "season": 3},
+    {"id": "coral-reef-postal-boat",   "name": "Coral Postal Boat",     "nameZh": "珊瑚邮递船奖杯",   "season": 3},
+    {"id": "paper-plane-olympics",     "name": "Champion Paper Plane",  "nameZh": "冠军纸飞机奖杯",   "season": 3},
+    {"id": "shadow-puppet-theater",    "name": "Shadow Puppet Stage",   "nameZh": "皮影戏舞台奖杯",   "season": 3},
 ]
 
 
@@ -420,6 +429,119 @@ def build_trophy_model(tid, season):
             sphere((0.62, 0, z0 + 0.26), (0.28, 0.24, 0.22), m_white),
             star_5((0, -0.10, z0 + 1.28), 0.26, 0.12, 0.12, m_gold),
         ]
+    elif tid == "secret-of-the-lighthouse":
+        # Striped coastal lighthouse with glowing golden beacon lantern
+        parts += [
+            cyl((0, 0, z0 + 0.10), 0.72, 0.18, m_stone, bevel=0.05),
+            cyl((0, 0, z0 + 0.36), 0.38, 0.38, m_white),
+            cyl((0, 0, z0 + 0.70), 0.33, 0.32, m_red),
+            cyl((0, 0, z0 + 1.00), 0.28, 0.30, m_white),
+            cyl((0, 0, z0 + 1.20), 0.34, 0.08, m_stone),
+            cyl((0, 0, z0 + 1.40), 0.22, 0.32, m_glow),
+            cone((0, 0, z0 + 1.72), 0.28, 0.03, 0.34, m_red),
+            sphere((0, 0, z0 + 1.92), (0.07, 0.07, 0.07), m_gold),
+        ]
+    elif tid == "the-clockwork-owl":
+        # Cute round brass & terracotta clockwork owl with big golden gear eyes
+        m_bronze = make_mat("TBronze", "#b97942", roughness=0.45, metallic=0.22)
+        parts += [
+            sphere((0, 0, z0 + 0.62), (0.50, 0.44, 0.58), m_bronze),
+            sphere((0, -0.22, z0 + 0.56), (0.34, 0.26, 0.36), m_cream),
+            sphere((-0.44, 0, z0 + 0.56), (0.18, 0.26, 0.36), m_wood),
+            sphere((0.44, 0, z0 + 0.56), (0.18, 0.26, 0.36), m_wood),
+            cone((-0.26, 0, z0 + 1.18), 0.14, 0.02, 0.26, m_wood, rot=(0, 0.28, 0)),
+            cone((0.26, 0, z0 + 1.18), 0.14, 0.02, 0.26, m_wood, rot=(0, -0.28, 0)),
+            torus((-0.20, -0.38, z0 + 0.80), 0.16, 0.045, m_gold, rot=(math.pi / 2, 0, 0)),
+            torus((0.20, -0.38, z0 + 0.80), 0.16, 0.045, m_gold, rot=(math.pi / 2, 0, 0)),
+            sphere((-0.20, -0.40, z0 + 0.80), (0.07, 0.06, 0.07), m_wood),
+            sphere((0.20, -0.40, z0 + 0.80), (0.07, 0.06, 0.07), m_wood),
+            cone((0, -0.46, z0 + 0.66), 0.10, 0.02, 0.18, m_yellow, rot=(-math.pi / 2, 0, 0)),
+            torus((0, 0.44, z0 + 0.66), 0.22, 0.05, m_gold, rot=(math.pi / 2, 0, 0)),
+        ]
+    elif tid == "echo-in-the-crystal-cave":
+        # Radiant cluster of faceted glowing amethyst & aqua crystals on stone rock
+        m_aqua = make_mat("TAqua", "#7ee0f2", roughness=0.22, emission=0.8)
+        m_amethyst = make_mat("TAmethyst", "#9b7be6", roughness=0.26, emission=0.6)
+        parts += [
+            sphere((0, 0, z0 + 0.22), (0.68, 0.56, 0.28), m_stone),
+            cone((0.0, 0.0, z0 + 0.92), 0.26, 0.03, 1.28, m_aqua, verts=6),
+            cone((-0.34, -0.10, z0 + 0.72), 0.20, 0.02, 0.96, m_amethyst, rot=(0.12, -0.32, 0), verts=6),
+            cone((0.36, -0.06, z0 + 0.66), 0.19, 0.02, 0.88, m_pink, rot=(0.10, 0.34, 0), verts=6),
+            cone((0.06, 0.26, z0 + 0.78), 0.18, 0.02, 0.98, m_amethyst, rot=(-0.25, 0.08, 0), verts=6),
+            star_5((0, -0.22, z0 + 1.56), 0.16, 0.07, 0.08, m_gold),
+        ]
+    elif tid == "the-midnight-bakery-race":
+        # Plump golden clay croissant on ceramic plate + mini white chef hat
+        m_crust = make_mat("TCrust", "#e8a541")
+        parts += [
+            cyl((0, 0, z0 + 0.10), 0.72, 0.10, m_white),
+            sphere((0, 0, z0 + 0.38), (0.36, 0.30, 0.28), m_crust),
+            sphere((-0.32, -0.08, z0 + 0.32), (0.28, 0.24, 0.22), m_crust),
+            sphere((0.32, -0.08, z0 + 0.32), (0.28, 0.24, 0.22), m_crust),
+            sphere((-0.56, -0.24, z0 + 0.24), (0.18, 0.16, 0.15), m_yellow),
+            sphere((0.56, -0.24, z0 + 0.24), (0.18, 0.16, 0.15), m_yellow),
+            cyl((0, 0, z0 + 0.82), 0.26, 0.30, m_white),
+            sphere((0, 0, z0 + 1.08), (0.34, 0.32, 0.24), m_white),
+            sphere((-0.20, 0, z0 + 1.06), (0.20, 0.20, 0.18), m_white),
+            sphere((0.20, 0, z0 + 1.06), (0.20, 0.20, 0.18), m_white),
+        ]
+    elif tid == "snow-fox-express":
+        # Crisp snowy-white & crimson alpine express locomotive
+        parts += [
+            box((0, 0, z0 + 0.26), (1.28, 0.56, 0.18), m_stone, bevel=0.04),
+            cyl((-0.22, 0, z0 + 0.62), 0.30, 0.78, m_white, rot=(0, math.pi / 2, 0), bevel=0.05),
+            box((0.32, 0, z0 + 0.72), (0.50, 0.58, 0.68), m_red, bevel=0.06),
+            box((0.32, 0, z0 + 1.10), (0.58, 0.64, 0.12), m_white, bevel=0.03),
+            cyl((-0.44, 0, z0 + 0.96), 0.11, 0.38, m_gold),
+            sphere((-0.62, 0, z0 + 0.64), (0.12, 0.12, 0.12), m_glow),
+            sphere((-0.44, 0, z0 + 1.32), (0.18, 0.16, 0.15), m_sky),
+        ]
+        for wx in [-0.42, 0.0, 0.40]:
+            parts.append(cyl((wx, -0.30, z0 + 0.18), 0.16, 0.08, m_gold, rot=(math.pi / 2, 0, 0)))
+            parts.append(cyl((wx, 0.30, z0 + 0.18), 0.16, 0.08, m_gold, rot=(math.pi / 2, 0, 0)))
+    elif tid == "garden-of-giant-pumpkins":
+        # Giant ribbed clay orange prize pumpkin + curly green stem & leaf
+        m_pump = make_mat("TPumpkin", "#ef832c")
+        for k in range(6):
+            ang = k * (math.pi / 3)
+            parts.append(sphere((math.cos(ang) * 0.24, math.sin(ang) * 0.24, z0 + 0.54), (0.42, 0.42, 0.48), m_pump))
+        parts += [
+            cyl((0, 0, z0 + 1.08), 0.10, 0.34, m_green, rot=(0.24, 0.18, 0)),
+            sphere((0.32, -0.18, z0 + 0.98), (0.26, 0.16, 0.08), m_green),
+            star_5((0, -0.58, z0 + 0.54), 0.20, 0.09, 0.08, m_gold),
+        ]
+    elif tid == "coral-reef-postal-boat":
+        # Turquoise & yellow coral postal boat with clay envelope & pink coral
+        parts += [
+            cyl((0, 0, z0 + 0.08), 0.72, 0.12, m_sky),
+            box((0, 0, z0 + 0.30), (1.16, 0.54, 0.32), m_teal, bevel=0.09),
+            box((0.06, 0, z0 + 0.62), (0.56, 0.42, 0.36), m_yellow, bevel=0.06),
+            box((-0.34, 0, z0 + 0.62), (0.32, 0.08, 0.24), m_white, bevel=0.02),
+            sphere((-0.34, -0.05, z0 + 0.62), (0.06, 0.04, 0.06), m_red),
+            cyl((0.46, 0.20, z0 + 0.32), 0.08, 0.44, m_pink, rot=(0.2, 0.25, 0)),
+            sphere((0.52, 0.24, z0 + 0.54), (0.12, 0.12, 0.12), m_pink),
+        ]
+    elif tid == "paper-plane-olympics":
+        # Sculpted white clay paper glider soaring over a golden ring & cloud puff
+        parts += [
+            sphere((0, 0, z0 + 0.22), (0.52, 0.36, 0.24), m_white),
+            sphere((-0.34, 0, z0 + 0.18), (0.32, 0.26, 0.20), m_white),
+            sphere((0.34, 0, z0 + 0.18), (0.32, 0.26, 0.20), m_white),
+            torus((0, 0, z0 + 0.78), 0.54, 0.06, m_gold, rot=(math.pi / 2, 0, 0)),
+            cone((0, -0.04, z0 + 0.86), 0.48, 0.02, 1.18, m_cream, rot=(math.pi / 2 - 0.34, 0, -0.35), verts=3),
+            box((0, 0, z0 + 0.82), (0.16, 0.76, 0.08), m_coral, rot=(0.34, 0, -0.35), bevel=0.02),
+        ]
+    elif tid == "shadow-puppet-theater":
+        # Miniature crimson velvet shadow-puppet stage with glowing golden screen & silhouette star
+        parts += [
+            box((0, 0, z0 + 0.16), (1.18, 0.68, 0.24), m_wood, bevel=0.05),
+            box((0, 0.06, z0 + 0.68), (0.86, 0.12, 0.76), m_glow, bevel=0.03),
+            box((-0.48, -0.05, z0 + 0.68), (0.22, 0.24, 0.82), m_red, bevel=0.04),
+            box((0.48, -0.05, z0 + 0.68), (0.22, 0.24, 0.82), m_red, bevel=0.04),
+            box((0, 0, z0 + 1.16), (1.24, 0.38, 0.22), m_red, bevel=0.05),
+            star_5((0, -0.04, z0 + 0.68), 0.22, 0.10, 0.06, m_wood),
+            star_5((0, -0.14, z0 + 1.38), 0.18, 0.08, 0.08, m_gold),
+        ]
 
     return parts
 
@@ -481,53 +603,60 @@ def setup_studio():
 
 
 def main():
+    import sys
+    only_missing = "--only-missing" in sys.argv
+    total = len(TROPHIES)
     catalog = []
     for idx, t in enumerate(TROPHIES, start=1):
-        bpy.ops.wm.read_factory_settings(use_empty=True)
-        setup_studio()
-        parts = build_trophy_model(t["id"], t["season"])
-
-        # Select ONLY trophy mesh parts for GLB export
-        bpy.ops.object.select_all(action="DESELECT")
-        for obj in parts:
-            obj.select_set(True)
-        bpy.context.view_layer.objects.active = parts[0]
-
         glb_path = os.path.join(GLB_DIR, f"{t['id']}.glb")
-        bpy.ops.export_scene.gltf(
-            filepath=glb_path,
-            export_format="GLB",
-            use_selection=True,
-            export_apply=True,
-            export_texcoords=False,
-            export_normals=True,
-            export_materials="EXPORT",
-        )
-
-        # Render studio preview WebP on warm #faf4e6 cream card
-        png_path = os.path.join(IMG_DIR, f"_{t['id']}.png")
         webp_path = os.path.join(IMG_DIR, f"{t['id']}.webp")
-        bpy.context.scene.render.filepath = png_path
-        bpy.ops.render.render(write_still=True)
 
-        subprocess.run(
-            [
-                "/opt/pyenv/shims/python3",
-                "-c",
-                "import sys; from PIL import Image; "
-                "fg=Image.open(sys.argv[1]).convert('RGBA'); "
-                "bg=Image.new('RGBA', fg.size, (250,244,230,255)); "
-                "Image.alpha_composite(bg, fg).convert('RGB').save(sys.argv[2], 'WEBP', quality=86)",
-                png_path,
-                webp_path,
-            ],
-            check=True,
-        )
-        os.remove(png_path)
+        if only_missing and os.path.exists(glb_path) and os.path.exists(webp_path):
+            print(f"[{idx:02d}/{total}] {t['id']}: skipped (already exists)")
+        else:
+            bpy.ops.wm.read_factory_settings(use_empty=True)
+            setup_studio()
+            parts = build_trophy_model(t["id"], t["season"])
 
-        glb_kb = round(os.path.getsize(glb_path) / 1024, 1)
-        img_kb = round(os.path.getsize(webp_path) / 1024, 1)
-        print(f"[{idx:02d}/20] {t['id']}: GLB {glb_kb} KB, WebP {img_kb} KB")
+            # Select ONLY trophy mesh parts for GLB export
+            bpy.ops.object.select_all(action="DESELECT")
+            for obj in parts:
+                obj.select_set(True)
+            bpy.context.view_layer.objects.active = parts[0]
+
+            bpy.ops.export_scene.gltf(
+                filepath=glb_path,
+                export_format="GLB",
+                use_selection=True,
+                export_apply=True,
+                export_texcoords=False,
+                export_normals=True,
+                export_materials="EXPORT",
+            )
+
+            # Render studio preview WebP on warm #faf4e6 cream card
+            png_path = os.path.join(IMG_DIR, f"_{t['id']}.png")
+            bpy.context.scene.render.filepath = png_path
+            bpy.ops.render.render(write_still=True)
+
+            subprocess.run(
+                [
+                    "/opt/pyenv/shims/python3",
+                    "-c",
+                    "import sys; from PIL import Image; "
+                    "fg=Image.open(sys.argv[1]).convert('RGBA'); "
+                    "bg=Image.new('RGBA', fg.size, (250,244,230,255)); "
+                    "Image.alpha_composite(bg, fg).convert('RGB').save(sys.argv[2], 'WEBP', quality=86)",
+                    png_path,
+                    webp_path,
+                ],
+                check=True,
+            )
+            os.remove(png_path)
+
+            glb_kb = round(os.path.getsize(glb_path) / 1024, 1)
+            img_kb = round(os.path.getsize(webp_path) / 1024, 1)
+            print(f"[{idx:02d}/{total}] {t['id']}: GLB {glb_kb} KB, WebP {img_kb} KB")
 
         catalog.append({
             "index": idx,
