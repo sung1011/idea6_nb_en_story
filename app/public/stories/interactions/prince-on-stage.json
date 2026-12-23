@@ -6,8 +6,8 @@
       "hotspots": [
         {
           "id": "warm-rice",
-          "x": 52,
-          "y": 54,
+          "x": 59,
+          "y": 60,
           "r": 9,
           "label": "rice",
           "word": "rice",
@@ -15,9 +15,9 @@
         },
         {
           "id": "sweet-oranges",
-          "x": 65,
-          "y": 56,
-          "r": 9,
+          "x": 74,
+          "y": 58,
+          "r": 10,
           "label": "orange",
           "word": "orange",
           "line": "Bright sweet oranges for the puppet cast!"
@@ -28,8 +28,8 @@
       "hotspots": [
         {
           "id": "cold-juice",
-          "x": 54,
-          "y": 56,
+          "x": 53,
+          "y": 58,
           "r": 11,
           "label": "juice",
           "word": "juice",
@@ -71,9 +71,9 @@
       "hotspots": [
         {
           "id": "story-page",
-          "x": 48,
+          "x": 49,
           "y": 46,
-          "r": 13,
+          "r": 14,
           "label": "page",
           "word": "page",
           "line": "Once upon a time on a huge storybook page!"
@@ -84,9 +84,9 @@
       "hotspots": [
         {
           "id": "toy-prince",
-          "x": 41,
-          "y": 40,
-          "r": 9,
+          "x": 37,
+          "y": 44,
+          "r": 10,
           "label": "prince",
           "word": "prince",
           "line": "Hooray! The brave little toy prince bows!"
@@ -94,8 +94,8 @@
         {
           "id": "two-mice",
           "x": 75,
-          "y": 78,
-          "r": 9,
+          "y": 79,
+          "r": 10,
           "label": "mice",
           "word": "mice",
           "line": "Squeak! Two tiny mice watch from the front!"
@@ -106,9 +106,9 @@
       "hotspots": [
         {
           "id": "stage-tent",
-          "x": 66,
-          "y": 44,
-          "r": 11,
+          "x": 63,
+          "y": 36,
+          "r": 12,
           "label": "stage",
           "word": "stage",
           "line": "The bright striped puppet stage!"
@@ -181,9 +181,9 @@
       "hotspots": [
         {
           "id": "prince-dance",
-          "x": 59,
-          "y": 48,
-          "r": 13,
+          "x": 56,
+          "y": 34,
+          "r": 12,
           "label": "dance",
           "word": "dance",
           "line": "Bravo! Momo makes the prince dance across the stage!"
