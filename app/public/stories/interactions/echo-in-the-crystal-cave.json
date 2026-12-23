@@ -6,8 +6,8 @@
       "hotspots": [
         {
           "id": "glowing-crystal",
-          "x": 77,
-          "y": 48,
+          "x": 75,
+          "y": 46,
           "r": 14,
           "label": "crystal",
           "word": "crystal",
@@ -15,8 +15,8 @@
         },
         {
           "id": "safety-helmet",
-          "x": 21,
-          "y": 41,
+          "x": 25,
+          "y": 40,
           "r": 9,
           "label": "helmet",
           "word": "helmet",
@@ -28,17 +28,17 @@
       "hotspots": [
         {
           "id": "smooth-pebble",
-          "x": 46,
-          "y": 62,
-          "r": 8,
+          "x": 51,
+          "y": 88,
+          "r": 9,
           "label": "pebble",
           "word": "pebble",
           "line": "Mia offers a smooth glowing pebble to shy little Echo!"
         },
         {
           "id": "green-moss",
-          "x": 51,
-          "y": 83,
+          "x": 68,
+          "y": 80,
           "r": 12,
           "label": "moss",
           "word": "moss",
@@ -50,8 +50,8 @@
       "hotspots": [
         {
           "id": "middle-tunnel",
-          "x": 46,
-          "y": 46,
+          "x": 50,
+          "y": 44,
           "r": 13,
           "label": "tunnel",
           "word": "tunnel",
@@ -93,8 +93,8 @@
       "hotspots": [
         {
           "id": "cave-stream",
-          "x": 55,
-          "y": 76,
+          "x": 58,
+          "y": 78,
           "r": 14,
           "label": "stream",
           "word": "stream",
@@ -106,9 +106,9 @@
       "hotspots": [
         {
           "id": "pink-gem",
-          "x": 47,
-          "y": 81,
-          "r": 8,
+          "x": 55,
+          "y": 80,
+          "r": 9,
           "label": "gem",
           "word": "gem",
           "line": "Sparkle! A bright ruby-pink gem rests in the glowing moss!"
@@ -121,8 +121,8 @@
         "id": "s23-p14-rainbow-prism",
         "prompt": "Mia's torch beam is too narrow for the shadow! Drag what spreads light into a rainbow!",
         "promptZh": "手电筒光束太窄照不亮阴影！拖出能把光折射成彩虹的科学道具！",
-        "targetX": 57,
-        "targetY": 36,
+        "targetX": 52,
+        "targetY": 34,
         "targetR": 15,
         "targetLabel": "torch beam",
         "successLine": "Whoa! Rainbow light bursts through the prism and chases the shadow away!",
@@ -155,8 +155,8 @@
         "id": "s23-p17-ring-chime",
         "prompt": "Tap the hanging crystal chime 3 times to call Echo's family!",
         "promptZh": "点一点垂挂的水晶风铃 3 下，用回声呼唤小回声的家人！",
-        "targetX": 59,
-        "targetY": 44,
+        "targetX": 61,
+        "targetY": 28,
         "targetR": 14,
         "taps": 3,
         "actionLabel": "Chime!",
@@ -169,7 +169,7 @@
         {
           "id": "bat-roost",
           "x": 50,
-          "y": 32,
+          "y": 38,
           "r": 16,
           "label": "roost",
           "word": "roost",
@@ -181,8 +181,8 @@
       "hotspots": [
         {
           "id": "helmet-gem",
-          "x": 47,
-          "y": 64,
+          "x": 50,
+          "y": 61,
           "r": 12,
           "label": "helmet",
           "word": "helmet",
