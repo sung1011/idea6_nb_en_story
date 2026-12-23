@@ -1,5 +1,11 @@
 [
   {
+    "id": "v0.6.125",
+    "version": "0.6.125",
+    "date": "2026-12-23",
+    "summary": "Art style unification (Scope 1): locked in Style A (Warm 2D Gouache & Ink Storybook) as the official unified house style in docs/characters.md, restored Story 5 (One Hundred Steps!) P12–P13 to pure 3D clay for seamless Season 1 consistency, and upgraded the remaining 6 3D-textured spreads (P01, P08, P14, P18, P20, P21 + cover thumbnail) of Story 28 (Paper Plane Olympics!) into cohesive Style A 2D gouache & ink art with verified hotspot coordinates."
+  },
+  {
     "id": "v0.6.124",
     "version": "0.6.124",
     "date": "2026-12-23",

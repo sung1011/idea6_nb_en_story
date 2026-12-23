@@ -85,8 +85,8 @@
       "hotspots": [
         {
           "id": "wood-ruler",
-          "x": 43,
-          "y": 69,
+          "x": 45,
+          "y": 54,
           "r": 11,
           "label": "ruler",
           "word": "ruler",
@@ -94,9 +94,9 @@
         },
         {
           "id": "score-board",
-          "x": 52,
-          "y": 58,
-          "r": 10,
+          "x": 15,
+          "y": 55,
+          "r": 11,
           "label": "score",
           "word": "score",
           "line": "Only two stars so far—they can beat this score with smart folds!"
@@ -139,8 +139,8 @@
       "hotspots": [
         {
           "id": "symmetric-fold",
-          "x": 44,
-          "y": 76,
+          "x": 45,
+          "y": 78,
           "r": 12,
           "label": "fold",
           "word": "fold",
@@ -152,8 +152,8 @@
         "id": "s28-p14-drag-ruler",
         "prompt": "Help Mia check both wings of the Star Wing glider! Drag the measuring tool onto the paper wings!",
         "promptZh": "帮米娅量准星翼滑翔机的两边机翼！把测量尺子拖到纸飞机翅膀上吧！",
-        "targetX": 43,
-        "targetY": 72,
+        "targetX": 45,
+        "targetY": 78,
         "targetR": 15,
         "targetLabel": "paper wings",
         "successLine": "Spot on! Both wings match evenly—now add a tiny nose weight!",

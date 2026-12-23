@@ -295,6 +295,22 @@
    - **场景与活动限额**：每季 10 章中，“草地野餐/露营”、“小镇集市/园游会”、“厨房烘焙做甜点”各自最多出现 **1 次**，确保章节间题材鲜明区隔（悬疑探案、物理机械、地质声光、极限天气救援、自然科学实验、体育试错、剧场艺术、航空制图等）。
    - **收尾文案去模板化**：避免机械重复 `"What a happy ___!"` 或 `"Everyone smiles/cheers!"` 句式，收尾句应紧扣本章独特主题、核心词与情感余韵。
 
+---
+
+## 画风统一总规范（Style A · 温润 2D 水粉描边绘本风 · 官方主画风）
+
+> 经全库 30 册画风巡检与 5 方向同场景 Demo 评审，自 **v0.6.125** 起，所有新章节（S31+）与旧章节画风统一翻新均正式锁定 **Style A：温润 2D 水粉描边绘本风（Warm 2D Gouache & Ink Storybook）**，彻底告别此前“3D 黏土”与“2D 描边”互相拉扯导致的忽 3D 忽 2D 飘移问题。
+
+1. **官方标准提示词前缀（Style A Master Prefix）**：
+   > `Full-bleed edge-to-edge 2D hand-painted children's picture book illustration in warm gouache and ink line art (strictly NO 3D rendering, NO clay/plastic sheen, NO CGI, NO white border or vignette). Crisp warm dark-brown ink outlines with subtle hand-drawn line variation, lush painterly gouache brushstrokes on lightly textured warm cream watercolor paper, lively Studio Ghibli-inspired lighting and cozy storybook palette.`
+2. **核心视觉特征与禁用项**：
+   - **线条**：暖深棕色手绘墨线（带轻微手绘粗细变化），绝不使用冰冷纯黑漫画硬线。
+   - **质感**：温润水粉笔触 + 轻微奶油色水彩纸肌理，通透自然的日景/暖灯光氛围；**严禁出现 3D 渲染高光、塑胶/软陶反光、CGI 微缩景深或任何画面内文字/字母/数字**。
+   - **角色一致性**：继续严格复用 `docs/characters/*.webp` 中的服装、配色、发饰与物种外形（只转译渲染媒介为 2D 水粉描边，绝不改动角色穿搭与辨识特征）。
+3. **存量过渡期特例**：
+   - 第一季（S01–S06）在全面迁入 Style A 前，若需做单页局部修补，须临时匹配所在章节原有的纯 3D 无描边软陶风，保证单册内部翻页零割裂。
+
+
 
 
 

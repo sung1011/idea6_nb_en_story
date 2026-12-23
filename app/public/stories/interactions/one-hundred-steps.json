@@ -103,7 +103,7 @@
         {
           "id": "stone-well",
           "x": 34,
-          "y": 58,
+          "y": 68,
           "r": 12,
           "label": "well",
           "word": "well",
@@ -111,8 +111,8 @@
         },
         {
           "id": "trail-bug",
-          "x": 29,
-          "y": 59,
+          "x": 42,
+          "y": 56,
           "r": 10,
           "label": "bug",
           "word": "bug",
