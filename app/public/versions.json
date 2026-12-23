@@ -1,5 +1,11 @@
 [
   {
+    "id": "v0.6.127",
+    "version": "0.6.127",
+    "date": "2026-12-23",
+    "summary": "Style A migration (Wave 0 — Character Bible Complete): redrew all 31 official character turnaround & expression reference sheets in docs/characters/ into pure Style A (Warm 2D Gouache & Ink Storybook) at unified 1024×576 WebP—and purged every legacy 3D clay prompt prefix and descriptor from docs/characters.md—establishing a 100% pure Style A visual foundation before migrating the remaining storybooks, word cards, and game art."
+  },
+  {
     "id": "v0.6.126",
     "version": "0.6.126",
     "date": "2026-12-23",

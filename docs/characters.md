@@ -1,18 +1,28 @@
-# 角色设定
+# 角色设定与画风总规范（Style A · 温润 2D 水粉描边绘本风）
 
-画新页、改页时以本页设定和角色表为准。角色表是每一页的参考图，不是故事内插图。
+> 画新页、改页、重绘角色表或词卡时，**全库统一以本页设定和 Style A 主画风为准，严禁混入 3D 软陶、黏土微缩或其他画风**。角色表是每一页的造型参考图，不是故事内插图。
+
+## 全局唯一主画风（Style A · Warm 2D Gouache & Ink Storybook）
+
+1. **官方唯一主提示词前缀（所有章节 / 角色表 / 词卡 / 游戏美术通用）**：
+   > `Full-bleed edge-to-edge 2D hand-painted children's picture book illustration in warm gouache and ink line art (strictly NO 3D rendering, NO clay/plastic sheen, NO CGI, NO white border or vignette). Crisp warm dark-brown ink outlines with subtle hand-drawn line variation, lush painterly gouache brushstrokes on lightly textured warm cream watercolor paper, lively Studio Ghibli-inspired lighting and cozy storybook palette.`
+2. **核心视觉约束与禁用项**：
+   - **线条**：暖深棕色手绘墨线（带轻微手绘粗细变化），绝不使用冰冷纯黑硬线。
+   - **质感**：温润水粉笔触 + 轻微奶油色水彩纸肌理，通透自然的日景/黄昏/月夜/雨雪暖光氛围。
+   - **绝对禁止**：严禁 3D 渲染立体高光、塑胶/软陶/黏土质感、CGI 微缩景深、白边暗角，以及任何画面内文字、字母、数字。
+   - **全库零例外**：Season 1–3 全部 30 册绘本、全部 31 份角色三视图、442 张词卡与后续新章节（S31+）均统一按 Style A 执行，不在任何章节保留或切换为其他画风。
 
 ---
 
-## Flag in the Fog
+## 核心主角与第一季角色（Story 1–6）
 
-## 一致性规则
+### 一致性规则
 
-- **主角固定**：本故事主角是米娅（Mia），本（Ben）是固定配角，老鼠（Rat）是软反派。
+- **主角固定**：核心主角为米娅（Mia）与本（Ben）。
 - **外形不换**：发型、发色、身材、服装除非剧情明确要求，否则每一页都保持同一套。
-- **角色表即参考**：`docs/characters/mia.webp`、`ben.webp`、`rat.webp` 用于对照每一页，不要凭记忆改衣服或脸型。
+- **角色表即参考**：`docs/characters/*.webp`（全部 31 份角色表已统一重绘为 Style A 温润 2D 水粉描边三视图）用于对照每一页，不要凭记忆改衣服或脸型。
 
-## 米娅 Mia（主角）
+### 米娅 Mia（主角）
 
 ![Mia](characters/mia.webp)
 
@@ -20,169 +30,112 @@
 - 珊瑚粉拉链外套，内搭白 T
 - 短紫色裙子、淡紫色打底裤、紫色雨靴
 
-## 本 Ben（固定配角）
+### 本 Ben（固定配角）
 
 ![Ben](characters/ben.webp)
 
 - 棕色乱发，头顶一撮翘发
 - 天蓝连帽衫、卡其短裤、白袜、红运动鞋
-- 斜挎绿色布包（老鼠在 P08 偷走，P18 还回）
+- 斜挎绿色布包（S01 中老鼠在 P08 偷走，P18 还回）
 
-## 老鼠 Rat（软反派）
+### 老鼠 Rat（S01 词表角色 / S20 巡游彩蛋）
 
 ![Rat](characters/rat.webp)
 
-- 圆滚滚的灰色、大大的粉耳朵
+- 圆滚滚的灰色小老鼠、大大的粉耳朵
 - 粉鼻子、粉尾巴、红围巾
 
-## 画图提示前缀（Flag in the Fog）
-
-生成或重绘故事页时，提示词以这句开头，再写具体构图：
-
-`Children's storybook full-bleed, outlined soft clay.`
-
-白天、光线明亮、画面里不要出现文字。
-
-场景走向：海盗湾海滩 → 薄雾 → 小山脚沙洞 → 回到海滩。
-
----
-
-## Spot the Cub
-
-本故事主角仍是米娅（Mia）和本（Ben），外形与 Flag in the Fog 角色表相同。新角色：小豹（cub）、瓢虫朋友 Bug、豹妈妈（Mom Leopard）。
-
-## 小豹 Cub
+### 小豹 Cub（S02 词表专属）
 
 ![Cub](characters/cub.webp)
 
 - 金黄色皮毛，口鼻、胸口和肚皮是奶油色
-- 粉色鼻子、圆耳朵
-- 身上有和豹妈妈一样的玫瑰斑（rosette）
-- 尾巴深棕、一圈一圈的环纹
+- 粉色鼻子、圆耳朵，身上有玫瑰斑（rosette），尾巴深棕环纹
 
-## 瓢虫 Bug（朋友）
+### 瓢虫 Bug（朋友）
 
 ![Bug](characters/bug.webp)
 
-- 小豹的瓢虫朋友，一路帮忙找妈妈
-- 圆圆的红壳、黑点、细脚
+- 圆圆的红壳、黑点、细脚、圆眼笑脸
 
-## 豹妈妈 Mom Leopard
+### 豹妈妈 Mom Leopard（S02 专属）
 
 ![Mom Leopard](characters/mom-leopard.webp)
 
-- 站立的成年豹子
-- 玫瑰斑、奶油色口鼻与肚皮，和小豹同一家族外形
+- 站立的成年豹子，玫瑰斑、奶油色口鼻与肚皮，和小豹同一家族外形
 
-## 画图提示前缀（Spot the Cub）
+### 第一季场景与延续角色备注
 
-`Children's storybook full-bleed, outlined soft clay.`
-
-白天、光线明亮、画面里不要出现文字。
-
-场景走向：森林 → 小溪圆木 → 林间空地 → 灌木 / 篱笆院子 → 高树梢 → 豹妈妈身边。
+- **S01 Flag in the Fog**：海盗湾海滩 → 薄雾 → 小山脚沙洞 → 回到海滩（统一采用 Style A）。
+- **S02 Spot the Cub**：森林 → 小溪圆木 → 林间空地 → 灌木 / 篱笆院子 → 高树梢 → 豹妈妈身边（统一采用 Style A）。
+- **S03 A Lot of Dots!**：山坡农场集市 → 三个画位 → 坡底小黄出租车旁 → 评奖台（颜料只用红、粉、蓝；米娅衣服不沾颜料；统一采用 Style A）。
+- **S06 Mia Can Cook!**：明亮厨房 → 阳光山坡小路 → 奶奶山顶木屋门廊；固定角色为 Mia、Ben、Pup、Cap、Nan（厨房内不出现老鼠；统一采用 Style A）。
 
 ---
 
-## A Lot of Dots!
+## Season 2（Story 7–20）延续与新增角色参考表
 
-本故事人类主角仍是米娅（Mia），外形与前两章角色表相同。本章专属角色：小狗 pup、粉色小猪 Figgy（菲吉）、橘色小猫 cat。本（Ben）和老鼠（Rat）不出现。
+- **延续角色**：Mia、Ben、Rat、Cub、Bug、Mom Leopard、Frog、Crab 等均严格沿用既有穿搭与造型特征，统一以 **Style A（2D 水粉描边）** 绘制。
+- **各册详细逐页与词卡提示词**：统一维护于 `docs/drafts/<slug>-prompts.md`（生成时一律套用本页顶部 **Style A 主前缀**，覆盖旧稿中的 `outlined soft clay` 字样）。
 
-- **小狗 Pup**：白色，一只棕耳朵，蓝项圈，最爱一只红袜子；米娅自己的小狗
-- **Figgy 菲吉**：粉色小猪，黄色蓬松假发；参赛选手
-- **小猫 Cat**：真猫，橘色，戴大草帽；参赛选手
-
-评委只画一只手，观众只画背影帽子，都不算角色。
-
-## 画图提示前缀（A Lot of Dots!）
-
-`Children's storybook full-bleed, outlined soft clay.`
-
-白天、光线明亮、画面里不要出现文字。颜料只用红、粉、蓝；米娅衣服不沾颜料。
-
-场景走向：山坡农场集市 → 三个画位（小床当画桌）→ 坡底小黄出租车旁 → 回到画位 → 评奖台。
-
----
-
-## Mia Can Cook!
-
-本故事固定角色为：米娅（Mia，接前几章）、本（Ben，接第 1–2 章）、小狗帕普（Pup，接第 3 章，白色、一只棕耳朵、蓝项圈）、奶奶（Nan，接第 5 章）以及本章新角色帽帽（Cap）。厨房内不出现老鼠，也不随机更换无名动物/路人朋友。
-
-- **帽帽 Cap**：芥末黄软檐帽、青绿 T 恤、奶油围裙、青绿靴；小厨师朋友，教 Mia 洗莓果、打节拍熬红莓果酱
-- **小狗 Pup**：白色毛绒小狗、一只棕耳朵、蓝项圈；米娅自己的小狗，绕过无害小篮子陷阱叼来一篮新鲜红莓果救场
-- **奶奶 Nan**：银发圆眼镜、姜黄针织开衫、山顶木屋门廊（接第 5 章）；本章开篇立下的目标与结尾分享对象
-
-## 画图提示前缀（Mia Can Cook!）
-
-`Children's storybook full-bleed, outlined soft clay.`
-
-白天明亮厨房 → 阳光山坡小路 → 奶奶木屋门廊；画面里绝不出现文字。
-
-场景走向：明亮厨房（立目标给奶奶熬红果酱 → 洗莓果受潮袋破 → 小狗 Pup 绕过篮子陷阱叼来新鲜莓果 → 熬红莓果酱蒸汽小喷柱 → 热吐司蘸果酱、大水壶倒果汁、鼓掌庆祝）→ 拎同一只红丝带果酱礼篮慢跑上阳光山坡 → 奶奶山顶木屋门廊分享。
-
----
-
-## Camp by the Pond!
-
-本故事固定角色为：米娅（Mia，接前 6 章）、本（Ben，接第 1–2、6 章）、小狗帕普（Pup，接第 3、6 章，白色毛绒小狗、一只棕耳朵、蓝项圈）以及本章新角色小青蛙（Frog）和小螃蟹（Crab）。
-
-### 小青蛙 Frog
+### 小青蛙 Frog（S07）
 
 ![Frog](characters/frog.webp)
 
 - 亮绿色圆润小青蛙，浅黄奶油色肚皮，大大的圆眼睛和温暖笑脸
-- 脖子上系一条亮鹅黄色小三角领巾（每页保持不变）
-- 活泼爱跳、擅长游泳
+- 脖子上系一条亮鹅黄色小三角领巾（每页保持不变），活泼爱跳、擅长游泳
 
-### 小螃蟹 Crab
+### 小螃蟹 Crab（S07）
 
 ![Crab](characters/crab.webp)
 
 - 珊瑚红色圆滚滚小螃蟹，亮晶晶圆眼睛长在短眼柄上，温和友善的表情
 - 一对圆润可爱的珊瑚红大钳子（不尖锐、不吓人），六条短短的红小腿
-- 擅长转圈和用大钳子拉起东西
-
-## 画图提示前缀（Camp by the Pond!）
-
-`Children's storybook full-bleed, outlined soft clay.`
-
-白天、阳光明媚、色彩温暖明快、画面里绝不出现任何文字。
-
-场景走向：晴天森林蓝池塘与草地营地（米色小帐篷、高大绿叶植物、野餐垫上的红鼓、紫李子与玻璃奶瓶、暖黄色防水圆露营灯）→ 芦苇边小鸟巢（一只嫩黄绒毛小鸟宝宝）→ 池塘岸边青蛙推灯、螃蟹拉灯接力救援 → 温暖草地野餐音乐会。
-
----
-
-## Season 2（Story 8–20）延续与新增角色参考表
-
-- **延续角色**：Mia、Ben、Rat、Cub、Bug、Mom Leopard、Frog、Crab 均严格沿用上方既有造型与参考图，不换服装或脸型。
-- **各册详细逐页与词卡提示词**：统一维护于 `docs/drafts/<slug>-prompts.md`（全部 14 本 S7–S20 均已备齐）。
 
 ### 小狗帕普 Pup
 ![Pup](characters/pup.webp)
 
+- 白色毛绒小狗、一只棕耳朵、天蓝色项圈（米娅自己的小狗）
+
 ### 小面包师帽帽 Cap
 ![Cap](characters/cap.webp)
+
+- 芥末黄软檐厨师帽、青绿 T 恤、奶油围裙、青绿靴；热爱烘焙与做果酱的小厨师朋友
 
 ### 奶奶 Nan
 ![Nan](characters/nan.webp)
 
+- 银发圆眼镜、姜黄针织开衫，住在山顶温馨木屋
+
 ### 小粉猪菲吉 Figgy
 ![Figgy](characters/figgy.webp)
+
+- 粉色圆润小猪，戴蓬松黄色卷发假发（有时戴蝴蝶结/花饰）
 
 ### 小黄鸡 Chick
 ![Chick](characters/chick.webp)
 
+- 明黄色毛茸茸小鸡，头顶翘起一撮小绒毛、粉嫩脸颊、小橘嘴与橘色小脚
+
 ### 妈妈与爸爸 Mom & Dad
 ![Mom & Dad](characters/mom-dad.webp)
+
+- 温暖亲切的家庭成员（S05 登山时妈妈穿草帽、粉针织开衫、浅绿围巾与米色长裤）
 
 ### 集市猫猫 Cat & Market
 ![Cat & Market](characters/cat-market.webp)
 
+- 胖乎乎的橘色虎斑真猫，戴宽檐编织草帽；另有两只奶白色大耳小观众老鼠（mice）与小王子木偶
+
 ### 红尾狐 Red Tip
 ![Red Tip](characters/red-tip.webp)
 
+- 橘红色小狐狸，蓬松大尾巴末端雪白，脖子系绿色小围巾
+
 ### 莉莉护士 Nurse Lily
 ![Nurse Lily](characters/nurse-lily.webp)
+
+- 友善温柔的浅薄荷绿护士服小护士，戴带小红十字徽章的白色护士帽
 
 ### 小羊羔 Lamb（Story 19 · Castle on the Cliff!）
 ![Lamb](characters/lamb.webp)
@@ -210,7 +163,7 @@
 ### 小果蝠 Echo（Story 23 · Echo in the Crystal Cave!）
 ![Echo](characters/echo.webp)
 
-- 毛茸茸的淡紫灰软陶小果蝠，大大的浅粉内耳，圆圆的琥珀色大眼，微笑温和可爱
+- 毛茸茸的淡紫灰小果蝠，大大的浅粉内耳，圆圆的琥珀色大眼，微笑温和可爱
 - 脖子上挂着一枚发光的青绿色小水晶坠，擅长用清脆的回声在水晶洞里探路
 
 ### 刺猬主厨 Chef Olive（Story 24 · The Midnight Bakery Race!）
@@ -234,7 +187,7 @@
 ### 章鱼邮差 Otto（Story 27 · Coral Reef Postal Boat!）
 ![Otto](characters/otto.webp)
 
-- 亮橘红色软陶小章鱼邮差，八条卷曲腕足能同时分拣信件和盖邮戳，头戴带金星徽章的天蓝色邮差帽，斜挎防水棕色皮邮包
+- 亮橘红色小章鱼邮差，八条卷曲腕足能同时分拣信件和盖邮戳，头戴带金星徽章的天蓝色邮差帽，斜挎防水棕色皮邮包
 - 驾驶或配合 Ben 乘黄色玻璃底邮递船穿梭珊瑚礁与海带林，热心为海洋邻居送信件与包裹
 
 ### 蓝松鸦教练 Coach Jay（Story 28 · Paper Plane Olympics!）
@@ -246,7 +199,7 @@
 ### 燕尾服小猫 Shadow（Story 29 · Shadow Puppet Theater!）
 ![Shadow](characters/shadow.webp)
 
-- 圆眼机灵的黑白燕尾服软陶小猫，炭黑亮毛配洁白胸毛、白手套小爪、白尾尖与金琥珀大圆眼
+- 圆眼机灵的黑白燕尾服小猫，炭黑亮毛配洁白胸毛、白手套小爪、白尾尖与金琥珀大圆眼
 - 雷雨停电夜意外在烛光前投出巨猫影子，启发全家办起温馨皮影小剧场并即兴客串“勇敢月亮猫”
 
 ---
@@ -268,7 +221,7 @@
 ### 熊猫母子 Mom Panda & Bao（Story 17 · Moonlight Pie Camp!）
 ![Panda Family](characters/panda-family.webp)
 
-- **Mom Panda（熊猫妈妈）**：温婉圆润的大熊猫妈妈，黑白软陶毛色，腰系珊瑚红碎花围裙，负责准备月光野餐水果派与食物
+- **Mom Panda（熊猫妈妈）**：温婉圆润的大熊猫妈妈，黑白毛色，腰系珊瑚红碎花围裙，负责准备月光野餐水果派与食物
 - **Bao（熊猫宝宝）**：圆滚滚的可爱大熊猫幼崽，脖子系一条嫩薄荷绿小方巾，爱穿大黄靴子在动物园草地泳池边蹦跳玩耍
 
 ### 小海豹 Sammy（Story 21 · Secret of the Lighthouse!）
@@ -294,21 +247,6 @@
    - **相邻 3 章禁止复用同一种危机来源**：禁止连续或高频套用“突发一阵大风吹走道具”、“弄丢/找不到随身物品”、“不小心踩滑打翻食物”等万能转折。
    - **场景与活动限额**：每季 10 章中，“草地野餐/露营”、“小镇集市/园游会”、“厨房烘焙做甜点”各自最多出现 **1 次**，确保章节间题材鲜明区隔（悬疑探案、物理机械、地质声光、极限天气救援、自然科学实验、体育试错、剧场艺术、航空制图等）。
    - **收尾文案去模板化**：避免机械重复 `"What a happy ___!"` 或 `"Everyone smiles/cheers!"` 句式，收尾句应紧扣本章独特主题、核心词与情感余韵。
-
----
-
-## 画风统一总规范（Style A · 温润 2D 水粉描边绘本风 · 官方主画风）
-
-> 经全库 30 册画风巡检与 5 方向同场景 Demo 评审，自 **v0.6.125** 起，所有新章节（S31+）与旧章节画风统一翻新均正式锁定 **Style A：温润 2D 水粉描边绘本风（Warm 2D Gouache & Ink Storybook）**，彻底告别此前“3D 黏土”与“2D 描边”互相拉扯导致的忽 3D 忽 2D 飘移问题。
-
-1. **官方标准提示词前缀（Style A Master Prefix）**：
-   > `Full-bleed edge-to-edge 2D hand-painted children's picture book illustration in warm gouache and ink line art (strictly NO 3D rendering, NO clay/plastic sheen, NO CGI, NO white border or vignette). Crisp warm dark-brown ink outlines with subtle hand-drawn line variation, lush painterly gouache brushstrokes on lightly textured warm cream watercolor paper, lively Studio Ghibli-inspired lighting and cozy storybook palette.`
-2. **核心视觉特征与禁用项**：
-   - **线条**：暖深棕色手绘墨线（带轻微手绘粗细变化），绝不使用冰冷纯黑漫画硬线。
-   - **质感**：温润水粉笔触 + 轻微奶油色水彩纸肌理，通透自然的日景/暖灯光氛围；**严禁出现 3D 渲染高光、塑胶/软陶反光、CGI 微缩景深或任何画面内文字/字母/数字**。
-   - **角色一致性**：继续严格复用 `docs/characters/*.webp` 中的服装、配色、发饰与物种外形（只转译渲染媒介为 2D 水粉描边，绝不改动角色穿搭与辨识特征）。
-3. **存量过渡期特例**：
-   - 第一季（S01–S06）在全面迁入 Style A 前，若需做单页局部修补，须临时匹配所在章节原有的纯 3D 无描边软陶风，保证单册内部翻页零割裂。
 
 
 
