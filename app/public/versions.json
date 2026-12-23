@@ -1,5 +1,11 @@
 [
   {
+    "id": "v0.6.121",
+    "version": "0.6.121",
+    "date": "2026-12-23",
+    "summary": "Character diversity & anti-homogenization upgrade (Wave 1): documented long-term cameo quotas and ecological diversity rules in docs/characters.md, and replaced non-vocabulary Rat cameos across 3 stories with diverse species—Bug the ladybug by the hill well in Story 5 (One Hundred Steps!), new seaside shopkeeper Pelly the Pelican in Story 8 (Shop by the Ship!), and new coastal friend Sammy the Seal in Story 21 (Secret of the Lighthouse!)—with 25 freshly illustrated clay spreads, updated interactions, and refreshed EN & CN neural audio while keeping all 442 focus words unchanged."
+  },
+  {
     "id": "v0.6.120",
     "version": "0.6.120",
     "date": "2026-12-23",

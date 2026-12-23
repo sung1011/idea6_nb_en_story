@@ -110,13 +110,13 @@
           "line": "An old stone well by the trail!"
         },
         {
-          "id": "trail-rat",
-          "x": 14,
-          "y": 70,
+          "id": "trail-bug",
+          "x": 29,
+          "y": 59,
           "r": 10,
-          "label": "rat",
-          "word": "rat",
-          "line": "Squeak! Rat points up the hill!"
+          "label": "bug",
+          "word": "bug",
+          "line": "Buzz! Friendly Bug peeks over the stone well and points up the hill!"
         }
       ]
     },

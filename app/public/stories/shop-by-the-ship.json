@@ -5,7 +5,7 @@
   "version": "v1",
   "label": "故事 8",
   "scene": "晴天海边小镇石子小路与绿草地 → 码头大木船旁的蓝色海边玩具小店（墙上挂着黄圆钟、门口有金铃铛、货架上摆着红卡车、蓝球、粉裙玩偶、黄小鸭、粉贝壳）→ 小店外阳光泡泡木盆清洗区 → 热闹开张的海边小店（白天 / 描边软陶）",
-  "structure": "沿小路草地散步发现大船旁老鼠开的海边小店（引出 this / that 远近指代）→ 进店清点玩具货架（自然操练 There are + 复数、How many ___ are there?）→ 突发事件：墙上时钟催促开张，老鼠抱玩具箱冲出门绊倒，玩具滚进泥草地弄脏 → 协作解决：米娅提议泡泡温水澡，本搬盆、大家用软刷子把鸭子、卡车、球和玩偶粉裙子刷得干干净净 → 温暖收尾：时钟准点、摇响金铃铛迎客，大船边的小店闪亮开张",
+  "structure": "沿小路草地散步发现大船旁鹈鹕佩利开的海边小店（引出 this / that 远近指代）→ 进店清点玩具货架（自然操练 There are + 复数、How many ___ are there?）→ 突发事件：墙上时钟催促开张，佩利抱玩具箱冲出门绊倒，玩具滚进泥草地弄脏 → 协作解决：米娅提议泡泡温水澡，本搬盆、大家用软刷子把鸭子、卡车、球和玩偶粉裙子刷得干干净净 → 温暖收尾：时钟准点、摇响金铃铛迎客，大船边的小店闪亮开张",
   "notes": "篇幅：24 页 · 每页英文 7–11 词、≤ 58 字符 · 一般现在时 · 画面不写字 · 新课标 UFLI L42–47 × Cambridge Pre A1 Starters",
   "source": "stories/shop-by-the-ship.md",
   "pageCount": 24,
@@ -73,13 +73,13 @@
     {
       "id": "P03",
       "index": 3,
-      "en": "Next to the **ship**, Rat has a cozy **shop**!",
-      "zh": "大船旁边，老鼠开了一间温馨的小店！",
+      "en": "Next to the **ship**, Pelly has a cozy **shop**!",
+      "zh": "大船旁边，鹈鹕佩利开了一间温馨的小店！",
       "pattern": "Next to the ___, ___ has a ___.",
       "focusWord": "ship · shop",
       "focusNote": "UFLI L42–47 · Starters",
       "focusRaw": "ship · shop（UFLI L42–47 · Starters）",
-      "knowledge": "老朋友 Rat 友善回归开店；sh 词群对比 ship / shop",
+      "knowledge": "新角色鹈鹕佩利友善开店；sh 词群对比 ship / shop",
       "gloss": "大船",
       "highlights": [
         "ship",
@@ -100,8 +100,8 @@
       "image": "images/shop-by-the-ship/p03.webp",
       "audioEn": "audio/shop-by-the-ship/p03-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p03-zh.mp3",
-      "phrase": "Next to the ship, Rat has a cozy shop!",
-      "phraseZh": "大船旁边，老鼠开了一间温馨的小店！"
+      "phrase": "Next to the ship, Pelly has a cozy shop!",
+      "phraseZh": "大船旁边，鹈鹕佩利开了一间温馨的小店！"
     },
     {
       "id": "P04",
@@ -139,8 +139,8 @@
     {
       "id": "P05",
       "index": 5,
-      "en": "\"Welcome!\" says Rat. \"This is my toy **shop**!\"",
-      "zh": "“欢迎光临！”老鼠说。“这是我的玩具小店！”",
+      "en": "\"Welcome!\" says Pelly. \"This is my toy **shop**!\"",
+      "zh": "“欢迎光临！”佩利说。“这是我的玩具小店！”",
       "pattern": "This is my ___!",
       "focusWord": "shop",
       "focusNote": "UFLI L42–47 · Starters",
@@ -160,8 +160,8 @@
       "image": "images/shop-by-the-ship/p05.webp",
       "audioEn": "audio/shop-by-the-ship/p05-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p05-zh.mp3",
-      "phrase": "\"Welcome!\" says Rat. \"This is my toy shop!\"",
-      "phraseZh": "“欢迎光临！”老鼠说。“这是我的玩具小店！”"
+      "phrase": "\"Welcome!\" says Pelly. \"This is my toy shop!\"",
+      "phraseZh": "“欢迎光临！”佩利说。“这是我的玩具小店！”"
     },
     {
       "id": "P06",
@@ -354,9 +354,9 @@
     {
       "id": "P12",
       "index": 12,
-      "en": "Rat runs out on the **path** with a toy box.",
-      "zh": "老鼠抱着一箱玩具跑出小路。",
-      "pattern": "Rat runs out on the ___ with a ___.",
+      "en": "Pelly runs out on the **path** with a toy box.",
+      "zh": "佩利抱着一箱玩具跑出小路。",
+      "pattern": "Pelly runs out on the ___ with a ___.",
       "focusWord": "path",
       "focusNote": "UFLI L42–47 · Starters",
       "focusRaw": "path（UFLI L42–47 · Starters）",
@@ -375,14 +375,14 @@
       "image": "images/shop-by-the-ship/p12.webp",
       "audioEn": "audio/shop-by-the-ship/p12-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p12-zh.mp3",
-      "phrase": "Rat runs out on the path with a toy box.",
-      "phraseZh": "老鼠抱着一箱玩具跑出小路。"
+      "phrase": "Pelly runs out on the path with a toy box.",
+      "phraseZh": "佩利抱着一箱玩具跑出小路。"
     },
     {
       "id": "P13",
       "index": 13,
-      "en": "Oops! Rat trips! The **ball** and **truck** roll on **grass**!",
-      "zh": "哎呀！老鼠绊了一跤！蓝球和红卡车滚到了草地上！",
+      "en": "Oops! Pelly trips! The **ball** and **truck** roll on **grass**!",
+      "zh": "哎呀！佩利绊了一跤！蓝球和红卡车滚到了草地上！",
       "pattern": "The ___ and ___ roll on ___!",
       "focusWord": "ball · truck · grass",
       "focusNote": "UFLI L42–47 · Starters",
@@ -414,8 +414,8 @@
       "image": "images/shop-by-the-ship/p13.webp",
       "audioEn": "audio/shop-by-the-ship/p13-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p13-zh.mp3",
-      "phrase": "Oops! Rat trips! The ball and truck roll on grass!",
-      "phraseZh": "哎呀！老鼠绊了一跤！蓝球和红卡车滚到了草地上！"
+      "phrase": "Oops! Pelly trips! The ball and truck roll on grass!",
+      "phraseZh": "哎呀！佩利绊了一跤！蓝球和红卡车滚到了草地上！"
     },
     {
       "id": "P14",
@@ -453,8 +453,8 @@
     {
       "id": "P15",
       "index": 15,
-      "en": "The **duck**s have mud too. Rat feels so sad.",
-      "zh": "小鸭子们也沾了泥。老鼠难过极了。",
+      "en": "The **duck**s have mud too. Pelly feels so sad.",
+      "zh": "小鸭子们也沾了泥。佩利难过极了。",
       "pattern": "The ___ have mud too.",
       "focusWord": "duck",
       "focusNote": "UFLI L42–47 · Starters",
@@ -474,8 +474,8 @@
       "image": "images/shop-by-the-ship/p15.webp",
       "audioEn": "audio/shop-by-the-ship/p15-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p15-zh.mp3",
-      "phrase": "The ducks have mud too. Rat feels so sad.",
-      "phraseZh": "小鸭子们也沾了泥。老鼠难过极了。"
+      "phrase": "The ducks have mud too. Pelly feels so sad.",
+      "phraseZh": "小鸭子们也沾了泥。佩利难过极了。"
     },
     {
       "id": "P16",
@@ -579,9 +579,9 @@
     {
       "id": "P19",
       "index": 19,
-      "en": "Rat uses a little **brush** to clean the pink **dress**.",
-      "zh": "老鼠用一把小刷子把粉连衣裙仔细刷干净。",
-      "pattern": "Rat uses a ___ to clean the ___.",
+      "en": "Pelly uses a little **brush** to clean the pink **dress**.",
+      "zh": "佩利用一把小刷子把粉连衣裙仔细刷干净。",
+      "pattern": "Pelly uses a ___ to clean the ___.",
       "focusWord": "brush · dress",
       "focusNote": "UFLI L42–47 · Starters",
       "focusRaw": "brush · dress（UFLI L42–47 · Starters）",
@@ -606,8 +606,8 @@
       "image": "images/shop-by-the-ship/p19.webp",
       "audioEn": "audio/shop-by-the-ship/p19-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p19-zh.mp3",
-      "phrase": "Rat uses a little brush to clean the pink dress.",
-      "phraseZh": "老鼠用一把小刷子把粉连衣裙仔细刷干净。"
+      "phrase": "Pelly uses a little brush to clean the pink dress.",
+      "phraseZh": "佩利用一把小刷子把粉连衣裙仔细刷干净。"
     },
     {
       "id": "P20",
@@ -678,9 +678,9 @@
     {
       "id": "P22",
       "index": 22,
-      "en": "Ding! Rat rings the gold **bell** by the **path**.",
-      "zh": "叮！老鼠摇响小路旁的金色铃铛。",
-      "pattern": "Rat rings the ___ by the ___.",
+      "en": "Ding! Pelly rings the gold **bell** by the **path**.",
+      "zh": "叮！佩利摇响小路旁的金色铃铛。",
+      "pattern": "Pelly rings the ___ by the ___.",
       "focusWord": "bell · path",
       "focusNote": "UFLI L42–47 · Starters",
       "focusRaw": "bell · path（UFLI L42–47 · Starters）",
@@ -705,8 +705,8 @@
       "image": "images/shop-by-the-ship/p22.webp",
       "audioEn": "audio/shop-by-the-ship/p22-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p22-zh.mp3",
-      "phrase": "Ding! Rat rings the gold bell by the path.",
-      "phraseZh": "叮！老鼠摇响小路旁的金色铃铛。"
+      "phrase": "Ding! Pelly rings the gold bell by the path.",
+      "phraseZh": "叮！佩利摇响小路旁的金色铃铛。"
     },
     {
       "id": "P23",

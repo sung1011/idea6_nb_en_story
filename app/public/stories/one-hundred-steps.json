@@ -5,7 +5,7 @@
   "version": "",
   "label": "故事 5",
   "scene": "晴天的山路（石阶、木平台 deck、旧水井 well、大石头、蛛网）→ 半山大雾 → 山顶小屋（书桌 desk、炒锅 wok）与日落",
-  "structure": "立目标（自己数完一百级）→ 让路给蚂蚁 → 数到五十歇脚 → 唰唰声、红尾巴、晃动的蛛网（被跟踪？）→ 井边打水，小老鼠指路 → 狐狸露脸眨眼就跑 → 七十级起雾，腿疼想放弃 → 雾里白尾尖带路 → 数到一百登顶 → 谁住在小屋？→ 反转：狐狸是奶奶的带路狐 → 吃锅面、搭帐篷",
+  "structure": "立目标（自己数完一百级）→ 让路给蚂蚁 → 数到五十歇脚 → 唰唰声、红尾巴、晃动的蛛网（被跟踪？）→ 井边打水，小瓢虫指路 → 狐狸露脸眨眼就跑 → 七十级起雾，腿疼想放弃 → 雾里白尾尖带路 → 数到一百登顶 → 谁住在小屋？→ 反转：狐狸是奶奶的带路狐 → 吃锅面、搭帐篷",
   "notes": "篇幅：24 页 · 每页英文 ≤ 11 词 · 一般现在时 · 画面不写字（路牌只画小屋和数字 100）",
   "source": "stories/one-hundred-steps.md",
   "pageCount": 24,
@@ -280,17 +280,17 @@
     {
       "id": "P12",
       "index": 12,
-      "en": "Wind blows the fur by the **well**. A **rat** peeks out!",
-      "zh": "风把红毛吹到了水井旁。一只小老鼠探出头！",
+      "en": "Wind blows the fur by the **well**. A **bug** peeks out!",
+      "zh": "风把红毛吹到了水井旁。一只小瓢虫探出头！",
       "pattern": "Mia is at the ___.",
       "focusWord": "at / well",
       "focusNote": "第5章 第2课「字母 E · at」；第5章 第2课「字母 E · at」",
       "focusRaw": "at（第5章 第2课「字母 E · at」）；well（第5章 第2课「字母 E · at」）",
-      "knowledge": "Ben is at the well. 变体；风吹红毛到井旁，小老鼠从井边探头（不钻水井）",
+      "knowledge": "Ben is at the well. 变体；风吹红毛到井旁，小瓢虫从井边探头",
       "gloss": "水井",
       "highlights": [
         "well",
-        "rat"
+        "bug"
       ],
       "learnItems": [
         {
@@ -299,43 +299,43 @@
           "image": "images/one-hundred-steps/words/well.webp"
         },
         {
-          "word": "rat",
-          "gloss": "老鼠",
-          "image": "images/one-hundred-steps/words/rat.webp"
+          "word": "bug",
+          "gloss": "瓢虫",
+          "image": "images/one-hundred-steps/words/bug.webp"
         }
       ],
       "image": "images/one-hundred-steps/p12.webp",
       "audioEn": "audio/one-hundred-steps/p12-en.mp3",
       "audioZh": "audio/one-hundred-steps/p12-zh.mp3",
-      "phrase": "Wind blows the fur by the well. A rat peeks out!",
-      "phraseZh": "风把红毛吹到了水井旁。一只小老鼠探出头！"
+      "phrase": "Wind blows the fur by the well. A bug peeks out!",
+      "phraseZh": "风把红毛吹到了水井旁。一只小瓢虫探出头！"
     },
     {
       "id": "P13",
       "index": 13,
-      "en": "Mia holds up the fur. The **rat** nods up the hill.",
-      "zh": "米娅举起红毛问它。小老鼠朝山上点点头。",
+      "en": "Mia holds up the fur. The **bug** nods up the hill.",
+      "zh": "米娅举起红毛问它。小瓢虫朝山上点点头。",
       "pattern": "A ___ pops up.",
-      "focusWord": "rat",
-      "focusNote": "第5章 第3课「谁住在小屋」；故事B已出",
-      "focusRaw": "rat（第5章 第3课「谁住在小屋」；故事B已出）",
-      "knowledge": "小老鼠指路（伏笔：山上有人等）",
-      "gloss": "老鼠",
+      "focusWord": "bug",
+      "focusNote": "第2章老朋友客串",
+      "focusRaw": "bug（第2章老朋友客串）",
+      "knowledge": "小瓢虫指路（伏笔：山上有人等）",
+      "gloss": "瓢虫",
       "highlights": [
-        "rat"
+        "bug"
       ],
       "learnItems": [
         {
-          "word": "rat",
-          "gloss": "老鼠",
-          "image": "images/one-hundred-steps/words/rat.webp"
+          "word": "bug",
+          "gloss": "瓢虫",
+          "image": "images/one-hundred-steps/words/bug.webp"
         }
       ],
       "image": "images/one-hundred-steps/p13.webp",
       "audioEn": "audio/one-hundred-steps/p13-en.mp3",
       "audioZh": "audio/one-hundred-steps/p13-zh.mp3",
-      "phrase": "The rat nods up the hill.",
-      "phraseZh": "小老鼠朝山上点点头。"
+      "phrase": "Mia holds up the fur. The bug nods up the hill.",
+      "phraseZh": "米娅举起红毛问它。小瓢虫朝山上点点头。"
     },
     {
       "id": "P14",
@@ -639,6 +639,6 @@
   ],
   "summarySkipWords": [
     "mom",
-    "rat"
+    "bug"
   ]
 }

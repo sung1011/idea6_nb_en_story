@@ -1,8 +1,8 @@
 # 故事 8 · Shop by the Ship!（大船边的小店！）· S2 第 2 章 · v1
 
 > 场景：晴天海边小镇石子小路与绿草地 → 码头大木船旁的蓝色海边玩具小店（墙上挂着黄圆钟、门口有金铃铛、货架上摆着红卡车、蓝球、粉裙玩偶、黄小鸭、粉贝壳）→ 小店外阳光泡泡木盆清洗区 → 热闹开张的海边小店（白天 / 描边软陶）
-> 角色：Mia（主角，固定穿搭）；Ben（好友，天蓝连帽衫、卡其短裤、红运动鞋、绿布包）；Rat（第 1 章老鼠老朋友回归，圆滚滚灰色、粉耳朵粉尾巴、红围巾，如今化身热情友善的小店掌柜）
-> 结构：沿小路草地散步发现大船旁老鼠开的海边小店（引出 this / that 远近指代）→ 进店清点玩具货架（自然操练 There are + 复数、How many ___ are there?）→ 突发事件：墙上时钟催促开张，老鼠抱玩具箱冲出门绊倒，玩具滚进泥草地弄脏 → 协作解决：米娅提议泡泡温水澡，本搬盆、大家用软刷子把鸭子、卡车、球和玩偶粉裙子刷得干干净净 → 温暖收尾：时钟准点、摇响金铃铛迎客，大船边的小店闪亮开张
+> 角色：Mia（主角，固定穿搭）；Ben（好友，天蓝连帽衫、卡其短裤、红运动鞋、绿布包）；Pelly（新角色：白羽大嘴鹈鹕爷爷，戴红白条纹水手帽、穿天蓝背带裤，大船边热情友善的海边玩具店掌柜）
+> 结构：沿小路草地散步发现大船旁鹈鹕佩利开的海边小店（引出 this / that 远近指代）→ 进店清点玩具货架（自然操练 There are + 复数、How many ___ are there?）→ 突发事件：墙上时钟催促开张，佩利抱玩具箱冲出门绊倒，玩具滚进泥草地弄脏 → 协作解决：米娅提议泡泡温水澡，本搬盆、大家用软刷子把鸭子、卡车、球和玩偶粉裙子刷得干干净净 → 温暖收尾：时钟准点、摇响金铃铛迎客，大船边的小店闪亮开张
 > 篇幅：24 页 · 每页英文 7–11 词、≤ 58 字符 · 一般现在时 · 画面不写字 · 新课标 UFLI L42–47 × Cambridge Pre A1 Starters
 
 ---
@@ -26,10 +26,10 @@
 ---
 
 ### P03
-正文: Next to the **ship**, Rat has a cozy **shop**!（大船旁边，老鼠开了一间温馨的小店！）
+正文: Next to the **ship**, Pelly has a cozy **shop**!（大船旁边，鹈鹕佩利开了一间温馨的小店！）
 主练句式: Next to the ___, ___ has a ___.
 辅词: ship · shop（UFLI L42–47 · Starters）
-知识点: 老朋友 Rat 友善回归开店；sh 词群对比 ship / shop
+知识点: 新角色鹈鹕佩利友善开店；sh 词群对比 ship / shop
 释义: 商店
 
 ---
@@ -44,7 +44,7 @@
 ---
 
 ### P05
-正文: "Welcome!" says Rat. "This is my toy **shop**!"（“欢迎光临！”老鼠说。“这是我的玩具小店！”）
+正文: "Welcome!" says Pelly. "This is my toy **shop**!"（“欢迎光临！”佩利说。“这是我的玩具小店！”）
 主练句式: This is my ___!
 辅词: shop（UFLI L42–47 · Starters）
 知识点: 近指句型 This is ___；视觉词 this；立下小店开张场景
@@ -107,8 +107,8 @@
 ---
 
 ### P12
-正文: Rat runs out on the **path** with a toy box.（老鼠抱着一箱玩具跑出小路。）
-主练句式: Rat runs out on the ___ with a ___.
+正文: Pelly runs out on the **path** with a toy box.（佩利抱着一箱玩具跑出小路。）
+主练句式: Pelly runs out on the ___ with a ___.
 辅词: path（UFLI L42–47 · Starters）
 知识点: 视觉词 with；伏笔转折：急着搬货出门；th（path）
 释义: 小路
@@ -116,7 +116,7 @@
 ---
 
 ### P13
-正文: Oops! Rat trips! The **ball** and **truck** roll on **grass**!（哎呀！老鼠绊了一跤！蓝球和红卡车滚到了草地上！）
+正文: Oops! Pelly trips! The **ball** and **truck** roll on **grass**!（哎呀！佩利绊了一跤！蓝球和红卡车滚到了草地上！）
 主练句式: The ___ and ___ roll on ___!
 辅词: ball · truck · grass（UFLI L42–47 · Starters）
 知识点: 突发事件：玩具滚落湿泥草地；复现 ball / truck / grass
@@ -134,7 +134,7 @@
 ---
 
 ### P15
-正文: The **duck**s have mud too. Rat feels so sad.（小鸭子们也沾了泥。老鼠难过极了。）
+正文: The **duck**s have mud too. Pelly feels so sad.（小鸭子们也沾了泥。佩利难过极了。）
 主练句式: The ___ have mud too.
 辅词: duck（UFLI L42–47 · Starters）
 知识点: 情感共鸣：开张在即却一团糟，为协作救场铺垫
@@ -170,8 +170,8 @@
 ---
 
 ### P19
-正文: Rat uses a little **brush** to clean the pink **dress**.（老鼠用一把小刷子把粉连衣裙仔细刷干净。）
-主练句式: Rat uses a ___ to clean the ___.
+正文: Pelly uses a little **brush** to clean the pink **dress**.（佩利用一把小刷子把粉连衣裙仔细刷干净。）
+主练句式: Pelly uses a ___ to clean the ___.
 辅词: brush · dress（UFLI L42–47 · Starters）
 知识点: 三人齐心协力；复现 brush / dress
 释义: 刷子
@@ -197,8 +197,8 @@
 ---
 
 ### P22
-正文: Ding! Rat rings the gold **bell** by the **path**.（叮！老鼠摇响小路旁的金色铃铛。）
-主练句式: Rat rings the ___ by the ___.
+正文: Ding! Pelly rings the gold **bell** by the **path**.（叮！佩利摇响小路旁的金色铃铛。）
+主练句式: Pelly rings the ___ by the ___.
 辅词: bell · path（UFLI L42–47 · Starters）
 知识点: 呼应 P04 铃铛与 P01 小路，宣告小店正式营业
 释义: 铃铛

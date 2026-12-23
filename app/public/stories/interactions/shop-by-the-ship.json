@@ -190,12 +190,12 @@
       "hotspots": [
         {
           "id": "gold-bell",
-          "x": 86,
+          "x": 81,
           "y": 36,
-          "r": 9,
+          "r": 10,
           "label": "bell",
           "word": "bell",
-          "line": "Ding! Rat rings the gold bell—open for fun!"
+          "line": "Ding! Pelly rings the gold bell—open for fun!"
         }
       ]
     },
@@ -203,19 +203,19 @@
       "hotspots": [
         {
           "id": "toy-shop",
-          "x": 76,
-          "y": 52,
+          "x": 72,
+          "y": 42,
           "r": 12,
           "label": "shop",
           "word": "shop",
-          "line": "Hooray! Our shiny toy shop by the ship!"
+          "line": "Hooray! Pelly's shiny toy shop by the ship!"
         }
       ],
       "beat": {
         "type": "magic-spell",
         "id": "s8-p24-spell-ship",
-        "prompt": "Spell the big boat by the shop to cheer with Rat!",
-        "promptZh": "拼出岸边大船的单词，一起为玩具店欢呼吧！",
+        "prompt": "Spell the big boat by the shop to cheer with Pelly!",
+        "promptZh": "拼出岸边大船的单词，一起和佩利为玩具店欢呼吧！",
         "word": "ship",
         "image": "images/shop-by-the-ship/words/ship.webp",
         "successLine": "S-H-I-P! That is a big ship, and this is our shop!"

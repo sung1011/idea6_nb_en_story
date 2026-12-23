@@ -1,8 +1,8 @@
 # 故事 21 · Secret of the Lighthouse!（灯塔的秘密！）· S3 第 1 章 · v1
 
 > 场景：傍晚至蓝调暮色的星词岛海湾栈桥、高耸的红白条纹石砌灯塔、螺旋木楼梯、铜镜透镜顶室与迷雾缭绕的礁石海洞（傍晚金色落日过渡到深海蓝调暖灯光 / 描边软陶）
-> 角色：Mia（主角，固定穿搭）；Ben（好友，天蓝连帽衫、红运动鞋、绿布包）；Captain Pip（新角色：圆润棕毛海獭灯塔守望员，戴藏蓝水手帽、穿亮黄雨衣、随身带黄铜单筒望远镜）；Rat（老朋友回归，灰毛红围巾，头戴小白水手帽划小木船探险）
-> 结构：暮色初降，Mia 与 Ben 在海湾栈桥拜访海獭船长 Pip 的灯塔 → 通过黄铜望远镜意外发现迷雾海洞里传来三下规律的闪光信号（悬疑钩子）→ 登上灯塔螺旋楼梯，用罗盘测量方位并擦亮大铜镜，辨认出是求救信号 → 旋转灯塔光束直射海洞，照亮船锚卡在礁石里的小木船与挥手求救的 Rat → Pip 驾救援小艇带 Mia 和 Ben 顺光束驶入海洞，齐心解开铁锚脱险 → 回到温暖发光的灯塔栈桥喝热饮欢呼，解开灯塔秘密
+> 角色：Mia（主角，固定穿搭）；Ben（好友，天蓝连帽衫、红运动鞋、绿布包）；Captain Pip（新角色：圆润棕毛海獭灯塔守望员，戴藏蓝水手帽、穿亮黄雨衣、随身带黄铜单筒望远镜）；Sammy（新角色：银灰斑点小海豹，戴小白水手帽、系红白条纹领巾划小木船探险）
+> 结构：暮色初降，Mia 与 Ben 在海湾栈桥拜访海獭船长 Pip 的灯塔 → 通过黄铜望远镜意外发现迷雾海洞里传来三下规律的闪光信号（悬疑钩子）→ 登上灯塔螺旋楼梯，用罗盘测量方位并擦亮大铜镜，辨认出是求救信号 → 旋转灯塔光束直射海洞，照亮船锚卡在礁石里的小木船与挥手求救的小海豹 Sammy → Pip 驾救援小艇带 Mia 和 Ben 顺光束驶入海洞，齐心解开铁锚脱险 → 回到温暖发光的灯塔栈桥喝热饮欢呼，解开灯塔秘密
 > 篇幅：24 页 · 每页英文 9–13 词、≤ 75 字符 · could / couldn't + must 推理表达 · 画面不写字 · 新课标 Season 3 Stage 1（A1 Movers）
 
 ---
@@ -134,7 +134,7 @@
 ---
 
 ### P15
-正文: Now they could see inside the **cave**! It is their friend Rat!（现在他们看清海洞里面了！原来是他们的朋友小老鼠！）
+正文: Now they could see inside the **cave**! It is their friend Sammy!（现在他们看清海洞里面了！原来是他们的朋友小海豹萨米！）
 主练句式: Now they could see inside the ___!
 辅词: cave（Season 3 · Mystery）
 知识点: could 表成功看清（与 P08 could not 形成对比）；谜底揭晓
@@ -143,7 +143,7 @@
 ---
 
 ### P16
-正文: Rat's little **sailor** boat is stuck because its heavy **anchor** caught a rock!（小老鼠的小水手船被卡住了，因为沉重的铁锚钩住了礁石！）
+正文: Sammy's little **sailor** boat is stuck because its heavy **anchor** caught a rock!（萨米的小水手船被卡住了，因为沉重的铁锚钩住了礁石！）
 主练句式: ___ is stuck because its ___ caught a rock!
 辅词: sailor · anchor（Season 3 · Mystery）
 知识点: 危机具象化；ch 发 /k/ 音（anchor）
@@ -152,7 +152,7 @@
 ---
 
 ### P17
-正文: Rat could not pull the **anchor** alone, so he sent a mirror **signal**!（小老鼠一个人拉不动船锚，于是发出了镜面闪光信号！）
+正文: Sammy could not pull the **anchor** alone, so he sent a mirror **signal**!（萨米一个人拉不动船锚，于是发出了镜面闪光信号！）
 主练句式: ___ could not pull the ___ alone, so he sent a ___!
 辅词: anchor · signal（Season 3 · Mystery）
 知识点: 前后呼应：解开 P05–P06 神秘闪光的全部谜底
@@ -197,7 +197,7 @@
 ---
 
 ### P22
-正文: "Thank you for the **rescue**!" grins Rat, waving his tiny **flash** mirror.（“谢谢你们来救我！”小老鼠咧嘴笑着，挥舞着他的小闪光镜。）
+正文: "Thank you for the **rescue**!" grins Sammy, waving his tiny **flash** mirror.（“谢谢你们来救我！”萨米咧嘴笑着，挥舞着他的小闪光镜。）
 主练句式: Thank you for the ___!
 辅词: rescue · flash（Season 3 · Mystery）
 知识点: 暖心致谢与喜剧回扣小镜子
