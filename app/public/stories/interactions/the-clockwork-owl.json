@@ -6,8 +6,8 @@
       "hotspots": [
         {
           "id": "sleeping-owl",
-          "x": 70,
-          "y": 26,
+          "x": 75,
+          "y": 22,
           "r": 14,
           "label": "owl",
           "word": "owl",
@@ -19,9 +19,9 @@
       "hotspots": [
         {
           "id": "tool-drawer",
-          "x": 52,
-          "y": 68,
-          "r": 13,
+          "x": 50,
+          "y": 75,
+          "r": 14,
           "label": "drawer",
           "word": "drawer",
           "line": "Neatly arranged tools inside the wide attic workbench drawer!"
@@ -62,8 +62,8 @@
       "hotspots": [
         {
           "id": "bent-spring",
-          "x": 56,
-          "y": 62,
+          "x": 49,
+          "y": 65,
           "r": 12,
           "label": "spring",
           "word": "spring",
@@ -77,8 +77,8 @@
         "id": "s22-p09-wind-dial",
         "prompt": "Tap Milo's round brass dial 3 times to start his tick-tock!",
         "promptZh": "点一点米洛胸口的黄铜表盘 3 下，启动他的滴答声！",
-        "targetX": 51,
-        "targetY": 66,
+        "targetX": 48,
+        "targetY": 70,
         "targetR": 13,
         "taps": 3,
         "actionLabel": "Tick!",
@@ -90,8 +90,8 @@
       "hotspots": [
         {
           "id": "wild-broom",
-          "x": 44,
-          "y": 68,
+          "x": 26,
+          "y": 74,
           "r": 14,
           "label": "broom",
           "word": "broom",
@@ -103,8 +103,8 @@
       "hotspots": [
         {
           "id": "falling-teacup",
-          "x": 66,
-          "y": 56,
+          "x": 81,
+          "y": 44,
           "r": 10,
           "label": "teacup",
           "word": "teacup",
@@ -112,8 +112,8 @@
         },
         {
           "id": "wall-shelf",
-          "x": 84,
-          "y": 42,
+          "x": 85,
+          "y": 56,
           "r": 12,
           "label": "shelf",
           "word": "shelf",
@@ -125,8 +125,8 @@
       "hotspots": [
         {
           "id": "jammed-gear",
-          "x": 51,
-          "y": 68,
+          "x": 54,
+          "y": 71,
           "r": 12,
           "label": "gear",
           "word": "gear",
@@ -140,8 +140,8 @@
         "id": "s22-p19-magnet-pull",
         "prompt": "The wrench is too wide! Drag the clever science tool that pulls out the stray bolt!",
         "promptZh": "扳手太宽伸不进去！拖出能把小铁螺栓吸出来的科学工具！",
-        "targetX": 43,
-        "targetY": 64,
+        "targetX": 33,
+        "targetY": 68,
         "targetR": 15,
         "targetLabel": "Milo's gears",
         "successLine": "Click! The strong red magnet snaps the stray bolt straight out!",
@@ -172,8 +172,8 @@
       "hotspots": [
         {
           "id": "safe-teacup",
-          "x": 26,
-          "y": 48,
+          "x": 29,
+          "y": 54,
           "r": 11,
           "label": "teacup",
           "word": "teacup",
