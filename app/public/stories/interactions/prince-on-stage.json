@@ -119,13 +119,13 @@
       "beat": {
         "type": "prop-drag",
         "id": "s12-p14-ice-splash",
-        "prompt": "Plop! Drag what jumped out of the juice onto Rat's funny face!",
-        "promptZh": "扑通！拖出从果汁杯里飞到小老鼠脸上的凉冰块！",
-        "targetX": 54,
-        "targetY": 40,
-        "targetR": 14,
-        "targetLabel": "Rat's face",
-        "successLine": "Brr! Cold ice splashes right on Rat's nose!",
+        "prompt": "Plop! Drag what jumped out of the juice onto Momo's funny face!",
+        "promptZh": "扑通！拖出从果汁杯里飞到小猴子莫莫脸上的凉冰块！",
+        "targetX": 60,
+        "targetY": 38,
+        "targetR": 15,
+        "targetLabel": "Momo's face",
+        "successLine": "Brr! Cold ice splashes right on Momo's nose!",
         "props": [
           {
             "id": "prop-ice",
@@ -153,12 +153,12 @@
       "hotspots": [
         {
           "id": "prop-cage",
-          "x": 36,
-          "y": 56,
+          "x": 34,
+          "y": 55,
           "r": 14,
           "label": "cage",
           "word": "cage",
-          "line": "Squeak! Rat hopped straight into the prop cage!"
+          "line": "Oops! Momo hopped straight into the prop cage!"
         }
       ]
     },
@@ -166,34 +166,34 @@
       "beat": {
         "type": "magic-taps",
         "id": "s12-p18-open-cage",
-        "prompt": "Tap the cage door 3 times to help Mia invite Rat out!",
-        "promptZh": "点一点笼门 3 下，帮 Mia 打开门邀请 Rat 一起演戏！",
-        "targetX": 44,
-        "targetY": 62,
+        "prompt": "Tap the cage door 3 times to help Mia invite Momo out!",
+        "promptZh": "点一点笼门 3 下，帮 Mia 打开门邀请小猴子莫莫一起演戏！",
+        "targetX": 48,
+        "targetY": 56,
         "targetR": 14,
         "taps": 3,
         "actionLabel": "Open!",
         "word": "cage",
-        "successLine": "Click! There is space for you on stage, Rat!"
+        "successLine": "Click! There is space for you on stage, Momo!"
       }
     },
     "P21": {
       "hotspots": [
         {
           "id": "prince-dance",
-          "x": 57,
-          "y": 54,
-          "r": 12,
+          "x": 59,
+          "y": 48,
+          "r": 13,
           "label": "dance",
           "word": "dance",
-          "line": "Bravo! Rat makes the prince dance across the stage!"
+          "line": "Bravo! Momo makes the prince dance across the stage!"
         }
       ],
       "beat": {
         "type": "magic-spell",
         "id": "s12-p21-spell-stage",
-        "prompt": "Spell the spotlight spot where Rat and the prince shine!",
-        "promptZh": "拼出舞台的单词，点亮 Rat 和王子的演出！",
+        "prompt": "Spell the spotlight spot where Momo and the prince shine!",
+        "promptZh": "拼出舞台的单词，点亮莫莫和王子的演出！",
         "word": "stage",
         "image": "images/prince-on-stage/words/stage.webp",
         "successLine": "S-T-A-G-E! Bravo! Every face has a huge smile!"

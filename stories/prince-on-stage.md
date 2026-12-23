@@ -1,8 +1,8 @@
 # 故事 12 · Prince on Stage!（舞台上的小王子！）· S2 第 6 章 · v1
 
 > 场景：阳光明媚的小镇集市广场与露天木质偶剧小舞台（红黄幕布、大本故事书道具、市集点心摊上的热米饭碗、鲜橙片与冰块果汁壶、舞台一侧的木质玩具城堡道具笼）→ 集市追逐小插曲 → 舞台欢乐合演与点心共享（白天 / 描边软陶）
-> 角色：Mia（主角，固定穿搭）；Ben（好友，天蓝连帽衫、卡其短裤、红运动鞋、绿布包）；Cat（第 3 章回归：橘色真猫、戴大草帽，热心帮大家摆点心与看演出）；Rat（第 1 章软反派老朋友回归：圆滚滚灰老鼠、大粉耳朵、粉鼻子、粉尾巴、红围巾，调皮但爱演戏）；配角观众：两只迷你可爱灰白小老鼠（mice）与可爱的软陶小王子木偶（prince）
-> 结构：集市搭起露天舞台准备演《舞台上的小王子》（立目标）→ 橘猫摆出热米饭、橙子片与冰果汁，介绍两只观众小老鼠（自然习得 These are / Those are 与不规则复数 mouse → mice）→ 突发事件：躲在舞台后的老鼠 Rat 也想演王子，调皮抱走王子木偶展开追逐赛 → 喜剧小挫折：冰块掉到 Rat 脸上，他一头蹦进巨大的舞台玩具道具笼里没了空间 → 暖心转折：两只小老鼠穿过栏杆安抚他，米娅大方打开笼门邀请 Rat 一起上台 → 欢乐高潮与收尾：Rat 举着王子木偶在舞台上起舞，小老鼠们在米娅和橘猫之间伴舞，演出后大家共享米饭、果汁与橙子片
+> 角色：Mia（主角，固定穿搭）；Ben（好友，天蓝连帽衫、卡其短裤、红运动鞋、绿布包）；Cat（第 3 章回归：橘色真猫、戴大草帽，热心帮大家摆点心与看演出）；Momo（新客串朋友：肉桂棕小猴子莫莫、卷尾巴、李子紫马甲配两颗铜扣、松石蓝小领巾，活泼爱演戏）；配角观众：两只迷你可爱奶白小老鼠（mice）与可爱的软陶小王子木偶（prince）
+> 结构：集市搭起露天舞台准备演《舞台上的小王子》（立目标）→ 橘猫摆出热米饭、橙子片与冰果汁，介绍两只观众小老鼠（自然习得 These are / Those are 与不规则复数 mouse → mice）→ 突发事件：躲在舞台后的小猴子 Momo 也想演王子，调皮抱走王子木偶展开追逐赛 → 喜剧小挫折：冰块掉到 Momo 脸上，他一头蹦进巨大的舞台玩具道具笼里没了空间 → 暖心转折：两只小老鼠穿过栏杆安抚他，米娅大方打开笼门邀请 Momo 一起上台 → 欢乐高潮与收尾：Momo 举着王子木偶在舞台上起舞，小老鼠们在米娅和橘猫之间伴舞，演出后大家共享米饭、果汁与橙子片
 > 篇幅：24 页 · 每页英文 9–12 词、≤ 62 字符 · 一般现在时 · 画面不写字 · 新课标 UFLI L60–62 × Cambridge Pre A1 Starters
 
 ---
@@ -80,26 +80,26 @@
 ---
 
 ### P09
-正文: Rat peeks from behind the **stage**. His **face** looks eager!（老鼠拉特从舞台后面探出头，脸上满是期待！）
-主练句式: Rat peeks from behind the ___.
+正文: Momo peeks from behind the **stage**. His **face** looks eager!（小猴子莫莫从舞台后面探出头，脸上满是期待！）
+主练句式: Momo peeks from behind the ___.
 辅词: stage · face（UFLI L60–62 · Starters）
-知识点: 核心方位介词 behind；软音 ce 词 face；拉特登场
+知识点: 核心方位介词 behind；软音 ce 词 face；莫莫登场
 释义: 脸
 
 ---
 
 ### P10
-正文: Rat wants to be the **prince** and **dance** on **stage**!（拉特想当小王子，在舞台上跳舞！）
-主练句式: Rat wants to ___ and ___ on stage!
+正文: Momo wants to be the **prince** and **dance** on **stage**!（莫莫想当小王子，在舞台上跳舞！）
+主练句式: Momo wants to ___ and ___ on stage!
 辅词: prince · dance · stage（UFLI L60–62 · Starters）
-知识点: 揭示拉特心愿；软音 ce 词 dance（/dæns/）
+知识点: 揭示莫莫心愿；软音 ce 词 dance（/dæns/）
 释义: 跳舞
 
 ---
 
 ### P11
-正文: Oh no! Rat grabs the **prince** and starts a fast **race**!（糟了！拉特一把抱走王子木偶，跑起一场大追逐！）
-主练句式: Rat grabs the ___ and starts a ___.
+正文: Oh no! Momo grabs the **prince** and starts a fast **race**!（糟了！莫莫一把抱走王子木偶，跑起一场大追逐！）
+主练句式: Momo grabs the ___ and starts a ___.
 辅词: prince · race（UFLI L60–62 · Starters）
 知识点: 突发小插曲：调皮抢木偶引发追逐；软音 ce 词 race
 释义: 赛跑
@@ -107,7 +107,7 @@
 ---
 
 ### P12
-正文: "Give it back, Rat!" shouts Ben. What a wild **race**!（“快还回来，拉特！”本大喊。好一场热闹的追逐赛！）
+正文: "Give it back, Momo!" shouts Ben. What a wild **race**!（“快还回来，莫莫！”本大喊。好一场热闹的追逐赛！）
 主练句式: Give it back! What a ___!
 辅词: race（UFLI L60–62 · Starters）
 知识点: UFLI L62 VCe -ve 例外词 give；感叹句 What a ...
@@ -116,8 +116,8 @@
 ---
 
 ### P13
-正文: Rat runs between the **rice** bowl and the **juice** jug!（拉特从米饭碗和果汁壶之间飞快穿过！）
-主练句式: Rat runs between the ___ and the ___!
+正文: Momo runs between the **rice** bowl and the **juice** jug!（莫莫从米饭碗和果汁壶之间飞快穿过！）
+主练句式: Momo runs between the ___ and the ___!
 辅词: rice · juice（UFLI L60–62 · Starters）
 知识点: 核心方位介词 between A and B；复现 rice / juice
 释义: 米饭
@@ -125,8 +125,8 @@
 ---
 
 ### P14
-正文: Plop! Cold **ice** drops right on Rat's funny **face**!（啪嗒！一块冰凉的小冰块正好掉在拉特滑稽的脸上！）
-主练句式: Cold ___ drops on Rat's ___!
+正文: Plop! Cold **ice** drops right on Momo's funny **face**!（啪嗒！一块冰凉的小冰块正好掉在莫莫滑稽的脸上！）
+主练句式: Cold ___ drops on Momo's ___!
 辅词: ice · face（UFLI L60–62 · Starters）
 知识点: 喜剧小意外；软音 ce 词 ice / face 复现
 释义: 冰
@@ -134,8 +134,8 @@
 ---
 
 ### P15
-正文: Brr! Rat hops straight into a **huge** prop **cage**!（好冷呀！拉特一跳直接蹦进了一个巨大的道具笼子里！）
-主练句式: Rat hops into a ___ ___!
+正文: Brr! Momo hops straight into a **huge** prop **cage**!（好冷呀！莫莫一跳直接蹦进了一个巨大的道具笼子里！）
+主练句式: Momo hops into a ___ ___!
 辅词: huge · cage（UFLI L60–62 · Starters）
 知识点: 喜剧小困局：误入舞台道具笼；软音 ge 词 huge / cage
 释义: 笼子
@@ -143,7 +143,7 @@
 ---
 
 ### P16
-正文: "Help! I have no **space** in this **cage**!" squeaks Rat.（“救命呀！我在这笼子里没有空间啦！”拉特吱吱叫。）
+正文: "Help! I have no **space** in this **cage**!" calls Momo.（“救命呀！我在这笼子里没有空间啦！”莫莫大喊。）
 主练句式: I have no ___ in this ___!
 辅词: space · cage（UFLI L60–62 · Starters）
 知识点: VCe -ve 例外词 have；首连缀 sp- + 软音 ce（space）
@@ -161,7 +161,7 @@
 ---
 
 ### P18
-正文: Mia opens the **cage**. "There is **space** for you, Rat!"（米娅打开笼门。“舞台上有给你的空间哦，拉特！”）
+正文: Mia opens the **cage**. "There is **space** for you, Momo!"（米娅打开笼门。“舞台上有给你的空间哦，莫莫！”）
 主练句式: There is ___ for you!
 辅词: cage · space（UFLI L60–62 · Starters）
 知识点: 温暖包容解开心结；space 一词双关呼应 P16
@@ -173,16 +173,16 @@
 正文: "You can live in our story! Turn the **page**!" smiles Mia.（“你可以住进我们的故事里！翻开下一页吧！”米娅笑着说。）
 主练句式: You can live in our story! Turn the ___!
 辅词: page（UFLI L60–62 · Starters）
-知识点: VCe -ve 例外词 live；邀请拉特加入演出；复现 page
+知识点: VCe -ve 例外词 live；邀请莫莫加入演出；复现 page
 释义: 书页
 
 ---
 
 ### P20
-正文: Rat grins! He holds the **prince** in front of the **page**.（拉特咧嘴大笑！他把小王子木偶举在故事书页前。）
+正文: Momo grins! He holds the **prince** in front of the **page**.（莫莫咧嘴大笑！他把小王子木偶举在故事书页前。）
 主练句式: He holds the ___ in front of the ___.
 辅词: prince · page（UFLI L60–62 · Starters）
-知识点: 复现 in front of；拉特心愿成真
+知识点: 复现 in front of；莫莫心愿成真
 释义: 王子
 
 ---
@@ -240,6 +240,6 @@ once（P05）· these（P02, P08）· those（P03, P24）· behind（P09, P21）
 - These are ___! / Those are ___!
 - Look in front of the ___!
 - One mouse? No, two ___!
-- Rat peeks from behind the ___.
-- Rat runs between the ___ and the ___!
+- Momo peeks from behind the ___.
+- Momo runs between the ___ and the ___!
 - There is ___ for you!

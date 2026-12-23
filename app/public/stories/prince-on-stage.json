@@ -5,7 +5,7 @@
   "version": "v1",
   "label": "故事 12",
   "scene": "阳光明媚的小镇集市广场与露天木质偶剧小舞台（红黄幕布、大本故事书道具、市集点心摊上的热米饭碗、鲜橙片与冰块果汁壶、舞台一侧的木质玩具城堡道具笼）→ 集市追逐小插曲 → 舞台欢乐合演与点心共享（白天 / 描边软陶）",
-  "structure": "集市搭起露天舞台准备演《舞台上的小王子》（立目标）→ 橘猫摆出热米饭、橙子片与冰果汁，介绍两只观众小老鼠（自然习得 These are / Those are 与不规则复数 mouse → mice）→ 突发事件：躲在舞台后的老鼠 Rat 也想演王子，调皮抱走王子木偶展开追逐赛 → 喜剧小挫折：冰块掉到 Rat 脸上，他一头蹦进巨大的舞台玩具道具笼里没了空间 → 暖心转折：两只小老鼠穿过栏杆安抚他，米娅大方打开笼门邀请 Rat 一起上台 → 欢乐高潮与收尾：Rat 举着王子木偶在舞台上起舞，小老鼠们在米娅和橘猫之间伴舞，演出后大家共享米饭、果汁与橙子片",
+  "structure": "集市搭起露天舞台准备演《舞台上的小王子》（立目标）→ 橘猫摆出热米饭、橙子片与冰果汁，介绍两只观众小老鼠（自然习得 These are / Those are 与不规则复数 mouse → mice）→ 突发事件：躲在舞台后的小猴子 Momo 也想演王子，调皮抱走王子木偶展开追逐赛 → 喜剧小挫折：冰块掉到 Momo 脸上，他一头蹦进巨大的舞台玩具道具笼里没了空间 → 暖心转折：两只小老鼠穿过栏杆安抚他，米娅大方打开笼门邀请 Momo 一起上台 → 欢乐高潮与收尾：Momo 举着王子木偶在舞台上起舞，小老鼠们在米娅和橘猫之间伴舞，演出后大家共享米饭、果汁与橙子片",
   "notes": "篇幅：24 页 · 每页英文 9–12 词、≤ 62 字符 · 一般现在时 · 画面不写字 · 新课标 UFLI L60–62 × Cambridge Pre A1 Starters",
   "source": "stories/prince-on-stage.md",
   "pageCount": 24,
@@ -259,13 +259,13 @@
     {
       "id": "P09",
       "index": 9,
-      "en": "Rat peeks from behind the **stage**. His **face** looks eager!",
-      "zh": "老鼠拉特从舞台后面探出头，脸上满是期待！",
-      "pattern": "Rat peeks from behind the ___.",
+      "en": "Momo peeks from behind the **stage**. His **face** looks eager!",
+      "zh": "小猴子莫莫从舞台后面探出头，脸上满是期待！",
+      "pattern": "Momo peeks from behind the ___.",
       "focusWord": "stage · face",
       "focusNote": "UFLI L60–62 · Starters",
       "focusRaw": "stage · face（UFLI L60–62 · Starters）",
-      "knowledge": "核心方位介词 behind；软音 ce 词 face；拉特登场",
+      "knowledge": "核心方位介词 behind；软音 ce 词 face；莫莫登场",
       "gloss": "舞台",
       "highlights": [
         "stage",
@@ -286,19 +286,19 @@
       "image": "images/prince-on-stage/p09.webp",
       "audioEn": "audio/prince-on-stage/p09-en.mp3",
       "audioZh": "audio/prince-on-stage/p09-zh.mp3",
-      "phrase": "Rat peeks from behind the stage. His face looks eager!",
-      "phraseZh": "老鼠拉特从舞台后面探出头，脸上满是期待！"
+      "phrase": "Momo peeks from behind the stage. His face looks eager!",
+      "phraseZh": "小猴子莫莫从舞台后面探出头，脸上满是期待！"
     },
     {
       "id": "P10",
       "index": 10,
-      "en": "Rat wants to be the **prince** and **dance** on **stage**!",
-      "zh": "拉特想当小王子，在舞台上跳舞！",
-      "pattern": "Rat wants to ___ and ___ on stage!",
+      "en": "Momo wants to be the **prince** and **dance** on **stage**!",
+      "zh": "莫莫想当小王子，在舞台上跳舞！",
+      "pattern": "Momo wants to ___ and ___ on stage!",
       "focusWord": "prince · dance · stage",
       "focusNote": "UFLI L60–62 · Starters",
       "focusRaw": "prince · dance · stage（UFLI L60–62 · Starters）",
-      "knowledge": "揭示拉特心愿；软音 ce 词 dance（/dæns/）",
+      "knowledge": "揭示莫莫心愿；软音 ce 词 dance（/dæns/）",
       "gloss": "王子",
       "highlights": [
         "prince",
@@ -325,15 +325,15 @@
       "image": "images/prince-on-stage/p10.webp",
       "audioEn": "audio/prince-on-stage/p10-en.mp3",
       "audioZh": "audio/prince-on-stage/p10-zh.mp3",
-      "phrase": "Rat wants to be the prince and dance on stage!",
-      "phraseZh": "拉特想当小王子，在舞台上跳舞！"
+      "phrase": "Momo wants to be the prince and dance on stage!",
+      "phraseZh": "莫莫想当小王子，在舞台上跳舞！"
     },
     {
       "id": "P11",
       "index": 11,
-      "en": "Oh no! Rat grabs the **prince** and starts a fast **race**!",
-      "zh": "糟了！拉特一把抱走王子木偶，跑起一场大追逐！",
-      "pattern": "Rat grabs the ___ and starts a ___.",
+      "en": "Oh no! Momo grabs the **prince** and starts a fast **race**!",
+      "zh": "糟了！莫莫一把抱走王子木偶，跑起一场大追逐！",
+      "pattern": "Momo grabs the ___ and starts a ___.",
       "focusWord": "prince · race",
       "focusNote": "UFLI L60–62 · Starters",
       "focusRaw": "prince · race（UFLI L60–62 · Starters）",
@@ -358,14 +358,14 @@
       "image": "images/prince-on-stage/p11.webp",
       "audioEn": "audio/prince-on-stage/p11-en.mp3",
       "audioZh": "audio/prince-on-stage/p11-zh.mp3",
-      "phrase": "Oh no! Rat grabs the prince and starts a fast race!",
-      "phraseZh": "糟了！拉特一把抱走王子木偶，跑起一场大追逐！"
+      "phrase": "Oh no! Momo grabs the prince and starts a fast race!",
+      "phraseZh": "糟了！莫莫一把抱走王子木偶，跑起一场大追逐！"
     },
     {
       "id": "P12",
       "index": 12,
-      "en": "\"Give it back, Rat!\" shouts Ben. What a wild **race**!",
-      "zh": "“快还回来，拉特！”本大喊。好一场热闹的追逐赛！",
+      "en": "\"Give it back, Momo!\" shouts Ben. What a wild **race**!",
+      "zh": "“快还回来，莫莫！”本大喊。好一场热闹的追逐赛！",
       "pattern": "Give it back! What a ___!",
       "focusWord": "race",
       "focusNote": "UFLI L60–62 · Starters",
@@ -385,15 +385,15 @@
       "image": "images/prince-on-stage/p12.webp",
       "audioEn": "audio/prince-on-stage/p12-en.mp3",
       "audioZh": "audio/prince-on-stage/p12-zh.mp3",
-      "phrase": "\"Give it back, Rat!\" shouts Ben. What a wild race!",
-      "phraseZh": "“快还回来，拉特！”本大喊。好一场热闹的追逐赛！"
+      "phrase": "\"Give it back, Momo!\" shouts Ben. What a wild race!",
+      "phraseZh": "“快还回来，莫莫！”本大喊。好一场热闹的追逐赛！"
     },
     {
       "id": "P13",
       "index": 13,
-      "en": "Rat runs between the **rice** bowl and the **juice** jug!",
-      "zh": "拉特从米饭碗和果汁壶之间飞快穿过！",
-      "pattern": "Rat runs between the ___ and the ___!",
+      "en": "Momo runs between the **rice** bowl and the **juice** jug!",
+      "zh": "莫莫从米饭碗和果汁壶之间飞快穿过！",
+      "pattern": "Momo runs between the ___ and the ___!",
       "focusWord": "rice · juice",
       "focusNote": "UFLI L60–62 · Starters",
       "focusRaw": "rice · juice（UFLI L60–62 · Starters）",
@@ -418,15 +418,15 @@
       "image": "images/prince-on-stage/p13.webp",
       "audioEn": "audio/prince-on-stage/p13-en.mp3",
       "audioZh": "audio/prince-on-stage/p13-zh.mp3",
-      "phrase": "Rat runs between the rice bowl and the juice jug!",
-      "phraseZh": "拉特从米饭碗和果汁壶之间飞快穿过！"
+      "phrase": "Momo runs between the rice bowl and the juice jug!",
+      "phraseZh": "莫莫从米饭碗和果汁壶之间飞快穿过！"
     },
     {
       "id": "P14",
       "index": 14,
-      "en": "Plop! Cold **ice** drops right on Rat's funny **face**!",
-      "zh": "啪嗒！一块冰凉的小冰块正好掉在拉特滑稽的脸上！",
-      "pattern": "Cold ___ drops on Rat's ___!",
+      "en": "Plop! Cold **ice** drops right on Momo's funny **face**!",
+      "zh": "啪嗒！一块冰凉的小冰块正好掉在莫莫滑稽的脸上！",
+      "pattern": "Cold ___ drops on Momo's ___!",
       "focusWord": "ice · face",
       "focusNote": "UFLI L60–62 · Starters",
       "focusRaw": "ice · face（UFLI L60–62 · Starters）",
@@ -451,15 +451,15 @@
       "image": "images/prince-on-stage/p14.webp",
       "audioEn": "audio/prince-on-stage/p14-en.mp3",
       "audioZh": "audio/prince-on-stage/p14-zh.mp3",
-      "phrase": "Plop! Cold ice drops right on Rat's funny face!",
-      "phraseZh": "啪嗒！一块冰凉的小冰块正好掉在拉特滑稽的脸上！"
+      "phrase": "Plop! Cold ice drops right on Momo's funny face!",
+      "phraseZh": "啪嗒！一块冰凉的小冰块正好掉在莫莫滑稽的脸上！"
     },
     {
       "id": "P15",
       "index": 15,
-      "en": "Brr! Rat hops straight into a **huge** prop **cage**!",
-      "zh": "好冷呀！拉特一跳直接蹦进了一个巨大的道具笼子里！",
-      "pattern": "Rat hops into a ___ ___!",
+      "en": "Brr! Momo hops straight into a **huge** prop **cage**!",
+      "zh": "好冷呀！莫莫一跳直接蹦进了一个巨大的道具笼子里！",
+      "pattern": "Momo hops into a ___ ___!",
       "focusWord": "huge · cage",
       "focusNote": "UFLI L60–62 · Starters",
       "focusRaw": "huge · cage（UFLI L60–62 · Starters）",
@@ -484,14 +484,14 @@
       "image": "images/prince-on-stage/p15.webp",
       "audioEn": "audio/prince-on-stage/p15-en.mp3",
       "audioZh": "audio/prince-on-stage/p15-zh.mp3",
-      "phrase": "Brr! Rat hops straight into a huge prop cage!",
-      "phraseZh": "好冷呀！拉特一跳直接蹦进了一个巨大的道具笼子里！"
+      "phrase": "Brr! Momo hops straight into a huge prop cage!",
+      "phraseZh": "好冷呀！莫莫一跳直接蹦进了一个巨大的道具笼子里！"
     },
     {
       "id": "P16",
       "index": 16,
-      "en": "\"Help! I have no **space** in this **cage**!\" squeaks Rat.",
-      "zh": "“救命呀！我在这笼子里没有空间啦！”拉特吱吱叫。",
+      "en": "\"Help! I have no **space** in this **cage**!\" calls Momo.",
+      "zh": "“救命呀！我在这笼子里没有空间啦！”莫莫大喊。",
       "pattern": "I have no ___ in this ___!",
       "focusWord": "space · cage",
       "focusNote": "UFLI L60–62 · Starters",
@@ -517,8 +517,8 @@
       "image": "images/prince-on-stage/p16.webp",
       "audioEn": "audio/prince-on-stage/p16-en.mp3",
       "audioZh": "audio/prince-on-stage/p16-zh.mp3",
-      "phrase": "\"Help! I have no space in this cage!\" squeaks Rat.",
-      "phraseZh": "“救命呀！我在这笼子里没有空间啦！”拉特吱吱叫。"
+      "phrase": "\"Help! I have no space in this cage!\" calls Momo.",
+      "phraseZh": "“救命呀！我在这笼子里没有空间啦！”莫莫大喊。"
     },
     {
       "id": "P17",
@@ -556,8 +556,8 @@
     {
       "id": "P18",
       "index": 18,
-      "en": "Mia opens the **cage**. \"There is **space** for you, Rat!\"",
-      "zh": "米娅打开笼门。“舞台上有给你的空间哦，拉特！”",
+      "en": "Mia opens the **cage**. \"There is **space** for you, Momo!\"",
+      "zh": "米娅打开笼门。“舞台上有给你的空间哦，莫莫！”",
       "pattern": "There is ___ for you!",
       "focusWord": "cage · space",
       "focusNote": "UFLI L60–62 · Starters",
@@ -583,8 +583,8 @@
       "image": "images/prince-on-stage/p18.webp",
       "audioEn": "audio/prince-on-stage/p18-en.mp3",
       "audioZh": "audio/prince-on-stage/p18-zh.mp3",
-      "phrase": "Mia opens the cage. \"There is space for you, Rat!\"",
-      "phraseZh": "米娅打开笼门。“舞台上有给你的空间哦，拉特！”"
+      "phrase": "Mia opens the cage. \"There is space for you, Momo!\"",
+      "phraseZh": "米娅打开笼门。“舞台上有给你的空间哦，莫莫！”"
     },
     {
       "id": "P19",
@@ -595,7 +595,7 @@
       "focusWord": "page",
       "focusNote": "UFLI L60–62 · Starters",
       "focusRaw": "page（UFLI L60–62 · Starters）",
-      "knowledge": "VCe -ve 例外词 live；邀请拉特加入演出；复现 page",
+      "knowledge": "VCe -ve 例外词 live；邀请莫莫加入演出；复现 page",
       "gloss": "书页",
       "highlights": [
         "page"
@@ -616,13 +616,13 @@
     {
       "id": "P20",
       "index": 20,
-      "en": "Rat grins! He holds the **prince** in front of the **page**.",
-      "zh": "拉特咧嘴大笑！他把小王子木偶举在故事书页前。",
+      "en": "Momo grins! He holds the **prince** in front of the **page**.",
+      "zh": "莫莫咧嘴大笑！他把小王子木偶举在故事书页前。",
       "pattern": "He holds the ___ in front of the ___.",
       "focusWord": "prince · page",
       "focusNote": "UFLI L60–62 · Starters",
       "focusRaw": "prince · page（UFLI L60–62 · Starters）",
-      "knowledge": "复现 in front of；拉特心愿成真",
+      "knowledge": "复现 in front of；莫莫心愿成真",
       "gloss": "王子",
       "highlights": [
         "prince",
@@ -643,8 +643,8 @@
       "image": "images/prince-on-stage/p20.webp",
       "audioEn": "audio/prince-on-stage/p20-en.mp3",
       "audioZh": "audio/prince-on-stage/p20-zh.mp3",
-      "phrase": "Rat grins! He holds the prince in front of the page.",
-      "phraseZh": "拉特咧嘴大笑！他把小王子木偶举在故事书页前。"
+      "phrase": "Momo grins! He holds the prince in front of the page.",
+      "phraseZh": "莫莫咧嘴大笑！他把小王子木偶举在故事书页前。"
     },
     {
       "id": "P21",
