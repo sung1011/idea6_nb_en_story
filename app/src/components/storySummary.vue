@@ -1,10 +1,12 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
+import hashes from 'virtual:media-manifest'
 import type { LearnItem, StoryPhrase } from '@/types/story'
 import { mediaUrl } from '@/utils/mediaUrl'
 import { playTileTap } from '@/utils/correctChime'
 
 const props = defineProps<{
+  storyId?: string
   words: LearnItem[]
   phrases: StoryPhrase[]
   patterns?: string[]
@@ -15,7 +17,14 @@ const props = defineProps<{
 const emit = defineEmits<{
   openWord: [item: LearnItem, event: Event]
   playPhrase: [item: StoryPhrase]
+  openTrophy: []
 }>()
+
+const trophyThumbUrl = computed(() => {
+  if (!props.storyId) return ''
+  const rel = `images/trophies/${props.storyId}.webp`
+  return hashes[rel] ? mediaUrl(rel) : ''
+})
 
 const activePattern = ref<string | null>(null)
 const filledWords = ref<string[]>([])
@@ -104,6 +113,19 @@ function onFillPatternWord(word: string, idx: number) {
 
 <template>
   <section class="summary" aria-label="Story summary">
+    <div v-if="trophyThumbUrl" class="trophy-banner">
+      <div class="trophy-thumb">
+        <img :src="trophyThumbUrl" alt="Story 3D clay trophy" />
+      </div>
+      <div class="trophy-copy">
+        <span class="trophy-kicker">★ Story Complete · 3D Clay Trophy Unlocked!</span>
+        <p class="trophy-desc">You earned this story’s custom Blender 3D clay keepsake. Spin it 360° in your Trophy Room!</p>
+      </div>
+      <button type="button" class="trophy-open-btn" @click="emit('openTrophy')">
+        <span>🏆 Spin in 3D</span>
+      </button>
+    </div>
+
     <div class="sec-head">
       <h2>Words</h2>
       <span class="sec-badge">{{ words.length }}</span>
@@ -212,6 +234,99 @@ function onFillPatternWord(word: string, idx: number) {
 <style scoped>
 .summary {
   padding: 6px 2px 6px;
+}
+
+.trophy-banner {
+  display: grid;
+  grid-template-columns: 76px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  padding: 12px 14px;
+  border-radius: 22px;
+  border: 2.5px solid var(--outline);
+  background: linear-gradient(135deg, #fffdf0 0%, #fcebc2 60%, #f8dfa2 100%);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.85),
+    0 4px 0 rgba(43, 60, 56, 0.24);
+}
+
+.trophy-thumb {
+  width: 76px;
+  height: 76px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 2px solid var(--outline);
+  background: #faf4e6;
+}
+
+.trophy-thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.trophy-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.trophy-kicker {
+  color: #7c4909;
+  font-size: 0.96rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.trophy-desc {
+  margin: 0;
+  color: #6b522c;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.trophy-open-btn {
+  min-height: 40px;
+  padding: 0 15px;
+  border-radius: 14px;
+  border: 2.5px solid var(--outline);
+  background: linear-gradient(180deg, #f18367 0%, #df6548 100%);
+  color: #fff;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 800;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: 0 3px 0 var(--outline);
+  transition: transform 100ms ease;
+}
+
+.trophy-open-btn:hover {
+  transform: translateY(-1px);
+}
+
+.trophy-open-btn:active {
+  transform: translateY(2px);
+}
+
+@media (max-width: 600px) {
+  .trophy-banner {
+    grid-template-columns: 64px 1fr;
+  }
+
+  .trophy-thumb {
+    width: 64px;
+    height: 64px;
+  }
+
+  .trophy-open-btn {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
 }
 
 .sec-head {

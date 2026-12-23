@@ -43,6 +43,7 @@ function mediaManifestPlugin(): Plugin {
   const imagesDir = path.join(publicDir, 'images')
   const audioDir = path.join(publicDir, 'audio')
   const gamesDir = path.join(publicDir, 'games')
+  const modelsDir = path.join(publicDir, 'models')
   let hashes: Record<string, string> = {}
 
   function refresh() {
@@ -59,11 +60,13 @@ function mediaManifestPlugin(): Plugin {
       server.watcher.add(imagesDir)
       server.watcher.add(audioDir)
       server.watcher.add(gamesDir)
+      server.watcher.add(modelsDir)
       server.watcher.on('all', (_event, file) => {
         if (
           !file.startsWith(imagesDir) &&
           !file.startsWith(audioDir) &&
-          !file.startsWith(gamesDir)
+          !file.startsWith(gamesDir) &&
+          !file.startsWith(modelsDir)
         ) {
           return
         }
@@ -130,17 +133,31 @@ export default defineConfig({
           'stories/**/*.json',
           'games/**/*.json',
         ],
-        globIgnores: ['**/*.{mp3,ogg,m4a,wav}'],
+        globIgnores: ['**/*.{mp3,ogg,m4a,wav,glb}'],
         navigateFallback: 'index.html',
         cleanupOutdatedCaches: true,
         runtimeCaching: [
           {
-            urlPattern: /\/images\/.*\.(?:webp|png|jpe?g)(?:\?|$)/i,
+            urlPattern: /\/images\/.*\.(?:webp|png|jpe?g|json)(?:\?|$)/i,
             handler: 'CacheFirst',
             options: {
               cacheName: 'story-image-cache-first-v0.6.28',
               expiration: {
-                maxEntries: 1000,
+                maxEntries: 1500,
+                maxAgeSeconds: 60 * 60 * 24 * 30,
+              },
+              cacheableResponse: {
+                statuses: [0, 200],
+              },
+            },
+          },
+          {
+            urlPattern: /\/models\/.*\.glb(?:\?|$)/i,
+            handler: 'CacheFirst',
+            options: {
+              cacheName: 'trophy-models-cache-first-v0.6.114',
+              expiration: {
+                maxEntries: 40,
                 maxAgeSeconds: 60 * 60 * 24 * 30,
               },
               cacheableResponse: {

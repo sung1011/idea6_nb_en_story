@@ -1,0 +1,182 @@
+[
+  {
+    "index": 1,
+    "id": "flag-in-the-fog",
+    "name": "Fog Hill Flag",
+    "nameZh": "雾山红旗奖杯",
+    "season": 1,
+    "model": "models/trophies/flag-in-the-fog.glb",
+    "thumb": "images/trophies/flag-in-the-fog.webp"
+  },
+  {
+    "index": 2,
+    "id": "spot-the-cub",
+    "name": "Golden Cub Charm",
+    "nameZh": "小豹金徽奖杯",
+    "season": 1,
+    "model": "models/trophies/spot-the-cub.glb",
+    "thumb": "images/trophies/spot-the-cub.webp"
+  },
+  {
+    "index": 3,
+    "id": "a-lot-of-dots",
+    "name": "Dot Art Palette",
+    "nameZh": "点点调色盘奖杯",
+    "season": 1,
+    "model": "models/trophies/a-lot-of-dots.glb",
+    "thumb": "images/trophies/a-lot-of-dots.webp"
+  },
+  {
+    "index": 4,
+    "id": "the-big-tug",
+    "name": "Sunny Tug Knot",
+    "nameZh": "拔河金结奖杯",
+    "season": 1,
+    "model": "models/trophies/the-big-tug.glb",
+    "thumb": "images/trophies/the-big-tug.webp"
+  },
+  {
+    "index": 5,
+    "id": "one-hundred-steps",
+    "name": "Hilltop Cottage",
+    "nameZh": "山顶小屋奖杯",
+    "season": 1,
+    "model": "models/trophies/one-hundred-steps.glb",
+    "thumb": "images/trophies/one-hundred-steps.webp"
+  },
+  {
+    "index": 6,
+    "id": "mia-can-cook",
+    "name": "Ruby Berry Jam",
+    "nameZh": "红莓果酱罐奖杯",
+    "season": 1,
+    "model": "models/trophies/mia-can-cook.glb",
+    "thumb": "images/trophies/mia-can-cook.webp"
+  },
+  {
+    "index": 7,
+    "id": "camp-by-the-pond",
+    "name": "Pond Camp Lantern",
+    "nameZh": "池塘露营灯奖杯",
+    "season": 2,
+    "model": "models/trophies/camp-by-the-pond.glb",
+    "thumb": "images/trophies/camp-by-the-pond.webp"
+  },
+  {
+    "index": 8,
+    "id": "shop-by-the-ship",
+    "name": "Harbor Sailboat",
+    "nameZh": "海港小帆船奖杯",
+    "season": 2,
+    "model": "models/trophies/shop-by-the-ship.glb",
+    "thumb": "images/trophies/shop-by-the-ship.webp"
+  },
+  {
+    "index": 9,
+    "id": "band-on-the-bench",
+    "name": "Park Parade Drum",
+    "nameZh": "长椅小鼓奖杯",
+    "season": 2,
+    "model": "models/trophies/band-on-the-bench.glb",
+    "thumb": "images/trophies/band-on-the-bench.webp"
+  },
+  {
+    "index": 10,
+    "id": "cake-by-the-lake",
+    "name": "Lakeside Cake",
+    "nameZh": "湖畔生日蛋糕奖杯",
+    "season": 2,
+    "model": "models/trophies/cake-by-the-lake.glb",
+    "thumb": "images/trophies/cake-by-the-lake.webp"
+  },
+  {
+    "index": 11,
+    "id": "tune-at-home",
+    "name": "Golden Melody Note",
+    "nameZh": "金色音符奖杯",
+    "season": 2,
+    "model": "models/trophies/tune-at-home.glb",
+    "thumb": "images/trophies/tune-at-home.webp"
+  },
+  {
+    "index": 12,
+    "id": "prince-on-stage",
+    "name": "Stage Star Crown",
+    "nameZh": "舞台星冠奖杯",
+    "season": 2,
+    "model": "models/trophies/prince-on-stage.glb",
+    "thumb": "images/trophies/prince-on-stage.webp"
+  },
+  {
+    "index": 13,
+    "id": "sunset-picnic",
+    "name": "Sunset Windmill",
+    "nameZh": "日落风车奖杯",
+    "season": 2,
+    "model": "models/trophies/sunset-picnic.glb",
+    "thumb": "images/trophies/sunset-picnic.webp"
+  },
+  {
+    "index": 14,
+    "id": "sunny-bridge-fair",
+    "name": "Garden Fair Bridge",
+    "nameZh": "晴天小桥奖杯",
+    "season": 2,
+    "model": "models/trophies/sunny-bridge-fair.glb",
+    "thumb": "images/trophies/sunny-bridge-fair.webp"
+  },
+  {
+    "index": 15,
+    "id": "stars-at-the-farm",
+    "name": "Starry Red Barn",
+    "nameZh": "星空红谷仓奖杯",
+    "season": 2,
+    "model": "models/trophies/stars-at-the-farm.glb",
+    "thumb": "images/trophies/stars-at-the-farm.webp"
+  },
+  {
+    "index": 16,
+    "id": "rain-train-to-the-beach",
+    "name": "Coastal Rain Train",
+    "nameZh": "海滩小火车奖杯",
+    "season": 2,
+    "model": "models/trophies/rain-train-to-the-beach.glb",
+    "thumb": "images/trophies/rain-train-to-the-beach.webp"
+  },
+  {
+    "index": 17,
+    "id": "moonlight-pie-camp",
+    "name": "Moonlit Berry Pie",
+    "nameZh": "月光果派奖杯",
+    "season": 2,
+    "model": "models/trophies/moonlight-pie-camp.glb",
+    "thumb": "images/trophies/moonlight-pie-camp.webp"
+  },
+  {
+    "index": 18,
+    "id": "crown-at-the-fair",
+    "name": "Harvest Feather Crown",
+    "nameZh": "丰收羽毛皇冠奖杯",
+    "season": 2,
+    "model": "models/trophies/crown-at-the-fair.glb",
+    "thumb": "images/trophies/crown-at-the-fair.webp"
+  },
+  {
+    "index": 19,
+    "id": "castle-on-the-cliff",
+    "name": "Cliff Stone Castle",
+    "nameZh": "悬崖石堡奖杯",
+    "season": 2,
+    "model": "models/trophies/castle-on-the-cliff.glb",
+    "thumb": "images/trophies/castle-on-the-cliff.webp"
+  },
+  {
+    "index": 20,
+    "id": "star-island-parade",
+    "name": "Rainbow Parade Arch",
+    "nameZh": "星词岛彩虹拱门",
+    "season": 2,
+    "model": "models/trophies/star-island-parade.glb",
+    "thumb": "images/trophies/star-island-parade.webp"
+  }
+]

@@ -13,6 +13,7 @@ import { useGlossPopover } from '@/composables/useGlossPopover'
 import { isAuthorMode, useInteractiveMode } from '@/composables/useInteractiveMode'
 import { useStoryInteractions } from '@/composables/useStoryInteractions'
 import PagePlaceholder from './pagePlaceholder.vue'
+import PageInteractive from './pageInteractive.vue'
 import GlossPanel from './glossPanel.vue'
 import AppSettings from './appSettings.vue'
 import StorySummary from './storySummary.vue'
@@ -31,6 +32,8 @@ const emit = defineEmits<{
   select: [id: string]
   practice: []
   reviewWeak: []
+  island: []
+  trophies: [storyId?: string]
 }>()
 
 const storyId = computed(() => props.story.id)
@@ -106,6 +109,18 @@ function openPractice() {
   stop()
   cancelAuto()
   emit('practice')
+}
+
+function openIsland() {
+  stop()
+  cancelAuto()
+  emit('island')
+}
+
+function openTrophies(targetId?: string) {
+  stop()
+  cancelAuto()
+  emit('trophies', targetId ?? props.story.id)
 }
 
 const learnItems = computed(() => page.value?.learnItems ?? [])
@@ -273,6 +288,14 @@ onUnmounted(() => {
           @select="emit('select', $event)"
         />
         <div class="top-actions">
+          <button type="button" class="nav-chip island-btn tap" aria-label="Island Map" title="Explore Star Word Island Map" @click="openIsland">
+            <span class="chip-emoji" aria-hidden="true">🗺️</span>
+            <span class="chip-label">Island</span>
+          </button>
+          <button type="button" class="nav-chip trophy-btn tap" aria-label="3D Trophies" title="3D Clay Trophy Room" @click="openTrophies(story.id)">
+            <span class="chip-emoji" aria-hidden="true">🏆</span>
+            <span class="chip-label">3D</span>
+          </button>
           <button
             v-if="storyHasInteractive || hasInteractions"
             type="button"
@@ -308,10 +331,12 @@ onUnmounted(() => {
 
     <template v-if="!onSummary">
       <div :key="page.id" class="art-pane" :class="`turn-${turnDir}`">
-        <PagePlaceholder
-          :page-index="page.index"
-          :image="page.image"
-        />
+        <PageInteractive :story-id="story.id">
+          <PagePlaceholder
+            :page-index="page.index"
+            :image="page.image"
+          />
+        </PageInteractive>
         <ArtInteractionOverlay
           v-if="(interactiveEnabled && currentInteraction) || authorMode"
           :interaction="currentInteraction"
@@ -428,6 +453,7 @@ onUnmounted(() => {
 
     <StorySummary
       v-else
+      :story-id="story.id"
       :words="summaryWords"
       :phrases="summaryPhrases"
       :patterns="summaryPatterns"
@@ -435,6 +461,7 @@ onUnmounted(() => {
       :open-word="openLearn?.word"
       @open-word="openSummaryWord"
       @play-phrase="playPagePhrase"
+      @open-trophy="openTrophies(story.id)"
     />
 
     <nav class="nav" aria-label="Page navigation">
@@ -546,8 +573,62 @@ onUnmounted(() => {
 .top-actions {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
   flex-shrink: 0;
+}
+
+.nav-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  padding: 0 12px 0 10px;
+  border: 2.5px solid var(--outline);
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    0 3px 0 var(--outline);
+  transition: transform 90ms ease, box-shadow 90ms ease, filter 120ms ease;
+}
+
+.nav-chip.island-btn {
+  background: linear-gradient(180deg, #dff6f3 0%, #a5e0d8 100%);
+  color: var(--teal-dark);
+}
+
+.nav-chip.trophy-btn {
+  background: linear-gradient(180deg, #fff6cf 0%, #f5d36c 100%);
+  color: #6b4108;
+}
+
+.nav-chip:hover {
+  filter: brightness(1.03);
+}
+
+.nav-chip:active {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    0 1px 0 var(--outline);
+}
+
+.chip-emoji {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+@media (max-width: 720px) {
+  .nav-chip {
+    padding: 0 10px;
+  }
+
+  .nav-chip .chip-label {
+    display: none;
+  }
 }
 
 .interactive-pill {

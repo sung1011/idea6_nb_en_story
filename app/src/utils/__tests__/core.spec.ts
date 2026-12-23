@@ -196,3 +196,27 @@ describe('game round & geometry helpers', () => {
     expect(advanced.tiles.filter((t) => !t.isDistractor)).toHaveLength(3)
   })
 })
+
+describe('storyMagic', () => {
+  it('provides themed atmospheres and safe-zone hotspot coordinates', async () => {
+    const { getPageHotspots, getStoryAtmosphere, STORY_MINI_BEATS } = await import('@/utils/storyMagic')
+    expect(getStoryAtmosphere('flag-in-the-fog').kind).toBe('mist')
+    expect(getStoryAtmosphere('star-island-parade').kind).toBe('confetti')
+    expect(getStoryAtmosphere('unknown-story').kind).toBe('sparkles')
+    expect(STORY_MINI_BEATS).toHaveLength(20)
+
+    const spots = getPageHotspots('flag-in-the-fog', 5, [
+      { word: 'flag', gloss: '旗子', image: null },
+      { word: 'fog', gloss: '浓雾', image: null },
+      { word: 'hill', gloss: '小山', image: null },
+    ])
+    expect(spots).toHaveLength(3)
+    for (const s of spots) {
+      expect(s.x).toBeGreaterThanOrEqual(18)
+      expect(s.x).toBeLessThanOrEqual(82)
+      expect(s.y).toBeGreaterThanOrEqual(22)
+      expect(s.y).toBeLessThanOrEqual(72)
+    }
+  })
+})
+

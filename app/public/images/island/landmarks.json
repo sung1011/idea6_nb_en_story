@@ -1,0 +1,162 @@
+[
+  {
+    "index": 1,
+    "id": "flag-in-the-fog",
+    "season": 1,
+    "zone": "Fog Hill",
+    "x": 14.05,
+    "y": 29.01
+  },
+  {
+    "index": 2,
+    "id": "spot-the-cub",
+    "season": 1,
+    "zone": "Cub Grove",
+    "x": 13.84,
+    "y": 42.53
+  },
+  {
+    "index": 3,
+    "id": "a-lot-of-dots",
+    "season": 1,
+    "zone": "Dot Plaza",
+    "x": 17.09,
+    "y": 58.99
+  },
+  {
+    "index": 4,
+    "id": "the-big-tug",
+    "season": 1,
+    "zone": "Sunny Dune",
+    "x": 26.49,
+    "y": 68.96
+  },
+  {
+    "index": 5,
+    "id": "one-hundred-steps",
+    "season": 1,
+    "zone": "Nan's Hill",
+    "x": 27.91,
+    "y": 32.25
+  },
+  {
+    "index": 6,
+    "id": "mia-can-cook",
+    "season": 1,
+    "zone": "Jam Kitchen",
+    "x": 31.12,
+    "y": 48.07
+  },
+  {
+    "index": 7,
+    "id": "camp-by-the-pond",
+    "season": 2,
+    "zone": "Frog Pond",
+    "x": 41.03,
+    "y": 32.68
+  },
+  {
+    "index": 8,
+    "id": "shop-by-the-ship",
+    "season": 2,
+    "zone": "Ship Dock",
+    "x": 42.9,
+    "y": 70.07
+  },
+  {
+    "index": 9,
+    "id": "band-on-the-bench",
+    "season": 2,
+    "zone": "Bench Park",
+    "x": 43.88,
+    "y": 44.96
+  },
+  {
+    "index": 10,
+    "id": "cake-by-the-lake",
+    "season": 2,
+    "zone": "Cake Lake",
+    "x": 51.52,
+    "y": 34.32
+  },
+  {
+    "index": 11,
+    "id": "tune-at-home",
+    "season": 2,
+    "zone": "Music Home",
+    "x": 53.48,
+    "y": 55.21
+  },
+  {
+    "index": 12,
+    "id": "prince-on-stage",
+    "season": 2,
+    "zone": "Star Stage",
+    "x": 60.16,
+    "y": 43.02
+  },
+  {
+    "index": 13,
+    "id": "sunset-picnic",
+    "season": 2,
+    "zone": "Windmill Hill",
+    "x": 62.86,
+    "y": 27.05
+  },
+  {
+    "index": 14,
+    "id": "sunny-bridge-fair",
+    "season": 2,
+    "zone": "Bridge Fair",
+    "x": 67.24,
+    "y": 62.59
+  },
+  {
+    "index": 15,
+    "id": "stars-at-the-farm",
+    "season": 2,
+    "zone": "Star Farm",
+    "x": 72.22,
+    "y": 33.97
+  },
+  {
+    "index": 16,
+    "id": "rain-train-to-the-beach",
+    "season": 2,
+    "zone": "Rain Train",
+    "x": 76.59,
+    "y": 49.95
+  },
+  {
+    "index": 17,
+    "id": "moonlight-pie-camp",
+    "season": 2,
+    "zone": "Moon Camp",
+    "x": 79.6,
+    "y": 31.12
+  },
+  {
+    "index": 18,
+    "id": "crown-at-the-fair",
+    "season": 2,
+    "zone": "Crown Fair",
+    "x": 84.41,
+    "y": 66.29
+  },
+  {
+    "index": 19,
+    "id": "castle-on-the-cliff",
+    "season": 2,
+    "zone": "Cliff Castle",
+    "x": 89.46,
+    "y": 33.28
+  },
+  {
+    "index": 20,
+    "id": "star-island-parade",
+    "season": 2,
+    "zone": "Parade Bay",
+    "x": 91.26,
+    "y": 53.34
+  }
+]

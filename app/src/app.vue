@@ -8,6 +8,8 @@ import { REVIEW_STORY_ID } from './utils/storyWordPool'
 
 const loadPracticeGames = () => import('./components/practiceGames.vue')
 const PracticeGames = defineAsyncComponent(loadPracticeGames)
+const IslandMap = defineAsyncComponent(() => import('./components/islandMap.vue'))
+const TrophyRoom = defineAsyncComponent(() => import('./components/trophyRoom.vue'))
 const WormholeOrchard = defineAsyncComponent(() => import('./components/wormholeOrchard.vue'))
 const WordMatchGarden = defineAsyncComponent(() => import('./components/wordMatchGarden.vue'))
 const WormholeSpotlight = defineAsyncComponent(() => import('./components/wormholeSpotlight.vue'))
@@ -16,7 +18,7 @@ const WordRainBasket = defineAsyncComponent(() => import('./components/wordRainB
 const SubTreasureClaw = defineAsyncComponent(() => import('./components/subTreasureClaw.vue'))
 const PhonicsTileBuilder = defineAsyncComponent(() => import('./components/phonicsTileBuilder.vue'))
 
-type Mode = 'story' | 'practice'
+type Mode = 'story' | 'practice' | 'island' | 'trophies'
 type PracticeView = 'games' | 'orchard' | 'garden' | 'spotlight' | 'slingshot' | 'basket' | 'claw' | 'tiles'
 
 const GAME_ID_TO_VIEW: Record<string, Exclude<PracticeView, 'games'>> = {
@@ -47,6 +49,7 @@ const mode = ref<Mode>('story')
 const practiceView = ref<PracticeView>('games')
 const practiceStoryId = ref('')
 const activeGameStoryId = ref('')
+const trophyStoryId = ref('')
 
 let navDepth = 0
 let ignorePopCount = 0
@@ -74,6 +77,13 @@ function buildLocationUrl(): string {
     url.searchParams.set('view', 'games')
     if (practiceView.value !== 'games') {
       url.searchParams.set('game', VIEW_TO_GAME_ID[practiceView.value])
+    }
+  } else if (mode.value === 'island') {
+    url.searchParams.set('view', 'island')
+  } else if (mode.value === 'trophies') {
+    url.searchParams.set('view', 'trophies')
+    if (trophyStoryId.value) {
+      url.searchParams.set('trophy', trophyStoryId.value)
     }
   }
   return `${url.pathname}${url.search}${url.hash}`
@@ -125,6 +135,7 @@ async function openStory(id: string, remountReader = false) {
 
 async function selectStory(id: string) {
   await openStory(id, true)
+  mode.value = 'story'
   replaceNavState()
 }
 
@@ -135,6 +146,17 @@ function openPractice() {
   activeGameStoryId.value = ''
   practiceView.value = 'games'
   mode.value = 'practice'
+  pushNavState()
+}
+
+function openIsland() {
+  mode.value = 'island'
+  pushNavState()
+}
+
+function openTrophies(targetId?: string) {
+  trophyStoryId.value = targetId || story.value?.id || catalog.value[0]?.id || ''
+  mode.value = 'trophies'
   pushNavState()
 }
 
@@ -175,6 +197,7 @@ async function syncFromLocation(entries: StoryIndexEntry[], isInitial = false) {
   const queryStory = params.get('story')
   const queryView = params.get('view')
   const queryGame = params.get('game')
+  const queryTrophy = params.get('trophy')
   const saved = localStorage.getItem(SELECTED_STORY_KEY)
   const isReviewParam = queryStory === REVIEW_STORY_ID
   const targetStory = pickStoryId(entries, isReviewParam ? saved : queryStory || saved)
@@ -195,6 +218,15 @@ async function syncFromLocation(entries: StoryIndexEntry[], isInitial = false) {
     activeGameStoryId.value = ''
     practiceView.value = 'games'
     mode.value = 'practice'
+  } else if (queryView === 'island') {
+    mode.value = 'island'
+    practiceView.value = 'games'
+    activeGameStoryId.value = ''
+  } else if (queryView === 'trophies') {
+    trophyStoryId.value = pickStoryId(entries, queryTrophy || targetStory)
+    mode.value = 'trophies'
+    practiceView.value = 'games'
+    activeGameStoryId.value = ''
   } else {
     mode.value = 'story'
     practiceView.value = 'games'
@@ -252,6 +284,22 @@ onUnmounted(() => {
 <template>
   <main class="shell">
     <p v-if="error" class="status error">{{ error }}</p>
+    <IslandMap
+      v-else-if="mode === 'island'"
+      :stories="catalog"
+      :current-story-id="story?.id || catalog[0]?.id || ''"
+      @back="backToStory"
+      @select-story="selectStory"
+      @open-trophy="openTrophies"
+    />
+    <TrophyRoom
+      v-else-if="mode === 'trophies'"
+      :stories="catalog"
+      :initial-trophy-id="trophyStoryId || story?.id || ''"
+      @back="backToStory"
+      @open-story="selectStory"
+      @open-island="openIsland"
+    />
     <template v-else-if="mode === 'practice'">
       <PracticeGames
         v-if="practiceView === 'games'"
@@ -310,6 +358,8 @@ onUnmounted(() => {
       @select="selectStory"
       @practice="openPractice"
       @review-weak="openWeakReview"
+      @island="openIsland"
+      @trophies="openTrophies"
     />
   </main>
 </template>

@@ -2,7 +2,8 @@ import crypto from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
 
-const MEDIA_EXT = new Set(['.webp', '.png', '.jpg', '.jpeg', '.mp3'])
+const MEDIA_EXT = new Set(['.webp', '.png', '.jpg', '.jpeg', '.mp3', '.glb'])
+const MANIFEST_JSON_NAMES = new Set(['timings.json', 'landmarks.json', 'catalog.json'])
 
 /**
  * Map public-relative paths (e.g. audio/spot-the-cub/p18-en.mp3) to the first
@@ -26,8 +27,8 @@ export function buildMediaManifest(publicDir) {
         continue
       }
       const ext = path.extname(name).toLowerCase()
-      const isTimings = name === 'timings.json'
-      if (!MEDIA_EXT.has(ext) && !isTimings) continue
+      const isJsonAsset = MANIFEST_JSON_NAMES.has(name)
+      if (!MEDIA_EXT.has(ext) && !isJsonAsset) continue
       const hash = crypto.createHash('sha1').update(fs.readFileSync(nextAbs)).digest('hex').slice(0, 8)
       manifest[nextRel] = hash
     }
@@ -36,5 +37,6 @@ export function buildMediaManifest(publicDir) {
   walk('images')
   walk('audio')
   walk('games')
+  walk('models')
   return manifest
 }

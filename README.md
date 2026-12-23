@@ -92,12 +92,17 @@ node scripts/genEnTimings.mjs
 | `docs/characters/` | Mia / Ben / Rat / Cub / Bug / Mom Leopard 角色参考图 |
 | `docs/story-schema.md` | 页字段说明（en / zh / pattern / phrase / image / audioEn 等） |
 | `app/scripts/parseStory.mjs` | Markdown → JSON（有画稿/英文 mp3 时写入 `image` / `audioEn`，并保留故事 JSON 里的 `phrase` / `phraseZh`） |
-| `app/scripts/mediaManifest.mjs` | 给 `images/` 与 `audio/` 算内容哈希，构建时打进 JS |
+| `app/scripts/mediaManifest.mjs` | 给 `images/`、`audio/`、`games/` 与 `models/` 算内容哈希，构建时打进 JS |
+| `app/scripts/blender/render_island_map.py` | Blender 4.0 Cycles 脚本：渲染 2.5D 软陶星词岛地图（白昼/日落）并投影 20 个地标坐标 |
+| `app/scripts/blender/build_trophies.py` | Blender 4.0 脚本：生成 20 座专属 3D 黏土故事奖杯（`.glb`）与棚拍缩略图 |
 | `app/scripts/genStoryTts.mjs` | 按故事 JSON 调 edge-tts 生成页级英文 mp3 |
 | `app/scripts/genEnTimings.mjs` | 用 Aria `-15%` 的 WordBoundary 生成 `audio/<story-id>/timings.json` |
 | `app/public/stories/flag-in-the-fog.json` | Flag in the Fog 阅读器 JSON |
 | `app/public/stories/spot-the-cub.json` | Spot the Cub 阅读器 JSON |
 | `app/public/stories/a-lot-of-dots.json` | A Lot of Dots! 阅读器 JSON |
+| `app/public/images/island/` | Blender 2.5D 星词岛地图（白昼/日落）与 20 个地标坐标 `landmarks.json` |
+| `app/public/images/trophies/` | 20 座 Blender 3D 黏土奖杯缩略图与 `catalog.json` |
+| `app/public/models/trophies/` | 20 座按需懒加载的 3D 奖杯 `.glb` 模型（Three.js 360° 观赏） |
 | `app/public/images/flag-in-the-fog/` | 各页软陶风插图（`p01.webp` … `p22.webp`） |
 | `app/public/images/spot-the-cub/` | Spot the Cub 插图（`p01.webp` … `p23.webp`） |
 | `app/public/images/a-lot-of-dots/` | A Lot of Dots! 插图（`p01.webp` … `p24.webp`）与词图 |

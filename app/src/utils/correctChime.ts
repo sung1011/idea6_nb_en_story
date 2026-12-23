@@ -155,3 +155,33 @@ export function playTileTap(step = 0): void {
     strike(audio, freq, now, 0.065, 'triangle', 0.09)
   })
 }
+
+/** Playful bubbly sparkle pop when tapping an island landmark or trophy card. */
+export function playSparklePop(): void {
+  withRunningAudio((audio) => {
+    const now = audio.currentTime + 0.005
+    strike(audio, 880, now, 0.06, 'sine', 0.085)
+    strike(audio, 1318.51, now + 0.045, 0.09, 'triangle', 0.09)
+  })
+}
+
+/** Warm ascending harp-like magic sweep when twirling an unlocked 3D trophy. */
+export function playMagicSweep(): void {
+  withRunningAudio((audio) => {
+    const now = audio.currentTime + 0.01
+    const notes = [659.25, 783.99, 987.77, 1318.51, 1567.98]
+    notes.forEach((freq, idx) => {
+      strike(audio, freq, now + idx * 0.055, idx === 4 ? 0.22 : 0.09, 'sine', 0.08)
+    })
+  })
+}
+
+/** Gentle ceramic/bell ding for trophy showcase interactions. */
+export function playBellDing(): void {
+  withRunningAudio((audio) => {
+    const now = audio.currentTime + 0.008
+    strike(audio, 1174.66, now, 0.16, 'sine', 0.075)
+    strike(audio, 2349.32, now + 0.01, 0.12, 'sine', 0.035)
+  })
+}
+

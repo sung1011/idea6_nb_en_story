@@ -1,5 +1,11 @@
 [
   {
+    "id": "v0.6.114",
+    "version": "0.6.114",
+    "date": "2026-12-22",
+    "summary": "Added Blender 3D & 2.5D spatial upgrades: interactive 2.5D soft-clay Star Word Island Map (Sunlit Day & Golden Sunset Cycles renders with 20 projected landmarks, pan/zoom, and side-by-side story preview), 20 bespoke Blender 3D soft-clay story trophies (.glb + studio WebP thumbnails) with lazy-loaded 360° Three.js turntable Trophy Room & Summary unlock banner, and lightweight 2.5D pointer tilt parallax + pure-CSS story atmospheres seamlessly layered with the Living Clay Storybook engine."
+  },
+  {
     "id": "v0.6.113",
     "version": "0.6.113",
     "date": "2026-12-22",

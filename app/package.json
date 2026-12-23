@@ -1,7 +1,7 @@
 {
   "name": "idea6-nb-en-story",
   "private": true,
-  "version": "0.6.113",
+  "version": "0.6.114",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -16,6 +16,8 @@
   },
   "dependencies": {
     "@fontsource/fredoka": "^5.2.8",
+    "@types/three": "^0.188.0",
+    "three": "^0.188.0",
     "vue": "^3.5.22"
   },
   "devDependencies": {
