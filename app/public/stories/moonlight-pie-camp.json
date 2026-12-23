@@ -5,7 +5,7 @@
   "version": "v1",
   "label": "故事 17",
   "scene": "黄昏到月夜的森林动物园露营草地（圆月星空、清澈蓝小泳池、高木桩挂钩与暖黄露营灯、格子野餐垫、热腾腾水果派与图画故事书）→ 意外撞歪木桩与书页松脱 → 胶水修补与加固高木桩 → 温暖月光果派阅读夜（黄昏至温暖月夜 / 描边软陶）",
-  "structure": "动物园草地月光露营（立目标：在月光下吃水果派、读故事书）→ 搭木桩挂露营灯、摆食物水果、小豹穿大靴子玩闹（引出 wants to + V、比较级与 Let's + V!）→ 突发波折：小豹在泳池边踩水打滑撞到木桩，灯从挂钩滑落、果派滑向泳池边、故事书书页松脱 → 协作化解：豹妈妈接住果派保住食物，米娅用胶水黏好书页，本把挂钩固定到更高的木桩上 → 温暖收尾：灯光更亮、月光更圆，大家用勺子分吃热水果派，在月光下共读故事书",
+  "structure": "动物园草地月光露营（立目标：在月光下吃水果派、读故事书）→ 搭木桩挂露营灯、摆食物水果、熊猫宝宝穿大靴子玩闹（引出 wants to + V、比较级与 Let's + V!）→ 突发波折：熊猫宝宝在泳池边踩水打滑撞到木桩，灯从挂钩滑落、果派滑向泳池边、故事书书页松脱 → 协作化解：熊猫妈妈接住果派保住食物，米娅用胶水黏好书页，本把挂钩固定到更高的木桩上 → 温暖收尾：灯光更亮、月光更圆，大家用勺子分吃热水果派，在月光下共读故事书",
   "notes": "篇幅：24 页 · 每页英文 9–13 词、≤ 75 字符 · 一般现在时与祈使句（wants to + V / 比较级 / Let's + V!）· 画面不写字 · 新课标 UFLI L87–91 × Cambridge Pre A1 Starters → A1 Movers",
   "source": "stories/moonlight-pie-camp.md",
   "pageCount": 24,
@@ -52,8 +52,8 @@
     {
       "id": "P02",
       "index": 2,
-      "en": "Cub wants to camp at the **zoo** and share **food** with Mia.",
-      "zh": "小豹想在动物园露营，和米娅一起分享食物。",
+      "en": "Bao wants to camp at the **zoo** and share **food** with Mia.",
+      "zh": "熊猫宝宝想在动物园露营，和米娅一起分享食物。",
       "pattern": "___ wants to ___ and ___ with ___.",
       "focusWord": "zoo · food",
       "focusNote": "UFLI L87–91 · Starters → Movers",
@@ -79,8 +79,8 @@
       "image": "images/moonlight-pie-camp/p02.webp",
       "audioEn": "audio/moonlight-pie-camp/p02-en.mp3",
       "audioZh": "audio/moonlight-pie-camp/p02-zh.mp3",
-      "phrase": "Cub wants to camp at the zoo and share food with Mia.",
-      "phraseZh": "小豹想在动物园露营，和米娅一起分享食物。"
+      "phrase": "Bao wants to camp at the zoo and share food with Mia.",
+      "phraseZh": "熊猫宝宝想在动物园露营，和米娅一起分享食物。"
     },
     {
       "id": "P03",
@@ -124,8 +124,8 @@
     {
       "id": "P04",
       "index": 4,
-      "en": "Cub holds a big story **book**. Cub wants to read tonight.",
-      "zh": "小豹抱着一本大故事书。小豹今晚想读故事。",
+      "en": "Bao holds a big story **book**. Bao wants to read tonight.",
+      "zh": "熊猫宝宝抱着一本大故事书。宝宝今晚想读故事。",
       "pattern": "___ wants to ___ tonight.",
       "focusWord": "book",
       "focusNote": "UFLI L87–91 · Starters → Movers",
@@ -145,8 +145,8 @@
       "image": "images/moonlight-pie-camp/p04.webp",
       "audioEn": "audio/moonlight-pie-camp/p04-en.mp3",
       "audioZh": "audio/moonlight-pie-camp/p04-zh.mp3",
-      "phrase": "Cub holds a big story book. Cub wants to read tonight.",
-      "phraseZh": "小豹抱着一本大故事书。小豹今晚想读故事。"
+      "phrase": "Bao holds a big story book. Bao wants to read tonight.",
+      "phraseZh": "熊猫宝宝抱着一本大故事书。宝宝今晚想读故事。"
     },
     {
       "id": "P05",
@@ -217,13 +217,13 @@
     {
       "id": "P07",
       "index": 7,
-      "en": "Mom Leopard brings sweet **food**, fresh **fruit**, and a shiny **spoon**.",
-      "zh": "豹妈妈端来香甜的食物、新鲜水果和一把亮闪闪的勺子。",
+      "en": "Mom Panda brings sweet **food**, fresh **fruit**, and a shiny **spoon**.",
+      "zh": "熊猫妈妈端来香甜的食物、新鲜水果和一把亮闪闪的勺子。",
       "pattern": "___ brings ___, ___, and a ___.",
       "focusWord": "food · fruit · spoon",
       "focusNote": "UFLI L87–91 · Starters → Movers",
       "focusRaw": "food · fruit · spoon（UFLI L87–91 · Starters → Movers）",
-      "knowledge": "豹妈妈准备野餐美食；长 oo / ui",
+      "knowledge": "熊猫妈妈准备野餐美食；长 oo / ui",
       "gloss": "食物",
       "highlights": [
         "food",
@@ -250,14 +250,14 @@
       "image": "images/moonlight-pie-camp/p07.webp",
       "audioEn": "audio/moonlight-pie-camp/p07-en.mp3",
       "audioZh": "audio/moonlight-pie-camp/p07-zh.mp3",
-      "phrase": "Mom Leopard brings sweet food, fresh fruit, and a shiny spoon.",
-      "phraseZh": "豹妈妈端来香甜的食物、新鲜水果和一把亮闪闪的勺子。"
+      "phrase": "Mom Panda brings sweet food, fresh fruit, and a shiny spoon.",
+      "phraseZh": "熊猫妈妈端来香甜的食物、新鲜水果和一把亮闪闪的勺子。"
     },
     {
       "id": "P08",
       "index": 8,
-      "en": "Cub slips a big **boot** on one **foot**. \"My **boot** is bigger!\"",
-      "zh": "小豹往一只脚上套进大靴子。“我的靴子更大！”",
+      "en": "Bao slips a big **boot** on one **foot**. \"My **boot** is bigger!\"",
+      "zh": "熊猫宝宝往一只脚上套进大靴子。“我的靴子更大！”",
       "pattern": "My ___ is bigger!",
       "focusWord": "boot · foot",
       "focusNote": "UFLI L87–91 · Starters → Movers",
@@ -284,8 +284,8 @@
       "image": "images/moonlight-pie-camp/p08.webp",
       "audioEn": "audio/moonlight-pie-camp/p08-en.mp3",
       "audioZh": "audio/moonlight-pie-camp/p08-zh.mp3",
-      "phrase": "Cub slips a big boot on one foot. \"My boot is bigger!\"",
-      "phraseZh": "小豹往一只脚上套进大靴子。“我的靴子更大！”"
+      "phrase": "Bao slips a big boot on one foot. \"My boot is bigger!\"",
+      "phraseZh": "熊猫宝宝往一只脚上套进大靴子。“我的靴子更大！”"
     },
     {
       "id": "P09",
@@ -323,13 +323,13 @@
     {
       "id": "P10",
       "index": 10,
-      "en": "Splash! Cub hops near the **pool** with one muddy **foot**.",
-      "zh": "扑通！小豹一只泥脚在泳池边蹦来蹦去。",
-      "pattern": "Cub hops near the ___ with ___.",
+      "en": "Splash! Bao hops near the **pool** with one muddy **foot**.",
+      "zh": "扑通！熊猫宝宝一只泥脚在泳池边蹦来蹦去。",
+      "pattern": "Bao hops near the ___ with ___.",
       "focusWord": "pool · foot",
       "focusNote": "UFLI L87–91 · Starters → Movers",
       "focusRaw": "pool · foot（UFLI L87–91 · Starters → Movers）",
-      "knowledge": "动作铺垫：小豹戏水打滑；长 oo / 短 oo",
+      "knowledge": "动作铺垫：熊猫宝宝戏水打滑；长 oo / 短 oo",
       "gloss": "泳池",
       "highlights": [
         "pool",
@@ -350,14 +350,14 @@
       "image": "images/moonlight-pie-camp/p10.webp",
       "audioEn": "audio/moonlight-pie-camp/p10-en.mp3",
       "audioZh": "audio/moonlight-pie-camp/p10-zh.mp3",
-      "phrase": "Splash! Cub hops near the pool with one muddy foot.",
-      "phraseZh": "扑通！小豹一只泥脚在泳池边蹦来蹦去。"
+      "phrase": "Splash! Bao hops near the pool with one muddy foot.",
+      "phraseZh": "扑通！熊猫宝宝一只泥脚在泳池边蹦来蹦去。"
     },
     {
       "id": "P11",
       "index": 11,
-      "en": "Oh no! Cub bumps the **wood** pole and drops the **book**!",
-      "zh": "糟了！小豹撞到了木桩，故事书也掉在了地上！",
+      "en": "Oh no! Bao bumps the **wood** pole and drops the **book**!",
+      "zh": "糟了！熊猫宝宝撞到了木桩，故事书也掉在了地上！",
       "pattern": "Oh no! ___ bumps the ___ and drops the ___!",
       "focusWord": "wood · book",
       "focusNote": "UFLI L87–91 · Starters → Movers",
@@ -383,8 +383,8 @@
       "image": "images/moonlight-pie-camp/p11.webp",
       "audioEn": "audio/moonlight-pie-camp/p11-en.mp3",
       "audioZh": "audio/moonlight-pie-camp/p11-zh.mp3",
-      "phrase": "Oh no! Cub bumps the wood pole and drops the book!",
-      "phraseZh": "糟了！小豹撞到了木桩，故事书也掉在了地上！"
+      "phrase": "Oh no! Bao bumps the wood pole and drops the book!",
+      "phraseZh": "糟了！熊猫宝宝撞到了木桩，故事书也掉在了地上！"
     },
     {
       "id": "P12",
@@ -434,13 +434,13 @@
     {
       "id": "P13",
       "index": 13,
-      "en": "Mom Leopard catches the **pie** fast! All the **food** stays safe.",
-      "zh": "豹妈妈飞快接住果派！所有食物都安然无恙。",
+      "en": "Mom Panda catches the **pie** fast! All the **food** stays safe.",
+      "zh": "熊猫妈妈飞快接住果派！所有食物都安然无恙。",
       "pattern": "___ catches the ___ fast!",
       "focusWord": "pie · food",
       "focusNote": "UFLI L87–91 · Starters → Movers",
       "focusRaw": "pie · food（UFLI L87–91 · Starters → Movers）",
-      "knowledge": "豹妈妈稳稳护住果派与食物",
+      "knowledge": "熊猫妈妈稳稳护住果派与食物",
       "gloss": "馅饼",
       "highlights": [
         "pie",
@@ -461,8 +461,8 @@
       "image": "images/moonlight-pie-camp/p13.webp",
       "audioEn": "audio/moonlight-pie-camp/p13-en.mp3",
       "audioZh": "audio/moonlight-pie-camp/p13-zh.mp3",
-      "phrase": "Mom Leopard catches the pie fast! All the food stays safe.",
-      "phraseZh": "豹妈妈飞快接住果派！所有食物都安然无恙。"
+      "phrase": "Mom Panda catches the pie fast! All the food stays safe.",
+      "phraseZh": "熊猫妈妈飞快接住果派！所有食物都安然无恙。"
     },
     {
       "id": "P14",
@@ -500,8 +500,8 @@
     {
       "id": "P15",
       "index": 15,
-      "en": "Cub looks sad. \"I want to read my **book** in bright **light**.\"",
-      "zh": "小豹有点难过。“我想在亮亮的灯光下读我的书。”",
+      "en": "Bao looks sad. \"I want to read my **book** in bright **light**.\"",
+      "zh": "熊猫宝宝有点难过。“我想在亮亮的灯光下读我的书。”",
       "pattern": "I want to read my ___ in bright ___.",
       "focusWord": "book · light",
       "focusNote": "UFLI L87–91 · Starters → Movers",
@@ -527,8 +527,8 @@
       "image": "images/moonlight-pie-camp/p15.webp",
       "audioEn": "audio/moonlight-pie-camp/p15-en.mp3",
       "audioZh": "audio/moonlight-pie-camp/p15-zh.mp3",
-      "phrase": "Cub looks sad. \"I want to read my book in bright light.\"",
-      "phraseZh": "小豹有点难过。“我想在亮亮的灯光下读我的书。”"
+      "phrase": "Bao looks sad. \"I want to read my book in bright light.\"",
+      "phraseZh": "熊猫宝宝有点难过。“我想在亮亮的灯光下读我的书。”"
     },
     {
       "id": "P16",
@@ -560,8 +560,8 @@
     {
       "id": "P17",
       "index": 17,
-      "en": "Mia puts **glue** on the **book**. \"Press softly, Cub!\"",
-      "zh": "米娅往故事书上涂胶水。“轻轻按住，小豹！”",
+      "en": "Mia puts **glue** on the **book**. \"Press softly, Bao!\"",
+      "zh": "米娅往故事书上涂胶水。“轻轻按住，宝宝！”",
       "pattern": "Mia puts ___ on the ___.",
       "focusWord": "glue · book",
       "focusNote": "UFLI L87–91 · Starters → Movers",
@@ -587,8 +587,8 @@
       "image": "images/moonlight-pie-camp/p17.webp",
       "audioEn": "audio/moonlight-pie-camp/p17-en.mp3",
       "audioZh": "audio/moonlight-pie-camp/p17-zh.mp3",
-      "phrase": "Mia puts glue on the book. \"Press softly, Cub!\"",
-      "phraseZh": "米娅往故事书上涂胶水。“轻轻按住，小豹！”"
+      "phrase": "Mia puts glue on the book. \"Press softly, Bao!\"",
+      "phraseZh": "米娅往故事书上涂胶水。“轻轻按住，宝宝！”"
     },
     {
       "id": "P18",
@@ -632,13 +632,13 @@
     {
       "id": "P19",
       "index": 19,
-      "en": "Cub dries his **foot**, puts on his **boot**, and carries the **spoon**.",
-      "zh": "小豹擦干小脚、穿好靴子，帮忙端起勺子。",
-      "pattern": "Cub dries his ___ and puts on his ___.",
+      "en": "Bao dries his **foot**, puts on his **boot**, and carries the **spoon**.",
+      "zh": "熊猫宝宝擦干小脚、穿好靴子，帮忙端起勺子。",
+      "pattern": "Bao dries his ___ and puts on his ___.",
       "focusWord": "foot · boot · spoon",
       "focusNote": "UFLI L87–91 · Starters → Movers",
       "focusRaw": "foot · boot · spoon（UFLI L87–91 · Starters → Movers）",
-      "knowledge": "小豹成长与主动帮忙；短 oo 对比长 oo",
+      "knowledge": "熊猫宝宝成长与主动帮忙；短 oo 对比长 oo",
       "gloss": "脚",
       "highlights": [
         "foot",
@@ -665,8 +665,8 @@
       "image": "images/moonlight-pie-camp/p19.webp",
       "audioEn": "audio/moonlight-pie-camp/p19-en.mp3",
       "audioZh": "audio/moonlight-pie-camp/p19-zh.mp3",
-      "phrase": "Cub dries his foot, puts on his boot, and carries the spoon.",
-      "phraseZh": "小豹擦干小脚、穿好靴子，帮忙端起勺子。"
+      "phrase": "Bao dries his foot, puts on his boot, and carries the spoon.",
+      "phraseZh": "熊猫宝宝擦干小脚、穿好靴子，帮忙端起勺子。"
     },
     {
       "id": "P20",
@@ -782,8 +782,8 @@
     {
       "id": "P23",
       "index": 23,
-      "en": "Mom Leopard reads the fixed **book** under the bigger, brighter **moon**.",
-      "zh": "豹妈妈在更大、更亮的月亮下读起修好的故事书。",
+      "en": "Mom Panda reads the fixed **book** under the bigger, brighter **moon**.",
+      "zh": "熊猫妈妈在更大、更亮的月亮下读起修好的故事书。",
       "pattern": "___ reads the ___ under the bigger, brighter ___.",
       "focusWord": "book · moon",
       "focusNote": "UFLI L87–91 · Starters → Movers",
@@ -809,8 +809,8 @@
       "image": "images/moonlight-pie-camp/p23.webp",
       "audioEn": "audio/moonlight-pie-camp/p23-en.mp3",
       "audioZh": "audio/moonlight-pie-camp/p23-zh.mp3",
-      "phrase": "Mom Leopard reads the fixed book under the bigger, brighter moon.",
-      "phraseZh": "豹妈妈在更大、更亮的月亮下读起修好的故事书。"
+      "phrase": "Mom Panda reads the fixed book under the bigger, brighter moon.",
+      "phraseZh": "熊猫妈妈在更大、更亮的月亮下读起修好的故事书。"
     },
     {
       "id": "P24",

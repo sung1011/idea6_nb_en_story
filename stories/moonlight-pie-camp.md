@@ -1,8 +1,8 @@
 # 故事 17 · Moonlight Pie Camp!（月光果派营地！）· S2 第 11 章 · v1
 
 > 场景：黄昏到月夜的森林动物园露营草地（圆月星空、清澈蓝小泳池、高木桩挂钩与暖黄露营灯、格子野餐垫、热腾腾水果派与图画故事书）→ 意外撞歪木桩与书页松脱 → 胶水修补与加固高木桩 → 温暖月光果派阅读夜（黄昏至温暖月夜 / 描边软陶）
-> 角色：Mia（主角，固定穿搭）；Ben（好友，蓝连帽衫、卡其短裤、红运动鞋、绿布包）；Cub（第 2 章回归，金黄玫瑰斑小豹、奶油色肚皮、粉鼻、环纹尾巴）；Mom Leopard（第 2 章回归，站立成年玫瑰斑豹妈妈，温暖微笑）
-> 结构：动物园草地月光露营（立目标：在月光下吃水果派、读故事书）→ 搭木桩挂露营灯、摆食物水果、小豹穿大靴子玩闹（引出 wants to + V、比较级与 Let's + V!）→ 突发波折：小豹在泳池边踩水打滑撞到木桩，灯从挂钩滑落、果派滑向泳池边、故事书书页松脱 → 协作化解：豹妈妈接住果派保住食物，米娅用胶水黏好书页，本把挂钩固定到更高的木桩上 → 温暖收尾：灯光更亮、月光更圆，大家用勺子分吃热水果派，在月光下共读故事书
+> 角色：Mia（主角，固定穿搭）；Ben（好友，蓝连帽衫、卡其短裤、红运动鞋、绿布包）；Bao（新角色：圆滚滚黑白大熊猫宝宝，系薄荷绿小方巾）；Mom Panda（新角色：温婉微笑的大熊猫妈妈，系珊瑚红碎花围裙）
+> 结构：动物园草地月光露营（立目标：在月光下吃水果派、读故事书）→ 搭木桩挂露营灯、摆食物水果、熊猫宝宝穿大靴子玩闹（引出 wants to + V、比较级与 Let's + V!）→ 突发波折：熊猫宝宝在泳池边踩水打滑撞到木桩，灯从挂钩滑落、果派滑向泳池边、故事书书页松脱 → 协作化解：熊猫妈妈接住果派保住食物，米娅用胶水黏好书页，本把挂钩固定到更高的木桩上 → 温暖收尾：灯光更亮、月光更圆，大家用勺子分吃热水果派，在月光下共读故事书
 > 篇幅：24 页 · 每页英文 9–13 词、≤ 75 字符 · 一般现在时与祈使句（wants to + V / 比较级 / Let's + V!）· 画面不写字 · 新课标 UFLI L87–91 × Cambridge Pre A1 Starters → A1 Movers
 
 ---
@@ -17,7 +17,7 @@
 ---
 
 ### P02
-正文: Cub wants to camp at the **zoo** and share **food** with Mia.（小豹想在动物园露营，和米娅一起分享食物。）
+正文: Bao wants to camp at the **zoo** and share **food** with Mia.（熊猫宝宝想在动物园露营，和米娅一起分享食物。）
 主练句式: ___ wants to ___ and ___ with ___.
 辅词: zoo · food（UFLI L87–91 · Starters → Movers）
 知识点: 核心句型 wants to + V；长 oo 组合
@@ -35,7 +35,7 @@
 ---
 
 ### P04
-正文: Cub holds a big story **book**. Cub wants to read tonight.（小豹抱着一本大故事书。小豹今晚想读故事。）
+正文: Bao holds a big story **book**. Bao wants to read tonight.（熊猫宝宝抱着一本大故事书。宝宝今晚想读故事。）
 主练句式: ___ wants to ___ tonight.
 辅词: book（UFLI L87–91 · Starters → Movers）
 知识点: 第二目标：月光下读故事书；短 oo 组合
@@ -62,16 +62,16 @@
 ---
 
 ### P07
-正文: Mom Leopard brings sweet **food**, fresh **fruit**, and a shiny **spoon**.（豹妈妈端来香甜的食物、新鲜水果和一把亮闪闪的勺子。）
+正文: Mom Panda brings sweet **food**, fresh **fruit**, and a shiny **spoon**.（熊猫妈妈端来香甜的食物、新鲜水果和一把亮闪闪的勺子。）
 主练句式: ___ brings ___, ___, and a ___.
 辅词: food · fruit · spoon（UFLI L87–91 · Starters → Movers）
-知识点: 豹妈妈准备野餐美食；长 oo / ui
+知识点: 熊猫妈妈准备野餐美食；长 oo / ui
 释义: 食物
 
 ---
 
 ### P08
-正文: Cub slips a big **boot** on one **foot**. "My **boot** is bigger!"（小豹往一只脚上套进大靴子。“我的靴子更大！”）
+正文: Bao slips a big **boot** on one **foot**. "My **boot** is bigger!"（熊猫宝宝往一只脚上套进大靴子。“我的靴子更大！”）
 主练句式: My ___ is bigger!
 辅词: boot · foot（UFLI L87–91 · Starters → Movers）
 知识点: 趣味互动与比较级 bigger；长 oo（boot）对比短 oo（foot）
@@ -89,16 +89,16 @@
 ---
 
 ### P10
-正文: Splash! Cub hops near the **pool** with one muddy **foot**.（扑通！小豹一只泥脚在泳池边蹦来蹦去。）
-主练句式: Cub hops near the ___ with ___.
+正文: Splash! Bao hops near the **pool** with one muddy **foot**.（扑通！熊猫宝宝一只泥脚在泳池边蹦来蹦去。）
+主练句式: Bao hops near the ___ with ___.
 辅词: pool · foot（UFLI L87–91 · Starters → Movers）
-知识点: 动作铺垫：小豹戏水打滑；长 oo / 短 oo
+知识点: 动作铺垫：熊猫宝宝戏水打滑；长 oo / 短 oo
 释义: 泳池
 
 ---
 
 ### P11
-正文: Oh no! Cub bumps the **wood** pole and drops the **book**!（糟了！小豹撞到了木桩，故事书也掉在了地上！）
+正文: Oh no! Bao bumps the **wood** pole and drops the **book**!（糟了！熊猫宝宝撞到了木桩，故事书也掉在了地上！）
 主练句式: Oh no! ___ bumps the ___ and drops the ___!
 辅词: wood · book（UFLI L87–91 · Starters → Movers）
 知识点: 突发小波折；短 oo 组合复现
@@ -116,10 +116,10 @@
 ---
 
 ### P13
-正文: Mom Leopard catches the **pie** fast! All the **food** stays safe.（豹妈妈飞快接住果派！所有食物都安然无恙。）
+正文: Mom Panda catches the **pie** fast! All the **food** stays safe.（熊猫妈妈飞快接住果派！所有食物都安然无恙。）
 主练句式: ___ catches the ___ fast!
 辅词: pie · food（UFLI L87–91 · Starters → Movers）
-知识点: 豹妈妈稳稳护住果派与食物
+知识点: 熊猫妈妈稳稳护住果派与食物
 释义: 食物
 
 ---
@@ -134,7 +134,7 @@
 ---
 
 ### P15
-正文: Cub looks sad. "I want to read my **book** in bright **light**."（小豹有点难过。“我想在亮亮的灯光下读我的书。”）
+正文: Bao looks sad. "I want to read my **book** in bright **light**."（熊猫宝宝有点难过。“我想在亮亮的灯光下读我的书。”）
 主练句式: I want to read my ___ in bright ___.
 辅词: book · light（UFLI L87–91 · Starters → Movers）
 知识点: 情感钩子与核心句型 want to + V 回调
@@ -152,7 +152,7 @@
 ---
 
 ### P17
-正文: Mia puts **glue** on the **book**. "Press softly, Cub!"（米娅往故事书上涂胶水。“轻轻按住，小豹！”）
+正文: Mia puts **glue** on the **book**. "Press softly, Bao!"（米娅往故事书上涂胶水。“轻轻按住，宝宝！”）
 主练句式: Mia puts ___ on the ___.
 辅词: glue · book（UFLI L87–91 · Starters → Movers）
 知识点: 修书协作；ue / 短 oo
@@ -170,10 +170,10 @@
 ---
 
 ### P19
-正文: Cub dries his **foot**, puts on his **boot**, and carries the **spoon**.（小豹擦干小脚、穿好靴子，帮忙端起勺子。）
-主练句式: Cub dries his ___ and puts on his ___.
+正文: Bao dries his **foot**, puts on his **boot**, and carries the **spoon**.（熊猫宝宝擦干小脚、穿好靴子，帮忙端起勺子。）
+主练句式: Bao dries his ___ and puts on his ___.
 辅词: foot · boot · spoon（UFLI L87–91 · Starters → Movers）
-知识点: 小豹成长与主动帮忙；短 oo 对比长 oo
+知识点: 熊猫宝宝成长与主动帮忙；短 oo 对比长 oo
 释义: 脚
 
 ---
@@ -206,7 +206,7 @@
 ---
 
 ### P23
-正文: Mom Leopard reads the fixed **book** under the bigger, brighter **moon**.（豹妈妈在更大、更亮的月亮下读起修好的故事书。）
+正文: Mom Panda reads the fixed **book** under the bigger, brighter **moon**.（熊猫妈妈在更大、更亮的月亮下读起修好的故事书。）
 主练句式: ___ reads the ___ under the bigger, brighter ___.
 辅词: book · moon（UFLI L87–91 · Starters → Movers）
 知识点: 回调 P04 阅读目标与比较级 bigger, brighter
