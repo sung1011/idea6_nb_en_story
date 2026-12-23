@@ -207,13 +207,13 @@
 |---|---|---|---|---|
 | 第5章 第1课「数字 50–100」L81–82 | fifty · seventy · ninety · one hundred（无词卡） | fifty P07；seventy P16；ninety P19；one hundred P02, P20 | Count to ___! | P07, P19 |
 | 第5章 第2课「字母 E · at」L83–84 | desk · tent · deck · well | desk P22；tent P24；deck P07；well P12 | ___ is at the ___. | P07, P12, P14, P22 |
-| 第5章 第3课「谁住在小屋」L85–86 | hut · fox · rat · ant | hut P02, P21；fox P14, P15, P22；rat P13；ant P05, P06 | Who lives in the hut? | P21 |
+| 第5章 第3课「谁住在小屋」L85–86 | hut · fox · bug · ant | hut P02, P21；fox P14, P15, P22；bug P12, P13；ant P05, P06 | Who lives in the hut? | P21 |
 | 第5章 第4课「字母 W · look」L87–88 | web · wok · wag · wink | web P11；wok P23；wag P15, P18；wink P15, P24 | Look at the ___. | P05, P11 |
 
 ## 词表（12 个，按首次出现）
-hut · ant · deck · web · well · rat · fox · wink · wag · desk · wok · tent
+hut · ant · deck · web · well · bug · fox · wink · wag · desk · wok · tent
 
-另：mom（故事4）、rat（故事B）为已出词卡，总结页自动跳过。
+另：mom（故事4）、bug（故事2）为已出词卡，总结页自动跳过。
 
 ## 看图词（不在课纲里）
 Red Tip（名字）· Nan（名字）· fog · rock · noodles · steps

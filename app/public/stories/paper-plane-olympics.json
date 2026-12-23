@@ -5,7 +5,7 @@
   "version": "v1",
   "label": "故事 28",
   "scene": "微风拂面、彩旗飘扬的山顶阳光校园露天运动场（粉笔画出的跑道刻度线、折纸工作台、红白靶心圆环、裁判高台与风向标）（晴朗天蓝与阳光草绿 / 描边软陶）",
-  "structure": "纸飞机运动会开幕（蓝松鸦教练 Coach Jay 吹响哨子，大家比拼谁折的纸飞机飞得最远、最稳、飞越靶心，自然呈现 how far / how high 与 farther / higher）→ 试错搞笑三连击：第一轮 Ben 的尖头飞镖纸飞机冲得快却一头栽进草地；第二轮 Rat 的超大宽翼飞机被阵风吹得倒飞转圈逗笑全场；第三轮 Mia 折歪了一边翅膀，画了大圆弧飞回原地！→ 空气动力学破局：Coach Jay 拿直尺和粉笔带大家分析折痕对称、机翼微翘与顺风发射角度，三人联手折出“星翼滑翔机” → 决赛高光：迎着温柔清风轻轻一推，纸滑翔机高高滑翔越过全场直落红白靶心！三人共获闪亮金牌，在跑道上欢呼奔跑",
+  "structure": "纸飞机运动会开幕（蓝松鸦教练 Coach Jay 吹响哨子，大家比拼谁折的纸飞机飞得最远、最稳、飞越靶心，自然呈现 how far / how high 与 farther / higher）→ 试错搞笑三连击：第一轮 Ben 的尖头飞镖纸飞机冲得快却一头栽进草地；第二轮 Chick 的超大宽翼飞机被阵风吹得倒飞转圈逗笑全场；第三轮 Mia 折歪了一边翅膀，画了大圆弧飞回原地！→ 空气动力学破局：Coach Jay 拿直尺和粉笔带大家分析折痕对称、机翼微翘与顺风发射角度，三人联手折出“星翼滑翔机” → 决赛高光：迎着温柔清风轻轻一推，纸滑翔机高高滑翔越过全场直落红白靶心！三人共获闪亮金牌，在跑道上欢呼奔跑",
   "notes": "篇幅：24 页 · 每页英文 9–13 词、≤ 75 字符 · how far / how high + farther / higher · 画面不写字 · 新课标 Season 3 Stage 3（Aerodynamics & Sports Trial-and-Error）",
   "source": "stories/paper-plane-olympics.md",
   "pageCount": 24,
@@ -265,8 +265,8 @@
     {
       "id": "P09",
       "index": 9,
-      "en": "Next, Rat steps up to **launch** a huge wide **paper** **glider**!",
-      "zh": "接着，小老鼠走上前，发射一架超大的宽翼纸滑翔机！",
+      "en": "Next, Chick steps up to **launch** a huge wide **paper** **glider**!",
+      "zh": "接着，小鸡走上前，发射一架超大的宽翼纸滑翔机！",
       "pattern": "___ steps up to ___ a huge ___!",
       "focusWord": "launch · paper · glider",
       "focusNote": "Season 3 · Sports",
@@ -298,14 +298,14 @@
       "image": "images/paper-plane-olympics/p09.webp",
       "audioEn": "audio/paper-plane-olympics/p09-en.mp3",
       "audioZh": "audio/paper-plane-olympics/p09-zh.mp3",
-      "phrase": "Next, Rat steps up to launch a huge wide paper glider!",
-      "phraseZh": "接着，小老鼠走上前，发射一架超大的宽翼纸滑翔机！"
+      "phrase": "Next, Chick steps up to launch a huge wide paper glider!",
+      "phraseZh": "接着，小鸡走上前，发射一架超大的宽翼纸滑翔机！"
     },
     {
       "id": "P10",
       "index": 10,
-      "en": "Whoosh! A playful **breeze** flips Rat's wide **glider** in dizzy loops!",
-      "zh": "呼——！一阵调皮的微风把小老鼠的宽翼滑翔机吹得直翻跟头！",
+      "en": "Whoosh! A playful **breeze** flips Chick's wide **glider** in dizzy loops!",
+      "zh": "呼——！一阵调皮的微风把小鸡的宽翼滑翔机吹得直翻跟头！",
       "pattern": "A playful ___ flips the ___ in loops!",
       "focusWord": "breeze · glider",
       "focusNote": "Season 3 · Sports",
@@ -331,14 +331,14 @@
       "image": "images/paper-plane-olympics/p10.webp",
       "audioEn": "audio/paper-plane-olympics/p10-en.mp3",
       "audioZh": "audio/paper-plane-olympics/p10-zh.mp3",
-      "phrase": "Whoosh! A playful breeze flips Rat's wide glider in dizzy loops!",
-      "phraseZh": "呼——！一阵调皮的微风把小老鼠的宽翼滑翔机吹得直翻跟头！"
+      "phrase": "Whoosh! A playful breeze flips Chick's wide glider in dizzy loops!",
+      "phraseZh": "呼——！一阵调皮的微风把小鸡的宽翼滑翔机吹得直翻跟头！"
     },
     {
       "id": "P11",
       "index": 11,
-      "en": "Haha! Rat's **glider** lands right back behind the **chalk** line!",
-      "zh": "哈哈！小老鼠的滑翔机竟然转了个圈落回粉笔线后面！",
+      "en": "Haha! Chick's **glider** lands right back behind the **chalk** line!",
+      "zh": "哈哈！小鸡的滑翔机竟然转了个圈落回粉笔线后面！",
       "pattern": "___ lands right back behind the ___ line!",
       "focusWord": "glider · chalk",
       "focusNote": "Season 3 · Sports",
@@ -364,8 +364,8 @@
       "image": "images/paper-plane-olympics/p11.webp",
       "audioEn": "audio/paper-plane-olympics/p11-en.mp3",
       "audioZh": "audio/paper-plane-olympics/p11-zh.mp3",
-      "phrase": "Haha! Rat's glider lands right back behind the chalk line!",
-      "phraseZh": "哈哈！小老鼠的滑翔机竟然转了个圈落回粉笔线后面！"
+      "phrase": "Haha! Chick's glider lands right back behind the chalk line!",
+      "phraseZh": "哈哈！小鸡的滑翔机竟然转了个圈落回粉笔线后面！"
     },
     {
       "id": "P12",
@@ -484,8 +484,8 @@
     {
       "id": "P16",
       "index": 16,
-      "en": "Rat feels the gentle **breeze**! \"Aim flat, not too high, when you **launch**!\"",
-      "zh": "小老鼠感受着温柔的微风！“发射时要平推，不要扔太高！”",
+      "en": "Chick feels the gentle **breeze**! \"Aim flat, not too high, when you **launch**!\"",
+      "zh": "小鸡感受着温柔的微风！“发射时要平推，不要扔太高！”",
       "pattern": "Aim flat when you ___!",
       "focusWord": "breeze · launch",
       "focusNote": "Season 3 · Sports",
@@ -511,8 +511,8 @@
       "image": "images/paper-plane-olympics/p16.webp",
       "audioEn": "audio/paper-plane-olympics/p16-en.mp3",
       "audioZh": "audio/paper-plane-olympics/p16-zh.mp3",
-      "phrase": "Rat feels the gentle breeze! \"Aim flat, not too high, when you launch!\"",
-      "phraseZh": "小老鼠感受着温柔的微风！“发射时要平推，不要扔太高！”"
+      "phrase": "Chick feels the gentle breeze! \"Aim flat, not too high, when you launch!\"",
+      "phraseZh": "小鸡感受着温柔的微风！“发射时要平推，不要扔太高！”"
     },
     {
       "id": "P17",
@@ -709,8 +709,8 @@
     {
       "id": "P23",
       "index": 23,
-      "en": "Coach Jay hangs a shiny gold **medal** around Mia, Ben, and Rat!",
-      "zh": "蓝松鸦教练给米娅、本和小老鼠挂上闪亮的金色奖牌！",
+      "en": "Coach Jay hangs a shiny gold **medal** around Mia, Ben, and Chick!",
+      "zh": "蓝松鸦教练给米娅、本和小鸡挂上闪亮的金色奖牌！",
       "pattern": "Coach Jay hangs a shiny ___ around them!",
       "focusWord": "medal",
       "focusNote": "Season 3 · Sports",
@@ -730,8 +730,8 @@
       "image": "images/paper-plane-olympics/p23.webp",
       "audioEn": "audio/paper-plane-olympics/p23-en.mp3",
       "audioZh": "audio/paper-plane-olympics/p23-zh.mp3",
-      "phrase": "Coach Jay hangs a shiny gold medal around Mia, Ben, and Rat!",
-      "phraseZh": "蓝松鸦教练给米娅、本和小老鼠挂上闪亮的金色奖牌！"
+      "phrase": "Coach Jay hangs a shiny gold medal around Mia, Ben, and Chick!",
+      "phraseZh": "蓝松鸦教练给米娅、本和小鸡挂上闪亮的金色奖牌！"
     },
     {
       "id": "P24",

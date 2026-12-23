@@ -1,8 +1,8 @@
 # 故事 28 · Paper Plane Olympics!（纸飞机运动会！）· S3 第 8 章 · v1
 
 > 场景：微风拂面、彩旗飘扬的山顶阳光校园露天运动场（粉笔画出的跑道刻度线、折纸工作台、红白靶心圆环、裁判高台与风向标）（晴朗天蓝与阳光草绿 / 描边软陶）
-> 角色：Mia（主角，固定穿搭）；Ben（好友，蓝连帽衫、红运动鞋）；Rat（老朋友回归，灰毛红围巾，超爱折纸飞机）；Coach Jay（新角色：活力满满的亮蓝羽冠蓝松鸦体育教练，头戴红白条纹运动发带、脖挂银色哨子）
-> 结构：纸飞机运动会开幕（蓝松鸦教练 Coach Jay 吹响哨子，大家比拼谁折的纸飞机飞得最远、最稳、飞越靶心，自然呈现 how far / how high 与 farther / higher）→ 试错搞笑三连击：第一轮 Ben 的尖头飞镖纸飞机冲得快却一头栽进草地；第二轮 Rat 的超大宽翼飞机被阵风吹得倒飞转圈逗笑全场；第三轮 Mia 折歪了一边翅膀，画了大圆弧飞回原地！→ 空气动力学破局：Coach Jay 拿直尺和粉笔带大家分析折痕对称、机翼微翘与顺风发射角度，三人联手折出“星翼滑翔机” → 决赛高光：迎着温柔清风轻轻一推，纸滑翔机高高滑翔越过全场直落红白靶心！三人共获闪亮金牌，在跑道上欢呼奔跑
+> 角色：Mia（主角，固定穿搭）；Ben（好友，蓝连帽衫、红运动鞋）；Chick（老朋友回归，圆滚滚明黄小鸡、呆毛小绒羽、橘色小嘴，超爱折纸飞机）；Coach Jay（新角色：活力满满的亮蓝羽冠蓝松鸦体育教练，头戴红白条纹运动发带、脖挂银色哨子）
+> 结构：纸飞机运动会开幕（蓝松鸦教练 Coach Jay 吹响哨子，大家比拼谁折的纸飞机飞得最远、最稳、飞越靶心，自然呈现 how far / how high 与 farther / higher）→ 试错搞笑三连击：第一轮 Ben 的尖头飞镖纸飞机冲得快却一头栽进草地；第二轮 Chick 的超大宽翼飞机被阵风吹得倒飞转圈逗笑全场；第三轮 Mia 折歪了一边翅膀，画了大圆弧飞回原地！→ 空气动力学破局：Coach Jay 拿直尺和粉笔带大家分析折痕对称、机翼微翘与顺风发射角度，三人联手折出“星翼滑翔机” → 决赛高光：迎着温柔清风轻轻一推，纸滑翔机高高滑翔越过全场直落红白靶心！三人共获闪亮金牌，在跑道上欢呼奔跑
 > 篇幅：24 页 · 每页英文 9–13 词、≤ 75 字符 · how far / how high + farther / higher · 画面不写字 · 新课标 Season 3 Stage 3（Aerodynamics & Sports Trial-and-Error）
 
 ---
@@ -80,7 +80,7 @@
 ---
 
 ### P09
-正文: Next, Rat steps up to **launch** a huge wide **paper** **glider**!（接着，小老鼠走上前，发射一架超大的宽翼纸滑翔机！）
+正文: Next, Chick steps up to **launch** a huge wide **paper** **glider**!（接着，小鸡走上前，发射一架超大的宽翼纸滑翔机！）
 主练句式: ___ steps up to ___ a huge ___!
 辅词: launch · paper · glider（Season 3 · Sports）
 知识点: 滑翔机词汇 glider；对比飞镖与宽翼
@@ -89,7 +89,7 @@
 ---
 
 ### P10
-正文: Whoosh! A playful **breeze** flips Rat's wide **glider** in dizzy loops!（呼——！一阵调皮的微风把小老鼠的宽翼滑翔机吹得直翻跟头！）
+正文: Whoosh! A playful **breeze** flips Chick's wide **glider** in dizzy loops!（呼——！一阵调皮的微风把小鸡的宽翼滑翔机吹得直翻跟头！）
 主练句式: A playful ___ flips the ___ in loops!
 辅词: breeze · glider（Season 3 · Sports）
 知识点: 试错喜剧第二弹；ee 长音（breeze）
@@ -98,7 +98,7 @@
 ---
 
 ### P11
-正文: Haha! Rat's **glider** lands right back behind the **chalk** line!（哈哈！小老鼠的滑翔机竟然转了个圈落回粉笔线后面！）
+正文: Haha! Chick's **glider** lands right back behind the **chalk** line!（哈哈！小鸡的滑翔机竟然转了个圈落回粉笔线后面！）
 主练句式: ___ lands right back behind the ___ line!
 辅词: glider · chalk（Season 3 · Sports）
 知识点: 轻松幽默的失败氛围，鼓励继续探索
@@ -143,7 +143,7 @@
 ---
 
 ### P16
-正文: Rat feels the gentle **breeze**! "Aim flat, not too high, when you **launch**!"（小老鼠感受着温柔的微风！“发射时要平推，不要扔太高！”）
+正文: Chick feels the gentle **breeze**! "Aim flat, not too high, when you **launch**!"（小鸡感受着温柔的微风！“发射时要平推，不要扔太高！”）
 主练句式: Aim flat when you ___!
 辅词: breeze · launch（Season 3 · Sports）
 知识点: 工程改进第三步：顺风与发射倾角
@@ -206,7 +206,7 @@
 ---
 
 ### P23
-正文: Coach Jay hangs a shiny gold **medal** around Mia, Ben, and Rat!（蓝松鸦教练给米娅、本和小老鼠挂上闪亮的金色奖牌！）
+正文: Coach Jay hangs a shiny gold **medal** around Mia, Ben, and Chick!（蓝松鸦教练给米娅、本和小鸡挂上闪亮的金色奖牌！）
 主练句式: Coach Jay hangs a shiny ___ around them!
 辅词: medal（Season 3 · Sports）
 知识点: 荣耀领奖时刻；-al 词尾（medal）

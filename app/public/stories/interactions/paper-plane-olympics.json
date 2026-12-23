@@ -6,8 +6,8 @@
       "hotspots": [
         {
           "id": "coach-whistle",
-          "x": 36,
-          "y": 37,
+          "x": 34,
+          "y": 42,
           "r": 9,
           "label": "whistle",
           "word": "whistle",
@@ -15,8 +15,8 @@
         },
         {
           "id": "origami-paper",
-          "x": 45,
-          "y": 47,
+          "x": 52,
+          "y": 39,
           "r": 9,
           "label": "paper",
           "word": "paper",
@@ -28,8 +28,8 @@
       "hotspots": [
         {
           "id": "yellow-chalk",
-          "x": 35,
-          "y": 78,
+          "x": 33,
+          "y": 80,
           "r": 9,
           "label": "chalk",
           "word": "chalk",
@@ -37,8 +37,8 @@
         },
         {
           "id": "track-runway",
-          "x": 56,
-          "y": 84,
+          "x": 52,
+          "y": 82,
           "r": 13,
           "label": "runway",
           "word": "runway",
@@ -50,8 +50,8 @@
       "hotspots": [
         {
           "id": "distant-target",
-          "x": 80,
-          "y": 34,
+          "x": 84,
+          "y": 30,
           "r": 11,
           "label": "target",
           "word": "target",
@@ -63,8 +63,8 @@
       "hotspots": [
         {
           "id": "nosedive-dart",
-          "x": 54,
-          "y": 77,
+          "x": 46,
+          "y": 76,
           "r": 12,
           "label": "dart",
           "word": "dart",
@@ -73,7 +73,7 @@
         {
           "id": "hilltop-stadium",
           "x": 88,
-          "y": 37,
+          "y": 40,
           "r": 12,
           "label": "stadium",
           "word": "stadium",
@@ -107,7 +107,7 @@
       "beat": {
         "type": "choice",
         "id": "s28-p13-choose-ruler",
-        "prompt": "Ben's dart nose-dived, Rat's flipped, and Mia's curved! What tool helps make both wings match evenly?",
+        "prompt": "Ben's dart nose-dived, Chick's flipped, and Mia's curved! What tool helps make both wings match evenly?",
         "promptZh": "三架试飞纸飞机不是栽跟头就是拐弯！用什么工具能让两边机翼折得严丝合缝？",
         "options": [
           {
@@ -184,7 +184,7 @@
       "hotspots": [
         {
           "id": "flying-glider",
-          "x": 82,
+          "x": 73,
           "y": 18,
           "r": 12,
           "label": "glider",
@@ -197,7 +197,7 @@
         "id": "s28-p17-boost-soar",
         "prompt": "Tap the white-and-gold glider 3 times to catch the gentle breeze and soar higher and farther!",
         "promptZh": "点一点起飞的星翼滑翔机 3 下，乘着微风越滑越高、飞向靶心！",
-        "targetX": 82,
+        "targetX": 73,
         "targetY": 18,
         "targetR": 15,
         "taps": 3,
