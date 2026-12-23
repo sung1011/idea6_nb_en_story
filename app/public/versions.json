@@ -1,5 +1,11 @@
 [
   {
+    "id": "v0.6.119",
+    "version": "0.6.119",
+    "date": "2026-12-23",
+    "summary": "Added idle background preloading on the Star Word Island Home screen that gently downloads Page 1 (illustration, EN & CN neural audio, and karaoke timings) of all 29 chapters—prioritizing your Continue-Reading page and currently previewed landmark—and preserves Page 1 assets during LRU cache cleanup so opening any story feels instant."
+  },
+  {
     "id": "v0.6.118",
     "version": "0.6.118",
     "date": "2026-12-23",

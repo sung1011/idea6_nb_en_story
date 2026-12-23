@@ -5,6 +5,7 @@ import { phonicsSpeakCue, segmentPhonics } from '@/utils/phonics'
 import { zhClipHash } from '@/utils/systemTts'
 import {
   MAX_CACHED_STORIES,
+  shouldPreserveOnEvict,
   storyIdFromMediaUrl,
   touchStoryLru,
 } from '@/utils/storyCacheLru'
@@ -59,6 +60,16 @@ describe('storyCacheLru', () => {
     expect(
       storyIdFromMediaUrl('https://sung1011.github.io/idea6_nb_en_story/games/wormhole-orchard/audio/flag.mp3'),
     ).toBeNull()
+  })
+
+  it('preserves chapter Page 1 assets and cover thumbs on LRU eviction while pruning later pages', () => {
+    expect(shouldPreserveOnEvict('/idea6_nb_en_story/images/mia-can-cook/p01.webp?v=123')).toBe(true)
+    expect(shouldPreserveOnEvict('/idea6_nb_en_story/images/mia-can-cook/cover-sm.webp?v=123')).toBe(true)
+    expect(shouldPreserveOnEvict('/idea6_nb_en_story/audio/mia-can-cook/p01-en.mp3?v=123')).toBe(true)
+    expect(shouldPreserveOnEvict('/idea6_nb_en_story/audio/mia-can-cook/p01-zh.mp3?v=123')).toBe(true)
+    expect(shouldPreserveOnEvict('/idea6_nb_en_story/audio/mia-can-cook/timings.json?v=123')).toBe(true)
+    expect(shouldPreserveOnEvict('/idea6_nb_en_story/images/mia-can-cook/p02.webp?v=123')).toBe(false)
+    expect(shouldPreserveOnEvict('/idea6_nb_en_story/audio/mia-can-cook/p14-en.mp3?v=123')).toBe(false)
   })
 
   it('computes deterministic 8-hex zhClipHash for Chinese glosses and phrases', () => {

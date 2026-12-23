@@ -72,6 +72,19 @@ function saveLruList(list: string[]) {
 }
 
 /**
+ * Keep every chapter's cover thumbnail and Page 1 media warm even when older
+ * stories' later pages (p02..p24) are evicted for mobile cache quota safety.
+ */
+export function shouldPreserveOnEvict(rawUrl: string): boolean {
+  try {
+    const pathname = rawUrl.includes('://') ? new URL(rawUrl).pathname : rawUrl.split('?')[0] ?? rawUrl
+    return /\/(?:cover-sm\.webp|p01\.webp|p01-(?:en|zh)\.mp3|timings\.json)$/i.test(pathname)
+  } catch {
+    return false
+  }
+}
+
+/**
  * Record `storyId` as recently read and asynchronously prune media belonging to
  * evicted stories from runtime Cache Storage (`workbox-precache` is never touched).
  */
@@ -94,6 +107,7 @@ export async function recordAndPruneStoryCache(
           const requests = await cache.keys()
           await Promise.all(
             requests.map(async (req) => {
+              if (shouldPreserveOnEvict(req.url)) return
               const owner = storyIdFromMediaUrl(req.url)
               if (owner && evictSet.has(owner)) {
                 await cache.delete(req)

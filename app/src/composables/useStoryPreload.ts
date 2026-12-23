@@ -1,8 +1,14 @@
 import { computed, nextTick, onMounted, onUnmounted, ref, watch, type Ref } from 'vue'
 import hashes from 'virtual:media-manifest'
 import type { Story, StoryPage } from '@/types/story'
+import type { StoryIndexEntry } from '@/types/storyIndex'
+import { getStoryProgress } from '@/utils/mastery'
 import { mediaUrl } from '@/utils/mediaUrl'
-import { recordAndPruneStoryCache, storyIdFromMediaUrl } from '@/utils/storyCacheLru'
+import {
+  recordAndPruneStoryCache,
+  shouldPreserveOnEvict,
+  storyIdFromMediaUrl,
+} from '@/utils/storyCacheLru'
 
 const WARM_CONCURRENCY = 2
 const LOOKAHEAD_PAGES = 2
@@ -20,6 +26,7 @@ function forgetEvictedStories(evicted: string[]) {
   const evictSet = new Set(evicted)
   for (const id of evicted) warmedStories.delete(id)
   for (const url of [...cachedUrls]) {
+    if (shouldPreserveOnEvict(url)) continue
     const owner = storyIdFromMediaUrl(url)
     if (owner && evictSet.has(owner)) cachedUrls.delete(url)
   }
@@ -323,3 +330,169 @@ export function useStoryPreload(story: Ref<Story>, pageIndex: Ref<number>) {
     nextPageLoading,
   }
 }
+
+function pageAssetUrls(storyId: string, pageNum: number): string[] {
+  const num = Math.max(1, Math.floor(pageNum))
+  const pad = String(num).padStart(2, '0')
+  const rels = [
+    `images/${storyId}/p${pad}.webp`,
+    `audio/${storyId}/p${pad}-en.mp3`,
+    `audio/${storyId}/p${pad}-zh.mp3`,
+  ]
+  const out: string[] = []
+  for (const rel of rels) {
+    if (hashes[rel]) out.push(mediaUrl(rel))
+  }
+  return out
+}
+
+/** Build the ordered Page 1 (and optional resume-page) media URLs for a single chapter. */
+export function chapterFirstPageUrls(storyId: string, resumePage = 1): string[] {
+  const clean = storyId.trim()
+  if (!clean) return []
+  const urls: string[] = []
+  if (resumePage > 1) {
+    urls.push(...pageAssetUrls(clean, resumePage))
+  }
+  urls.push(...pageAssetUrls(clean, 1))
+  const timingsRel = `audio/${clean}/timings.json`
+  if (hashes[timingsRel]) urls.push(mediaUrl(timingsRel))
+  return uniqueUrls(urls)
+}
+
+let islandFirstPagesWarmed = false
+
+/**
+ * Gently warm Page 1 (illustration + EN/ZH neural audio + timings) of every
+ * chapter in the background while the user is browsing Star Word Island Home.
+ * Prioritizes the Continue-Reading story's exact page and the currently
+ * focused landmark, yields to visible map assets first, respects Save-Data,
+ * and aborts immediately when leaving the Island screen.
+ */
+export function useIslandPreload(
+  stories: Ref<StoryIndexEntry[]>,
+  currentStoryId: Ref<string>,
+  focusedStoryId: Ref<string>,
+) {
+  let abortCtrl: AbortController | null = null
+  let startTimer = 0
+  let idleHandle = 0
+
+  function buildPriorityUrls(): string[] {
+    const list = stories.value
+    if (!list.length) return []
+    const seen = new Set<string>()
+    const ordered: StoryIndexEntry[] = []
+
+    const pushById = (id: string) => {
+      if (!id || seen.has(id)) return
+      const found = list.find((s) => s.id === id)
+      if (found) {
+        seen.add(id)
+        ordered.push(found)
+      }
+    }
+
+    pushById(currentStoryId.value)
+    pushById(focusedStoryId.value)
+    for (const entry of list) {
+      if (!seen.has(entry.id)) {
+        seen.add(entry.id)
+        ordered.push(entry)
+      }
+    }
+
+    const urls: string[] = []
+    for (const entry of ordered) {
+      const resumePage =
+        entry.id === currentStoryId.value
+          ? getStoryProgress(entry.id, entry.pageCount).storedPage
+          : 1
+      urls.push(...chapterFirstPageUrls(entry.id, resumePage))
+    }
+
+    // Gently warm alternate island maps too so switching Island 1 <-> Island 2 is instant
+    for (const mapRel of ['images/island/map-day.webp', 'images/island/map-s3-day.webp']) {
+      if (hashes[mapRel]) urls.push(mediaUrl(mapRel))
+    }
+    return uniqueUrls(urls)
+  }
+
+  function startBackgroundWarm() {
+    if (typeof window === 'undefined' || saveDataOn() || !stories.value.length) return
+    if (islandFirstPagesWarmed) return
+    abortCtrl?.abort()
+    abortCtrl = new AbortController()
+    const signal = abortCtrl.signal
+    const urls = buildPriorityUrls()
+    if (!urls.length) return
+
+    void (async () => {
+      const missing: string[] = []
+      for (const url of urls) {
+        if (signal.aborted) return
+        if (!(await urlInCache(url))) missing.push(url)
+      }
+      if (signal.aborted) return
+      if (!missing.length) {
+        islandFirstPagesWarmed = true
+        return
+      }
+      await runQueue(missing, signal, WARM_CONCURRENCY)
+      if (!signal.aborted) {
+        islandFirstPagesWarmed = true
+      }
+    })()
+  }
+
+  function scheduleWarm() {
+    if (typeof window === 'undefined' || saveDataOn()) return
+    if (startTimer) window.clearTimeout(startTimer)
+    if (idleHandle) cancelIdle(idleHandle)
+    // Yield briefly so the visible 2.5D island diorama & cover thumbs finish first
+    startTimer = window.setTimeout(() => {
+      startTimer = 0
+      idleHandle = whenIdle(startBackgroundWarm)
+    }, 900)
+  }
+
+  watch(
+    () => focusedStoryId.value,
+    (id) => {
+      if (!id || typeof window === 'undefined' || saveDataOn()) return
+      const entry = stories.value.find((s) => s.id === id)
+      const resumePage =
+        id === currentStoryId.value
+          ? getStoryProgress(id, entry?.pageCount).storedPage
+          : 1
+      const urls = chapterFirstPageUrls(id, resumePage)
+      if (!urls.length) return
+      void runQueue(urls, abortCtrl?.signal, WARM_CONCURRENCY)
+    },
+  )
+
+  watch(
+    () => stories.value.length,
+    (len) => {
+      if (len > 0) scheduleWarm()
+    },
+  )
+
+  onMounted(() => {
+    if (stories.value.length > 0) scheduleWarm()
+  })
+
+  onUnmounted(() => {
+    if (startTimer) {
+      window.clearTimeout(startTimer)
+      startTimer = 0
+    }
+    if (idleHandle) {
+      cancelIdle(idleHandle)
+      idleHandle = 0
+    }
+    abortCtrl?.abort()
+    abortCtrl = null
+  })
+}
+

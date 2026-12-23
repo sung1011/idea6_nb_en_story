@@ -1,10 +1,11 @@
 <script setup lang="ts">
-import { computed, onMounted, ref } from 'vue'
+import { computed, onMounted, ref, toRef } from 'vue'
 import hashes from 'virtual:media-manifest'
 import type { StoryIndexEntry } from '@/types/storyIndex'
 import { mediaUrl } from '@/utils/mediaUrl'
 import { getStoryProgress, getStoryTotalStars } from '@/utils/mastery'
 import { playSparklePop } from '@/utils/correctChime'
+import { useIslandPreload } from '@/composables/useStoryPreload'
 import AppSettings from './appSettings.vue'
 
 const GAME_IDS = [
@@ -50,6 +51,8 @@ const panX = ref(0)
 const panY = ref(0)
 const dragging = ref(false)
 let dragStart: { x: number; y: number; px: number; py: number } | null = null
+
+useIslandPreload(toRef(props, 'stories'), toRef(props, 'currentStoryId'), focusedId)
 
 function seasonFor(story: StoryIndexEntry, idx: number): 1 | 2 | 3 {
   const tag = (story.tag ?? '').trim()
