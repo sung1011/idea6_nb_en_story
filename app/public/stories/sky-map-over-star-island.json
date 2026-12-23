@@ -1,0 +1,765 @@
+{
+  "id": "sky-map-over-star-island",
+  "title": "Sky Map Over Star Island!",
+  "titleZh": "热气球俯瞰星词岛！",
+  "version": "v1",
+  "label": "故事 30",
+  "scene": "金色晴空下的星词岛全景高空视角（拼布彩虹巨型热气球、藤编大吊篮、喷火暖炉、云端地平线，俯瞰整座星词岛的灯塔海岸、翠绿山谷、休眠花朵火山、雪山峰顶、五彩珊瑚礁与全员欢呼草地）（瑰丽金辉高空全景 / 描边软陶）",
+  "structure": "第三季大结局启程（Mia 与 Ben 踏入五彩拼布热气球的藤编大吊篮，带好素描本和旅行日记，立目标从云端画出整座星词岛的完整全景地图，自然呈现 will / won't 与现在完成时启蒙 have seen）→ 喷火炉呼呼点亮，热气球缓缓升上湛蓝云端！先俯瞰海岸灯塔与海獭船长 Pip，再随微风漂过翠绿花海草地、古老休眠小火山与雪峰顶，一页页速写进地图本 → 意外云雾小波折：一团淘气白云短暂遮住了海湾地平线，Mia 看不清最后一块海岸拼图！→ 老朋友空中助攻：发条猫头鹰 Milo 与蓝松鸦教练飞过云层吹散云雾，金色落日打开壮丽全岛全景！→ 圆满降落大团圆：热气球挂起欢迎横幅稳稳落回青翠草地，第三季全体新老伙伴围成大圆圈翻开这本珍贵的星词岛回忆图鉴，共同致敬 30 册奇幻阅读之旅！",
+  "notes": "篇幅：24 页 · 每页英文 9–13 词、≤ 75 字符 · will / won't + have seen 现在完成时启蒙 · 画面不写字 · 新课标 Season 3 Grand Finale（Aerial Cartography & Reunion）",
+  "source": "stories/sky-map-over-star-island.md",
+  "pageCount": 24,
+  "pages": [
+    {
+      "id": "P01",
+      "index": 1,
+      "en": "Today Mia and Ben begin a grand sky **voyage** over all of Star Island!",
+      "zh": "今天，米娅和本开启了一场俯瞰整座星词岛的盛大云端航行！",
+      "pattern": "Today ___ begin a grand sky ___!",
+      "focusWord": "voyage",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "voyage（Season 3 · Finale）",
+      "knowledge": "第三季收官宏大航行开篇；oy 组合（voyage）",
+      "gloss": "航行",
+      "highlights": [
+        "voyage"
+      ],
+      "learnItems": [
+        {
+          "word": "voyage",
+          "gloss": "航行",
+          "image": "images/sky-map-over-star-island/words/voyage.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p01.webp",
+      "audioEn": "audio/sky-map-over-star-island/p01-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p01-zh.mp3",
+      "phrase": "Today Mia and Ben begin a grand sky voyage over all of Star Island!",
+      "phraseZh": "今天，米娅和本开启了一场俯瞰整座星词岛的盛大云端航行！"
+    },
+    {
+      "id": "P02",
+      "index": 2,
+      "en": "They step into a sturdy woven **basket** under a giant patchwork balloon!",
+      "zh": "他们跨进一只巨型拼布热气球下方结实的藤编大吊篮！",
+      "pattern": "They step into a sturdy ___!",
+      "focusWord": "basket",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "basket（Season 3 · Finale）",
+      "knowledge": "热气球结构词 basket；双音节词",
+      "gloss": "吊篮",
+      "highlights": [
+        "basket"
+      ],
+      "learnItems": [
+        {
+          "word": "basket",
+          "gloss": "吊篮",
+          "image": "images/sky-map-over-star-island/words/basket.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p02.webp",
+      "audioEn": "audio/sky-map-over-star-island/p02-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p02-zh.mp3",
+      "phrase": "They step into a sturdy woven basket under a giant patchwork balloon!",
+      "phraseZh": "他们跨进一只巨型拼布热气球下方结实的藤编大吊篮！"
+    },
+    {
+      "id": "P03",
+      "index": 3,
+      "en": "Mia holds her open travel **journal** ready to draw a full island **sketch**!",
+      "zh": "米娅捧着打开的旅行日记本，准备画一幅完整的全岛素描图！",
+      "pattern": "Mia holds her ___ ready to draw a ___!",
+      "focusWord": "journal · sketch",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "journal · sketch（Season 3 · Finale）",
+      "knowledge": "确立全书制图使命；our 发 /ɜː/（journal）与 tch（sketch）",
+      "gloss": "日记本",
+      "highlights": [
+        "journal",
+        "sketch"
+      ],
+      "learnItems": [
+        {
+          "word": "journal",
+          "gloss": "日记本",
+          "image": "images/sky-map-over-star-island/words/journal.webp"
+        },
+        {
+          "word": "sketch",
+          "gloss": "素描",
+          "image": "images/sky-map-over-star-island/words/sketch.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p03.webp",
+      "audioEn": "audio/sky-map-over-star-island/p03-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p03-zh.mp3",
+      "phrase": "Mia holds her open travel journal ready to draw a full island sketch!",
+      "phraseZh": "米娅捧着打开的旅行日记本，准备画一幅完整的全岛素描图！"
+    },
+    {
+      "id": "P04",
+      "index": 4,
+      "en": "Whoosh! A warm golden **burner** flame puffs up—slowly the **basket** rises!",
+      "zh": "呼——！温暖的金色喷火炉火焰向上喷出——吊篮缓缓升空啦！",
+      "pattern": "A warm ___ flame puffs up—the ___ rises!",
+      "focusWord": "burner · basket",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "burner · basket（Season 3 · Finale）",
+      "knowledge": "热气球升空物理原理；ur + er（burner）",
+      "gloss": "燃烧器",
+      "highlights": [
+        "burner",
+        "basket"
+      ],
+      "learnItems": [
+        {
+          "word": "burner",
+          "gloss": "燃烧器",
+          "image": "images/sky-map-over-star-island/words/burner.webp"
+        },
+        {
+          "word": "basket",
+          "gloss": "吊篮",
+          "image": "images/sky-map-over-star-island/words/basket.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p04.webp",
+      "audioEn": "audio/sky-map-over-star-island/p04-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p04-zh.mp3",
+      "phrase": "Whoosh! A warm golden burner flame puffs up—slowly the basket rises!",
+      "phraseZh": "呼——！温暖的金色喷火炉火焰向上喷出——吊篮缓缓升空啦！"
+    },
+    {
+      "id": "P05",
+      "index": 5,
+      "en": "\"We will see the whole **coast** from up here!\" cheers Ben happily!",
+      "zh": "“从这么高看下去，我们会看见整条海岸线！”本开心地欢呼！",
+      "pattern": "We will see the whole ___ from up here!",
+      "focusWord": "coast",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "coast（Season 3 · Finale）",
+      "knowledge": "核心将来时 will；oa 长音（coast）",
+      "gloss": "海岸",
+      "highlights": [
+        "coast"
+      ],
+      "learnItems": [
+        {
+          "word": "coast",
+          "gloss": "海岸",
+          "image": "images/sky-map-over-star-island/words/coast.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p05.webp",
+      "audioEn": "audio/sky-map-over-star-island/p05-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p05-zh.mp3",
+      "phrase": "\"We will see the whole coast from up here!\" cheers Ben happily!",
+      "phraseZh": "“从这么高看下去，我们会看见整条海岸线！”本开心地欢呼！"
+    },
+    {
+      "id": "P06",
+      "index": 6,
+      "en": "Gently they **drift** above the striped lighthouse along the sparkling **coast**!",
+      "zh": "他们乘风轻轻漂过闪亮海岸上的红白条纹灯塔！",
+      "pattern": "Gently they ___ above the ___!",
+      "focusWord": "drift · coast",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "drift · coast（Season 3 · Finale）",
+      "knowledge": "梦幻联动 Story 21 灯塔与海獭船长 Pip！dr/ft 连缀（drift）",
+      "gloss": "漂浮",
+      "highlights": [
+        "drift",
+        "coast"
+      ],
+      "learnItems": [
+        {
+          "word": "drift",
+          "gloss": "漂浮",
+          "image": "images/sky-map-over-star-island/words/drift.webp"
+        },
+        {
+          "word": "coast",
+          "gloss": "海岸",
+          "image": "images/sky-map-over-star-island/words/coast.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p06.webp",
+      "audioEn": "audio/sky-map-over-star-island/p06-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p06-zh.mp3",
+      "phrase": "Gently they drift above the striped lighthouse along the sparkling coast!",
+      "phraseZh": "他们乘风轻轻漂过闪亮海岸上的红白条纹灯塔！"
+    },
+    {
+      "id": "P07",
+      "index": 7,
+      "en": "Look down! Captain Pip waves from the pier, and Otto's boat dots the **coast**!",
+      "zh": "往下看！皮普船长在栈桥挥手，奥托的邮递船点缀着海岸！",
+      "pattern": "Look down! ___ waves along the ___!",
+      "focusWord": "coast",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "coast（Season 3 · Finale）",
+      "knowledge": "梦幻联动 Story 21 + Story 27 海洋伙伴",
+      "gloss": "海岸",
+      "highlights": [
+        "coast"
+      ],
+      "learnItems": [
+        {
+          "word": "coast",
+          "gloss": "海岸",
+          "image": "images/sky-map-over-star-island/words/coast.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p07.webp",
+      "audioEn": "audio/sky-map-over-star-island/p07-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p07-zh.mp3",
+      "phrase": "Look down! Captain Pip waves from the pier, and Otto's boat dots the coast!",
+      "phraseZh": "往下看！皮普船长在栈桥挥手，奥托的邮递船点缀着海岸！"
+    },
+    {
+      "id": "P08",
+      "index": 8,
+      "en": "Next they **drift** over a sunny green **valley** where Nan's pumpkins shine!",
+      "zh": "接着，他们漂过阳光明媚的翠绿山谷，奶奶的大南瓜在下面闪耀！",
+      "pattern": "Next they ___ over a sunny green ___!",
+      "focusWord": "drift · valley",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "drift · valley（Season 3 · Finale）",
+      "knowledge": "梦幻联动 Story 26 巨型南瓜园；ey 词尾（valley）",
+      "gloss": "漂浮",
+      "highlights": [
+        "drift",
+        "valley"
+      ],
+      "learnItems": [
+        {
+          "word": "drift",
+          "gloss": "漂浮",
+          "image": "images/sky-map-over-star-island/words/drift.webp"
+        },
+        {
+          "word": "valley",
+          "gloss": "山谷",
+          "image": "images/sky-map-over-star-island/words/valley.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p08.webp",
+      "audioEn": "audio/sky-map-over-star-island/p08-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p08-zh.mp3",
+      "phrase": "Next they drift over a sunny green valley where Nan's pumpkins shine!",
+      "phraseZh": "接着，他们漂过阳光明媚的翠绿山谷，奶奶的大南瓜在下面闪耀！"
+    },
+    {
+      "id": "P09",
+      "index": 9,
+      "en": "Mia draws a quick neat **sketch** of the **valley** and the sparkling crystal cave!",
+      "zh": "米娅飞快画下山谷和闪亮水晶洞的精致素描！",
+      "pattern": "Mia draws a neat ___ of the ___!",
+      "focusWord": "sketch · valley",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "sketch · valley（Season 3 · Finale）",
+      "knowledge": "联动 Story 23 水晶洞；记录地图进程",
+      "gloss": "素描",
+      "highlights": [
+        "sketch",
+        "valley"
+      ],
+      "learnItems": [
+        {
+          "word": "sketch",
+          "gloss": "素描",
+          "image": "images/sky-map-over-star-island/words/sketch.webp"
+        },
+        {
+          "word": "valley",
+          "gloss": "山谷",
+          "image": "images/sky-map-over-star-island/words/valley.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p09.webp",
+      "audioEn": "audio/sky-map-over-star-island/p09-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p09-zh.mp3",
+      "phrase": "Mia draws a quick neat sketch of the valley and the sparkling crystal cave!",
+      "phraseZh": "米娅飞快画下山谷和闪亮水晶洞的精致素描！"
+    },
+    {
+      "id": "P10",
+      "index": 10,
+      "en": "Ahead rises Star Island's quiet flower **volcano** beside the snowy **summit**!",
+      "zh": "前方耸立着星词岛静谧的鲜花休眠火山，身旁就是白雪皑皑的峰顶！",
+      "pattern": "Ahead rises a quiet ___ beside the ___!",
+      "focusWord": "volcano · summit",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "volcano · summit（Season 3 · Finale）",
+      "knowledge": "壮丽地理地标；多音节 volcano / summit（联动 Story 25 雪山）",
+      "gloss": "火山",
+      "highlights": [
+        "volcano",
+        "summit"
+      ],
+      "learnItems": [
+        {
+          "word": "volcano",
+          "gloss": "火山",
+          "image": "images/sky-map-over-star-island/words/volcano.webp"
+        },
+        {
+          "word": "summit",
+          "gloss": "峰顶",
+          "image": "images/sky-map-over-star-island/words/summit.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p10.webp",
+      "audioEn": "audio/sky-map-over-star-island/p10-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p10-zh.mp3",
+      "phrase": "Ahead rises Star Island's quiet flower volcano beside the snowy summit!",
+      "phraseZh": "前方耸立着星词岛静谧的鲜花休眠火山，身旁就是白雪皑皑的峰顶！"
+    },
+    {
+      "id": "P11",
+      "index": 11,
+      "en": "\"Have you ever seen a snowy **summit** beside a flower **volcano**?\" gasps Ben!",
+      "zh": "“你见过花朵火山旁边紧挨着雪峰顶的奇景吗？”本惊叹！",
+      "pattern": "Have you ever seen a ___ beside a ___?",
+      "focusWord": "summit · volcano",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "summit · volcano（Season 3 · Finale）",
+      "knowledge": "核心语法现在完成时启蒙 Have you ever seen...?",
+      "gloss": "峰顶",
+      "highlights": [
+        "summit",
+        "volcano"
+      ],
+      "learnItems": [
+        {
+          "word": "summit",
+          "gloss": "峰顶",
+          "image": "images/sky-map-over-star-island/words/summit.webp"
+        },
+        {
+          "word": "volcano",
+          "gloss": "火山",
+          "image": "images/sky-map-over-star-island/words/volcano.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p11.webp",
+      "audioEn": "audio/sky-map-over-star-island/p11-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p11-zh.mp3",
+      "phrase": "\"Have you ever seen a snowy summit beside a flower volcano?\" gasps Ben!",
+      "phraseZh": "“你见过花朵火山旁边紧挨着雪峰顶的奇景吗？”本惊叹！"
+    },
+    {
+      "id": "P12",
+      "index": 12,
+      "en": "\"Never! Look at that wide golden **horizon**!\" Mia adds it to her **journal**.",
+      "zh": "“从来没有！快看那条宽阔的金色地平线！”米娅把它画进日记本。",
+      "pattern": "Look at that wide golden ___!",
+      "focusWord": "horizon · journal",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "horizon · journal（Season 3 · Finale）",
+      "knowledge": "ever / never 问答呼应；优美词 horizon",
+      "gloss": "地平线",
+      "highlights": [
+        "horizon",
+        "journal"
+      ],
+      "learnItems": [
+        {
+          "word": "horizon",
+          "gloss": "地平线",
+          "image": "images/sky-map-over-star-island/words/horizon.webp"
+        },
+        {
+          "word": "journal",
+          "gloss": "日记本",
+          "image": "images/sky-map-over-star-island/words/journal.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p12.webp",
+      "audioEn": "audio/sky-map-over-star-island/p12-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p12-zh.mp3",
+      "phrase": "\"Never! Look at that wide golden horizon!\" Mia adds it to her journal.",
+      "phraseZh": "“从来没有！快看那条宽阔的金色地平线！”米娅把它画进日记本。"
+    },
+    {
+      "id": "P13",
+      "index": 13,
+      "en": "Oops! A fluffy white cloud drifts right across the **horizon**—blocking the view!",
+      "zh": "哎呀！一朵蓬松大白云正好飘过地平线——把视线挡住啦！",
+      "pattern": "A cloud drifts across the ___!",
+      "focusWord": "horizon",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "horizon（Season 3 · Finale）",
+      "knowledge": "高空小波折：最后一块地图视野被云遮挡",
+      "gloss": "地平线",
+      "highlights": [
+        "horizon"
+      ],
+      "learnItems": [
+        {
+          "word": "horizon",
+          "gloss": "地平线",
+          "image": "images/sky-map-over-star-island/words/horizon.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p13.webp",
+      "audioEn": "audio/sky-map-over-star-island/p13-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p13-zh.mp3",
+      "phrase": "Oops! A fluffy white cloud drifts right across the horizon—blocking the view!",
+      "phraseZh": "哎呀！一朵蓬松大白云正好飘过地平线——把视线挡住啦！"
+    },
+    {
+      "id": "P14",
+      "index": 14,
+      "en": "\"Don't worry—we won't miss the last corner!\" says Ben, firing the **burner**!",
+      "zh": "“别担心——我们不会错过最后一块角落的！”本说着点亮了燃烧器！",
+      "pattern": "We won't miss the last corner!",
+      "focusWord": "burner",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "burner（Season 3 · Finale）",
+      "knowledge": "核心否定将来时 won't；操控热气球爬升越云",
+      "gloss": "燃烧器",
+      "highlights": [
+        "burner"
+      ],
+      "learnItems": [
+        {
+          "word": "burner",
+          "gloss": "燃烧器",
+          "image": "images/sky-map-over-star-island/words/burner.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p14.webp",
+      "audioEn": "audio/sky-map-over-star-island/p14-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p14-zh.mp3",
+      "phrase": "\"Don't worry—we won't miss the last corner!\" says Ben, firing the burner!",
+      "phraseZh": "“别担心——我们不会错过最后一块角落的！”本说着点亮了燃烧器！"
+    },
+    {
+      "id": "P15",
+      "index": 15,
+      "en": "Tick-tick! Milo the clockwork owl and Coach Jay fly up beside the **basket**!",
+      "zh": "滴答滴答！发条猫头鹰米洛和蓝松鸦教练飞到吊篮旁边来啦！",
+      "pattern": "___ fly up beside the ___!",
+      "focusWord": "basket",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "basket（Season 3 · Finale）",
+      "knowledge": "惊喜空中会师！联动 Story 22 米洛 + Story 28 蓝松鸦教练",
+      "gloss": "吊篮",
+      "highlights": [
+        "basket"
+      ],
+      "learnItems": [
+        {
+          "word": "basket",
+          "gloss": "吊篮",
+          "image": "images/sky-map-over-star-island/words/basket.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p15.webp",
+      "audioEn": "audio/sky-map-over-star-island/p15-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p15-zh.mp3",
+      "phrase": "Tick-tick! Milo the clockwork owl and Coach Jay fly up beside the basket!",
+      "phraseZh": "滴答滴答！发条猫头鹰米洛和蓝松鸦教练飞到吊篮旁边来啦！"
+    },
+    {
+      "id": "P16",
+      "index": 16,
+      "en": "Together their wings swirl the mist apart, opening a dazzling **panorama**!",
+      "zh": "他们拍动翅膀一起搅散云雾，展开了一幅令人惊叹的全岛全景！",
+      "pattern": "Together they open a dazzling ___!",
+      "focusWord": "panorama",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "panorama（Season 3 · Finale）",
+      "knowledge": "视觉巅峰瞬间；多音节美词 panorama（全景）",
+      "gloss": "全景",
+      "highlights": [
+        "panorama"
+      ],
+      "learnItems": [
+        {
+          "word": "panorama",
+          "gloss": "全景",
+          "image": "images/sky-map-over-star-island/words/panorama.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p16.webp",
+      "audioEn": "audio/sky-map-over-star-island/p16-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p16-zh.mp3",
+      "phrase": "Together their wings swirl the mist apart, opening a dazzling panorama!",
+      "phraseZh": "他们拍动翅膀一起搅散云雾，展开了一幅令人惊叹的全岛全景！"
+    },
+    {
+      "id": "P17",
+      "index": 17,
+      "en": "From **summit** to **meadow**, Mia finishes the grand **panorama** **sketch**!",
+      "zh": "从雪峰顶到绿草地，米娅终于画完了宏伟的全景素描图！",
+      "pattern": "From ___ to ___, Mia finishes the ___!",
+      "focusWord": "summit · meadow · panorama · sketch",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "summit · meadow · panorama · sketch（Season 3 · Finale）",
+      "knowledge": "短 ea（meadow）；地图任务圆满达成！",
+      "gloss": "峰顶",
+      "highlights": [
+        "summit",
+        "meadow",
+        "panorama",
+        "sketch"
+      ],
+      "learnItems": [
+        {
+          "word": "summit",
+          "gloss": "峰顶",
+          "image": "images/sky-map-over-star-island/words/summit.webp"
+        },
+        {
+          "word": "meadow",
+          "gloss": "草地",
+          "image": "images/sky-map-over-star-island/words/meadow.webp"
+        },
+        {
+          "word": "panorama",
+          "gloss": "全景",
+          "image": "images/sky-map-over-star-island/words/panorama.webp"
+        },
+        {
+          "word": "sketch",
+          "gloss": "素描",
+          "image": "images/sky-map-over-star-island/words/sketch.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p17.webp",
+      "audioEn": "audio/sky-map-over-star-island/p17-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p17-zh.mp3",
+      "phrase": "From summit to meadow, Mia finishes the grand panorama sketch!",
+      "phraseZh": "从雪峰顶到绿草地，米娅终于画完了宏伟的全景素描图！"
+    },
+    {
+      "id": "P18",
+      "index": 18,
+      "en": "Look below! Every friend is waving beside a bright **banner** in the **meadow**!",
+      "zh": "快看下面！每位好朋友都在青翠草地上的亮丽横幅旁挥手欢呼！",
+      "pattern": "Every friend is waving beside a ___ in the ___!",
+      "focusWord": "banner · meadow",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "banner · meadow（Season 3 · Finale）",
+      "knowledge": "全员大集结俯瞰画面；双写 nn（banner）",
+      "gloss": "横幅",
+      "highlights": [
+        "banner",
+        "meadow"
+      ],
+      "learnItems": [
+        {
+          "word": "banner",
+          "gloss": "横幅",
+          "image": "images/sky-map-over-star-island/words/banner.webp"
+        },
+        {
+          "word": "meadow",
+          "gloss": "草地",
+          "image": "images/sky-map-over-star-island/words/meadow.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p18.webp",
+      "audioEn": "audio/sky-map-over-star-island/p18-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p18-zh.mp3",
+      "phrase": "Look below! Every friend is waving beside a bright banner in the meadow!",
+      "phraseZh": "快看下面！每位好朋友都在青翠草地上的亮丽横幅旁挥手欢呼！"
+    },
+    {
+      "id": "P19",
+      "index": 19,
+      "en": "Slowly the **burner** cools, and the colorful balloon floats down to the **meadow**.",
+      "zh": "燃烧器慢慢降温，五彩热气球轻柔地降落在绿草地上。",
+      "pattern": "Slowly the ___ cools, and the balloon floats down.",
+      "focusWord": "burner · meadow",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "burner · meadow（Season 3 · Finale）",
+      "knowledge": "平稳降落，首尾呼应热气球物理机制",
+      "gloss": "燃烧器",
+      "highlights": [
+        "burner",
+        "meadow"
+      ],
+      "learnItems": [
+        {
+          "word": "burner",
+          "gloss": "燃烧器",
+          "image": "images/sky-map-over-star-island/words/burner.webp"
+        },
+        {
+          "word": "meadow",
+          "gloss": "草地",
+          "image": "images/sky-map-over-star-island/words/meadow.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p19.webp",
+      "audioEn": "audio/sky-map-over-star-island/p19-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p19-zh.mp3",
+      "phrase": "Slowly the burner cools, and the colorful balloon floats down to the meadow.",
+      "phraseZh": "燃烧器慢慢降温，五彩热气球轻柔地降落在绿草地上。"
+    },
+    {
+      "id": "P20",
+      "index": 20,
+      "en": "Cheerful friends—Pip, Milo, Echo, Olive, Tundra, Bramble, Otto—run to the **basket**!",
+      "zh": "欢快的朋友们——皮普、米洛、回声、奥利弗、苔原、布兰布尔、奥托——奔向吊篮！",
+      "pattern": "Cheerful friends run to the ___!",
+      "focusWord": "basket",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "basket（Season 3 · Finale）",
+      "knowledge": "第三季全体新角色温暖大团圆！",
+      "gloss": "吊篮",
+      "highlights": [
+        "basket"
+      ],
+      "learnItems": [
+        {
+          "word": "basket",
+          "gloss": "吊篮",
+          "image": "images/sky-map-over-star-island/words/basket.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p20.webp",
+      "audioEn": "audio/sky-map-over-star-island/p20-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p20-zh.mp3",
+      "phrase": "Cheerful friends—Pip, Milo, Echo, Olive, Tundra, Bramble, Otto—run to the basket!",
+      "phraseZh": "欢快的朋友们——皮普、米洛、回声、奥利弗、苔原、布兰布尔、奥托——奔向吊篮！"
+    },
+    {
+      "id": "P21",
+      "index": 21,
+      "en": "Mia holds open her finished **journal** showing the whole Star Island **panorama**!",
+      "zh": "米娅摊开画满的旅行日记，展示整幅星词岛全景地图！",
+      "pattern": "Mia holds open her ___ showing the ___!",
+      "focusWord": "journal · panorama",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "journal · panorama（Season 3 · Finale）",
+      "knowledge": "成果展示高光时刻",
+      "gloss": "日记本",
+      "highlights": [
+        "journal",
+        "panorama"
+      ],
+      "learnItems": [
+        {
+          "word": "journal",
+          "gloss": "日记本",
+          "image": "images/sky-map-over-star-island/words/journal.webp"
+        },
+        {
+          "word": "panorama",
+          "gloss": "全景",
+          "image": "images/sky-map-over-star-island/words/panorama.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p21.webp",
+      "audioEn": "audio/sky-map-over-star-island/p21-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p21-zh.mp3",
+      "phrase": "Mia holds open her finished journal showing the whole Star Island panorama!",
+      "phraseZh": "米娅摊开画满的旅行日记，展示整幅星词岛全景地图！"
+    },
+    {
+      "id": "P22",
+      "index": 22,
+      "en": "\"We have seen every **valley** and **volcano**—and every friend!\" smiles Ben!",
+      "zh": "“我们看遍了每一处山谷和火山——还有每一位朋友！”本笑着说！",
+      "pattern": "We have seen every ___ and ___!",
+      "focusWord": "valley · volcano",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "valley · volcano（Season 3 · Finale）",
+      "knowledge": "现在完成时 have seen 抒情回扣全季历程",
+      "gloss": "山谷",
+      "highlights": [
+        "valley",
+        "volcano"
+      ],
+      "learnItems": [
+        {
+          "word": "valley",
+          "gloss": "山谷",
+          "image": "images/sky-map-over-star-island/words/valley.webp"
+        },
+        {
+          "word": "volcano",
+          "gloss": "火山",
+          "image": "images/sky-map-over-star-island/words/volcano.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p22.webp",
+      "audioEn": "audio/sky-map-over-star-island/p22-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p22-zh.mp3",
+      "phrase": "\"We have seen every valley and volcano—and every friend!\" smiles Ben!",
+      "phraseZh": "“我们看遍了每一处山谷和火山——还有每一位朋友！”本笑着说！"
+    },
+    {
+      "id": "P23",
+      "index": 23,
+      "en": "Under the festive **banner**, every story becomes a golden **memory** to keep!",
+      "zh": "在喜庆的横幅下，每一个故事都化作值得珍藏的金色回忆！",
+      "pattern": "Under the ___, every story becomes a golden ___!",
+      "focusWord": "banner · memory",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "banner · memory（Season 3 · Finale）",
+      "knowledge": "情感升华词 memory（回忆）",
+      "gloss": "横幅",
+      "highlights": [
+        "banner",
+        "memory"
+      ],
+      "learnItems": [
+        {
+          "word": "banner",
+          "gloss": "横幅",
+          "image": "images/sky-map-over-star-island/words/banner.webp"
+        },
+        {
+          "word": "memory",
+          "gloss": "回忆",
+          "image": "images/sky-map-over-star-island/words/memory.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p23.webp",
+      "audioEn": "audio/sky-map-over-star-island/p23-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p23-zh.mp3",
+      "phrase": "Under the festive banner, every story becomes a golden memory to keep!",
+      "phraseZh": "在喜庆的横幅下，每一个故事都化作值得珍藏的金色回忆！"
+    },
+    {
+      "id": "P24",
+      "index": 24,
+      "en": "Our **voyage** won't end here—new adventures wait beyond the sunny **horizon**!",
+      "zh": "我们的航行不会就此结束——崭新的冒险就在阳光地平线彼端！",
+      "pattern": "Our ___ won't end here—new adventures wait beyond the ___!",
+      "focusWord": "voyage · horizon",
+      "focusNote": "Season 3 · Finale",
+      "focusRaw": "voyage · horizon（Season 3 · Finale）",
+      "knowledge": "致敬 30 册星词岛宇宙的诗意大结局！",
+      "gloss": "航行",
+      "highlights": [
+        "voyage",
+        "horizon"
+      ],
+      "learnItems": [
+        {
+          "word": "voyage",
+          "gloss": "航行",
+          "image": "images/sky-map-over-star-island/words/voyage.webp"
+        },
+        {
+          "word": "horizon",
+          "gloss": "地平线",
+          "image": "images/sky-map-over-star-island/words/horizon.webp"
+        }
+      ],
+      "image": "images/sky-map-over-star-island/p24.webp",
+      "audioEn": "audio/sky-map-over-star-island/p24-en.mp3",
+      "audioZh": "audio/sky-map-over-star-island/p24-zh.mp3",
+      "phrase": "Our voyage won't end here—new adventures wait beyond the sunny horizon!",
+      "phraseZh": "我们的航行不会就此结束——崭新的冒险就在阳光地平线彼端！"
+    }
+  ],
+  "summarySkipWords": []
+}

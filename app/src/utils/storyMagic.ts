@@ -60,6 +60,7 @@ const STORY_ATMOSPHERES: Record<string, StoryAtmosphere> = {
   'coral-reef-postal-boat': { kind: 'rain-sun', label: 'Reef Bubbles', tint: '#79d4e0' },
   'paper-plane-olympics': { kind: 'confetti', label: 'Hilltop Gusts', tint: '#92d5f5' },
   'shadow-puppet-theater': { kind: 'fireflies', label: 'Candlelight Glow', tint: '#ffcf6e' },
+  'sky-map-over-star-island': { kind: 'sparkles', label: 'Sky Horizon Glow', tint: '#ffd966' },
 }
 
 export function getStoryAtmosphere(storyId: string): StoryAtmosphere {

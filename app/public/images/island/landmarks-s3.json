@@ -70,5 +70,13 @@
     "zone": "Puppet Theater",
     "x": 88.29,
     "y": 47.48
+  },
+  {
+    "index": 30,
+    "id": "sky-map-over-star-island",
+    "season": 3,
+    "zone": "Sky Horizon",
+    "x": 50.0,
+    "y": 12.5
   }
 ]

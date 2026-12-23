@@ -2,7 +2,7 @@
 
 story-first English learning stories for Star Words App
 
-Vue 3 绘本阅读器，包含 Season 1（Stories 1–6）与 Season 2（Stories 7–20 完整 14 章，衔接 UFLI Foundations × Cambridge Pre A1 Starters → A1 Movers 双轨课标），目前已收录 **Flag in the Fog**（22 页）、**Spot the Cub**（23 页）、**A Lot of Dots!**（24 页）、**The Big Tug!**（25 页）、**One Hundred Steps!**（24 页）、**Mia Can Cook!**（24 页）、**Camp by the Pond!**（池塘边露营！，24 页）、**Shop by the Ship!**（大船边的小店！，24 页）、**Band on the Bench!**（长椅小乐队！，24 页）、**Cake by the Lake!**（湖畔生日蛋糕！，24 页）、**Tune at Home!**（家里的音乐会！，24 页）、**Prince on Stage!**（舞台上的小王子！，24 页）、**Sunset Picnic!**（日落风车野餐！，24 页）、**Sunny Bridge Fair!**（晴天小桥园游会！，24 页）、**Stars at the Farm!**（农场星空夜！，24 页）、**Rain Train to the Beach!**（雨天海滩小火车！，24 页）、**Moonlight Pie Camp!**（月光果派营地！，24 页）、**Crown at the Fair!**（丰收节的小皇冠！，24 页）、**Castle on the Cliff!**（悬崖上的小城堡！，24 页）和 **Star Island Parade!**（星词岛大巡游！，24 页）。
+Vue 3 绘本阅读器，完整收录 **Season 1（Stories 1–6）× Season 2（Stories 7–20）× Season 3（Stories 21–30）共 30 册互动双语绘本**（衔接 UFLI Foundations × Cambridge Pre A1 Starters → A1 Movers 双轨课标，涵盖 718 页软陶插画与 442 个去重核心词）。
 
 线上地址（启用 GitHub Pages 后）：
 
@@ -37,6 +37,7 @@ https://sung1011.github.io/idea6_nb_en_story/
 - Twenty-seventh story (S3 Ocean): [Coral Reef Postal Boat! / 珊瑚礁邮递船！](stories/coral-reef-postal-boat.md)（24 pages）
 - Twenty-eighth story (S3 Sports): [Paper Plane Olympics! / 纸飞机运动会！](stories/paper-plane-olympics.md)（24 pages）
 - Twenty-ninth story (S3 Theater): [Shadow Puppet Theater! / 皮影小剧场！](stories/shadow-puppet-theater.md)（24 pages）
+- Thirtieth story (S3 Finale): [Sky Map Over Star Island! / 热气球俯瞰星词岛！](stories/sky-map-over-star-island.md)（24 pages）
 - Character sheets: [角色设定](docs/characters.md)（Mia / Ben / Rat；Cub / Bug / Mom Leopard；Pup / Figgy / Cat；Cap / Nan；Frog / Crab / Chick；Mom & Dad；Cat & Market；Red Tip / Nurse Lily / Lamb；Captain Pip / Milo / Echo / Chef Olive / Tundra / Bramble / Otto / Coach Jay / Shadow）
 
 ## 本地开发
@@ -138,10 +139,10 @@ node scripts/genEnTimings.mjs
 - 阅读卡标题行右侧 **Settings** 齿轮：齿轮上方有淡淡的 `Cached N/M pages`（按页计；该页图、英 mp3、时间轴和词音词图都齐才算一页）。`General` 顶部有 **Add to Home Screen** 卡片（已是独立窗口或安装完成后隐藏；从不自动弹窗）。`General` 里还有 **Auto read**、**Read Chinese**（默认开；关掉后自动朗读跳过中文）、**Sound effects**（音效开关）和 **Voice speed**（50%–100%，步进 10，默认 100%；只作用于整页英文朗读）。下一页未缓存完时 Next 略微变暗，仍可点。`Version` 显示已安装版本，并始终列出最近 10 个按版本号合并的更新（同号多条摘要合成一行）；可 **Check for updates**（立刻拉取 `versions.json`，无新版本 toast **You're up to date.**，有则 **Update available**）和 **Clear cache**（toast **Cache cleared.** 约 2 秒后注销 Service Worker、清空 Cache Storage 并硬刷新，不碰 localStorage）。Settings 内没有 **Update**。`GM` 可 **Reset all data**（清空本应用全部 localStorage 后重载）
 - 更新弹层：每 10 秒带 cache-bust 拉取 `versions.json`，若有比已安装版本号更新的组，齿轮关闭时在设置外弹出这些版本行，顶部一个 **Update**（写入已确认版本、清缓存、保留进度、硬刷新）。已是最新则不显示弹层
 - PWA：可安装到主屏幕（`standalone`）；预缓存阅读器壳 + 故事 JSON，游戏组件按路由异步分包。页级英文 mp3、插图 webp 和 `timings.json` 走运行时 Cache First，不进预缓存。地址带内容哈希 `?v=`，文件改了就会拉新资源，不必清缓存。翻页时后台预取后两页的图和英文 mp3；故事打开后在空闲时低并发把本章资源写入缓存（省流量模式跳过），并启用最近 3 本绘本 LRU 缓存自动淘汰策略，防止全 20 册媒体触发 iOS Safari 容量上限。`versions.json` 用 Network First，以免挡住更新检测
-- 互动故事（Living Clay Storybook）：外挂式互动剧本图层（`app/public/stories/interactions/<story-id>.json`，现已覆盖 Season 1 & Season 2 **全 20/20 本绘本**，书架全部点亮 `✨ Interactive` 徽章），在不改动正文 Markdown 与 100% 复用现有 `16:9` 插图/软陶词卡的前提下支持四大内嵌互动：① **画面热点寻宝**（点触插画物象触发微光气泡与神经词音）、② **软陶道具入画解谜**（拖拽或点选软陶词卡币进入画面虚线光圈帮主角过关）、③ **关键情节点剧情问答与殊途同归微选择**、④ **高潮页节拍连点与自然拼读魔法锁**。阅读页顶部与 Settings → **General** 提供 **Interactive / Read only** 一键切换，URL 带 `?author=1` 开启点击画面自动复制 `(x, y)` 百分比坐标工具
-- Games：阅读器进入当前故事的游戏列表（带 URL History 栈、通关三星徽章统计、家长成长报告、**全岛错词复习**与**脱图进阶模式**，错词与查词自动加权优先抽查）。已开放 **Worm Hole Orchard / 虫洞果园**（Season 1）、**Word Match Garden / 词卡小园**、**Wormhole Spotlight / 虫洞探照灯**、**Star Slingshot / 星星弹弓**、**Word Rain Basket / 小篮子接词**、**Submarine Treasure / 海底寻宝潜艇** 以及第 7 款拼读编码游戏 **Phonics Tile Builder / 软陶拼词工坊**（6 款词卡类游戏已全部支持 Stories 1–20 全 20 册与全岛复习）。七款游戏答对时从画面中心爆开暖金、珊瑚和薄荷色小星星与纸屑，金色光环扩开淡出，弹性表扬胶囊弹出随机英文短句并响轻柔双音提示，整局结束后场景保留并叠庆祝条。
+- 互动故事（Living Clay Storybook）：外挂式互动剧本图层（`app/public/stories/interactions/<story-id>.json`，现已覆盖 Season 1–3 **全 30/30 本绘本**，书架全部点亮 `✨ Interactive` 徽章），在不改动正文 Markdown 与 100% 复用现有 `16:9` 插图/软陶词卡的前提下支持四大内嵌互动：① **画面热点寻宝**（点触插画物象触发微光气泡与神经词音）、② **软陶道具入画解谜**（拖拽或点选软陶词卡币进入画面虚线光圈帮主角过关）、③ **关键情节点剧情问答与殊途同归微选择**、④ **高潮页节拍连点与自然拼读魔法锁**。阅读页顶部与 Settings → **General** 提供 **Interactive / Read only** 一键切换，URL 带 `?author=1` 开启点击画面自动复制 `(x, y)` 百分比坐标工具
+- Games：阅读器进入当前故事的游戏列表（带 URL History 栈、通关三星徽章统计、家长成长报告、**全岛错词复习**与**脱图进阶模式**，错词与查词自动加权优先抽查）。已开放 **Worm Hole Orchard / 虫洞果园**（Season 1）、**Word Match Garden / 词卡小园**、**Wormhole Spotlight / 虫洞探照灯**、**Star Slingshot / 星星弹弓**、**Word Rain Basket / 小篮子接词**、**Submarine Treasure / 海底寻宝潜艇** 以及第 7 款拼读编码游戏 **Phonics Tile Builder / 软陶拼词工坊**（6 款词卡类游戏已全部支持 Stories 1–30 全 30 册与全岛复习）。七款游戏答对时从画面中心爆开暖金、珊瑚和薄荷色小星星与纸屑，金色光环扩开淡出，弹性表扬胶囊弹出随机英文短句并响轻柔双音提示，整局结束后场景保留并叠庆祝条。
 
-进度按本故事写入 `localStorage`（并支持成长报告内 `SWI1:` 跨设备备份与恢复码）。每次有意义的发布请在 `app/public/versions.json` 顶部追加 `{ id, version, date, summary }`（新条目用英文）。当前版本 **0.6.113**。
+进度按本故事写入 `localStorage`（并支持成长报告内 `SWI1:` 跨设备备份与恢复码）。每次有意义的发布请在 `app/public/versions.json` 顶部追加 `{ id, version, date, summary }`（新条目用英文）。当前版本 **0.6.120**。
 
 ## 安装到主屏幕（PWA）
 

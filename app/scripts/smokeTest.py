@@ -101,20 +101,23 @@ def main() -> int:
                 APP_VERSION,
             )
 
-            # 2. Reader + Story Switcher shows all catalog stories with 100% Interactive badges
+            # 2. Star Word Island default Home shows all 30 stories + Starlight Horizon S3 island + latest story renders
             expected_count = len(STORIES_INDEX)
             latest_slug = STORIES_INDEX[-1]["id"]
+            page.goto(BASE, wait_until="networkidle")
+            page.wait_for_selector(".story-shelf-grid .story-card", timeout=5000)
+            story_count = page.locator(".story-shelf-grid .story-card").count()
+            assert story_count == expected_count, f"Expected {expected_count} stories on Island Home, got {story_count}"
+            assert_images_loaded(page, "island_home_main")
+            page.locator(".island-tab.s3-tab").click()
+            page.wait_for_selector(".diorama-frame.is-s3 .landmark-pin.s3", timeout=4000)
+            s3_pins = page.locator(".diorama-frame.is-s3 .landmark-pin.s3").count()
+            assert s3_pins == 10, f"Expected 10 Season 3 landmark pins on Starlight Horizon, got {s3_pins}"
+            assert_images_loaded(page, "island_home_s3")
             page.goto(f"{BASE}?story={latest_slug}", wait_until="networkidle")
-            page.wait_for_selector("button[aria-label='Choose story']", timeout=5000)
+            page.wait_for_selector("button.next", timeout=5000)
             assert_images_loaded(page, f"latest_{latest_slug}")
-            page.locator("button[aria-label='Choose story']").click()
-            page.wait_for_selector("#story-switcher-list .option", timeout=4000)
-            story_count = page.locator("#story-switcher-list .option").count()
-            interactive_count = page.locator("#story-switcher-list .option .interactive-tag").count()
-            assert story_count == expected_count, f"Expected {expected_count} stories in switcher, got {story_count}"
-            assert interactive_count == expected_count, f"Expected {expected_count}/{expected_count} interactive badges, got {interactive_count}"
-            page.keyboard.press("Escape")
-            print(f"✓ Story Switcher verified ({story_count} stories, {interactive_count}/{expected_count} interactive) + {latest_slug} rendered")
+            print(f"✓ Star Word Island Home verified ({story_count} stories, {s3_pins} S3 pins) + {latest_slug} rendered")
 
             # 3. Reader EchoRecorder + Clickable Phonics Tiles + Neural Phrase Chip
             page.evaluate("() => localStorage.setItem('idea6_nb_en_story:progress:mia-can-cook', '3')")
@@ -185,7 +188,7 @@ def main() -> int:
             assert_images_loaded(page, "word_only_review")
             print(f"✓ Word-Only + All-Island Review verified ({wo} text faces)")
 
-            # 9. Living Clay Storybook Interactive Mode (Hotspots + Story Choice + Prop Drag + Story 20 Finale + Mode Toggle)
+            # 9. Living Clay Storybook Interactive Mode (Hotspots + Choice + Prop Drag + Story 30 Finale + Settings Toggle)
             page.evaluate("""(ver) => {
                 localStorage.setItem('idea6_nb_en_story:ackedVersion', ver);
                 localStorage.setItem('idea6_nb_en_story:interactiveMode', '1');
@@ -209,20 +212,25 @@ def main() -> int:
             page.wait_for_selector(".beat-card.solved", timeout=3000)
             assert_images_loaded(page, "interactive_prop_drag")
 
-            # Test Story 20 Grand Finale (Star Island Parade P23 magic-spell + hotspots)
-            page.evaluate("() => localStorage.setItem('idea6_nb_en_story:progress:star-island-parade', '23')")
-            page.goto(f"{BASE}?story=star-island-parade", wait_until="networkidle")
+            # Test Story 30 Season 3 Grand Finale (Sky Map Over Star Island P23 magic-spell + hotspots)
+            page.evaluate("() => localStorage.setItem('idea6_nb_en_story:progress:sky-map-over-star-island', '23')")
+            page.goto(f"{BASE}?story=sky-map-over-star-island", wait_until="networkidle")
             page.wait_for_selector(".art-overlay .hotspot", timeout=5000)
             page.wait_for_selector(".beat-card .spell-tile", timeout=3000)
-            assert_images_loaded(page, "interactive_story20_finale")
+            assert_images_loaded(page, "interactive_story30_finale")
 
-            # Toggle Interactive OFF -> Read only hides overlay & beat card
-            page.locator("button.interactive-pill").click()
+            # Toggle Interactive OFF -> Read only via Settings hides beat card
+            page.locator("button[aria-label='Settings']").click()
+            page.wait_for_selector("button[aria-label='Interactive stories']", timeout=3000)
+            page.locator("button[aria-label='Interactive stories']").click()
+            page.keyboard.press("Escape")
             page.wait_for_timeout(150)
             assert page.locator(".beat-card").count() == 0, "Beat card should hide in Read only mode"
-            page.locator("button.interactive-pill").click()
+            page.locator("button[aria-label='Settings']").click()
+            page.locator("button[aria-label='Interactive stories']").click()
+            page.keyboard.press("Escape")
             page.wait_for_selector(".beat-card", timeout=3000)
-            print("✓ Living Clay Storybook interactive hotspots, choice beat, prop-drag, Story 20 finale, and mode toggle verified")
+            print("✓ Living Clay Storybook interactive hotspots, choice beat, prop-drag, Story 30 finale, and Settings toggle verified")
 
             browser.close()
 

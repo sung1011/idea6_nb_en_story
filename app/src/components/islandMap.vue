@@ -446,7 +446,7 @@ onMounted(async () => {
         >
           <span aria-hidden="true">✨</span>
           <span>Starlight Horizon</span>
-          <span class="tab-badge">S3 · #21–29</span>
+          <span class="tab-badge">S3 · #21–30</span>
         </button>
       </div>
 

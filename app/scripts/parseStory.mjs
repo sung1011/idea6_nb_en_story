@@ -591,6 +591,22 @@ export const STORY_WORD_GLOSS = {
   magic: '魔力',
   pillow: '枕头',
   encore: '安可',
+  // Story 30: sky-map-over-star-island (S3 Finale)
+  basket: '吊篮',
+  burner: '燃烧器',
+  horizon: '地平线',
+  valley: '山谷',
+  volcano: '火山',
+  meadow: '草地',
+  coast: '海岸',
+  drift: '漂浮',
+  banner: '横幅',
+  voyage: '航行',
+  panorama: '全景',
+  sketch: '素描',
+  journal: '日记本',
+  summit: '峰顶',
+  memory: '回忆',
 }
 
 const IRREGULAR_LEMMAS = {
@@ -891,6 +907,7 @@ const STORY_ORDER = [
   'coral-reef-postal-boat',
   'paper-plane-olympics',
   'shadow-puppet-theater',
+  'sky-map-over-star-island',
 ]
 const STORY_PAGE_COUNTS = {
   'flag-in-the-fog': 22,
@@ -922,6 +939,7 @@ const STORY_PAGE_COUNTS = {
   'coral-reef-postal-boat': 24,
   'paper-plane-olympics': 24,
   'shadow-puppet-theater': 24,
+  'sky-map-over-star-island': 24,
 }
 const STORY_TAGS = {
   'camp-by-the-pond': 'S2 · Blends',
@@ -947,6 +965,7 @@ const STORY_TAGS = {
   'coral-reef-postal-boat': 'S3 · Ocean',
   'paper-plane-olympics': 'S3 · Sports',
   'shadow-puppet-theater': 'S3 · Theater',
+  'sky-map-over-star-island': 'S3 · Finale',
 }
 
 /** Story ids in index.json order. */

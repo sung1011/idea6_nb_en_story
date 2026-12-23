@@ -224,5 +224,13 @@
     "pageCount": 24,
     "tag": "S3 · Theater",
     "interactive": true
+  },
+  {
+    "id": "sky-map-over-star-island",
+    "title": "Sky Map Over Star Island!",
+    "titleZh": "热气球俯瞰星词岛！",
+    "pageCount": 24,
+    "tag": "S3 · Finale",
+    "interactive": true
   }
 ]

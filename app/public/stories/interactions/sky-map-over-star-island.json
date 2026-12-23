@@ -1,0 +1,259 @@
+{
+  "storyId": "sky-map-over-star-island",
+  "version": 1,
+  "pages": {
+    "P02": {
+      "hotspots": [
+        {
+          "id": "woven-basket",
+          "x": 50,
+          "y": 74,
+          "r": 13,
+          "label": "basket",
+          "word": "basket",
+          "line": "Step right in! This sturdy woven wicker basket is ready to carry Mia and Ben into the clouds!"
+        },
+        {
+          "id": "patchwork-voyage-balloon",
+          "x": 50,
+          "y": 18,
+          "r": 15,
+          "label": "voyage",
+          "word": "voyage",
+          "line": "A giant colorful patchwork balloon—today begins their grand sky voyage across Star Island!"
+        }
+      ]
+    },
+    "P04": {
+      "hotspots": [
+        {
+          "id": "warm-burner",
+          "x": 61,
+          "y": 36,
+          "r": 10,
+          "label": "burner",
+          "word": "burner",
+          "line": "Whoosh! Warm golden air from the brass burner lifts the balloon gently skyward!"
+        },
+        {
+          "id": "sunny-meadow",
+          "x": 18,
+          "y": 86,
+          "r": 12,
+          "label": "meadow",
+          "word": "meadow",
+          "line": "Look how tiny the blooming wildflower meadow grows as they float higher!"
+        }
+      ]
+    },
+    "P06": {
+      "hotspots": [
+        {
+          "id": "lighthouse-coast",
+          "x": 23,
+          "y": 47,
+          "r": 13,
+          "label": "coast",
+          "word": "coast",
+          "line": "There is Captain Pip's red-and-white striped lighthouse guarding the sparkling coast!"
+        },
+        {
+          "id": "drifting-balloon",
+          "x": 67,
+          "y": 18,
+          "r": 14,
+          "label": "drift",
+          "word": "drift",
+          "line": "So smooth! The patchwork balloon drifts effortlessly on the salty ocean breeze!"
+        }
+      ]
+    },
+    "P07": {
+      "hotspots": [
+        {
+          "id": "pip-pier-coast",
+          "x": 40,
+          "y": 49,
+          "r": 12,
+          "label": "coast",
+          "word": "coast",
+          "line": "Ahoy up there! Captain Pip waves his paw proudly from the sunny coastal pier!"
+        },
+        {
+          "id": "otto-postal-voyage",
+          "x": 71,
+          "y": 56,
+          "r": 13,
+          "label": "voyage",
+          "word": "voyage",
+          "line": "Otto steers his reef postal boat in joyful circles across the turquoise bay!"
+        }
+      ]
+    },
+    "P10": {
+      "hotspots": [
+        {
+          "id": "flower-volcano",
+          "x": 65,
+          "y": 62,
+          "r": 13,
+          "label": "volcano",
+          "word": "volcano",
+          "line": "Wow! Star Island's quiet dormant volcano is carpeted head to toe in bright wildflowers!"
+        },
+        {
+          "id": "snowy-summit",
+          "x": 80,
+          "y": 42,
+          "r": 12,
+          "label": "summit",
+          "word": "summit",
+          "line": "Sparkling snow crowns the tall alpine summit where Tundra and the cable car live!"
+        }
+      ]
+    },
+    "P13": {
+      "hotspots": [
+        {
+          "id": "open-journal",
+          "x": 30,
+          "y": 68,
+          "r": 10,
+          "label": "journal",
+          "word": "journal",
+          "line": "Mia's travel journal is almost complete—only one last corner of the island left to draw!"
+        },
+        {
+          "id": "cloud-horizon",
+          "x": 83,
+          "y": 46,
+          "r": 15,
+          "label": "horizon",
+          "word": "horizon",
+          "line": "Oops! A giant billowy cloud has drifted right across the sunny horizon!"
+        }
+      ],
+      "beat": {
+        "type": "choice",
+        "id": "s30-p13-choose-climb",
+        "prompt": "Oops! A fluffy white cloud blocks the horizon! How can Ben and Mia see past the cloud to finish the map?",
+        "promptZh": "哎呀！一朵蓬松大白云挡住了地平线！本和米娅怎么才能越过云层画完最后一块地图？",
+        "options": [
+          {
+            "id": "opt-burner",
+            "label": "Fire the warm burner!",
+            "word": "burner",
+            "image": "images/sky-map-over-star-island/words/burner.webp",
+            "correct": true,
+            "reaction": "Clever thinking! Warm air from the burner will lift our balloon right above the cloud!"
+          },
+          {
+            "id": "opt-sketch",
+            "label": "Guess the sketch",
+            "word": "sketch",
+            "image": "images/sky-map-over-star-island/words/sketch.webp",
+            "reaction": "Mia wants an accurate sky map—let's lift higher so we can see clearly!"
+          },
+          {
+            "id": "opt-banner",
+            "label": "Wave a banner",
+            "word": "banner",
+            "image": "images/sky-map-over-star-island/words/banner.webp",
+            "reaction": "Save the festive banner for our landing party—first let's climb above the mist!"
+          }
+        ]
+      }
+    },
+    "P14": {
+      "beat": {
+        "type": "prop-drag",
+        "id": "s30-p14-drag-burner",
+        "prompt": "Time to climb! Drag the warm glowing burner up to the balloon throat to rise above the clouds!",
+        "promptZh": "准备爬升啦！把温暖的喷火燃烧器拖到热气球下方，带大家升上晴朗高空吧！",
+        "targetX": 50,
+        "targetY": 28,
+        "targetR": 15,
+        "targetLabel": "balloon throat",
+        "successLine": "Whoosh! Bright golden heat lifts the basket high into the clear sunny sky!",
+        "props": [
+          {
+            "id": "prop-burner",
+            "label": "burner",
+            "word": "burner",
+            "image": "images/sky-map-over-star-island/words/burner.webp",
+            "correct": true
+          },
+          {
+            "id": "prop-basket",
+            "label": "basket",
+            "word": "basket",
+            "image": "images/sky-map-over-star-island/words/basket.webp"
+          },
+          {
+            "id": "prop-journal",
+            "label": "journal",
+            "word": "journal",
+            "image": "images/sky-map-over-star-island/words/journal.webp"
+          }
+        ]
+      }
+    },
+    "P16": {
+      "hotspots": [
+        {
+          "id": "full-panorama",
+          "x": 49,
+          "y": 76,
+          "r": 14,
+          "label": "panorama",
+          "word": "panorama",
+          "line": "Look below! Every lighthouse, valley, volcano, and snowy peak shines in one dazzling panorama!"
+        }
+      ],
+      "beat": {
+        "type": "magic-taps",
+        "id": "s30-p16-tap-swirl-mist",
+        "prompt": "Hooray! Milo and Coach Jay flew up to help! Tap their wings 3 times to swirl the cloud mist apart!",
+        "promptZh": "太棒啦！米洛和蓝松鸦教练飞来帮忙了！点一点他们的翅膀 3 下，吹散云雾展开全岛全景！",
+        "targetX": 51,
+        "targetY": 34,
+        "targetR": 17,
+        "taps": 3,
+        "actionLabel": "Whoosh!",
+        "word": "panorama",
+        "successLine": "Swish, swirl! The mist opens like curtains—behold the grand Star Island panorama!"
+      }
+    },
+    "P23": {
+      "hotspots": [
+        {
+          "id": "festive-banner",
+          "x": 50,
+          "y": 23,
+          "r": 15,
+          "label": "banner",
+          "word": "banner",
+          "line": "Stars and bunting shimmer along the festive welcome banner under warm glowing lanterns!"
+        },
+        {
+          "id": "golden-memory-picnic",
+          "x": 52,
+          "y": 68,
+          "r": 14,
+          "label": "memory",
+          "word": "memory",
+          "line": "All of Star Island gathers together—every story and every friend becomes a golden memory!"
+        }
+      ],
+      "beat": {
+        "type": "magic-spell",
+        "id": "s30-p23-spell-memory",
+        "prompt": "Grand Finale! Spell the golden keepsake word we treasure from all 30 Star Island stories!",
+        "promptZh": "大结局压轴彩蛋！拼出代表 30 册星词岛珍贵“回忆”的英文单词吧！",
+        "word": "memory",
+        "image": "images/sky-map-over-star-island/words/memory.webp",
+        "successLine": "M-E-M-O-R-Y! Every Star Island adventure will shine forever in our hearts!"
+      }
+    }
+  }
+}
