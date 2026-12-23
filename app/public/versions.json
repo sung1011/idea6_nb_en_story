@@ -1,5 +1,11 @@
 [
   {
+    "id": "v0.6.118",
+    "version": "0.6.118",
+    "date": "2026-12-23",
+    "summary": "Extended interactive picture hotspot speech-bubble display time from 2.5 seconds to 60 seconds (1 minute) so kids have plenty of time to read it clearly, while still clearing cleanly on page turns or tapping another hotspot."
+  },
+  {
     "id": "v0.6.117",
     "version": "0.6.117",
     "date": "2026-12-23",

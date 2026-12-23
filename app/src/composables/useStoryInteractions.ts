@@ -209,7 +209,7 @@ export function useStoryInteractions(opts: UseStoryInteractionsOptions) {
         activeBubbleHotspotId.value = ''
       }
       bubbleTimer = 0
-    }, 2500)
+    }, 60_000)
     speakCue(hotspot.word, hotspot.line || hotspot.label)
   }
 
@@ -378,7 +378,14 @@ export function useStoryInteractions(opts: UseStoryInteractionsOptions) {
     triggerShake(tile.id)
   }
 
+  function clearBubbleTimer() {
+    if (!bubbleTimer) return
+    window.clearTimeout(bubbleTimer)
+    bubbleTimer = 0
+  }
+
   function resetStorySession() {
+    clearBubbleTimer()
     stopInteractionAudio()
     discoveredHotspots.value = new Set()
     activeBubbleHotspotId.value = ''
@@ -397,6 +404,7 @@ export function useStoryInteractions(opts: UseStoryInteractionsOptions) {
   watch(
     () => opts.pageId.value,
     () => {
+      clearBubbleTimer()
       activeBubbleHotspotId.value = ''
       selectedPropId.value = ''
       draggingProp.value = null
