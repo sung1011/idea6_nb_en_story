@@ -6,9 +6,9 @@
       "hotspots": [
         {
           "id": "warm-pancake",
-          "x": 71,
-          "y": 69,
-          "r": 10,
+          "x": 80,
+          "y": 78,
+          "r": 12,
           "label": "pancake",
           "word": "pancake",
           "line": "Warm golden pancakes fresh from Cap's kitchen!"
@@ -49,8 +49,8 @@
       "hotspots": [
         {
           "id": "blue-lunchbox",
-          "x": 46,
-          "y": 76,
+          "x": 47,
+          "y": 72,
           "r": 12,
           "label": "lunchbox",
           "word": "lunchbox",
@@ -62,18 +62,18 @@
       "hotspots": [
         {
           "id": "green-backpack",
-          "x": 43,
-          "y": 58,
-          "r": 11,
+          "x": 49,
+          "y": 74,
+          "r": 12,
           "label": "backpack",
           "word": "backpack",
           "line": "Ben zips up his big green backpack!"
         },
         {
           "id": "toy-robot",
-          "x": 44,
-          "y": 42,
-          "r": 9,
+          "x": 52,
+          "y": 48,
+          "r": 10,
           "label": "robot",
           "word": "robot",
           "line": "Beep-boop! Ben's toy robot joins the picnic!"
@@ -84,8 +84,8 @@
       "hotspots": [
         {
           "id": "hill-windmill",
-          "x": 73,
-          "y": 35,
+          "x": 79,
+          "y": 29,
           "r": 14,
           "label": "windmill",
           "word": "windmill",
@@ -97,8 +97,8 @@
       "hotspots": [
         {
           "id": "plush-tiger",
-          "x": 42,
-          "y": 56,
+          "x": 37,
+          "y": 57,
           "r": 10,
           "label": "tiger",
           "word": "tiger",
@@ -107,7 +107,7 @@
         {
           "id": "wooden-sandbox",
           "x": 52,
-          "y": 76,
+          "y": 74,
           "r": 12,
           "label": "sandbox",
           "word": "sandbox",
@@ -122,7 +122,7 @@
         "prompt": "Tap the tiny spider 3 times to follow its shiny silk clue!",
         "promptZh": "点一点风车上的小蜘蛛 3 下，顺着它的蛛丝找线索！",
         "targetX": 42,
-        "targetY": 46,
+        "targetY": 40,
         "targetR": 11,
         "taps": 3,
         "actionLabel": "Follow!",
@@ -134,8 +134,8 @@
       "hotspots": [
         {
           "id": "found-lunchbox",
-          "x": 78,
-          "y": 84,
+          "x": 81,
+          "y": 81,
           "r": 11,
           "label": "lunchbox",
           "word": "lunchbox",
@@ -149,8 +149,8 @@
         "id": "s13-p19-pour-milkshake",
         "prompt": "Picnic time! Drag the cool drink Cap pours for everyone!",
         "promptZh": "野餐开动啦！把 Cap 给大家倒的冰凉饮品拖到野餐垫上！",
-        "targetX": 46,
-        "targetY": 66,
+        "targetX": 48,
+        "targetY": 74,
         "targetR": 15,
         "targetLabel": "picnic blanket",
         "successLine": "Sip, sip! Cool lemon milkshake on the sunny hill!",
@@ -181,9 +181,9 @@
       "hotspots": [
         {
           "id": "golden-sunset",
-          "x": 70,
-          "y": 68,
-          "r": 13,
+          "x": 58,
+          "y": 42,
+          "r": 14,
           "label": "sunset",
           "word": "sunset",
           "line": "Soft pink and gold sunset behind the windmill!"
