@@ -7,7 +7,7 @@
         {
           "id": "red-barn",
           "x": 78,
-          "y": 34,
+          "y": 28,
           "r": 14,
           "label": "barn",
           "word": "barn",
@@ -19,8 +19,8 @@
       "hotspots": [
         {
           "id": "red-tip-fox",
-          "x": 58,
-          "y": 70,
+          "x": 68,
+          "y": 69,
           "r": 12,
           "label": "farm",
           "word": "farm",
@@ -32,7 +32,7 @@
       "hotspots": [
         {
           "id": "brown-horse",
-          "x": 27,
+          "x": 26,
           "y": 46,
           "r": 14,
           "label": "horse",
@@ -45,8 +45,8 @@
         "id": "s15-p07-feed-horse",
         "prompt": "The gentle horse is hungry! Drag the sweet farm snack to feed it!",
         "promptZh": "温柔的棕色小马饿啦！拖出香甜的农场零食喂给它！",
-        "targetX": 43,
-        "targetY": 44,
+        "targetX": 42,
+        "targetY": 47,
         "targetR": 15,
         "targetLabel": "horse",
         "successLine": "Munch, munch! The brown horse loves sweet yellow corn!",
@@ -77,8 +77,8 @@
       "hotspots": [
         {
           "id": "green-turtle",
-          "x": 66,
-          "y": 56,
+          "x": 72,
+          "y": 71,
           "r": 13,
           "label": "turtle",
           "word": "turtle",
@@ -121,7 +121,7 @@
         {
           "id": "plush-shark",
           "x": 44,
-          "y": 56,
+          "y": 65,
           "r": 10,
           "label": "shark",
           "word": "shark",
@@ -133,8 +133,8 @@
       "hotspots": [
         {
           "id": "sore-bird",
-          "x": 65,
-          "y": 76,
+          "x": 66,
+          "y": 82,
           "r": 10,
           "label": "bird",
           "word": "bird",
@@ -148,8 +148,8 @@
         "id": "s15-p19-heal-bird",
         "prompt": "Tap gently 3 times to help the kind nurse wrap the bird's wing!",
         "promptZh": "轻轻点 3 下，帮温柔的动物护士给小鸟包扎翅膀！",
-        "targetX": 46,
-        "targetY": 62,
+        "targetX": 56,
+        "targetY": 78,
         "targetR": 13,
         "taps": 3,
         "actionLabel": "Care!",
@@ -161,8 +161,8 @@
       "hotspots": [
         {
           "id": "night-stars",
-          "x": 64,
-          "y": 24,
+          "x": 68,
+          "y": 20,
           "r": 13,
           "label": "star",
           "word": "star",
@@ -183,8 +183,8 @@
       "hotspots": [
         {
           "id": "warm-corn",
-          "x": 53,
-          "y": 82,
+          "x": 52,
+          "y": 69,
           "r": 12,
           "label": "fork",
           "word": "fork",
