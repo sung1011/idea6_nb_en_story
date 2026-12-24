@@ -6,8 +6,8 @@
       "hotspots": [
         {
           "id": "pink-peaches",
-          "x": 52,
-          "y": 66,
+          "x": 49,
+          "y": 71,
           "r": 11,
           "label": "peach",
           "word": "peach",
@@ -15,8 +15,8 @@
         },
         {
           "id": "warm-coat",
-          "x": 36,
-          "y": 46,
+          "x": 33,
+          "y": 52,
           "r": 11,
           "label": "coat",
           "word": "coat",
@@ -30,8 +30,8 @@
         "id": "s16-p05-toot-train",
         "prompt": "Tap the red train 3 times to toot the whistle and roll out!",
         "promptZh": "点一点红色小火车 3 下，鸣笛出发去海边！",
-        "targetX": 72,
-        "targetY": 48,
+        "targetX": 78,
+        "targetY": 46,
         "targetR": 16,
         "taps": 3,
         "actionLabel": "Choo!",
@@ -43,8 +43,8 @@
       "hotspots": [
         {
           "id": "white-sheep",
-          "x": 76,
-          "y": 56,
+          "x": 74,
+          "y": 61,
           "r": 14,
           "label": "sheep",
           "word": "sheep",
@@ -56,8 +56,8 @@
       "hotspots": [
         {
           "id": "tiny-snail",
-          "x": 43,
-          "y": 73,
+          "x": 50,
+          "y": 85,
           "r": 9,
           "label": "snail",
           "word": "snail",
@@ -69,8 +69,8 @@
       "hotspots": [
         {
           "id": "fuzzy-bee",
-          "x": 59,
-          "y": 60,
+          "x": 66,
+          "y": 71,
           "r": 11,
           "label": "bee",
           "word": "bee",
@@ -105,8 +105,8 @@
       "hotspots": [
         {
           "id": "bay-boat",
-          "x": 72,
-          "y": 48,
+          "x": 78,
+          "y": 34,
           "r": 13,
           "label": "boat",
           "word": "boat",
@@ -120,8 +120,8 @@
         "id": "s16-p17-leaf-umbrella",
         "prompt": "Rain is falling! Drag a giant nature umbrella over the bee and snail!",
         "promptZh": "下雨啦！拖出一片大大的天然雨伞为小蜜蜂和蜗牛遮雨！",
-        "targetX": 64,
-        "targetY": 42,
+        "targetX": 66,
+        "targetY": 68,
         "targetR": 16,
         "targetLabel": "bee & snail",
         "successLine": "Dry and cozy! Mia's giant leaf shields both tiny friends!",
@@ -153,7 +153,7 @@
         {
           "id": "sunny-boat",
           "x": 50,
-          "y": 78,
+          "y": 74,
           "r": 14,
           "label": "boat",
           "word": "boat",
@@ -165,8 +165,8 @@
       "hotspots": [
         {
           "id": "warm-beach",
-          "x": 18,
-          "y": 76,
+          "x": 16,
+          "y": 78,
           "r": 11,
           "label": "beach",
           "word": "beach",
