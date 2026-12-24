@@ -6,7 +6,7 @@
       "hotspots": [
         {
           "id": "woven-basket",
-          "x": 50,
+          "x": 45,
           "y": 74,
           "r": 13,
           "label": "basket",
@@ -15,8 +15,8 @@
         },
         {
           "id": "patchwork-voyage-balloon",
-          "x": 50,
-          "y": 18,
+          "x": 45,
+          "y": 12,
           "r": 15,
           "label": "voyage",
           "word": "voyage",
@@ -29,7 +29,7 @@
         {
           "id": "warm-burner",
           "x": 61,
-          "y": 36,
+          "y": 38,
           "r": 10,
           "label": "burner",
           "word": "burner",
@@ -37,7 +37,7 @@
         },
         {
           "id": "sunny-meadow",
-          "x": 18,
+          "x": 20,
           "y": 86,
           "r": 12,
           "label": "meadow",
@@ -50,8 +50,8 @@
       "hotspots": [
         {
           "id": "lighthouse-coast",
-          "x": 23,
-          "y": 47,
+          "x": 33,
+          "y": 44,
           "r": 13,
           "label": "coast",
           "word": "coast",
@@ -59,8 +59,8 @@
         },
         {
           "id": "drifting-balloon",
-          "x": 67,
-          "y": 18,
+          "x": 75,
+          "y": 20,
           "r": 14,
           "label": "drift",
           "word": "drift",
@@ -72,8 +72,8 @@
       "hotspots": [
         {
           "id": "pip-pier-coast",
-          "x": 40,
-          "y": 49,
+          "x": 39,
+          "y": 55,
           "r": 12,
           "label": "coast",
           "word": "coast",
@@ -82,7 +82,7 @@
         {
           "id": "otto-postal-voyage",
           "x": 71,
-          "y": 56,
+          "y": 55,
           "r": 13,
           "label": "voyage",
           "word": "voyage",
@@ -94,8 +94,8 @@
       "hotspots": [
         {
           "id": "flower-volcano",
-          "x": 65,
-          "y": 62,
+          "x": 61,
+          "y": 60,
           "r": 13,
           "label": "volcano",
           "word": "volcano",
@@ -103,8 +103,8 @@
         },
         {
           "id": "snowy-summit",
-          "x": 80,
-          "y": 42,
+          "x": 82,
+          "y": 34,
           "r": 12,
           "label": "summit",
           "word": "summit",
@@ -116,8 +116,8 @@
       "hotspots": [
         {
           "id": "open-journal",
-          "x": 30,
-          "y": 68,
+          "x": 26,
+          "y": 70,
           "r": 10,
           "label": "journal",
           "word": "journal",
@@ -125,7 +125,7 @@
         },
         {
           "id": "cloud-horizon",
-          "x": 83,
+          "x": 77,
           "y": 46,
           "r": 15,
           "label": "horizon",
@@ -202,8 +202,8 @@
       "hotspots": [
         {
           "id": "full-panorama",
-          "x": 49,
-          "y": 76,
+          "x": 52,
+          "y": 78,
           "r": 14,
           "label": "panorama",
           "word": "panorama",
@@ -215,8 +215,8 @@
         "id": "s30-p16-tap-swirl-mist",
         "prompt": "Hooray! Milo and Coach Jay flew up to help! Tap their wings 3 times to swirl the cloud mist apart!",
         "promptZh": "太棒啦！米洛和蓝松鸦教练飞来帮忙了！点一点他们的翅膀 3 下，吹散云雾展开全岛全景！",
-        "targetX": 51,
-        "targetY": 34,
+        "targetX": 50,
+        "targetY": 32,
         "targetR": 17,
         "taps": 3,
         "actionLabel": "Whoosh!",
@@ -229,7 +229,7 @@
         {
           "id": "festive-banner",
           "x": 50,
-          "y": 23,
+          "y": 20,
           "r": 15,
           "label": "banner",
           "word": "banner",
@@ -237,7 +237,7 @@
         },
         {
           "id": "golden-memory-picnic",
-          "x": 52,
+          "x": 50,
           "y": 68,
           "r": 14,
           "label": "memory",
