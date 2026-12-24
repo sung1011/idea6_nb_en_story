@@ -6,8 +6,8 @@
       "hotspots": [
         {
           "id": "wooden-bridge",
-          "x": 48,
-          "y": 60,
+          "x": 54,
+          "y": 63,
           "r": 14,
           "label": "bridge",
           "word": "bridge",
@@ -19,8 +19,8 @@
       "hotspots": [
         {
           "id": "red-apples",
-          "x": 44,
-          "y": 58,
+          "x": 43,
+          "y": 64,
           "r": 10,
           "label": "apple",
           "word": "apple",
@@ -55,8 +55,8 @@
       "hotspots": [
         {
           "id": "shiny-bubble",
-          "x": 52,
-          "y": 42,
+          "x": 50,
+          "y": 38,
           "r": 13,
           "label": "bubble",
           "word": "bubble",
@@ -68,8 +68,8 @@
       "hotspots": [
         {
           "id": "happy-bug",
-          "x": 56,
-          "y": 60,
+          "x": 70,
+          "y": 74,
           "r": 11,
           "label": "candy",
           "word": "candy",
@@ -81,8 +81,8 @@
       "hotspots": [
         {
           "id": "star-puzzle",
-          "x": 50,
-          "y": 68,
+          "x": 52,
+          "y": 76,
           "r": 14,
           "label": "puzzle",
           "word": "puzzle",
@@ -95,7 +95,7 @@
         {
           "id": "sky-bubble",
           "x": 50,
-          "y": 32,
+          "y": 24,
           "r": 13,
           "label": "sky",
           "word": "sky",
@@ -107,8 +107,8 @@
       "hotspots": [
         {
           "id": "sunny-sun",
-          "x": 73,
-          "y": 25,
+          "x": 82,
+          "y": 18,
           "r": 10,
           "label": "sunny",
           "word": "sunny",
@@ -120,8 +120,8 @@
         "id": "s14-p18-pop-bubble",
         "prompt": "Tap the big bubble 3 times to help Bug pop it!",
         "promptZh": "点一点大泡泡 3 下，帮勇敢的小瓢虫戳破它！",
-        "targetX": 58,
-        "targetY": 68,
+        "targetX": 60,
+        "targetY": 36,
         "targetR": 15,
         "taps": 3,
         "actionLabel": "Pop!",
@@ -135,8 +135,8 @@
         "id": "s14-p20-catch-gold",
         "prompt": "Catch it, Ben! Drag the falling gold star into Ben's hands!",
         "promptZh": "接住它，Ben！把落下来的金色拼图拖到 Ben 手里！",
-        "targetX": 57,
-        "targetY": 64,
+        "targetX": 67,
+        "targetY": 42,
         "targetR": 15,
         "targetLabel": "Ben's hands",
         "successLine": "Great catch, Ben! Now we can finish the star puzzle!",
@@ -167,8 +167,8 @@
       "hotspots": [
         {
           "id": "gold-badge",
-          "x": 71,
-          "y": 61,
+          "x": 65,
+          "y": 56,
           "r": 10,
           "label": "badge",
           "word": "badge",
