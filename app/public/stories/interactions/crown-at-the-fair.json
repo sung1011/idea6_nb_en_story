@@ -7,7 +7,7 @@
         {
           "id": "gold-crown",
           "x": 50,
-          "y": 48,
+          "y": 54,
           "r": 13,
           "label": "crown",
           "word": "crown",
@@ -19,8 +19,8 @@
       "hotspots": [
         {
           "id": "warm-bread",
-          "x": 58,
-          "y": 42,
+          "x": 45,
+          "y": 50,
           "r": 10,
           "label": "bread",
           "word": "bread",
@@ -28,8 +28,8 @@
         },
         {
           "id": "pup-paw",
-          "x": 62,
-          "y": 69,
+          "x": 54,
+          "y": 71,
           "r": 9,
           "label": "paw",
           "word": "paw",
@@ -41,8 +41,8 @@
       "hotspots": [
         {
           "id": "wooden-toy",
-          "x": 56,
-          "y": 62,
+          "x": 50,
+          "y": 72,
           "r": 10,
           "label": "toy",
           "word": "toy",
@@ -84,8 +84,8 @@
       "hotspots": [
         {
           "id": "gentle-cow",
-          "x": 58,
-          "y": 60,
+          "x": 72,
+          "y": 58,
           "r": 14,
           "label": "cow",
           "word": "cow",
@@ -97,8 +97,8 @@
       "hotspots": [
         {
           "id": "shy-mouse",
-          "x": 36,
-          "y": 60,
+          "x": 32,
+          "y": 80,
           "r": 10,
           "label": "mouse",
           "word": "mouse",
@@ -110,8 +110,8 @@
       "hotspots": [
         {
           "id": "fallen-crown",
-          "x": 27,
-          "y": 66,
+          "x": 42,
+          "y": 76,
           "r": 12,
           "label": "soil",
           "word": "soil",
@@ -125,8 +125,8 @@
         "id": "s18-p15-find-feather",
         "prompt": "Tap the straw beside the cow 3 times to help Pup spot the feather!",
         "promptZh": "点一点奶牛旁的稻草 3 下，帮小狗找出落下来的羽毛！",
-        "targetX": 35,
-        "targetY": 80,
+        "targetX": 45,
+        "targetY": 75,
         "targetR": 13,
         "taps": 3,
         "actionLabel": "Search!",
@@ -141,7 +141,7 @@
         "prompt": "Help Ben finish fixing the crown! Drag the bright top piece into place!",
         "promptZh": "帮 Ben 修好皇冠！把亮晶晶的顶部装饰拖回皇冠上！",
         "targetX": 50,
-        "targetY": 64,
+        "targetY": 70,
         "targetR": 15,
         "targetLabel": "crown",
         "successLine": "Sparkle! Fresh straw and the bright feather make it shine again!",
@@ -172,8 +172,8 @@
       "hotspots": [
         {
           "id": "nan-crown",
-          "x": 44,
-          "y": 28,
+          "x": 42,
+          "y": 24,
           "r": 12,
           "label": "head",
           "word": "head",
