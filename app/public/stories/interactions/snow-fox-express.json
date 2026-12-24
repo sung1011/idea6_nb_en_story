@@ -6,8 +6,8 @@
       "hotspots": [
         {
           "id": "roof-beacon",
-          "x": 39,
-          "y": 17,
+          "x": 36,
+          "y": 21,
           "r": 10,
           "label": "beacon",
           "word": "beacon",
@@ -15,8 +15,8 @@
         },
         {
           "id": "mountain-cabin",
-          "x": 45,
-          "y": 59,
+          "x": 35,
+          "y": 54,
           "r": 16,
           "label": "cabin",
           "word": "cabin",
@@ -28,8 +28,8 @@
       "hotspots": [
         {
           "id": "steaming-soup",
-          "x": 41,
-          "y": 66,
+          "x": 47,
+          "y": 74,
           "r": 11,
           "label": "soup",
           "word": "soup",
@@ -37,8 +37,8 @@
         },
         {
           "id": "red-thermos",
-          "x": 53,
-          "y": 67,
+          "x": 63,
+          "y": 74,
           "r": 10,
           "label": "thermos",
           "word": "thermos",
@@ -50,8 +50,8 @@
       "hotspots": [
         {
           "id": "cable-car",
-          "x": 36,
-          "y": 54,
+          "x": 34,
+          "y": 56,
           "r": 16,
           "label": "cable",
           "word": "cable",
@@ -59,8 +59,8 @@
         },
         {
           "id": "blue-glacier",
-          "x": 72,
-          "y": 58,
+          "x": 68,
+          "y": 61,
           "r": 15,
           "label": "glacier",
           "word": "glacier",
@@ -72,8 +72,8 @@
       "hotspots": [
         {
           "id": "wooden-sled",
-          "x": 20,
-          "y": 68,
+          "x": 15,
+          "y": 75,
           "r": 12,
           "label": "sled",
           "word": "sled",
@@ -82,7 +82,7 @@
         {
           "id": "blue-scarf",
           "x": 40,
-          "y": 62,
+          "y": 72,
           "r": 9,
           "label": "scarf",
           "word": "scarf",
@@ -94,7 +94,7 @@
       "hotspots": [
         {
           "id": "cliff-icicles",
-          "x": 23,
+          "x": 24,
           "y": 24,
           "r": 15,
           "label": "icicle",
@@ -137,8 +137,8 @@
       "hotspots": [
         {
           "id": "plaid-blanket",
-          "x": 55,
-          "y": 52,
+          "x": 51,
+          "y": 62,
           "r": 12,
           "label": "blanket",
           "word": "blanket",
@@ -151,7 +151,7 @@
         "prompt": "Oh no! Thick frost and deep snow stuck the sled! Drag the tool Mia needs to clear the trail!",
         "promptZh": "糟了！厚厚的霜雪把雪橇陷住了！拖出米娅用来清雪开路的工具吧！",
         "targetX": 48,
-        "targetY": 74,
+        "targetY": 80,
         "targetR": 15,
         "targetLabel": "snowdrift",
         "successLine": "Awesome! With the sturdy snow shovel, they can dig right through!",
@@ -197,8 +197,8 @@
       "hotspots": [
         {
           "id": "green-aurora",
-          "x": 39,
-          "y": 24,
+          "x": 37,
+          "y": 27,
           "r": 16,
           "label": "aurora",
           "word": "aurora",
@@ -206,8 +206,8 @@
         },
         {
           "id": "snowy-peak",
-          "x": 37,
-          "y": 49,
+          "x": 18,
+          "y": 50,
           "r": 12,
           "label": "peak",
           "word": "peak",
