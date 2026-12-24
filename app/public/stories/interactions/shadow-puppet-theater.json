@@ -7,7 +7,7 @@
         {
           "id": "glass-candle",
           "x": 44,
-          "y": 56,
+          "y": 61,
           "r": 10,
           "label": "candle",
           "word": "candle",
@@ -15,8 +15,8 @@
         },
         {
           "id": "tuxedo-kitten",
-          "x": 59,
-          "y": 80,
+          "x": 62,
+          "y": 78,
           "r": 11,
           "label": "kitten",
           "word": "kitten",
@@ -28,7 +28,7 @@
       "hotspots": [
         {
           "id": "shadow-magic",
-          "x": 44,
+          "x": 54,
           "y": 40,
           "r": 17,
           "label": "magic",
@@ -71,8 +71,8 @@
       "hotspots": [
         {
           "id": "white-sheet",
-          "x": 56,
-          "y": 48,
+          "x": 49,
+          "y": 56,
           "r": 15,
           "label": "sheet",
           "word": "sheet",
@@ -84,8 +84,8 @@
       "hotspots": [
         {
           "id": "red-curtain",
-          "x": 31,
-          "y": 29,
+          "x": 34,
+          "y": 26,
           "r": 13,
           "label": "curtain",
           "word": "curtain",
@@ -97,8 +97,8 @@
       "hotspots": [
         {
           "id": "star-mask",
-          "x": 19,
-          "y": 40,
+          "x": 40,
+          "y": 51,
           "r": 11,
           "label": "mask",
           "word": "mask",
@@ -106,8 +106,8 @@
         },
         {
           "id": "dragon-puppet",
-          "x": 59,
-          "y": 27,
+          "x": 82,
+          "y": 21,
           "r": 13,
           "label": "puppet",
           "word": "puppet",
@@ -119,8 +119,8 @@
       "hotspots": [
         {
           "id": "lamb-pillow",
-          "x": 27,
-          "y": 82,
+          "x": 22,
+          "y": 81,
           "r": 12,
           "label": "pillow",
           "word": "pillow",
@@ -128,7 +128,7 @@
         },
         {
           "id": "glowing-screen",
-          "x": 52,
+          "x": 58,
           "y": 45,
           "r": 14,
           "label": "screen",
@@ -141,7 +141,7 @@
       "hotspots": [
         {
           "id": "dragon-shadow",
-          "x": 71,
+          "x": 68,
           "y": 47,
           "r": 14,
           "label": "dragon",
@@ -154,8 +154,8 @@
         "id": "s29-p13-drag-puppet",
         "prompt": "Time for scene one! Drag the dragon stick figure into the warm candle beam behind the sheet!",
         "promptZh": "第一幕开演啦！把喷火龙木偶拖到白床单后面的温暖烛光前吧！",
-        "targetX": 48,
-        "targetY": 45,
+        "targetX": 43,
+        "targetY": 48,
         "targetR": 15,
         "targetLabel": "candle beam",
         "successLine": "Whoa! A giant friendly winged dragon bows across the glowing screen!",
@@ -188,8 +188,8 @@
         "id": "s29-p18-tap-moon-kitten",
         "prompt": "Haha! Shadow leaped backstage! Tap the giant silly Moon Kitten shadow 3 times for big laughs and applause!",
         "promptZh": "哈哈！小猫影子跳进幕后抢戏啦！点一点巨型月亮小猫影子 3 下，收获全场掌声！",
-        "targetX": 46,
-        "targetY": 36,
+        "targetX": 40,
+        "targetY": 49,
         "targetR": 16,
         "taps": 3,
         "actionLabel": "Bravo!",
@@ -201,8 +201,8 @@
       "hotspots": [
         {
           "id": "finale-dragon",
-          "x": 52,
-          "y": 23,
+          "x": 53,
+          "y": 22,
           "r": 11,
           "label": "dragon",
           "word": "dragon",
