@@ -6,8 +6,8 @@
       "hotspots": [
         {
           "id": "busy-octopus",
-          "x": 37,
-          "y": 40,
+          "x": 32,
+          "y": 44,
           "r": 15,
           "label": "octopus",
           "word": "octopus",
@@ -15,7 +15,7 @@
         },
         {
           "id": "shell-stamp",
-          "x": 50,
+          "x": 47,
           "y": 27,
           "r": 8,
           "label": "stamp",
@@ -24,8 +24,8 @@
         },
         {
           "id": "table-letter",
-          "x": 39,
-          "y": 79,
+          "x": 38,
+          "y": 84,
           "r": 10,
           "label": "letter",
           "word": "letter",
@@ -37,8 +37,8 @@
       "hotspots": [
         {
           "id": "wooden-rudder",
-          "x": 86,
-          "y": 67,
+          "x": 88,
+          "y": 65,
           "r": 12,
           "label": "rudder",
           "word": "rudder",
@@ -50,8 +50,8 @@
       "hotspots": [
         {
           "id": "golden-seahorse",
-          "x": 46,
-          "y": 73,
+          "x": 44,
+          "y": 78,
           "r": 11,
           "label": "seahorse",
           "word": "seahorse",
@@ -59,8 +59,8 @@
         },
         {
           "id": "pink-coral",
-          "x": 61,
-          "y": 77,
+          "x": 59,
+          "y": 83,
           "r": 11,
           "label": "coral",
           "word": "coral",
@@ -72,9 +72,9 @@
       "hotspots": [
         {
           "id": "shell-mailbox",
-          "x": 20,
-          "y": 44,
-          "r": 12,
+          "x": 24,
+          "y": 36,
+          "r": 14,
           "label": "mailbox",
           "word": "mailbox",
           "line": "Stop one! Otto slides the blue letter neatly into the pink shell mailbox!"
@@ -85,8 +85,8 @@
       "hotspots": [
         {
           "id": "yellow-envelope",
-          "x": 65,
-          "y": 50,
+          "x": 58,
+          "y": 26,
           "r": 9,
           "label": "envelope",
           "word": "envelope",
@@ -95,7 +95,7 @@
         {
           "id": "happy-dolphin",
           "x": 79,
-          "y": 49,
+          "y": 45,
           "r": 15,
           "label": "dolphin",
           "word": "dolphin",
@@ -107,7 +107,7 @@
       "hotspots": [
         {
           "id": "red-starfish",
-          "x": 21,
+          "x": 15,
           "y": 65,
           "r": 10,
           "label": "starfish",
@@ -116,8 +116,8 @@
         },
         {
           "id": "friendly-diver",
-          "x": 39,
-          "y": 69,
+          "x": 36,
+          "y": 66,
           "r": 12,
           "label": "diver",
           "word": "diver",
@@ -129,8 +129,8 @@
       "hotspots": [
         {
           "id": "clue-pearl",
-          "x": 41,
-          "y": 23,
+          "x": 47,
+          "y": 19,
           "r": 11,
           "label": "pearl",
           "word": "pearl",
@@ -173,7 +173,7 @@
         {
           "id": "gentle-oyster",
           "x": 45,
-          "y": 79,
+          "y": 83,
           "r": 12,
           "label": "oyster",
           "word": "oyster",
@@ -185,8 +185,8 @@
         "id": "s27-p19-deliver-parcel",
         "prompt": "We found Oyster's pink coral mailbox under the boat! Drag the special gift down to deliver it!",
         "promptZh": "在船底找到牡蛎的粉色邮箱啦！把系着粉丝带的特别包裹拖下去送给她吧！",
-        "targetX": 54,
-        "targetY": 80,
+        "targetX": 58,
+        "targetY": 74,
         "targetR": 15,
         "targetLabel": "Oyster's mailbox",
         "successLine": "Splash! Otto dives gently down with the pearl-sealed parcel!",
@@ -219,8 +219,8 @@
         "id": "s27-p20-tap-parcel",
         "prompt": "Tap the sea-blue parcel 3 times to hand Oyster her birthday surprise!",
         "promptZh": "点一点蓝色的丝带包裹 3 下，把生日惊喜亲手递给大牡蛎吧！",
-        "targetX": 57,
-        "targetY": 57,
+        "targetX": 51,
+        "targetY": 58,
         "targetR": 13,
         "taps": 3,
         "actionLabel": "Deliver!",
