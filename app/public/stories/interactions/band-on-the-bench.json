@@ -6,18 +6,18 @@
       "hotspots": [
         {
           "id": "park-bench",
-          "x": 32,
-          "y": 62,
-          "r": 11,
+          "x": 24,
+          "y": 60,
+          "r": 12,
           "label": "bench",
           "word": "bench",
           "line": "Come sit on the sunny wooden bench!"
         },
         {
           "id": "lunch-basket",
-          "x": 56,
-          "y": 77,
-          "r": 9,
+          "x": 51,
+          "y": 80,
+          "r": 10,
           "label": "lunch",
           "word": "lunch",
           "line": "Yummy park lunch packed inside!"
@@ -28,18 +28,18 @@
       "hotspots": [
         {
           "id": "king-crown",
-          "x": 35,
-          "y": 22,
-          "r": 8,
+          "x": 34,
+          "y": 20,
+          "r": 9,
           "label": "king",
           "word": "king",
           "line": "King Figgy wears a sparkling gold crown!"
         },
         {
           "id": "gold-ring",
-          "x": 50,
-          "y": 50,
-          "r": 8,
+          "x": 49,
+          "y": 47,
+          "r": 9,
           "label": "ring",
           "word": "ring",
           "line": "Twinkle! Figgy's shiny gold ring!"
@@ -52,8 +52,8 @@
         "id": "s9-p06-push-swing",
         "prompt": "Tap the swing 3 times to push Figgy high!",
         "promptZh": "点一点秋千 3 下，推 Figgy 荡高高！",
-        "targetX": 48,
-        "targetY": 48,
+        "targetX": 52,
+        "targetY": 50,
         "targetR": 15,
         "taps": 3,
         "actionLabel": "Push!",
@@ -65,9 +65,9 @@
       "hotspots": [
         {
           "id": "pink-drink",
-          "x": 56,
-          "y": 56,
-          "r": 10,
+          "x": 54,
+          "y": 69,
+          "r": 11,
           "label": "drink",
           "word": "drink",
           "line": "Swirl! A sweet, frothy pink drink!"
@@ -78,8 +78,8 @@
         "id": "s9-p08-whisk-drink",
         "prompt": "Drag the right tool to help Cap mix the frothy pink drink!",
         "promptZh": "把正确的工具拖给 Cap，打出一杯绵密的粉色饮料！",
-        "targetX": 56,
-        "targetY": 54,
+        "targetX": 54,
+        "targetY": 66,
         "targetR": 14,
         "targetLabel": "pitcher",
         "successLine": "Whirl, whirl! The silver whisk makes it frothy!",
@@ -110,8 +110,8 @@
       "hotspots": [
         {
           "id": "tiny-chick",
-          "x": 59,
-          "y": 73,
+          "x": 58,
+          "y": 78,
           "r": 10,
           "label": "chick",
           "word": "chick",
@@ -153,8 +153,8 @@
       "hotspots": [
         {
           "id": "found-ring",
-          "x": 73,
-          "y": 71,
+          "x": 55,
+          "y": 86,
           "r": 9,
           "label": "ring",
           "word": "ring",
@@ -162,9 +162,9 @@
         },
         {
           "id": "river-bank",
-          "x": 25,
-          "y": 75,
-          "r": 10,
+          "x": 20,
+          "y": 82,
+          "r": 11,
           "label": "bank",
           "word": "bank",
           "line": "Soft green clover along the river bank!"
@@ -175,8 +175,8 @@
       "hotspots": [
         {
           "id": "return-ring",
-          "x": 44,
-          "y": 58,
+          "x": 51,
+          "y": 49,
           "r": 9,
           "label": "ring",
           "word": "ring",
@@ -188,9 +188,9 @@
       "hotspots": [
         {
           "id": "chick-wing",
-          "x": 67,
-          "y": 62,
-          "r": 9,
+          "x": 58,
+          "y": 51,
+          "r": 10,
           "label": "wing",
           "word": "wing",
           "line": "Flap, flap! The chick keeps the rhythm!"
@@ -201,9 +201,9 @@
       "hotspots": [
         {
           "id": "band-notes",
-          "x": 56,
-          "y": 26,
-          "r": 12,
+          "x": 50,
+          "y": 20,
+          "r": 14,
           "label": "sing",
           "word": "sing",
           "line": "La-la-la! Happy music floats over the river bank!"
