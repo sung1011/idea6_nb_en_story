@@ -6,8 +6,8 @@
       "hotspots": [
         {
           "id": "pet-hen",
-          "x": 60,
-          "y": 40,
+          "x": 56,
+          "y": 48,
           "r": 12,
           "label": "hen",
           "word": "hen",
@@ -19,9 +19,9 @@
       "hotspots": [
         {
           "id": "desert-lizard",
-          "x": 77,
-          "y": 58,
-          "r": 13,
+          "x": 75,
+          "y": 54,
+          "r": 14,
           "label": "lizard",
           "word": "lizard",
           "line": "Zip! A fast orange desert lizard!"
@@ -32,8 +32,8 @@
       "hotspots": [
         {
           "id": "catch-mitt",
-          "x": 81,
-          "y": 65,
+          "x": 59,
+          "y": 74,
           "r": 10,
           "label": "mitt",
           "word": "mitt",
@@ -41,9 +41,9 @@
         },
         {
           "id": "wood-bat",
-          "x": 88,
-          "y": 76,
-          "r": 9,
+          "x": 68,
+          "y": 81,
+          "r": 10,
           "label": "bat",
           "word": "bat",
           "line": "A wooden baseball bat!"
@@ -54,9 +54,9 @@
       "hotspots": [
         {
           "id": "tagged-gift",
-          "x": 42,
-          "y": 58,
-          "r": 10,
+          "x": 56,
+          "y": 74,
+          "r": 12,
           "label": "gift",
           "word": "gift",
           "line": "A gift box with a tag that says G!"
@@ -69,9 +69,9 @@
         "id": "s4-p14-gum-stop",
         "prompt": "Stop the sand ball! Drag the pink gum onto it!",
         "promptZh": "把粉色泡泡糖拖到滚过来的沙球上粘住它！",
-        "targetX": 49,
+        "targetX": 52,
         "targetY": 64,
-        "targetR": 14,
+        "targetR": 15,
         "targetLabel": "Stick sand ball with gum",
         "successLine": "Splat! The big pink gum sticks the sand ball tight!",
         "props": [
@@ -103,9 +103,9 @@
       "hotspots": [
         {
           "id": "grumpy-lizard",
-          "x": 26,
-          "y": 62,
-          "r": 12,
+          "x": 24,
+          "y": 66,
+          "r": 13,
           "label": "lizard",
           "word": "lizard",
           "line": "More sand balls fly!"
@@ -141,8 +141,8 @@
         "id": "s4-p20-big-tug",
         "prompt": "Tap the rope 3 times to tug together with Mom and Dad!",
         "promptZh": "点 3 下绳子，和爸爸妈妈一起用力拔河救出母鸡！",
-        "targetX": 47,
-        "targetY": 66,
+        "targetX": 48,
+        "targetY": 56,
         "targetR": 14,
         "taps": 3,
         "actionLabel": "Tug Rope!",
@@ -154,8 +154,8 @@
       "hotspots": [
         {
           "id": "baby-lizard",
-          "x": 36,
-          "y": 64,
+          "x": 41,
+          "y": 73,
           "r": 12,
           "label": "bed",
           "word": "bed",
@@ -167,8 +167,8 @@
       "hotspots": [
         {
           "id": "water-bowl",
-          "x": 44,
-          "y": 82,
+          "x": 46,
+          "y": 84,
           "r": 10,
           "label": "win",
           "word": "win",
@@ -176,9 +176,9 @@
         },
         {
           "id": "kind-lizard",
-          "x": 77,
-          "y": 74,
-          "r": 12,
+          "x": 70,
+          "y": 72,
+          "r": 14,
           "label": "lizard",
           "word": "lizard",
           "line": "Sharing turns the lizard into a friend!"
