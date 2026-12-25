@@ -6,27 +6,27 @@
       "hotspots": [
         {
           "id": "camp-tent",
-          "x": 60,
+          "x": 74,
           "y": 56,
-          "r": 13,
+          "r": 14,
           "label": "camp",
           "word": "camp",
           "line": "Our sunny forest camp!"
         },
         {
           "id": "blue-pond",
-          "x": 14,
-          "y": 65,
-          "r": 11,
+          "x": 16,
+          "y": 62,
+          "r": 12,
           "label": "pond",
           "word": "pond",
           "line": "Splash! Clear blue pond water!"
         },
         {
           "id": "camp-pup",
-          "x": 31,
-          "y": 74,
-          "r": 9,
+          "x": 28,
+          "y": 78,
+          "r": 10,
           "label": "pup",
           "word": "pup",
           "line": "Woof! Let's play at camp!"
@@ -37,7 +37,7 @@
       "hotspots": [
         {
           "id": "sweet-plums",
-          "x": 52,
+          "x": 49,
           "y": 68,
           "r": 10,
           "label": "plum",
@@ -46,8 +46,8 @@
         },
         {
           "id": "cold-milk",
-          "x": 71,
-          "y": 64,
+          "x": 58,
+          "y": 77,
           "r": 9,
           "label": "milk",
           "word": "milk",
@@ -82,8 +82,8 @@
       "hotspots": [
         {
           "id": "red-drum",
-          "x": 41,
-          "y": 66,
+          "x": 46,
+          "y": 70,
           "r": 10,
           "label": "drum",
           "word": "drum",
@@ -95,18 +95,18 @@
       "hotspots": [
         {
           "id": "camp-lamp",
-          "x": 49,
-          "y": 63,
-          "r": 9,
+          "x": 52,
+          "y": 71,
+          "r": 10,
           "label": "lamp",
           "word": "lamp",
           "line": "A bright golden camp lamp!"
         },
         {
           "id": "tall-plant",
-          "x": 58,
-          "y": 52,
-          "r": 10,
+          "x": 66,
+          "y": 68,
+          "r": 11,
           "label": "plant",
           "word": "plant",
           "line": "A tall green plant by the pond!"
@@ -117,8 +117,8 @@
       "hotspots": [
         {
           "id": "green-frog",
-          "x": 32,
-          "y": 42,
+          "x": 35,
+          "y": 45,
           "r": 13,
           "label": "frog",
           "word": "frog",
@@ -130,7 +130,7 @@
       "hotspots": [
         {
           "id": "red-crab",
-          "x": 37,
+          "x": 33,
           "y": 66,
           "r": 11,
           "label": "crab",
@@ -140,8 +140,8 @@
         {
           "id": "shade-plant",
           "x": 24,
-          "y": 38,
-          "r": 12,
+          "y": 34,
+          "r": 13,
           "label": "plant",
           "word": "plant",
           "line": "Cool green leaves!"
@@ -152,9 +152,9 @@
       "hotspots": [
         {
           "id": "tipping-lamp",
-          "x": 52,
-          "y": 68,
-          "r": 10,
+          "x": 66,
+          "y": 74,
+          "r": 11,
           "label": "lamp",
           "word": "lamp",
           "line": "Whoosh! The wind tips the lamp!"
@@ -165,18 +165,18 @@
       "hotspots": [
         {
           "id": "floating-lamp",
-          "x": 58,
-          "y": 68,
-          "r": 9,
+          "x": 69,
+          "y": 71,
+          "r": 10,
           "label": "lamp",
           "word": "lamp",
           "line": "The lamp floats on the pond!"
         },
         {
           "id": "reed-nest",
-          "x": 86,
-          "y": 72,
-          "r": 9,
+          "x": 90,
+          "y": 63,
+          "r": 10,
           "label": "nest",
           "word": "nest",
           "line": "Peep! Keep the little bird nest safe!"
@@ -187,9 +187,9 @@
       "hotspots": [
         {
           "id": "far-lamp",
-          "x": 72,
-          "y": 47,
-          "r": 9,
+          "x": 80,
+          "y": 50,
+          "r": 10,
           "label": "lamp",
           "word": "lamp",
           "line": "Too far for Ben and Pup!"
@@ -225,8 +225,8 @@
         "id": "s7-p16-crab-rescue",
         "prompt": "Frog can't lift it! Drag crab to pull the lamp up!",
         "promptZh": "小青蛙抬不动露营灯！快把大力士红螃蟹拖到露营灯旁！",
-        "targetX": 42,
-        "targetY": 58,
+        "targetX": 47,
+        "targetY": 60,
         "targetR": 14,
         "targetLabel": "Pull the lamp up",
         "successLine": "Click, clack! Crab spins over and lifts the lamp with big claws!",
@@ -259,8 +259,8 @@
       "hotspots": [
         {
           "id": "strong-crab",
-          "x": 35,
-          "y": 42,
+          "x": 38,
+          "y": 55,
           "r": 13,
           "label": "crab",
           "word": "crab",
@@ -268,9 +268,9 @@
         },
         {
           "id": "team-frog",
-          "x": 68,
-          "y": 70,
-          "r": 11,
+          "x": 70,
+          "y": 66,
+          "r": 12,
           "label": "frog",
           "word": "frog",
           "line": "Ribbit! Great teamwork, Crab!"
@@ -281,18 +281,18 @@
       "hotspots": [
         {
           "id": "concert-drum",
-          "x": 41,
-          "y": 68,
-          "r": 10,
+          "x": 43,
+          "y": 65,
+          "r": 11,
           "label": "drum",
           "word": "drum",
           "line": "Boom, boom, boom!"
         },
         {
           "id": "skipping-pup",
-          "x": 72,
-          "y": 72,
-          "r": 10,
+          "x": 60,
+          "y": 76,
+          "r": 11,
           "label": "skip",
           "word": "skip",
           "line": "Pup skips to the camp song!"
