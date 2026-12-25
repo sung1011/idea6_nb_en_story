@@ -7,7 +7,7 @@
         {
           "id": "scared-cub",
           "x": 74,
-          "y": 58,
+          "y": 63,
           "r": 11,
           "label": "cub",
           "word": "cub",
@@ -15,7 +15,7 @@
         },
         {
           "id": "wet-log",
-          "x": 73,
+          "x": 72,
           "y": 78,
           "r": 10,
           "label": "log",
@@ -30,7 +30,7 @@
         "id": "s2-p05-rug-rescue",
         "prompt": "Help Ben! Drag the striped rug out to the cub!",
         "promptZh": "把小毯子拖给河里木头上的小豹吧！",
-        "targetX": 76,
+        "targetX": 75,
         "targetY": 62,
         "targetR": 14,
         "targetLabel": "Reach cub with rug",
@@ -64,9 +64,9 @@
       "hotspots": [
         {
           "id": "red-bug",
-          "x": 84,
-          "y": 52,
-          "r": 10,
+          "x": 72,
+          "y": 54,
+          "r": 11,
           "label": "bug",
           "word": "bug",
           "line": "Hi! I am Bug! I see spots!"
@@ -77,9 +77,9 @@
       "hotspots": [
         {
           "id": "spotted-mug",
-          "x": 45,
-          "y": 58,
-          "r": 9,
+          "x": 56,
+          "y": 55,
+          "r": 11,
           "label": "mug",
           "word": "mug",
           "line": "Oops! Just a cute mug with dots!"
@@ -113,17 +113,17 @@
       "hotspots": [
         {
           "id": "spotted-egg",
-          "x": 55,
-          "y": 18,
-          "r": 10,
+          "x": 46,
+          "y": 24,
+          "r": 11,
           "label": "egg",
           "word": "egg",
           "line": "A big spotted egg in a tree nest!"
         },
         {
           "id": "tree-bug",
-          "x": 68,
-          "y": 24,
+          "x": 57,
+          "y": 17,
           "r": 8,
           "label": "bug",
           "word": "bug",
@@ -135,18 +135,18 @@
       "hotspots": [
         {
           "id": "spotted-fish",
-          "x": 33,
-          "y": 52,
-          "r": 10,
+          "x": 29,
+          "y": 42,
+          "r": 12,
           "label": "fish",
           "word": "fish",
           "line": "Splash! A yellow spotted fish!"
         },
         {
           "id": "blue-river",
-          "x": 25,
-          "y": 76,
-          "r": 11,
+          "x": 22,
+          "y": 80,
+          "r": 12,
           "label": "river",
           "word": "river",
           "line": "Sparkling cool river water!"
@@ -157,17 +157,17 @@
       "hotspots": [
         {
           "id": "fence-rug",
-          "x": 76,
-          "y": 48,
-          "r": 12,
+          "x": 74,
+          "y": 55,
+          "r": 13,
           "label": "spot",
           "word": "spot",
           "line": "Big spots hanging over the fence!"
         },
         {
           "id": "wood-fence",
-          "x": 62,
-          "y": 64,
+          "x": 61,
+          "y": 63,
           "r": 10,
           "label": "fence",
           "word": "fence",
@@ -181,9 +181,9 @@
         "id": "s2-p20-bug-fly",
         "prompt": "Tap Bug 3 times to fly high above the tall trees!",
         "promptZh": "点 3 下小瓢虫帮它飞到高空找到妈妈！",
-        "targetX": 75,
-        "targetY": 22,
-        "targetR": 12,
+        "targetX": 72,
+        "targetY": 40,
+        "targetR": 14,
         "taps": 3,
         "actionLabel": "Fly Up!",
         "word": "bug",
@@ -194,9 +194,9 @@
       "hotspots": [
         {
           "id": "warm-hug",
-          "x": 64,
-          "y": 54,
-          "r": 13,
+          "x": 61,
+          "y": 52,
+          "r": 14,
           "label": "hug",
           "word": "hug",
           "line": "Mom and cub hug tight!"
