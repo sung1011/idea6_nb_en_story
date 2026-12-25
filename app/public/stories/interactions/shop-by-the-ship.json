@@ -6,9 +6,9 @@
       "hotspots": [
         {
           "id": "big-ship",
-          "x": 75,
-          "y": 42,
-          "r": 14,
+          "x": 73,
+          "y": 45,
+          "r": 15,
           "label": "ship",
           "word": "ship",
           "line": "Look! A big wooden ship sails by the bay!"
@@ -19,7 +19,7 @@
       "hotspots": [
         {
           "id": "shop-wall",
-          "x": 15,
+          "x": 18,
           "y": 50,
           "r": 10,
           "label": "wall",
@@ -32,9 +32,9 @@
         "id": "s8-p04-ring-bell",
         "prompt": "Tap the shiny gold bell 3 times to ring it!",
         "promptZh": "点一点金色小铃铛 3 下，叮当摇响它！",
-        "targetX": 35,
-        "targetY": 32,
-        "targetR": 11,
+        "targetX": 37,
+        "targetY": 24,
+        "targetR": 12,
         "taps": 3,
         "actionLabel": "Ring!",
         "word": "bell",
@@ -46,17 +46,17 @@
         {
           "id": "yellow-clock",
           "x": 50,
-          "y": 26,
-          "r": 10,
+          "y": 22,
+          "r": 11,
           "label": "clock",
           "word": "clock",
           "line": "Tick-tock! Look at the big yellow clock!"
         },
         {
           "id": "toy-truck",
-          "x": 87,
-          "y": 56,
-          "r": 9,
+          "x": 72,
+          "y": 23,
+          "r": 10,
           "label": "truck",
           "word": "truck",
           "line": "Vroom! Bright wooden toys line the shelf!"
@@ -67,9 +67,9 @@
       "hotspots": [
         {
           "id": "pink-doll",
-          "x": 34,
+          "x": 24,
           "y": 55,
-          "r": 10,
+          "r": 11,
           "label": "doll",
           "word": "doll",
           "line": "A cute doll wearing a pretty pink dress!"
@@ -110,9 +110,9 @@
       "hotspots": [
         {
           "id": "three-ducks",
-          "x": 50,
-          "y": 72,
-          "r": 12,
+          "x": 69,
+          "y": 71,
+          "r": 14,
           "label": "duck",
           "word": "duck",
           "line": "Quack! One, two, three bright yellow ducks!"
@@ -123,7 +123,7 @@
       "hotspots": [
         {
           "id": "muddy-dress",
-          "x": 37,
+          "x": 32,
           "y": 65,
           "r": 11,
           "label": "dress",
@@ -132,9 +132,9 @@
         },
         {
           "id": "stone-path",
-          "x": 89,
-          "y": 55,
-          "r": 10,
+          "x": 84,
+          "y": 65,
+          "r": 11,
           "label": "path",
           "word": "path",
           "line": "The stone path beside the green grass!"
@@ -145,9 +145,9 @@
       "hotspots": [
         {
           "id": "warm-bath",
-          "x": 51,
-          "y": 78,
-          "r": 11,
+          "x": 46,
+          "y": 80,
+          "r": 12,
           "label": "bath",
           "word": "bath",
           "line": "Splash! A warm, bubbly toy bath!"
@@ -158,8 +158,8 @@
         "id": "s8-p18-scrub-ball",
         "prompt": "Help Mia scrub the muddy ball clean in the bath!",
         "promptZh": "帮 Mia 选对工具，把脏兮兮的小球刷干净！",
-        "targetX": 51,
-        "targetY": 64,
+        "targetX": 46,
+        "targetY": 62,
         "targetR": 15,
         "targetLabel": "ball",
         "successLine": "Scrub, scrub! Now the ball sparkles clean!",
@@ -190,9 +190,9 @@
       "hotspots": [
         {
           "id": "gold-bell",
-          "x": 81,
-          "y": 36,
-          "r": 10,
+          "x": 61,
+          "y": 20,
+          "r": 11,
           "label": "bell",
           "word": "bell",
           "line": "Ding! Pelly rings the gold bell—open for fun!"
@@ -203,9 +203,9 @@
       "hotspots": [
         {
           "id": "toy-shop",
-          "x": 72,
-          "y": 42,
-          "r": 12,
+          "x": 79,
+          "y": 40,
+          "r": 14,
           "label": "shop",
           "word": "shop",
           "line": "Hooray! Pelly's shiny toy shop by the ship!"
