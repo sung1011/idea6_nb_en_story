@@ -6,8 +6,8 @@
       "hotspots": [
         {
           "id": "blue-whale",
-          "x": 52,
-          "y": 43,
+          "x": 45,
+          "y": 45,
           "r": 10,
           "label": "whale",
           "word": "whale",
@@ -19,9 +19,9 @@
       "hotspots": [
         {
           "id": "desk-globe",
-          "x": 81,
-          "y": 43,
-          "r": 12,
+          "x": 36,
+          "y": 44,
+          "r": 13,
           "label": "globe",
           "word": "globe",
           "line": "Spin the shiny globe on Dad's desk!"
@@ -62,18 +62,18 @@
       "hotspots": [
         {
           "id": "pup-bone",
-          "x": 31,
-          "y": 78,
-          "r": 10,
+          "x": 50,
+          "y": 91,
+          "r": 9,
           "label": "bone",
           "word": "bone",
           "line": "Woof! Pup dropped his favorite white bone!"
         },
         {
           "id": "pup-nose",
-          "x": 42,
-          "y": 65,
-          "r": 8,
+          "x": 47,
+          "y": 81,
+          "r": 7,
           "label": "nose",
           "word": "nose",
           "line": "Sniff, sniff! Pup's pink nose is searching!"
@@ -84,8 +84,8 @@
       "hotspots": [
         {
           "id": "red-rose",
-          "x": 49,
-          "y": 60,
+          "x": 48,
+          "y": 84,
           "r": 9,
           "label": "rose",
           "word": "rose",
@@ -93,8 +93,8 @@
         },
         {
           "id": "brown-rope",
-          "x": 33,
-          "y": 68,
+          "x": 80,
+          "y": 87,
           "r": 10,
           "label": "rope",
           "word": "rope",
@@ -106,8 +106,8 @@
       "hotspots": [
         {
           "id": "wall-phone",
-          "x": 79,
-          "y": 25,
+          "x": 32,
+          "y": 24,
           "r": 10,
           "label": "phone",
           "word": "phone",
@@ -121,8 +121,8 @@
         "id": "s11-p18-tug-rope",
         "prompt": "Tap the rope 3 times to help Pup open the brown tube!",
         "promptZh": "点一点绳子 3 下，帮小狗拉开棕色纸筒！",
-        "targetX": 51,
-        "targetY": 75,
+        "targetX": 50,
+        "targetY": 79,
         "targetR": 13,
         "taps": 3,
         "actionLabel": "Tug!",
@@ -134,7 +134,7 @@
       "hotspots": [
         {
           "id": "found-flute",
-          "x": 48,
+          "x": 59,
           "y": 84,
           "r": 12,
           "label": "flute",
@@ -147,9 +147,9 @@
       "hotspots": [
         {
           "id": "music-notes",
-          "x": 60,
-          "y": 26,
-          "r": 10,
+          "x": 56,
+          "y": 27,
+          "r": 11,
           "label": "note",
           "word": "note",
           "line": "Sweet music notes dance through our cozy home!"
@@ -171,7 +171,7 @@
         "id": "s11-p23-give-cone",
         "prompt": "Bravo, Mia! Drag Mom's sweet reward over to Mia!",
         "promptZh": "演奏太棒啦！把妈妈带来的甜蜜奖励拖给 Mia！",
-        "targetX": 66,
+        "targetX": 78,
         "targetY": 56,
         "targetR": 14,
         "targetLabel": "Mia",
