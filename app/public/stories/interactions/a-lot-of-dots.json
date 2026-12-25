@@ -6,8 +6,8 @@
       "hotspots": [
         {
           "id": "yellow-wig",
-          "x": 29,
-          "y": 32,
+          "x": 38,
+          "y": 38,
           "r": 12,
           "label": "wig",
           "word": "wig",
@@ -15,8 +15,8 @@
         },
         {
           "id": "fig-easel",
-          "x": 60,
-          "y": 50,
+          "x": 59,
+          "y": 44,
           "r": 11,
           "label": "fig",
           "word": "fig",
@@ -28,18 +28,18 @@
       "hotspots": [
         {
           "id": "hat-cat",
-          "x": 29,
-          "y": 44,
-          "r": 12,
+          "x": 36,
+          "y": 40,
+          "r": 13,
           "label": "cat",
           "word": "cat",
           "line": "Meow! Look at my big sun hat!"
         },
         {
           "id": "color-pens",
-          "x": 38,
+          "x": 54,
           "y": 56,
-          "r": 9,
+          "r": 10,
           "label": "pen",
           "word": "pen",
           "line": "A cup full of bright pens!"
@@ -50,9 +50,9 @@
       "hotspots": [
         {
           "id": "flying-dots",
-          "x": 56,
-          "y": 36,
-          "r": 12,
+          "x": 51,
+          "y": 43,
+          "r": 13,
           "label": "dot",
           "word": "dot",
           "line": "Splat! Colorful paint dots fly!"
@@ -60,8 +60,8 @@
         {
           "id": "spotted-pup",
           "x": 76,
-          "y": 60,
-          "r": 11,
+          "y": 66,
+          "r": 12,
           "label": "pup",
           "word": "pup",
           "line": "Woof! Pup chased the red sock!"
@@ -72,8 +72,8 @@
       "hotspots": [
         {
           "id": "shared-pens",
-          "x": 28,
-          "y": 64,
+          "x": 50,
+          "y": 58,
           "r": 11,
           "label": "pen",
           "word": "pen",
@@ -110,7 +110,7 @@
         "id": "s3-p15-twig-rescue",
         "prompt": "Help Pup! Drag the twig up to pull the painting off the cab!",
         "promptZh": "把小树枝拖到车顶画纸旁，帮小狗够回画作！",
-        "targetX": 56,
+        "targetX": 44,
         "targetY": 24,
         "targetR": 13,
         "targetLabel": "Pull painting with twig",
@@ -144,9 +144,9 @@
       "hotspots": [
         {
           "id": "yellow-cab",
-          "x": 28,
-          "y": 58,
-          "r": 13,
+          "x": 27,
+          "y": 62,
+          "r": 14,
           "label": "cab",
           "word": "cab",
           "line": "A bright yellow taxi cab!"
@@ -157,8 +157,8 @@
       "hotspots": [
         {
           "id": "heavy-rocks",
-          "x": 32,
-          "y": 72,
+          "x": 47,
+          "y": 74,
           "r": 10,
           "label": "rock",
           "word": "rock",
@@ -166,8 +166,8 @@
         },
         {
           "id": "art-pad",
-          "x": 52,
-          "y": 68,
+          "x": 50,
+          "y": 60,
           "r": 11,
           "label": "pad",
           "word": "pad",
@@ -181,8 +181,8 @@
         "id": "s3-p20-pat-dots",
         "prompt": "Tap the painting 3 times to stamp fun colorful dots!",
         "promptZh": "点 3 下画纸，和大家一起印满彩色圆点！",
-        "targetX": 52,
-        "targetY": 72,
+        "targetX": 49,
+        "targetY": 74,
         "targetR": 14,
         "taps": 3,
         "actionLabel": "Pat Dots!",
@@ -194,9 +194,9 @@
       "hotspots": [
         {
           "id": "gold-cup",
-          "x": 59,
-          "y": 44,
-          "r": 11,
+          "x": 58,
+          "y": 24,
+          "r": 12,
           "label": "cup",
           "word": "cup",
           "line": "The gold prize cup full of figs!"
