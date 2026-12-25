@@ -6,8 +6,8 @@
       "hotspots": [
         {
           "id": "red-bike",
-          "x": 42,
-          "y": 68,
+          "x": 59,
+          "y": 74,
           "r": 12,
           "label": "bike",
           "word": "bike",
@@ -15,8 +15,8 @@
         },
         {
           "id": "tall-pine",
-          "x": 19,
-          "y": 44,
+          "x": 14,
+          "y": 34,
           "r": 13,
           "label": "pine",
           "word": "pine",
@@ -28,8 +28,8 @@
       "hotspots": [
         {
           "id": "white-gate",
-          "x": 24,
-          "y": 62,
+          "x": 27,
+          "y": 72,
           "r": 11,
           "label": "gate",
           "word": "gate",
@@ -41,8 +41,8 @@
       "hotspots": [
         {
           "id": "sweet-grapes",
-          "x": 42,
-          "y": 48,
+          "x": 48,
+          "y": 52,
           "r": 9,
           "label": "grape",
           "word": "grape",
@@ -77,8 +77,8 @@
       "hotspots": [
         {
           "id": "birthday-cake",
-          "x": 42,
-          "y": 64,
+          "x": 49,
+          "y": 70,
           "r": 13,
           "label": "cake",
           "word": "cake",
@@ -90,8 +90,8 @@
       "hotspots": [
         {
           "id": "flying-kite",
-          "x": 72,
-          "y": 24,
+          "x": 82,
+          "y": 15,
           "r": 11,
           "label": "kite",
           "word": "kite",
@@ -99,8 +99,8 @@
         },
         {
           "id": "lake-waves",
-          "x": 66,
-          "y": 68,
+          "x": 54,
+          "y": 58,
           "r": 11,
           "label": "wave",
           "word": "wave",
@@ -112,8 +112,8 @@
       "hotspots": [
         {
           "id": "stuck-kite",
-          "x": 43,
-          "y": 28,
+          "x": 44,
+          "y": 17,
           "r": 11,
           "label": "kite",
           "word": "kite",
@@ -127,8 +127,8 @@
         "id": "s10-p17-reach-kite",
         "prompt": "The kite string hangs high! Drag what helps Mia climb up safely!",
         "promptZh": "风筝线挂得好高！拖出能帮 Mia 安全够到风筝的道具！",
-        "targetX": 64,
-        "targetY": 64,
+        "targetX": 62,
+        "targetY": 56,
         "targetR": 15,
         "targetLabel": "pine tree",
         "successLine": "Clever! Mia can climb the yellow slide to reach the string!",
@@ -161,8 +161,8 @@
         "id": "s10-p18-pull-kite",
         "prompt": "Tap the kite 3 times to pull it free from the pine!",
         "promptZh": "点一点风筝 3 下，帮 Mia 把它轻轻拉下来！",
-        "targetX": 64,
-        "targetY": 22,
+        "targetX": 70,
+        "targetY": 16,
         "targetR": 13,
         "taps": 3,
         "actionLabel": "Pull!",
@@ -174,8 +174,8 @@
       "hotspots": [
         {
           "id": "cake-plate",
-          "x": 48,
-          "y": 60,
+          "x": 52,
+          "y": 69,
           "r": 11,
           "label": "plate",
           "word": "plate",
