@@ -6,8 +6,8 @@
       "hotspots": [
         {
           "id": "shed-lock",
-          "x": 38,
-          "y": 60,
+          "x": 50,
+          "y": 56,
           "r": 11,
           "label": "unlock",
           "word": "unlock",
@@ -19,9 +19,9 @@
       "hotspots": [
         {
           "id": "paper-lantern",
-          "x": 58,
-          "y": 52,
-          "r": 10,
+          "x": 59,
+          "y": 65,
+          "r": 11,
           "label": "lantern",
           "word": "lantern",
           "line": "Warm glowing paper lanterns for Star Island Parade!"
@@ -62,8 +62,8 @@
       "hotspots": [
         {
           "id": "silky-ribbon",
-          "x": 58,
-          "y": 54,
+          "x": 60,
+          "y": 55,
           "r": 11,
           "label": "ribbon",
           "word": "ribbon",
@@ -75,9 +75,9 @@
       "hotspots": [
         {
           "id": "colorful-balloons",
-          "x": 31,
-          "y": 28,
-          "r": 12,
+          "x": 51,
+          "y": 24,
+          "r": 13,
           "label": "balloon",
           "word": "balloon",
           "line": "Bounce, bounce! Playful Pup and cheerful Frog hold bright balloons!"
@@ -88,8 +88,8 @@
       "hotspots": [
         {
           "id": "tipped-arch",
-          "x": 37,
-          "y": 50,
+          "x": 33,
+          "y": 36,
           "r": 15,
           "label": "rebuild",
           "word": "rebuild",
@@ -103,8 +103,8 @@
         "id": "s20-p14-untie-ribbon",
         "prompt": "Tap the tangled ribbon 3 times to help Crab untie every knot!",
         "promptZh": "点一点打结的彩带 3 下，帮热心小螃蟹解开所有绳结！",
-        "targetX": 46,
-        "targetY": 64,
+        "targetX": 49,
+        "targetY": 80,
         "targetR": 14,
         "taps": 3,
         "actionLabel": "Untie!",
@@ -118,8 +118,8 @@
         "id": "s20-p17-repaint-rainbow",
         "prompt": "Time to repaint the float! Drag the bright sky arch back into place!",
         "promptZh": "一起来重新粉刷花车！把七彩拱门拖回花车上吧！",
-        "targetX": 54,
-        "targetY": 38,
+        "targetX": 50,
+        "targetY": 24,
         "targetR": 16,
         "targetLabel": "parade float",
         "successLine": "Splendid! Figgy and Rat repaint a dazzling rainbow float!",
@@ -150,8 +150,8 @@
       "hotspots": [
         {
           "id": "grand-gate",
-          "x": 45,
-          "y": 56,
+          "x": 60,
+          "y": 61,
           "r": 12,
           "label": "parade",
           "word": "parade",
@@ -164,7 +164,7 @@
         {
           "id": "giant-rainbow",
           "x": 50,
-          "y": 26,
+          "y": 18,
           "r": 16,
           "label": "rainbow",
           "word": "rainbow",
@@ -172,9 +172,9 @@
         },
         {
           "id": "all-friends",
-          "x": 84,
+          "x": 62,
           "y": 78,
-          "r": 13,
+          "r": 14,
           "label": "cheerful",
           "word": "cheerful",
           "line": "Helpful, playful, cheerful friends march together! Hooray!"
