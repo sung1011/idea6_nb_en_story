@@ -7,7 +7,7 @@
         {
           "id": "stone-castle",
           "x": 29,
-          "y": 32,
+          "y": 28,
           "r": 15,
           "label": "castle",
           "word": "castle",
@@ -15,7 +15,7 @@
         },
         {
           "id": "tall-cliff",
-          "x": 38,
+          "x": 42,
           "y": 66,
           "r": 13,
           "label": "cliff",
@@ -28,8 +28,8 @@
       "hotspots": [
         {
           "id": "wrapped-snack",
-          "x": 70,
-          "y": 56,
+          "x": 58,
+          "y": 66,
           "r": 11,
           "label": "wrap",
           "word": "wrap",
@@ -71,8 +71,8 @@
       "hotspots": [
         {
           "id": "neat-knot",
-          "x": 48,
-          "y": 64,
+          "x": 47,
+          "y": 71,
           "r": 10,
           "label": "knot",
           "word": "knot",
@@ -85,7 +85,7 @@
         {
           "id": "tangled-wreath",
           "x": 50,
-          "y": 70,
+          "y": 69,
           "r": 13,
           "label": "wreath",
           "word": "wreath",
@@ -99,8 +99,8 @@
         "id": "s19-p11-untie-knot",
         "prompt": "Tap gently 3 times to help Mia loosen the tight knot with her thumb!",
         "promptZh": "轻轻点 3 下，帮 Mia 用大拇指解开小羊身上的紧绳结！",
-        "targetX": 52,
-        "targetY": 62,
+        "targetX": 44,
+        "targetY": 64,
         "targetR": 13,
         "taps": 3,
         "actionLabel": "Loosen!",
@@ -115,7 +115,7 @@
         "prompt": "Now the wreath is free! Drag what Mia uses to brush the lamb's wool!",
         "promptZh": "花环解开啦！把 Mia 用来给小羊梳毛的小工具拖过来！",
         "targetX": 56,
-        "targetY": 58,
+        "targetY": 68,
         "targetR": 15,
         "targetLabel": "lamb",
         "successLine": "So soft! The little lamb loves Mia's gentle comb!",
@@ -146,8 +146,8 @@
       "hotspots": [
         {
           "id": "sweet-crumb",
-          "x": 47,
-          "y": 60,
+          "x": 46,
+          "y": 62,
           "r": 9,
           "label": "crumb",
           "word": "crumb",
@@ -159,8 +159,8 @@
       "hotspots": [
         {
           "id": "brass-knob",
-          "x": 76,
-          "y": 61,
+          "x": 68,
+          "y": 42,
           "r": 10,
           "label": "knob",
           "word": "knob",
@@ -172,9 +172,9 @@
       "hotspots": [
         {
           "id": "wooden-knight",
-          "x": 39,
-          "y": 64,
-          "r": 12,
+          "x": 75,
+          "y": 55,
+          "r": 14,
           "label": "knight",
           "word": "knight",
           "line": "Welcome! A smiling wooden knight greets everyone inside!"
