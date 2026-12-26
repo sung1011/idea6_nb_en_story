@@ -6,9 +6,9 @@
       "hotspots": [
         {
           "id": "clay-pot",
-          "x": 55,
-          "y": 63,
-          "r": 9,
+          "x": 51,
+          "y": 76,
+          "r": 10,
           "label": "jam",
           "word": "jam",
           "line": "Time to cook sweet red jam for Nan!"
@@ -16,8 +16,8 @@
         {
           "id": "berry-bowl",
           "x": 75,
-          "y": 63,
-          "r": 9,
+          "y": 78,
+          "r": 10,
           "label": "berries",
           "line": "Fresh red berries!"
         }
@@ -27,8 +27,8 @@
       "hotspots": [
         {
           "id": "chef-cap",
-          "x": 23,
-          "y": 52,
+          "x": 33,
+          "y": 50,
           "r": 11,
           "label": "cap",
           "word": "cap",
@@ -40,9 +40,9 @@
       "hotspots": [
         {
           "id": "ripping-bag",
-          "x": 55,
-          "y": 52,
-          "r": 11,
+          "x": 44,
+          "y": 45,
+          "r": 12,
           "label": "rip",
           "word": "rip",
           "line": "Oh no! Rip! The wet bag tears!"
@@ -53,18 +53,18 @@
       "hotspots": [
         {
           "id": "basket-trap",
-          "x": 51,
-          "y": 70,
-          "r": 11,
+          "x": 59,
+          "y": 68,
+          "r": 12,
           "label": "trap",
           "word": "trap",
           "line": "A soft woven basket trap!"
         },
         {
           "id": "kitchen-pup",
-          "x": 71,
-          "y": 71,
-          "r": 10,
+          "x": 82,
+          "y": 66,
+          "r": 11,
           "label": "Pup",
           "word": "pup",
           "line": "Woof! Don't worry, I can help!"
@@ -75,9 +75,9 @@
       "hotspots": [
         {
           "id": "hero-pup",
-          "x": 47,
-          "y": 62,
-          "r": 12,
+          "x": 49,
+          "y": 53,
+          "r": 13,
           "label": "pup",
           "word": "pup",
           "line": "Woof! Fresh berries for Mia!"
@@ -111,9 +111,9 @@
       "hotspots": [
         {
           "id": "tipping-bowls",
-          "x": 54,
-          "y": 70,
-          "r": 12,
+          "x": 52,
+          "y": 74,
+          "r": 13,
           "label": "tip",
           "word": "tip",
           "line": "Tip, tip the berries into the pot!"
@@ -126,8 +126,8 @@
         "id": "s6-p14-stir-beat",
         "prompt": "Tap the pot 3 times with Cap's beat!",
         "promptZh": "跟着小厨师的节拍点 3 下砂锅搅拌果酱！",
-        "targetX": 59,
-        "targetY": 76,
+        "targetX": 72,
+        "targetY": 69,
         "targetR": 13,
         "taps": 3,
         "actionLabel": "Tap Pot!",
@@ -139,8 +139,8 @@
       "hotspots": [
         {
           "id": "steam-jet",
-          "x": 31,
-          "y": 42,
+          "x": 33,
+          "y": 36,
           "r": 13,
           "label": "jet",
           "word": "jet",
@@ -154,8 +154,8 @@
         "id": "s6-p18-serve-jam",
         "prompt": "Time to dip! Drag the red jam to the table!",
         "promptZh": "开吃啦！把红果酱拖到餐桌中间尝一尝！",
-        "targetX": 47,
-        "targetY": 73,
+        "targetX": 51,
+        "targetY": 71,
         "targetR": 12,
         "targetLabel": "Serve red jam",
         "successLine": "Yum! Ben and Cap dip warm toast in the jam!",
@@ -188,18 +188,18 @@
       "hotspots": [
         {
           "id": "big-jug",
-          "x": 46,
-          "y": 69,
-          "r": 10,
+          "x": 47,
+          "y": 63,
+          "r": 11,
           "label": "jug",
           "word": "jug",
           "line": "Tip the big jug!"
         },
         {
           "id": "cool-sip",
-          "x": 65,
-          "y": 60,
-          "r": 9,
+          "x": 75,
+          "y": 58,
+          "r": 10,
           "label": "sip",
           "word": "sip",
           "line": "Sip, sip! Cool sweet juice!"
@@ -233,18 +233,18 @@
       "hotspots": [
         {
           "id": "glad-nan",
-          "x": 34,
-          "y": 58,
-          "r": 12,
+          "x": 35,
+          "y": 45,
+          "r": 13,
           "label": "glad",
           "word": "glad",
           "line": "Nan is so glad! Best jam ever!"
         },
         {
           "id": "porch-jam",
-          "x": 52,
-          "y": 67,
-          "r": 8,
+          "x": 48,
+          "y": 56,
+          "r": 9,
           "label": "jam",
           "word": "jam",
           "line": "Sweet red jam made with love!"
