@@ -326,12 +326,11 @@ class EngineConfig:
 
 
 class OrpheusEngine:
-    """Wraps Orpheus-3B (transformers bf16/fp16) + SNAC 24kHz + faster-whisper QA/alignment."""
+    """Wraps Orpheus-3B (transformers bf16/fp16) + SNAC 24kHz + GPU Whisper QA/alignment."""
 
     def __init__(self, cfg: EngineConfig, on_status: Any = None) -> None:
         import torch
         import transformers
-        from faster_whisper import WhisperModel
         from snac import SNAC
         from transformers import AutoModelForCausalLM, AutoTokenizer
 
@@ -360,29 +359,92 @@ class OrpheusEngine:
             **dtype_kw,
         ).to(self.device)
         self.model.eval()
+        # Silence transformers v5 warning: "Both max_new_tokens and max_length seem to have been set"
+        if getattr(self.model, "generation_config", None) is not None:
+            self.model.generation_config.max_length = None
 
         _notify(f"Loading SNAC 24kHz decoder `{SNAC_MODEL_ID}`...")
         self.snac = SNAC.from_pretrained(SNAC_MODEL_ID).to(self.device)
         self.snac.eval()
 
-        _notify(f"Loading Whisper QA/Alignment `{cfg.whisper_model}`...")
+        _notify(f"Loading Whisper QA/Alignment `{cfg.whisper_model}` on {self.device}...")
+        self._whisper_backend = "faster"
         self._whisper_device = self.device
+        self.whisper: Any = None
+        self.whisper_pt: Any = None
+        self._init_whisper()
+        _notify(f"All models ready! (Whisper backend={self._whisper_backend}/{self._whisper_device})")
+
+    def _init_whisper(self) -> None:
+        import ctypes
+
+        if self.device == "cuda":
+            has_cublas12 = False
+            try:
+                ctypes.CDLL("libcublas.so.12")
+                has_cublas12 = True
+            except OSError:
+                has_cublas12 = False
+            if not has_cublas12:
+                print("[INFO] libcublas.so.12 not present (CUDA 13 runtime); using native PyTorch CUDA Whisper directly.", flush=True)
+                self._switch_whisper_fallback()
+                return
+
+        from faster_whisper import WhisperModel
+
         compute_type = "float16" if self.device == "cuda" else "int8"
         try:
-            self.whisper = WhisperModel(cfg.whisper_model, device=self.device, compute_type=compute_type)
+            self.whisper = WhisperModel(self.cfg.whisper_model, device=self.device, compute_type=compute_type)
+            self._whisper_backend = "faster"
+            self._whisper_device = self.device
         except Exception as exc:
             if self.device == "cuda":
-                print(f"[WARN] Whisper CUDA init failed ({exc}); falling back to CPU int8...", flush=True)
-                self._whisper_device = "cpu"
-                self.whisper = WhisperModel(cfg.whisper_model, device="cpu", compute_type="int8")
+                print(f"[WARN] faster-whisper CUDA init failed ({exc}); trying PyTorch CUDA Whisper...", flush=True)
+                self._switch_whisper_fallback()
             else:
                 raise
-        _notify("All models ready!")
 
-    def synthesize_segment(self, text: str, voice: str, temp_delta: float = 0.0) -> Any:
+    def _switch_whisper_fallback(self) -> None:
+        import gc
+        import torch
+
+        self.whisper = None
+        gc.collect()
+        if torch.cuda.is_available():
+            torch.cuda.empty_cache()
+
+        # Prefer PyTorch-native openai-whisper on CUDA GPU (~40x faster than CPU, immune to libcublas.so.12 mismatch)
+        if self.device == "cuda":
+            try:
+                import whisper as pt_whisper
+
+                pt_name = "turbo" if self.cfg.whisper_model == "large-v3-turbo" else self.cfg.whisper_model
+                print(f"[INFO] Loading PyTorch CUDA Whisper `{pt_name}` (uses native PyTorch CUDA GPU)...", flush=True)
+                self.whisper_pt = pt_whisper.load_model(pt_name, device="cuda")
+                self._whisper_backend = "openai"
+                self._whisper_device = "cuda"
+                return
+            except Exception as pt_exc:
+                print(f"[WARN] PyTorch CUDA Whisper unavailable ({pt_exc}); falling back to CPU int8...", flush=True)
+
+        from faster_whisper import WhisperModel
+
+        self._whisper_backend = "faster"
+        self._whisper_device = "cpu"
+        self.whisper = WhisperModel(self.cfg.whisper_model, device="cpu", compute_type="int8")
+
+    def synthesize_segment_batch(
+        self,
+        text: str,
+        voice: str,
+        count: int = 1,
+        temp_delta: float = 0.0,
+    ) -> list[Any]:
+        """Generate `count` parallel audio takes in a single GPU forward pass (nearly same speed as 1 take)."""
         import numpy as np
         import torch
 
+        count = max(1, int(count))
         prompt = f"{voice}: {text}"
         input_ids = self.tokenizer(prompt, return_tensors="pt").input_ids
         start_tok = torch.tensor([[START_OF_HUMAN]], dtype=torch.int64)
@@ -390,40 +452,91 @@ class OrpheusEngine:
         full_ids = torch.cat([start_tok, input_ids, end_toks], dim=1).to(self.device)
         attn_mask = torch.ones_like(full_ids)
 
+        word_count = max(1, len(WORD_RE.findall(text)))
+        # Dynamic upper bound (~2x headroom for normal speech, prevents runaway gibberish from stalling a batch)
+        max_tokens = min(self.cfg.max_new_tokens, max(490, word_count * 70))
+
         temp = max(0.25, min(0.85, self.cfg.temperature + temp_delta))
         with torch.inference_mode():
             generated = self.model.generate(
                 input_ids=full_ids,
                 attention_mask=attn_mask,
-                max_new_tokens=self.cfg.max_new_tokens,
+                max_new_tokens=max_tokens,
                 do_sample=True,
                 temperature=temp,
                 top_p=self.cfg.top_p,
                 repetition_penalty=self.cfg.repetition_penalty,
                 eos_token_id=END_OF_SPEECH,
                 pad_token_id=PAD_TOKEN,
+                num_return_sequences=count,
                 use_cache=True,
             )
 
-        # Slice out only the newly generated portion after START_OF_SPEECH (128257)
-        new_tokens = generated[0, full_ids.shape[1] :]
-        sos_pos = (new_tokens == START_OF_SPEECH).nonzero(as_tuple=True)[0]
-        if len(sos_pos) > 0:
-            new_tokens = new_tokens[sos_pos[-1].item() + 1 :]
-        eos_pos = (new_tokens == END_OF_SPEECH).nonzero(as_tuple=True)[0]
-        if len(eos_pos) > 0:
-            new_tokens = new_tokens[: eos_pos[0].item()]
+        wavs: list[Any] = []
+        prompt_len = full_ids.shape[1]
+        for row_idx in range(generated.shape[0]):
+            new_tokens = generated[row_idx, prompt_len:]
+            sos_pos = (new_tokens == START_OF_SPEECH).nonzero(as_tuple=True)[0]
+            if len(sos_pos) > 0:
+                new_tokens = new_tokens[sos_pos[-1].item() + 1 :]
+            eos_pos = (new_tokens == END_OF_SPEECH).nonzero(as_tuple=True)[0]
+            if len(eos_pos) > 0:
+                new_tokens = new_tokens[: eos_pos[0].item()]
 
-        # Keep only valid SNAC audio tokens (>= 128266)
-        audio_tokens = [int(t) - AUDIO_TOKENS_START for t in new_tokens.tolist() if int(t) >= AUDIO_TOKENS_START]
-        usable = (len(audio_tokens) // 7) * 7
-        if usable < 7:
-            return np.zeros(0, dtype=np.float32)
+            audio_tokens = [int(t) - AUDIO_TOKENS_START for t in new_tokens.tolist() if int(t) >= AUDIO_TOKENS_START]
+            usable = (len(audio_tokens) // 7) * 7
+            if usable < 7:
+                wavs.append(np.zeros(0, dtype=np.float32))
+                continue
+            wav = decode_snac_frames(audio_tokens[:usable], self.snac, self.device)
+            wavs.append(np.zeros(0, dtype=np.float32) if wav is None else wav.astype(np.float32))
+        return wavs
 
-        wav = decode_snac_frames(audio_tokens[:usable], self.snac, self.device)
-        if wav is None:
-            return np.zeros(0, dtype=np.float32)
-        return wav.astype(np.float32)
+    def synthesize_segment(self, text: str, voice: str, temp_delta: float = 0.0) -> Any:
+        return self.synthesize_segment_batch(text, voice, count=1, temp_delta=temp_delta)[0]
+
+    def synthesize_page_batch(
+        self,
+        raw_en: str,
+        narrator_voice: str,
+        multi_voice: bool,
+        girl_voice: str,
+        boy_voice: str,
+        count: int = 1,
+        temp_delta: float = 0.0,
+    ) -> list[Any]:
+        import numpy as np
+
+        count = max(1, int(count))
+        if multi_voice:
+            turns = split_dialogue_segments(raw_en, narrator_voice, girl_voice, boy_voice)
+        else:
+            turns = [(narrator_voice, plain_en(raw_en))]
+
+        turn_batches: list[list[Any]] = []
+        for v, seg_text in turns:
+            if seg_text and seg_text[-1] not in ".!?":
+                seg_text = f"{seg_text}."
+            turn_batches.append(self.synthesize_segment_batch(seg_text, v, count=count, temp_delta=temp_delta))
+
+        pause_samples = int(SAMPLE_RATE * 0.12)
+        results: list[Any] = []
+        for k in range(count):
+            chunks: list[Any] = []
+            ok = True
+            for t_idx, batch_wavs in enumerate(turn_batches):
+                w = batch_wavs[k]
+                if len(w) == 0:
+                    ok = False
+                    break
+                chunks.append(w)
+                if t_idx < len(turn_batches) - 1:
+                    chunks.append(np.zeros(pause_samples, dtype=np.float32))
+            if not ok or not chunks:
+                results.append(np.zeros(0, dtype=np.float32))
+            else:
+                results.append(np.concatenate(chunks) if len(chunks) > 1 else chunks[0])
+        return results
 
     def synthesize_page(
         self,
@@ -434,33 +547,20 @@ class OrpheusEngine:
         boy_voice: str,
         temp_delta: float = 0.0,
     ) -> Any:
-        import numpy as np
-
-        if multi_voice:
-            turns = split_dialogue_segments(raw_en, narrator_voice, girl_voice, boy_voice)
-        else:
-            turns = [(narrator_voice, plain_en(raw_en))]
-
-        chunks: list[Any] = []
-        pause_samples = int(SAMPLE_RATE * 0.12)  # 120ms natural breath between dialogue turns
-        for idx, (v, seg_text) in enumerate(turns):
-            # Ensure terminal punctuation so Orpheus finishes cleanly without cutting the final word
-            if seg_text and seg_text[-1] not in ".!?":
-                seg_text = f"{seg_text}."
-            wav = self.synthesize_segment(seg_text, v, temp_delta=temp_delta)
-            if len(wav) == 0:
-                return np.zeros(0, dtype=np.float32)
-            chunks.append(wav)
-            if idx < len(turns) - 1:
-                chunks.append(np.zeros(pause_samples, dtype=np.float32))
-        return np.concatenate(chunks) if len(chunks) > 1 else chunks[0]
+        return self.synthesize_page_batch(
+            raw_en,
+            narrator_voice=narrator_voice,
+            multi_voice=multi_voice,
+            girl_voice=girl_voice,
+            boy_voice=boy_voice,
+            count=1,
+            temp_delta=temp_delta,
+        )[0]
 
     def transcribe_words(self, audio_path: Path) -> list[dict[str, Any]]:
-        from faster_whisper import WhisperModel
-
         audio_16k = load_audio_16k_mono(audio_path)
 
-        def _run() -> list[dict[str, Any]]:
+        def _run_faster() -> list[dict[str, Any]]:
             segments, _info = self.whisper.transcribe(
                 audio_16k,
                 language="en",
@@ -483,15 +583,39 @@ class OrpheusEngine:
                     )
             return words
 
+        def _run_openai() -> list[dict[str, Any]]:
+            res = self.whisper_pt.transcribe(
+                audio_16k,
+                language="en",
+                word_timestamps=True,
+                fp16=(self._whisper_device == "cuda"),
+                beam_size=5,
+                verbose=False,
+            )
+            words: list[dict[str, Any]] = []
+            for seg in res.get("segments") or []:
+                for w in seg.get("words") or []:
+                    words.append(
+                        {
+                            "word": str(w.get("word", "")),
+                            "start": float(w.get("start", 0.0)),
+                            "end": float(w.get("end", 0.0)),
+                            "prob": float(w.get("probability", 0.9) or 0.9),
+                        }
+                    )
+            return words
+
+        if self._whisper_backend == "openai":
+            return _run_openai()
+
         try:
-            return _run()
+            return _run_faster()
         except Exception as exc:
             err_low = str(exc).lower()
             if self._whisper_device == "cuda" and any(k in err_low for k in ("cudnn", "cublas", "cuda", "libcudnn", "libcublas")):
-                print(f"[WARN] Whisper CUDA runtime error ({exc}); switching Whisper to CPU int8...", flush=True)
-                self._whisper_device = "cpu"
-                self.whisper = WhisperModel(self.cfg.whisper_model, device="cpu", compute_type="int8")
-                return _run()
+                print(f"[WARN] faster-whisper CUDA error ({exc}); switching to PyTorch CUDA Whisper...", flush=True)
+                self._switch_whisper_fallback()
+                return _run_openai() if self._whisper_backend == "openai" else _run_faster()
             raise
 
 
@@ -780,57 +904,64 @@ def generate_story(
 
             t0 = time.monotonic()
             total_budget = max(max_attempts, candidates)
-            for attempt in range(total_budget):
+            attempts_used = 0
+            round_idx = 0
+            deltas = (0.0, -0.04, 0.04, -0.08)
+            while attempts_used < total_budget and valid_takes < candidates:
+                needed = min(total_budget - attempts_used, candidates - valid_takes)
                 if tracker is not None:
                     tracker.emit(
                         "generating",
-                        f"合成候选 {attempt + 1}/{total_budget}（已合格 {valid_takes}/{candidates}）...",
+                        f"GPU 并行合成 {needed} 条候选（已合格 {valid_takes}/{candidates}）...",
                     )
-                # Subtle temperature variation across Best-of-N takes for prosodic diversity
-                deltas = (0.0, -0.04, 0.04, -0.08, 0.06, -0.10)
-                delta = deltas[attempt % len(deltas)]
-                wav = engine.synthesize_page(
+                delta = deltas[round_idx % len(deltas)]
+                round_idx += 1
+                wav_batch = engine.synthesize_page_batch(
                     raw_en,
                     narrator_voice=voice,
                     multi_voice=multi_voice,
                     girl_voice=girl_voice,
                     boy_voice=boy_voice,
+                    count=needed,
                     temp_delta=delta,
                 )
-                if len(wav) < SAMPLE_RATE * 0.25:
-                    continue
+                for wav in wav_batch:
+                    attempt = attempts_used
+                    attempts_used += 1
+                    if len(wav) < SAMPLE_RATE * 0.25:
+                        continue
 
-                raw_wav_path = tmp_dir / f"{pid}_a{attempt}.wav"
-                cand_mp3_path = tmp_dir / f"{pid}_a{attempt}.mp3"
-                sf.write(str(raw_wav_path), wav, SAMPLE_RATE)
-                dur_ms = master_to_mp3(raw_wav_path, cand_mp3_path, tempo=tempo, bitrate=bitrate)
+                    raw_wav_path = tmp_dir / f"{pid}_a{attempt}.wav"
+                    cand_mp3_path = tmp_dir / f"{pid}_a{attempt}.mp3"
+                    sf.write(str(raw_wav_path), wav, SAMPLE_RATE)
+                    dur_ms = master_to_mp3(raw_wav_path, cand_mp3_path, tempo=tempo, bitrate=bitrate)
 
-                # Reject runaway gibberish loops
-                word_cnt = max(1, len(target_tokens))
-                if dur_ms > max(9000, word_cnt * 1350):
-                    comp, f1, wpm = (0.10, 0.15, 0.0)
-                    asr_words = []
-                else:
-                    asr_words = engine.transcribe_words(cand_mp3_path)
-                    comp, f1, wpm = score_candidate_naturalness(target_tokens, asr_words, dur_ms)
+                    # Reject runaway gibberish loops
+                    word_cnt = max(1, len(target_tokens))
+                    if dur_ms > max(9000, word_cnt * 1350):
+                        comp, f1, wpm = (0.10, 0.15, 0.0)
+                        asr_words = []
+                    else:
+                        asr_words = engine.transcribe_words(cand_mp3_path)
+                        comp, f1, wpm = score_candidate_naturalness(target_tokens, asr_words, dur_ms)
 
-                if comp > best_comp:
-                    best_comp = comp
-                    best_f1 = f1
-                    best_wpm = wpm
-                    best_mp3 = cand_mp3_path
-                    best_words = asr_words
-                    best_dur = dur_ms
+                    if comp > best_comp:
+                        best_comp = comp
+                        best_f1 = f1
+                        best_wpm = wpm
+                        best_mp3 = cand_mp3_path
+                        best_words = asr_words
+                        best_dur = dur_ms
 
-                if f1 >= min_qa:
-                    valid_takes += 1
-                if tracker is not None:
-                    tracker.emit(
-                        "generating",
-                        f"候选 {attempt + 1}/{total_budget} 完成 (f1={f1:.2f}, nat={comp:.2f} · 合格 {valid_takes}/{candidates})",
-                    )
-                if valid_takes >= candidates:
-                    break
+                    if f1 >= min_qa:
+                        valid_takes += 1
+                    if tracker is not None:
+                        tracker.emit(
+                            "generating",
+                            f"质检候选 {attempts_used}/{total_budget} (f1={f1:.2f}, nat={comp:.2f} · 合格 {valid_takes}/{candidates})",
+                        )
+                    if valid_takes >= candidates:
+                        break
 
             if best_mp3 is None or not best_mp3.exists():
                 raise RuntimeError(f"Failed to synthesize {slug} {pid} after {total_budget} attempts")
@@ -883,11 +1014,12 @@ def generate_story(
     return stats
 
 
-def package_audio_bundle(slugs: list[str], bundle_path: Path) -> None:
-    """Create a clean tar.gz containing only pNN-en.mp3 + timings.json for the generated stories."""
+def package_audio_bundle(slugs: list[str], bundle_path: Path, quiet: bool = False) -> None:
+    """Create a clean tar.gz atomically containing only pNN-en.mp3 + timings.json for the generated stories."""
     bundle_path.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path = bundle_path.with_name(bundle_path.name + ".tmp")
     count = 0
-    with tarfile.open(bundle_path, "w:gz") as tar:
+    with tarfile.open(tmp_path, "w:gz") as tar:
         for slug in slugs:
             story_audio = AUDIO_DIR / slug
             if not story_audio.exists():
@@ -897,8 +1029,10 @@ def package_audio_bundle(slugs: list[str], bundle_path: Path) -> None:
                     arcname = f"app/public/audio/{slug}/{f.name}"
                     tar.add(f, arcname=arcname)
                     count += 1
+    tmp_path.replace(bundle_path)
     size_mb = bundle_path.stat().st_size / (1024 * 1024)
-    print(f"\nPackaged {count} files -> {bundle_path} ({size_mb:.1f} MB)", flush=True)
+    if not quiet:
+        print(f"\nPackaged {count} files -> {bundle_path} ({size_mb:.1f} MB)", flush=True)
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
@@ -910,7 +1044,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p.add_argument("--girl-voice", type=str, default="jess", choices=BUILTIN_VOICES, help="Female character dialogue voice")
     p.add_argument("--boy-voice", type=str, default="leo", choices=BUILTIN_VOICES, help="Male character dialogue voice")
     p.add_argument("--model", type=str, default=DEFAULT_MODEL_ID, help="HuggingFace Orpheus-3B model ID")
-    p.add_argument("--whisper-model", type=str, default="large-v3", help="faster-whisper model for QA & alignment (default large-v3)")
+    p.add_argument("--whisper-model", type=str, default="large-v3", help="Whisper model for QA & alignment (default large-v3)")
     p.add_argument("--temperature", type=float, default=0.64, help="Orpheus sampling temperature (0.62-0.66 most expressive)")
     p.add_argument("--top-p", type=float, default=0.95, help="Orpheus top-p")
     p.add_argument("--repetition-penalty", type=float, default=1.10, help="Orpheus repetition penalty")
@@ -977,6 +1111,9 @@ def main(argv: list[str] | None = None) -> int:
             f"✓ [{idx}/{len(slugs)}] {slug} 完成 (生成 {st['generated']} / 跳过 {st['skipped']} / 总进度 {tracker.done_pages}/{total_pages}{eta_txt})",
             flush=True,
         )
+        if args.package and idx % 5 == 0 and idx < len(slugs):
+            package_audio_bundle(slugs[:idx], Path(args.package), quiet=True)
+            print(f"  💾 已自动阶段备份前 {idx} 册 -> {args.package}", flush=True)
 
     total_gen = sum(s["generated"] for s in all_stats)
     total_skip = sum(s["skipped"] for s in all_stats)
