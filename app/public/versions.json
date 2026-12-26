@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.6.167",
+    "date": "2026-12-26",
+    "summary": "Streamlined Star Word Island Home: removed redundant Continue Reading and Memory Curve banners above the map, added a compact Memory Curve Quiz chip with due badge to the top header bar, and integrated dynamic continue-page prompts directly into the map preview card."
+  },
+  {
     "version": "0.6.166",
     "date": "2026-12-26",
     "summary": "Added Spaced-Repetition Memory Curve Quiz & 3-State Progressive Word Card Atlas (442 hand-painted cards): answer correctly across forgetting-curve intervals (listen-picture -> listen-word -> phonics spelling) to grow Copper/Silver Sprouts into shimmering Gold & Star Diamond cards, with 3D flip phonics/example cards and a Parent Settings memory pace toggle (Standard vs Fast)."

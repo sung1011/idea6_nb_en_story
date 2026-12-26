@@ -162,34 +162,6 @@ const seasonCounts = computed(() => {
   return { all: allStories.value.length, s1, s2, s3 }
 })
 
-/** Hero Continue Reading target (last-read story & exact saved page, or Story 1 for first-timers). */
-const continueStory = computed(() => {
-  const list = allStories.value
-  if (!list.length) return null
-  return list.find((item) => item.id === props.currentStoryId) ?? list[0] ?? null
-})
-
-const continueCtaLabel = computed(() => {
-  const s = continueStory.value
-  if (!s) return 'Start Reading · 开始阅读'
-  if (s.completed) return 'Read Again · 再读一遍'
-  if (s.storedPage > 1 || s.maxPage > 1) {
-    const pg = Math.max(1, s.storedPage)
-    return `Continue · 继续第 ${pg} 页`
-  }
-  return 'Start Reading · 开始阅读'
-})
-
-const continueProgressLabel = computed(() => {
-  const s = continueStory.value
-  if (!s) return ''
-  if (s.completed) return '★ Completed · 已读完'
-  if (s.storedPage > 1 || s.maxPage > 1) {
-    return `Page ${Math.max(1, s.storedPage)} / ${s.pageCount}`
-  }
-  return `${s.pageCount} pages · 新冒险`
-})
-
 /** Landmarks pinned onto the currently selected 2.5D Blender diorama (Island 1 or Island 2). */
 const visibleLandmarks = computed(() =>
   allStories.value.filter(
@@ -215,6 +187,16 @@ const focusedStory = computed(() => {
     list[0] ??
     null
   )
+})
+
+const focusedCtaLabel = computed(() => {
+  const s = focusedStory.value
+  if (!s) return 'Open Storybook · 开始阅读'
+  if (s.completed) return 'Read Again · 再读一遍'
+  if (s.storedPage > 1 || s.maxPage > 1) {
+    return `Continue · 继续第 ${Math.max(1, s.storedPage)} 页`
+  }
+  return 'Open Storybook · 开始阅读'
 })
 
 /** Subtle SVG trail shimmer connecting landmarks on the active diorama. */
@@ -360,6 +342,20 @@ onMounted(async () => {
       <div class="home-actions">
         <button
           type="button"
+          class="top-chip quiz-chip tap"
+          aria-label="Memory Curve Quiz"
+          title="Memory Curve Quiz · 记忆曲线挑战"
+          @click="emit('openQuiz')"
+        >
+          <span class="chip-emoji" aria-hidden="true">🧠</span>
+          <span class="chip-label">测验</span>
+          <span v-if="atlasSummary.due > 0" class="due-badge" :aria-label="`${atlasSummary.due} words due`">
+            {{ atlasSummary.due }}
+          </span>
+        </button>
+
+        <button
+          type="button"
           class="top-chip atlas-chip tap"
           aria-label="Word Card Atlas"
           title="Word Card Atlas · 单词卡图鉴"
@@ -367,9 +363,6 @@ onMounted(async () => {
         >
           <span class="chip-emoji" aria-hidden="true">📖</span>
           <span class="chip-label">图鉴</span>
-          <span v-if="atlasSummary.due > 0" class="due-badge" :aria-label="`${atlasSummary.due} words due`">
-            {{ atlasSummary.due }}
-          </span>
         </button>
 
         <button
@@ -401,82 +394,6 @@ onMounted(async () => {
         <AppSettings @review-weak="emit('reviewWeak')" @open-quiz="emit('openQuiz')" />
       </div>
     </header>
-
-    <!-- Continue Reading Hero Card -->
-    <div v-if="continueStory" class="continue-banner">
-      <div class="continue-left">
-        <div class="continue-thumb">
-          <img
-            v-if="continueStory.coverThumb"
-            :src="continueStory.coverThumb"
-            :alt="continueStory.title"
-          />
-          <span class="continue-num">#{{ continueStory.index }}</span>
-        </div>
-        <div class="continue-meta">
-          <span class="continue-kicker">
-            {{ continueStory.maxPage > 1 || continueStory.completed ? 'CONTINUE READING · 继续阅读' : 'NEXT ADVENTURE · 开启绘本之旅' }}
-          </span>
-          <div class="continue-title-row">
-            <strong class="continue-title">{{ continueStory.title }}</strong>
-            <span v-if="continueStory.titleZh" class="continue-zh">{{ continueStory.titleZh }}</span>
-          </div>
-          <div class="continue-pills">
-            <span class="stat-pill" :class="{ done: continueStory.completed }">{{ continueProgressLabel }}</span>
-            <span class="stat-pill stars">★ {{ continueStory.starsEarned }} / {{ continueStory.starsMax }}</span>
-          </div>
-        </div>
-      </div>
-
-      <button
-        type="button"
-        class="continue-cta tap"
-        @click="openFromShelf(continueStory.id)"
-      >
-        <span class="play-tri" aria-hidden="true">{{ continueStory.completed ? '↻' : '▶' }}</span>
-        <span>{{ continueCtaLabel }}</span>
-      </button>
-    </div>
-
-    <!-- Memory Curve Quiz & Word Card Atlas Callout -->
-    <div class="memory-banner">
-      <div class="memory-left">
-        <span class="memory-icon" aria-hidden="true">🧠</span>
-        <div class="memory-copy">
-          <div class="memory-title-row">
-            <strong class="memory-title">Memory Curve Quiz · 记忆曲线挑战</strong>
-            <span v-if="atlasSummary.due > 0" class="memory-due-pill">
-              🔔 {{ atlasSummary.due }} 待复习
-            </span>
-          </div>
-          <p class="memory-sub">
-            <template v-if="atlasSummary.gold > 0 || atlasSummary.growing > 0">
-              ⭐ 已解锁 <strong>{{ atlasSummary.gold }}</strong> 张金卡 · 🌱 成长中 <strong>{{ atlasSummary.growing }}</strong> 张
-              <template v-if="atlasSummary.needsWater > 0"> · 💧 {{ atlasSummary.needsWater }} 需浇水</template>
-            </template>
-            <template v-else>
-              按遗忘曲线闯关答对，点亮 442 张手绘单词卡典藏图鉴！
-            </template>
-          </p>
-        </div>
-      </div>
-      <div class="memory-actions">
-        <button
-          type="button"
-          class="memory-atlas-btn tap"
-          @click="emit('openAtlas')"
-        >
-          📖 单词卡图鉴
-        </button>
-        <button
-          type="button"
-          class="memory-quiz-btn tap"
-          @click="emit('openQuiz')"
-        >
-          {{ atlasSummary.due > 0 ? `复习 ${atlasSummary.due} 词 →` : '开始挑战 →' }}
-        </button>
-      </div>
-    </div>
 
     <!-- Dual-Island Switcher & Day/Sunset Lighting Controls -->
     <div class="island-toolbar">
@@ -617,7 +534,7 @@ onMounted(async () => {
               class="read-btn"
               @click="emit('selectStory', focusedStory.id)"
             >
-              <span>Open Storybook · 开始阅读</span>
+              <span>{{ focusedCtaLabel }}</span>
             </button>
             <button
               v-if="focusedStory.hasTrophy"
@@ -776,10 +693,16 @@ h1 {
   transition: transform 90ms ease, box-shadow 90ms ease, filter 120ms ease;
 }
 
-.top-chip.atlas-chip {
+.top-chip.quiz-chip {
   position: relative;
   background: linear-gradient(180deg, #e8fbf6 0%, #9ce0ce 100%);
   color: #164f45;
+}
+
+.top-chip.atlas-chip {
+  position: relative;
+  background: linear-gradient(180deg, #fffdf5 0%, #f3e2be 100%);
+  color: #5b3e18;
 }
 
 .due-badge {
@@ -855,263 +778,6 @@ h1 {
   color: #ffe89e;
   filter: drop-shadow(0 1px 0 rgba(120, 36, 12, 0.35));
   flex-shrink: 0;
-}
-
-/* ---------- Continue Reading Hero Card ---------- */
-.continue-banner {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-  padding: 12px 16px;
-  margin-bottom: 12px;
-  border-radius: 24px;
-  border: 2.5px solid var(--outline);
-  background: linear-gradient(135deg, #fffefb 0%, #fbf0da 65%, #f5e6c8 100%);
-  box-shadow:
-    inset 0 2px 0 rgba(255, 255, 255, 0.9),
-    0 5px 0 rgba(43, 60, 56, 0.22);
-}
-
-/* ---------- Memory Curve Quiz & Word Card Atlas Banner ---------- */
-.memory-banner {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 11px 16px;
-  margin-bottom: 14px;
-  border-radius: 22px;
-  border: 2.5px solid var(--outline);
-  background: linear-gradient(135deg, #f3fcf9 0%, #e5f5ee 58%, #fbf2d8 100%);
-  box-shadow:
-    inset 0 2px 0 rgba(255, 255, 255, 0.85),
-    0 4px 0 rgba(43, 60, 56, 0.18);
-}
-
-.memory-left {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  min-width: 0;
-  flex: 1 1 300px;
-}
-
-.memory-icon {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  flex-shrink: 0;
-  border-radius: 14px;
-  border: 2px solid var(--outline);
-  background: linear-gradient(180deg, #fff9de 0%, #f7d97b 100%);
-  font-size: 1.35rem;
-  box-shadow: 0 2px 0 var(--outline);
-}
-
-.memory-copy {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  min-width: 0;
-}
-
-.memory-title-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 7px;
-}
-
-.memory-title {
-  font-size: 0.98rem;
-  font-weight: 900;
-  color: var(--ink);
-  line-height: 1.2;
-}
-
-.memory-due-pill {
-  padding: 2px 9px;
-  border-radius: 999px;
-  border: 1.5px solid #c9472a;
-  background: #fde1d7;
-  color: #a1341a;
-  font-size: 0.74rem;
-  font-weight: 800;
-}
-
-.memory-sub {
-  margin: 0;
-  font-size: 0.83rem;
-  font-weight: 600;
-  color: var(--muted);
-  line-height: 1.35;
-}
-
-.memory-sub strong {
-  color: var(--ink);
-  font-weight: 900;
-}
-
-.memory-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-}
-
-.memory-atlas-btn,
-.memory-quiz-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  min-height: 42px;
-  padding: 0 15px;
-  border-radius: 999px;
-  border: 2.5px solid var(--outline);
-  font: inherit;
-  font-size: 0.88rem;
-  font-weight: 800;
-  cursor: pointer;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.5),
-    0 3px 0 var(--outline);
-}
-
-.memory-atlas-btn {
-  background: linear-gradient(180deg, #fffdf4 0%, #f5e6c3 100%);
-  color: var(--ink);
-}
-
-.memory-quiz-btn {
-  background: linear-gradient(180deg, #43b5a0 0%, #2b8e7b 100%);
-  color: #fff;
-  text-shadow: 0 1px 0 rgba(16, 62, 54, 0.35);
-}
-
-.memory-atlas-btn:active,
-.memory-quiz-btn:active {
-  transform: translateY(2px);
-  box-shadow: 0 1px 0 var(--outline);
-}
-
-.continue-left {
-  display: flex;
-  align-items: center;
-  gap: 13px;
-  min-width: 0;
-  flex: 1 1 320px;
-}
-
-.continue-thumb {
-  position: relative;
-  width: 96px;
-  aspect-ratio: 16 / 10;
-  flex-shrink: 0;
-  border-radius: 14px;
-  overflow: hidden;
-  border: 2px solid var(--outline);
-  background: var(--sand);
-}
-
-.continue-thumb img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.continue-num {
-  position: absolute;
-  top: 4px;
-  left: 5px;
-  padding: 1px 6px;
-  border-radius: 999px;
-  background: rgba(43, 60, 56, 0.85);
-  color: #fffdf5;
-  font-size: 0.66rem;
-  font-weight: 800;
-}
-
-.continue-meta {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  min-width: 0;
-}
-
-.continue-kicker {
-  font-size: 0.68rem;
-  font-weight: 800;
-  letter-spacing: 0.05em;
-  color: var(--teal-dark);
-}
-
-.continue-title-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 6px;
-}
-
-.continue-title {
-  font-size: 1.08rem;
-  font-weight: 800;
-  color: var(--ink);
-  line-height: 1.2;
-}
-
-.continue-zh {
-  font-size: 0.86rem;
-  font-weight: 700;
-  color: var(--muted);
-}
-
-.continue-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-
-.continue-cta {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-height: 46px;
-  padding: 0 20px;
-  border-radius: 17px;
-  border: 2.5px solid var(--outline);
-  background: linear-gradient(180deg, #ff8869 0%, #df6245 100%);
-  color: #fff;
-  font: inherit;
-  font-size: 0.96rem;
-  font-weight: 800;
-  text-shadow: 0 1px 0 rgba(120, 32, 12, 0.35);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.45),
-    0 4px 0 var(--outline);
-  cursor: pointer;
-  transition: transform 90ms ease, box-shadow 90ms ease, filter 120ms ease;
-}
-
-.continue-cta:hover {
-  filter: brightness(1.04);
-}
-
-.continue-cta:active {
-  transform: translateY(2px);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.45),
-    0 1px 0 var(--outline);
-}
-
-.play-tri {
-  font-size: 0.9rem;
 }
 
 /* ---------- Dual-Island Switcher Toolbar ---------- */
@@ -1731,10 +1397,6 @@ h1 {
 
   .top-chip .chip-label {
     display: none;
-  }
-
-  .continue-cta {
-    width: 100%;
   }
 
   .tab-badge {

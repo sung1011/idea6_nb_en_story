@@ -241,7 +241,10 @@ def main() -> int:
 
             # 10. Spaced-Repetition Memory Curve Quiz + 3-State Progressive Word Card Atlas + Pace Toggle
             page.goto(BASE, wait_until="networkidle")
+            page.wait_for_selector("button[aria-label='Memory Curve Quiz']", timeout=5000)
             page.wait_for_selector("button[aria-label='Word Card Atlas']", timeout=5000)
+            assert page.locator(".continue-banner").count() == 0, "Continue banner should be removed"
+            assert page.locator(".memory-banner").count() == 0, "Memory banner should be removed"
             # Toggle Memory curve pace in Settings
             page.locator("button[aria-label='Settings']").click()
             page.wait_for_selector("button[aria-label='Memory curve pace']", timeout=3000)
