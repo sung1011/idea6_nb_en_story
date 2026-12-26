@@ -1,0 +1,737 @@
+#!/usr/bin/env python3
+"""High-naturalness Orpheus-3B-TTS batch generator for Star Word Island (Google Colab GPU).
+
+Zero reference audio required — uses Orpheus-3B built-in studio voices:
+  Female: tara (warmest storyteller), leah (gentle), jess (bright/lively), mia, zoe
+  Male:   leo (warm), dan, zac
+
+Features:
+  - Pure HuggingFace `transformers` (bf16 + SDPA) + `snac` 24kHz decoder (avoids vLLM CUDA bugs & word-skipping)
+  - Optional multi-character dialogue casting (`--multi-voice`: narrator + character voices)
+  - Automatic Whisper (`faster-whisper` large-v3-turbo) anti-hallucination QA with auto-retry (up to N attempts)
+  - Exact token-index word alignment writing 100%-compatible `timings.json` for karaoke follow-along
+  - Broadcast ffmpeg mastering (EBU R128 loudness norm, gentle fade, clean 64kbps 24kHz mono MP3)
+  - Safe `--resume` checkpointing & optional tarball packaging (`--package`)
+
+Usage examples (in Google Colab GPU):
+  # 1. Audition Story 1 only (~45s on A100/L4):
+  python3 app/scripts/genOrpheusAudio.py --stories flag-in-the-fog --voice tara
+
+  # 2. Full 30 stories (718 pages) with multi-character voices + resume + bundle export:
+  python3 app/scripts/genOrpheusAudio.py --all --voice tara --multi-voice --resume \\
+      --package /content/orpheus_audio_bundle.tar.gz
+"""
+
+from __future__ import annotations
+
+import argparse
+import difflib
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tarfile
+import tempfile
+import time
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Any
+
+# --- Paths & Constants ---
+APP_ROOT = Path(__file__).resolve().parent.parent
+PUBLIC_DIR = APP_ROOT / "public"
+STORIES_DIR = PUBLIC_DIR / "stories"
+AUDIO_DIR = PUBLIC_DIR / "audio"
+
+DEFAULT_MODEL_ID = "unsloth/orpheus-3b-0.1-ft"  # Public Apache-2.0 mirror of canopylabs/orpheus-3b-0.1-ft
+SNAC_MODEL_ID = "hubertsiuzdak/snac_24khz"
+SAMPLE_RATE = 24000
+
+# Official Orpheus-3B special token IDs
+START_OF_SPEECH = 128257
+END_OF_SPEECH = 128258
+START_OF_HUMAN = 128259
+END_OF_HUMAN = 128260
+PAD_TOKEN = 128263
+END_OF_TEXT = 128009
+AUDIO_TOKENS_START = 128266
+SNAC_CODEBOOK_SIZE = 4096
+
+BUILTIN_VOICES = ("tara", "leah", "jess", "leo", "dan", "mia", "zac", "zoe")
+WORD_RE = re.compile(r"[A-Za-z0-9']+")
+QUOTE_SPLIT_RE = re.compile(r'(["“][^"”]+["”])')
+
+# Character speaker routing for --multi-voice mode (all zero-reference built-in voices)
+FEMALE_SPEAKERS = ("mia", "mom", "nan", "lily", "nurse", "olive", "chef", "figgy", "leopard", "hen", "chick")
+MALE_SPEAKERS = ("ben", "dad", "pip", "captain", "milo", "otto", "jay", "coach", "crab", "frog", "fox", "cap", "rat", "momo", "sammy", "bramble")
+
+
+def plain_en(text: str) -> str:
+    """Strip markdown bold markers and normalize smart punctuation for clean TTS synthesis."""
+    s = re.sub(r"\*\*([^*]+)\*\*", r"\1", str(text or ""))
+    s = s.replace("\u201c", '"').replace("\u201d", '"').replace("\u2018", "'").replace("\u2019", "'")
+    s = s.replace("\u2014", ", ").replace("--", ", ")
+    s = re.sub(r"\s+", " ", s).strip()
+    return s
+
+
+def norm_word(w: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", w.lower())
+
+
+def tokenize_story_en(text: str) -> list[str]:
+    """Match exact token extraction used by the Vue StoryReader word highlighter."""
+    cleaned = re.sub(r"\*\*([^*]+)\*\*", r"\1", str(text or ""))
+    return WORD_RE.findall(cleaned)
+
+
+def split_dialogue_segments(
+    text: str,
+    narrator_voice: str = "tara",
+    girl_voice: str = "jess",
+    boy_voice: str = "leo",
+) -> list[tuple[str, str]]:
+    """Split a story page into (voice, segment_text) turns for optional multi-character playback.
+
+    If a page has no quoted dialogue or very short turns (<2 words), keeps it as one fluent narrator clip
+    to preserve natural rhythm.
+    """
+    clean = plain_en(text)
+    if '"' not in clean:
+        return [(narrator_voice, clean)]
+
+    parts = [p.strip() for p in QUOTE_SPLIT_RE.split(clean) if p and p.strip()]
+    if len(parts) <= 1:
+        return [(narrator_voice, clean)]
+
+    def infer_speaker_voice(ctx: str) -> str:
+        low = ctx.lower()
+        for name in MALE_SPEAKERS:
+            if re.search(rf"\b{name}\b", low):
+                return boy_voice
+        for name in FEMALE_SPEAKERS:
+            if re.search(rf"\b{name}\b", low):
+                return girl_voice
+        return girl_voice
+
+    segments: list[tuple[str, str]] = []
+    for idx, part in enumerate(parts):
+        if part.startswith('"') and part.endswith('"'):
+            inner = part.strip('"').strip()
+            if not inner:
+                continue
+            # Look at immediate following or preceding narration for speaker attribution ("says Ben", "Mia asks")
+            context = ""
+            if idx + 1 < len(parts):
+                context += " " + parts[idx + 1]
+            if idx - 1 >= 0:
+                context += " " + parts[idx - 1]
+            voice = infer_speaker_voice(context)
+            segments.append((voice, inner))
+        else:
+            segments.append((narrator_voice, part))
+
+    # Merge adjacent segments that share the same voice
+    merged: list[tuple[str, str]] = []
+    for v, seg in segments:
+        if merged and merged[-1][0] == v:
+            merged[-1] = (v, f"{merged[-1][1]} {seg}")
+        else:
+            merged.append((v, seg))
+    return merged or [(narrator_voice, clean)]
+
+
+def compute_word_match_score(target_tokens: list[str], asr_words: list[dict[str, Any]]) -> float:
+    """Compute normalized word-level recall/similarity between expected story words and Whisper ASR."""
+    ref = [norm_word(t) for t in target_tokens if norm_word(t)]
+    hyp = [norm_word(w["word"]) for w in asr_words if norm_word(w["word"])]
+    if not ref:
+        return 1.0
+    if not hyp:
+        return 0.0
+    sm = difflib.SequenceMatcher(None, ref, hyp)
+    matched = sum(block.size for block in sm.get_matching_blocks())
+    # Penalize severe hallucinated extra words as well as skipped words
+    precision = matched / max(1, len(hyp))
+    recall = matched / max(1, len(ref))
+    if precision + recall == 0:
+        return 0.0
+    return (2 * precision * recall) / (precision + recall)
+
+
+def align_whisper_words_to_cues(
+    target_tokens: list[str],
+    asr_words: list[dict[str, Any]],
+    duration_ms: int,
+) -> list[list[int]]:
+    """Map Whisper word-level timestamps onto exact StoryReader token indices [[startMs, endMs, idx], ...]."""
+    n = len(target_tokens)
+    if n == 0:
+        return []
+
+    ref = [norm_word(t) for t in target_tokens]
+    hyp_clean: list[tuple[str, int, int]] = []
+    for w in asr_words:
+        nw = norm_word(w.get("word", ""))
+        if not nw:
+            continue
+        s_ms = max(0, int(round(float(w.get("start", 0.0)) * 1000)))
+        e_ms = max(s_ms + 40, int(round(float(w.get("end", 0.0)) * 1000)))
+        hyp_clean.append((nw, s_ms, e_ms))
+
+    if not hyp_clean:
+        # Uniform fallback if ASR returned empty
+        step = max(80, duration_ms // max(1, n))
+        return [[i * step, min(duration_ms, (i + 1) * step), i] for i in range(n)]
+
+    hyp_words = [h[0] for h in hyp_clean]
+    sm = difflib.SequenceMatcher(None, ref, hyp_words)
+
+    matched_times: dict[int, tuple[int, int]] = {}
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == "equal":
+            for k in range(i2 - i1):
+                _, s_ms, e_ms = hyp_clean[j1 + k]
+                matched_times[i1 + k] = (s_ms, e_ms)
+        elif tag == "replace":
+            span_start = hyp_clean[j1][1]
+            span_end = hyp_clean[j2 - 1][2]
+            count = i2 - i1
+            piece = max(40, (span_end - span_start) // max(1, count))
+            for k in range(count):
+                s_ms = span_start + k * piece
+                e_ms = span_end if k == count - 1 else min(span_end, s_ms + piece)
+                matched_times[i1 + k] = (s_ms, max(s_ms + 40, e_ms))
+
+    # Interpolate any unmatched tokens smoothly between neighboring anchors
+    cues: list[list[int]] = []
+    for i in range(n):
+        if i in matched_times:
+            s_ms, e_ms = matched_times[i]
+            cues.append([s_ms, e_ms, i])
+            continue
+        # Find nearest previous and next matched anchors
+        prev_end = 0
+        for p in range(i - 1, -1, -1):
+            if p in matched_times:
+                prev_end = matched_times[p][1]
+                break
+        next_start = duration_ms
+        next_idx = n
+        for q in range(i + 1, n):
+            if q in matched_times:
+                next_start = matched_times[q][0]
+                next_idx = q
+                break
+        gap_count = max(1, next_idx - i)
+        s_ms = prev_end
+        e_ms = max(s_ms + 40, s_ms + max(40, (next_start - prev_end) // gap_count))
+        matched_times[i] = (s_ms, min(duration_ms, e_ms))
+        cues.append([s_ms, min(duration_ms, e_ms), i])
+
+    # Guarantee strictly monotonic start timestamps
+    last_start = 0
+    for c in cues:
+        if c[0] < last_start:
+            c[0] = last_start
+        if c[1] <= c[0]:
+            c[1] = c[0] + 40
+        last_start = c[0]
+    return cues
+
+
+def decode_snac_frames(code_list: list[int], snac_model: Any, device: str) -> Any:
+    """Decode flat Orpheus 7-token-per-frame audio codes into a 24kHz mono float32 tensor."""
+    import torch
+
+    n_frames = len(code_list) // 7
+    if n_frames <= 0:
+        return None
+
+    layer_1: list[int] = []
+    layer_2: list[int] = []
+    layer_3: list[int] = []
+
+    def clamp_code(val: int) -> int:
+        if val < 0:
+            return 0
+        if val >= SNAC_CODEBOOK_SIZE:
+            return SNAC_CODEBOOK_SIZE - 1
+        return val
+
+    for i in range(n_frames):
+        base = 7 * i
+        layer_1.append(clamp_code(code_list[base]))
+        layer_2.append(clamp_code(code_list[base + 1] - SNAC_CODEBOOK_SIZE))
+        layer_3.append(clamp_code(code_list[base + 2] - 2 * SNAC_CODEBOOK_SIZE))
+        layer_3.append(clamp_code(code_list[base + 3] - 3 * SNAC_CODEBOOK_SIZE))
+        layer_2.append(clamp_code(code_list[base + 4] - 4 * SNAC_CODEBOOK_SIZE))
+        layer_3.append(clamp_code(code_list[base + 5] - 5 * SNAC_CODEBOOK_SIZE))
+        layer_3.append(clamp_code(code_list[base + 6] - 6 * SNAC_CODEBOOK_SIZE))
+
+    codes = [
+        torch.tensor(layer_1, dtype=torch.long, device=device).unsqueeze(0),
+        torch.tensor(layer_2, dtype=torch.long, device=device).unsqueeze(0),
+        torch.tensor(layer_3, dtype=torch.long, device=device).unsqueeze(0),
+    ]
+    with torch.inference_mode():
+        audio_hat = snac_model.decode(codes)
+    return audio_hat.detach().squeeze().float().cpu().numpy()
+
+
+@dataclass
+class EngineConfig:
+    model_id: str
+    whisper_model: str
+    temperature: float
+    top_p: float
+    repetition_penalty: float
+    max_new_tokens: int
+
+
+class OrpheusEngine:
+    """Wraps Orpheus-3B (transformers bf16/fp16) + SNAC 24kHz + faster-whisper QA/alignment."""
+
+    def __init__(self, cfg: EngineConfig) -> None:
+        import torch
+        from faster_whisper import WhisperModel
+        from snac import SNAC
+        from transformers import AutoModelForCausalLM, AutoTokenizer
+
+        self.cfg = cfg
+        self.device = "cuda" if torch.cuda.is_available() else "cpu"
+        if self.device != "cuda":
+            print("[WARN] CUDA GPU not detected! Running on CPU will be very slow.", flush=True)
+
+        use_bf16 = self.device == "cuda" and torch.cuda.is_bf16_supported()
+        dtype = torch.bfloat16 if use_bf16 else (torch.float16 if self.device == "cuda" else torch.float32)
+
+        print(f"Loading Orpheus-3B model `{cfg.model_id}` ({dtype}) on {self.device}...", flush=True)
+        self.tokenizer = AutoTokenizer.from_pretrained(cfg.model_id)
+        self.model = AutoModelForCausalLM.from_pretrained(
+            cfg.model_id,
+            torch_dtype=dtype,
+            attn_implementation="sdpa" if self.device == "cuda" else "eager",
+        ).to(self.device)
+        self.model.eval()
+
+        print(f"Loading SNAC 24kHz decoder `{SNAC_MODEL_ID}`...", flush=True)
+        self.snac = SNAC.from_pretrained(SNAC_MODEL_ID).to(self.device)
+        self.snac.eval()
+
+        print(f"Loading Whisper QA/Alignment `{cfg.whisper_model}`...", flush=True)
+        compute_type = "float16" if self.device == "cuda" else "int8"
+        self.whisper = WhisperModel(cfg.whisper_model, device=self.device, compute_type=compute_type)
+        print("All models ready!", flush=True)
+
+    def synthesize_segment(self, text: str, voice: str, temp_delta: float = 0.0) -> Any:
+        import numpy as np
+        import torch
+
+        prompt = f"{voice}: {text}"
+        input_ids = self.tokenizer(prompt, return_tensors="pt").input_ids
+        start_tok = torch.tensor([[START_OF_HUMAN]], dtype=torch.int64)
+        end_toks = torch.tensor([[END_OF_TEXT, END_OF_HUMAN]], dtype=torch.int64)
+        full_ids = torch.cat([start_tok, input_ids, end_toks], dim=1).to(self.device)
+        attn_mask = torch.ones_like(full_ids)
+
+        temp = max(0.25, min(0.85, self.cfg.temperature + temp_delta))
+        with torch.inference_mode():
+            generated = self.model.generate(
+                input_ids=full_ids,
+                attention_mask=attn_mask,
+                max_new_tokens=self.cfg.max_new_tokens,
+                do_sample=True,
+                temperature=temp,
+                top_p=self.cfg.top_p,
+                repetition_penalty=self.cfg.repetition_penalty,
+                eos_token_id=END_OF_SPEECH,
+                pad_token_id=PAD_TOKEN,
+                use_cache=True,
+            )
+
+        # Slice out only the newly generated portion after START_OF_SPEECH (128257)
+        new_tokens = generated[0, full_ids.shape[1] :]
+        sos_pos = (new_tokens == START_OF_SPEECH).nonzero(as_tuple=True)[0]
+        if len(sos_pos) > 0:
+            new_tokens = new_tokens[sos_pos[-1].item() + 1 :]
+        eos_pos = (new_tokens == END_OF_SPEECH).nonzero(as_tuple=True)[0]
+        if len(eos_pos) > 0:
+            new_tokens = new_tokens[: eos_pos[0].item()]
+
+        # Keep only valid SNAC audio tokens (>= 128266)
+        audio_tokens = [int(t) - AUDIO_TOKENS_START for t in new_tokens.tolist() if int(t) >= AUDIO_TOKENS_START]
+        usable = (len(audio_tokens) // 7) * 7
+        if usable < 7:
+            return np.zeros(0, dtype=np.float32)
+
+        wav = decode_snac_frames(audio_tokens[:usable], self.snac, self.device)
+        if wav is None:
+            return np.zeros(0, dtype=np.float32)
+        return wav.astype(np.float32)
+
+    def synthesize_page(
+        self,
+        raw_en: str,
+        narrator_voice: str,
+        multi_voice: bool,
+        girl_voice: str,
+        boy_voice: str,
+        temp_delta: float = 0.0,
+    ) -> Any:
+        import numpy as np
+
+        if multi_voice:
+            turns = split_dialogue_segments(raw_en, narrator_voice, girl_voice, boy_voice)
+        else:
+            turns = [(narrator_voice, plain_en(raw_en))]
+
+        chunks: list[Any] = []
+        pause_samples = int(SAMPLE_RATE * 0.12)  # 120ms natural breath between dialogue turns
+        for idx, (v, seg_text) in enumerate(turns):
+            # Ensure terminal punctuation so Orpheus finishes cleanly without cutting the final word
+            if seg_text and seg_text[-1] not in ".!?":
+                seg_text = f"{seg_text}."
+            wav = self.synthesize_segment(seg_text, v, temp_delta=temp_delta)
+            if len(wav) == 0:
+                return np.zeros(0, dtype=np.float32)
+            chunks.append(wav)
+            if idx < len(turns) - 1:
+                chunks.append(np.zeros(pause_samples, dtype=np.float32))
+        return np.concatenate(chunks) if len(chunks) > 1 else chunks[0]
+
+    def transcribe_words(self, wav_path: Path) -> list[dict[str, Any]]:
+        segments, _info = self.whisper.transcribe(
+            str(wav_path),
+            language="en",
+            word_timestamps=True,
+            vad_filter=False,
+            beam_size=3,
+        )
+        words: list[dict[str, Any]] = []
+        for seg in segments:
+            if not seg.words:
+                continue
+            for w in seg.words:
+                words.append({"word": w.word, "start": w.start, "end": w.end})
+        return words
+
+
+def master_to_mp3(
+    wav_in: Path,
+    mp3_out: Path,
+    tempo: float = 0.95,
+    bitrate: str = "64k",
+) -> int:
+    """Apply clean broadcast mastering (trim extreme silence, optional gentle tempo, loudnorm, fade) -> MP3.
+
+    Returns final MP3 duration in milliseconds.
+    """
+    ffmpeg = shutil.which("ffmpeg")
+    if not ffmpeg:
+        raise RuntimeError("ffmpeg is required (run `apt-get install -y ffmpeg` in Colab).")
+
+    mp3_out.parent.mkdir(parents=True, exist_ok=True)
+    filters = [
+        # Trim dead digital silence at start/end while keeping natural breath margin
+        "silenceremove=start_periods=1:start_silence=0.06:start_threshold=-48dB",
+        "areverse",
+        "silenceremove=start_periods=1:start_silence=0.10:start_threshold=-48dB",
+        "areverse",
+        "apad=pad_dur=0.10",
+    ]
+    if abs(tempo - 1.0) > 0.005:
+        clamped = max(0.75, min(1.25, tempo))
+        filters.append(f"atempo={clamped:.3f}")
+    filters.append("loudnorm=I=-16:TP=-1.5:LRA=11")
+    filters.append("afade=t=in:st=0:d=0.015")
+
+    tmp_mp3 = mp3_out.with_suffix(".tmp.mp3")
+    cmd = [
+        ffmpeg,
+        "-y",
+        "-i",
+        str(wav_in),
+        "-af",
+        ",".join(filters),
+        "-ac",
+        "1",
+        "-ar",
+        str(SAMPLE_RATE),
+        "-codec:a",
+        "libmp3lame",
+        "-b:a",
+        bitrate,
+        str(tmp_mp3),
+    ]
+    res = subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
+    if res.returncode != 0 or not tmp_mp3.exists():
+        tmp_mp3.unlink(missing_ok=True)
+        raise RuntimeError(f"ffmpeg failed on {wav_in}: {res.stderr[-300:]}")
+    tmp_mp3.replace(mp3_out)
+
+    # Probe exact duration in ms
+    ffprobe = shutil.which("ffprobe")
+    if ffprobe:
+        probe = subprocess.run(
+            [
+                ffprobe,
+                "-v",
+                "error",
+                "-show_entries",
+                "format=duration",
+                "-of",
+                "default=noprint_wrappers=1:nokey=1",
+                str(mp3_out),
+            ],
+            capture_output=True,
+            text=True,
+        )
+        try:
+            return max(200, int(round(float(probe.stdout.strip()) * 1000)))
+        except ValueError:
+            pass
+    return 3000
+
+
+def load_story_list(stories_arg: str | None, all_stories: bool) -> list[str]:
+    index = json.loads((STORIES_DIR / "index.json").read_text(encoding="utf-8"))
+    all_ids = [item["id"] for item in index]
+    if all_stories:
+        return all_ids
+    if not stories_arg:
+        return [all_ids[0]]
+    wanted = [s.strip() for s in stories_arg.split(",") if s.strip()]
+    unknown = [s for s in wanted if s not in all_ids]
+    if unknown:
+        raise ValueError(f"Unknown story slug(s): {unknown}. Valid examples: {all_ids[:5]}")
+    return wanted
+
+
+def generate_story(
+    engine: OrpheusEngine,
+    slug: str,
+    *,
+    voice: str,
+    multi_voice: bool,
+    girl_voice: str,
+    boy_voice: str,
+    tempo: float,
+    bitrate: str,
+    min_qa: float,
+    max_attempts: int,
+    resume: bool,
+) -> dict[str, Any]:
+    import soundfile as sf
+
+    story_path = STORIES_DIR / f"{slug}.json"
+    story = json.loads(story_path.read_text(encoding="utf-8"))
+    out_dir = AUDIO_DIR / slug
+    out_dir.mkdir(parents=True, exist_ok=True)
+    timings_path = out_dir / "timings.json"
+    manifest_path = out_dir / ".orpheus-manifest.json"
+
+    timings: dict[str, list[list[int]]] = (
+        json.loads(timings_path.read_text(encoding="utf-8")) if timings_path.exists() else {}
+    )
+    manifest: dict[str, Any] = (
+        json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {}
+    )
+
+    pages = story.get("pages") or []
+    stats = {"slug": slug, "pages": len(pages), "generated": 0, "skipped": 0, "low_qa": []}
+
+    with tempfile.TemporaryDirectory(prefix="orpheus_") as tmp:
+        tmp_dir = Path(tmp)
+        for page in pages:
+            pid = str(page["id"])  # e.g. "P01"
+            mp3_path = out_dir / f"{pid.lower()}-en.mp3"
+            raw_en = str(page.get("en") or "")
+            target_tokens = tokenize_story_en(raw_en)
+            sig = f"{voice}|mv={int(multi_voice)}|t={tempo}|{plain_en(raw_en)}"
+
+            if (
+                resume
+                and mp3_path.exists()
+                and mp3_path.stat().st_size > 1000
+                and manifest.get(pid, {}).get("sig") == sig
+                and manifest.get(pid, {}).get("qa", 0.0) >= min_qa
+                and pid in timings
+            ):
+                stats["skipped"] += 1
+                continue
+
+            best_score = -1.0
+            best_mp3: Path | None = None
+            best_words: list[dict[str, Any]] = []
+            best_dur = 2000
+
+            t0 = time.monotonic()
+            for attempt in range(max_attempts):
+                # Slight temperature nudge across retries to escape bad samples
+                delta = 0.0 if attempt == 0 else (-0.08 if attempt == 1 else 0.06 * (attempt - 1))
+                wav = engine.synthesize_page(
+                    raw_en,
+                    narrator_voice=voice,
+                    multi_voice=multi_voice,
+                    girl_voice=girl_voice,
+                    boy_voice=boy_voice,
+                    temp_delta=delta,
+                )
+                if len(wav) < SAMPLE_RATE * 0.25:
+                    continue
+
+                raw_wav_path = tmp_dir / f"{pid}_a{attempt}.wav"
+                cand_mp3_path = tmp_dir / f"{pid}_a{attempt}.mp3"
+                sf.write(str(raw_wav_path), wav, SAMPLE_RATE)
+                dur_ms = master_to_mp3(raw_wav_path, cand_mp3_path, tempo=tempo, bitrate=bitrate)
+
+                # Sanity check duration vs word count (avoid runaway gibberish loops)
+                word_cnt = max(1, len(target_tokens))
+                if dur_ms > max(9000, word_cnt * 1350):
+                    score = 0.15
+                    asr_words = []
+                else:
+                    asr_words = engine.transcribe_words(cand_mp3_path)
+                    score = compute_word_match_score(target_tokens, asr_words)
+
+                if score > best_score:
+                    best_score = score
+                    best_mp3 = cand_mp3_path
+                    best_words = asr_words
+                    best_dur = dur_ms
+
+                if score >= min_qa:
+                    break
+
+            if best_mp3 is None or not best_mp3.exists():
+                raise RuntimeError(f"Failed to synthesize {slug} {pid} after {max_attempts} attempts")
+
+            shutil.copy2(best_mp3, mp3_path)
+            timings[pid] = align_whisper_words_to_cues(target_tokens, best_words, best_dur)
+            manifest[pid] = {
+                "sig": sig,
+                "qa": round(best_score, 4),
+                "durationMs": best_dur,
+                "voice": voice,
+                "multiVoice": multi_voice,
+            }
+            # Persist incrementally after each page so Colab disconnects never lose work
+            timings_path.write_text(json.dumps(timings, separators=(",", ":")), encoding="utf-8")
+            manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+
+            elapsed = time.monotonic() - t0
+            flag = "OK" if best_score >= min_qa else "LOW_QA"
+            if best_score < min_qa:
+                stats["low_qa"].append({"page": pid, "qa": round(best_score, 3), "text": plain_en(raw_en)})
+            stats["generated"] += 1
+            print(
+                f"  [{slug} {pid}] {flag} qa={best_score:.2f} dur={best_dur/1000:.1f}s ({elapsed:.1f}s)",
+                flush=True,
+            )
+
+    return stats
+
+
+def package_audio_bundle(slugs: list[str], bundle_path: Path) -> None:
+    """Create a clean tar.gz containing only pNN-en.mp3 + timings.json for the generated stories."""
+    bundle_path.parent.mkdir(parents=True, exist_ok=True)
+    count = 0
+    with tarfile.open(bundle_path, "w:gz") as tar:
+        for slug in slugs:
+            story_audio = AUDIO_DIR / slug
+            if not story_audio.exists():
+                continue
+            for f in sorted(story_audio.iterdir()):
+                if f.name == "timings.json" or f.name.endswith("-en.mp3"):
+                    arcname = f"app/public/audio/{slug}/{f.name}"
+                    tar.add(f, arcname=arcname)
+                    count += 1
+    size_mb = bundle_path.stat().st_size / (1024 * 1024)
+    print(f"\nPackaged {count} files -> {bundle_path} ({size_mb:.1f} MB)", flush=True)
+
+
+def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
+    p = argparse.ArgumentParser(description="Generate natural Orpheus-3B English storybook audio + timings.json")
+    p.add_argument("--all", action="store_true", help="Process all 30 stories (718 pages)")
+    p.add_argument("--stories", type=str, default="", help="Comma-separated story slugs (e.g. flag-in-the-fog,mia-can-cook)")
+    p.add_argument("--voice", type=str, default="tara", choices=BUILTIN_VOICES, help="Primary narrator built-in voice")
+    p.add_argument("--multi-voice", action="store_true", help="Assign character voices to quoted dialogue")
+    p.add_argument("--girl-voice", type=str, default="jess", choices=BUILTIN_VOICES, help="Female character dialogue voice")
+    p.add_argument("--boy-voice", type=str, default="leo", choices=BUILTIN_VOICES, help="Male character dialogue voice")
+    p.add_argument("--model", type=str, default=DEFAULT_MODEL_ID, help="HuggingFace Orpheus-3B model ID")
+    p.add_argument("--whisper-model", type=str, default="large-v3-turbo", help="faster-whisper model for QA & alignment")
+    p.add_argument("--temperature", type=float, default=0.55, help="Orpheus sampling temperature (0.45-0.65 recommended)")
+    p.add_argument("--top-p", type=float, default=0.92, help="Orpheus top-p")
+    p.add_argument("--repetition-penalty", type=float, default=1.12, help="Orpheus repetition penalty")
+    p.add_argument("--tempo", type=float, default=0.95, help="Gentle playback tempo via ffmpeg atempo (0.92-1.0)")
+    p.add_argument("--bitrate", type=str, default="64k", help="Output MP3 bitrate (default 64k)")
+    p.add_argument("--min-qa", type=float, default=0.86, help="Minimum Whisper F1 word-match score before retry")
+    p.add_argument("--max-attempts", type=int, default=4, help="Max Orpheus retries per page on QA miss")
+    p.add_argument("--resume", action="store_true", help="Skip pages already generated with matching config & QA")
+    p.add_argument("--package", type=str, default="", help="Optional tar.gz output path for generated MP3s + timings")
+    return p.parse_args(argv)
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = parse_args(argv)
+    slugs = load_story_list(args.stories, args.all)
+    print(
+        f"Orpheus-3B Story Audio Pipeline | stories={len(slugs)} voice={args.voice} "
+        f"multi_voice={args.multi_voice} tempo={args.tempo} bitrate={args.bitrate}",
+        flush=True,
+    )
+
+    engine = OrpheusEngine(
+        EngineConfig(
+            model_id=args.model,
+            whisper_model=args.whisper_model,
+            temperature=args.temperature,
+            top_p=args.top_p,
+            repetition_penalty=args.repetition_penalty,
+            max_new_tokens=1400,
+        )
+    )
+
+    all_stats = []
+    t_start = time.monotonic()
+    for idx, slug in enumerate(slugs, 1):
+        print(f"\n=== [{idx}/{len(slugs)}] {slug} ===", flush=True)
+        st = generate_story(
+            engine,
+            slug,
+            voice=args.voice,
+            multi_voice=args.multi_voice,
+            girl_voice=args.girl_voice,
+            boy_voice=args.boy_voice,
+            tempo=args.tempo,
+            bitrate=args.bitrate,
+            min_qa=args.min_qa,
+            max_attempts=args.max_attempts,
+            resume=args.resume,
+        )
+        all_stats.append(st)
+
+    total_gen = sum(s["generated"] for s in all_stats)
+    total_skip = sum(s["skipped"] for s in all_stats)
+    low_qa = [item for s in all_stats for item in s["low_qa"]]
+    elapsed_min = (time.monotonic() - t_start) / 60.0
+    print(
+        f"\nDONE in {elapsed_min:.1f} min | generated={total_gen} skipped={total_skip} low_qa={len(low_qa)}",
+        flush=True,
+    )
+    if low_qa:
+        print("Pages with QA below threshold (review/re-run with --stories if desired):")
+        for item in low_qa[:20]:
+            print(f"  - {item['page']} (qa={item['qa']}): {item['text']}")
+
+    if args.package:
+        package_audio_bundle(slugs, Path(args.package))
+
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
