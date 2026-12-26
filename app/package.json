@@ -1,7 +1,7 @@
 {
   "name": "idea6-nb-en-story",
   "private": true,
-  "version": "0.6.155",
+  "version": "0.6.156",
   "type": "module",
   "scripts": {
     "dev": "vite",
