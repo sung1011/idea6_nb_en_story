@@ -50,11 +50,6 @@ const s3Landmarks = ref<IslandLandmark[]>([])
 const lighting = ref<'day' | 'sunset'>('day')
 const seasonFilter = ref<'all' | 1 | 2 | 3>('all')
 const focusedId = ref(props.currentStoryId || '')
-const zoom = ref(1)
-const panX = ref(0)
-const panY = ref(0)
-const dragging = ref(false)
-let dragStart: { x: number; y: number; px: number; py: number } | null = null
 
 useIslandPreload(toRef(props, 'stories'), toRef(props, 'currentStoryId'), focusedId)
 
@@ -216,28 +211,9 @@ const trailPathD = computed(() => {
   return d
 })
 
-const mapTransformStyle = computed(() => ({
-  transform: `translate(${panX.value}px, ${panY.value}px) scale(${zoom.value})`,
-}))
-
-function setZoom(next: number) {
-  zoom.value = Math.min(2.1, Math.max(1, Math.round(next * 100) / 100))
-  if (zoom.value <= 1.01) {
-    panX.value = 0
-    panY.value = 0
-  }
-}
-
-function resetView() {
-  zoom.value = 1
-  panX.value = 0
-  panY.value = 0
-}
-
 function switchIsland(next: IslandKey) {
   if (activeIsland.value === next) return
   activeIsland.value = next
-  resetView()
   const onIsland = allStories.value.filter((item) => item.island === next)
   if (!onIsland.some((item) => item.id === focusedId.value)) {
     const pick = onIsland.find((item) => item.isCurrent) ?? onIsland[0]
@@ -253,28 +229,6 @@ function setShelfFilter(next: 'all' | 1 | 2 | 3) {
   } else if ((next === 1 || next === 2) && activeIsland.value !== 'main') {
     switchIsland('main')
   }
-}
-
-function onPointerDown(event: PointerEvent) {
-  if (zoom.value <= 1.01) return
-  const target = event.target as HTMLElement | null
-  if (target?.closest('button')) return
-  dragging.value = true
-  dragStart = { x: event.clientX, y: event.clientY, px: panX.value, py: panY.value }
-}
-
-function onPointerMove(event: PointerEvent) {
-  if (!dragging.value || !dragStart) return
-  const maxOffset = (zoom.value - 1) * 380
-  const nx = dragStart.px + (event.clientX - dragStart.x)
-  const ny = dragStart.py + (event.clientY - dragStart.y)
-  panX.value = Math.min(maxOffset, Math.max(-maxOffset, nx))
-  panY.value = Math.min(maxOffset * 0.65, Math.max(-maxOffset * 0.65, ny))
-}
-
-function onPointerUp() {
-  dragging.value = false
-  dragStart = null
 }
 
 function selectPin(id: string) {
@@ -441,14 +395,9 @@ onMounted(async () => {
     <div class="island-stage-grid">
       <div
         class="diorama-frame"
-        :class="{ 'is-zoomed': zoom > 1.01, 'is-dragging': dragging, 'is-s3': activeIsland === 's3' }"
-        @pointerdown="onPointerDown"
-        @pointermove="onPointerMove"
-        @pointerup="onPointerUp"
-        @pointercancel="onPointerUp"
-        @pointerleave="onPointerUp"
+        :class="{ 'is-s3': activeIsland === 's3' }"
       >
-        <div class="diorama-canvas" :style="mapTransformStyle">
+        <div class="diorama-canvas">
           <img
             v-if="mapImageUrl"
             :src="mapImageUrl"
@@ -493,13 +442,6 @@ onMounted(async () => {
             <span class="pin-badge">{{ lm.completed ? '★' : lm.index }}</span>
             <span class="pin-tip">{{ lm.zone }}</span>
           </button>
-        </div>
-
-        <!-- Zoom controls overlay -->
-        <div class="zoom-controls" aria-label="Map zoom controls">
-          <button type="button" class="z-btn" @click="setZoom(zoom + 0.3)" aria-label="Zoom in">+</button>
-          <button type="button" class="z-btn" @click="resetView" aria-label="Reset zoom">1×</button>
-          <button type="button" class="z-btn" @click="setZoom(zoom - 0.3)" aria-label="Zoom out">−</button>
         </div>
       </div>
 
@@ -908,24 +850,10 @@ h1 {
   background: #67a9d4;
 }
 
-.diorama-frame.is-zoomed {
-  cursor: grab;
-}
-
-.diorama-frame.is-dragging {
-  cursor: grabbing;
-}
-
 .diorama-canvas {
   position: relative;
   width: 100%;
   height: 100%;
-  transform-origin: center center;
-  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.diorama-frame.is-dragging .diorama-canvas {
-  transition: none;
 }
 
 .diorama-img {
@@ -1033,34 +961,6 @@ h1 {
 .landmark-pin.focused .pin-tip,
 .landmark-pin.current .pin-tip {
   opacity: 1;
-}
-
-.zoom-controls {
-  position: absolute;
-  right: 12px;
-  bottom: 12px;
-  z-index: 8;
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-
-.z-btn {
-  width: 34px;
-  height: 34px;
-  border-radius: 11px;
-  border: 2px solid var(--outline);
-  background: rgba(255, 253, 245, 0.92);
-  color: var(--ink);
-  font: inherit;
-  font-size: 0.92rem;
-  font-weight: 800;
-  cursor: pointer;
-  box-shadow: 0 2px 0 rgba(43, 60, 56, 0.4);
-}
-
-.z-btn:hover {
-  background: #fff5d6;
 }
 
 /* ---------- Focused Preview Card ---------- */

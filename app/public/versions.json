@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.6.168",
+    "date": "2026-12-26",
+    "summary": "Removed zoom control buttons from the Star Word Island diorama map for a cleaner full-view illustration."
+  },
+  {
     "version": "0.6.167",
     "date": "2026-12-26",
     "summary": "Streamlined Star Word Island Home: removed redundant Continue Reading and Memory Curve banners above the map, added a compact Memory Curve Quiz chip with due badge to the top header bar, and integrated dynamic continue-page prompts directly into the map preview card."
