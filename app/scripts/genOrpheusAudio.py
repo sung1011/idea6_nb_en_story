@@ -408,26 +408,68 @@ class OrpheusEngine:
             language="en",
             word_timestamps=True,
             vad_filter=False,
-            beam_size=3,
+            beam_size=5,
         )
         words: list[dict[str, Any]] = []
         for seg in segments:
             if not seg.words:
                 continue
             for w in seg.words:
-                words.append({"word": w.word, "start": w.start, "end": w.end})
+                words.append(
+                    {
+                        "word": w.word,
+                        "start": w.start,
+                        "end": w.end,
+                        "prob": float(getattr(w, "probability", 0.9) or 0.9),
+                    }
+                )
         return words
+
+
+def score_candidate_naturalness(
+    target_tokens: list[str],
+    asr_words: list[dict[str, Any]],
+    dur_ms: int,
+) -> tuple[float, float, float]:
+    """Return (composite_score, word_f1, wpm) to pick the most human-like take in Best-of-N sampling.
+
+    - word_f1 (60%): exact textual accuracy (no skipped/hallucinated words)
+    - clarity (25%): mean Whisper word probability (penalizes slurred/buzzy/glitchy takes)
+    - pace_score (15%): natural children's storytelling cadence around ~140 WPM
+    """
+    f1 = compute_word_match_score(target_tokens, asr_words)
+    if not asr_words or dur_ms <= 200:
+        return (0.0, f1, 0.0)
+
+    probs = [float(w.get("prob", 0.85)) for w in asr_words]
+    clarity = sum(probs) / max(1, len(probs))
+
+    # Measure effective speaking WPM across active speech span
+    speech_start = float(asr_words[0].get("start", 0.0))
+    speech_end = float(asr_words[-1].get("end", dur_ms / 1000.0))
+    active_s = max(0.45, speech_end - speech_start)
+    wpm = (len(target_tokens) / active_s) * 60.0
+
+    # Ideal kid-friendly natural storytelling cadence: ~140 WPM (comfortable 105..180 WPM)
+    ideal_wpm = 140.0
+    pace_penalty = min(1.0, abs(wpm - ideal_wpm) / 95.0)
+    pace_score = max(0.0, 1.0 - pace_penalty * pace_penalty)
+
+    composite = 0.60 * f1 + 0.25 * clarity + 0.15 * pace_score
+    return (composite, f1, wpm)
 
 
 def master_to_mp3(
     wav_in: Path,
     mp3_out: Path,
-    tempo: float = 0.95,
-    bitrate: str = "64k",
+    tempo: float = 1.0,
+    bitrate: str = "32k",
 ) -> int:
-    """Apply clean broadcast mastering (trim extreme silence, optional gentle tempo, loudnorm, fade) -> MP3.
+    """Apply natural-voice, low-bandwidth mastering -> mono 24kHz MP3.
 
-    Returns final MP3 duration in milliseconds.
+    Uses gentle -55dB silence trim (keeps natural breath), vocal bandpass (75Hz-7.5kHz) so 32k MP3
+    allocates all bits to warm human voice without metallic sibilance, plus EBU R128 loudness norm.
+    Supports CBR bitrates ('32k', '40k', '48k', '64k') or LAME VBR ('vbr7' ~32-40k, 'vbr6' ~45k).
     """
     ffmpeg = shutil.which("ffmpeg")
     if not ffmpeg:
@@ -435,18 +477,28 @@ def master_to_mp3(
 
     mp3_out.parent.mkdir(parents=True, exist_ok=True)
     filters = [
-        # Trim dead digital silence at start/end while keeping natural breath margin
-        "silenceremove=start_periods=1:start_silence=0.06:start_threshold=-48dB",
+        # Vocal core band-pass: eliminates sub-bass rumble & wasted >7.5kHz hiss at low bitrates
+        "highpass=f=75",
+        "lowpass=f=7500",
+        # Very gentle silence trim (-55dB) so natural human breath & trailing warmth stay intact
+        "silenceremove=start_periods=1:start_silence=0.12:start_threshold=-55dB",
         "areverse",
-        "silenceremove=start_periods=1:start_silence=0.10:start_threshold=-48dB",
+        "silenceremove=start_periods=1:start_silence=0.16:start_threshold=-55dB",
         "areverse",
-        "apad=pad_dur=0.10",
+        "apad=pad_dur=0.12",
     ]
     if abs(tempo - 1.0) > 0.005:
         clamped = max(0.75, min(1.25, tempo))
         filters.append(f"atempo={clamped:.3f}")
     filters.append("loudnorm=I=-16:TP=-1.5:LRA=11")
-    filters.append("afade=t=in:st=0:d=0.015")
+    filters.append("afade=t=in:st=0:d=0.012")
+
+    codec_args = ["-codec:a", "libmp3lame"]
+    if bitrate.lower().startswith("vbr"):
+        q_val = bitrate[3:] if bitrate[3:].isdigit() else "7"
+        codec_args += ["-q:a", q_val]
+    else:
+        codec_args += ["-b:a", bitrate]
 
     tmp_mp3 = mp3_out.with_suffix(".tmp.mp3")
     cmd = [
@@ -460,10 +512,7 @@ def master_to_mp3(
         "1",
         "-ar",
         str(SAMPLE_RATE),
-        "-codec:a",
-        "libmp3lame",
-        "-b:a",
-        bitrate,
+        *codec_args,
         str(tmp_mp3),
     ]
     res = subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
@@ -521,6 +570,7 @@ def generate_story(
     tempo: float,
     bitrate: str,
     min_qa: float,
+    candidates: int,
     max_attempts: int,
     resume: bool,
 ) -> dict[str, Any]:
@@ -550,7 +600,7 @@ def generate_story(
             mp3_path = out_dir / f"{pid.lower()}-en.mp3"
             raw_en = str(page.get("en") or "")
             target_tokens = tokenize_story_en(raw_en)
-            sig = f"{voice}|mv={int(multi_voice)}|t={tempo}|{plain_en(raw_en)}"
+            sig = f"{voice}|mv={int(multi_voice)}|t={tempo}|br={bitrate}|n={candidates}|{plain_en(raw_en)}"
 
             if (
                 resume
@@ -563,15 +613,20 @@ def generate_story(
                 stats["skipped"] += 1
                 continue
 
-            best_score = -1.0
+            best_comp = -1.0
+            best_f1 = -1.0
+            best_wpm = 0.0
             best_mp3: Path | None = None
             best_words: list[dict[str, Any]] = []
             best_dur = 2000
+            valid_takes = 0
 
             t0 = time.monotonic()
-            for attempt in range(max_attempts):
-                # Slight temperature nudge across retries to escape bad samples
-                delta = 0.0 if attempt == 0 else (-0.08 if attempt == 1 else 0.06 * (attempt - 1))
+            total_budget = max(max_attempts, candidates)
+            for attempt in range(total_budget):
+                # Subtle temperature variation across Best-of-N takes for prosodic diversity
+                deltas = (0.0, -0.04, 0.04, -0.08, 0.06, -0.10)
+                delta = deltas[attempt % len(deltas)]
                 wav = engine.synthesize_page(
                     raw_en,
                     narrator_voice=voice,
@@ -588,33 +643,40 @@ def generate_story(
                 sf.write(str(raw_wav_path), wav, SAMPLE_RATE)
                 dur_ms = master_to_mp3(raw_wav_path, cand_mp3_path, tempo=tempo, bitrate=bitrate)
 
-                # Sanity check duration vs word count (avoid runaway gibberish loops)
+                # Reject runaway gibberish loops
                 word_cnt = max(1, len(target_tokens))
                 if dur_ms > max(9000, word_cnt * 1350):
-                    score = 0.15
+                    comp, f1, wpm = (0.10, 0.15, 0.0)
                     asr_words = []
                 else:
                     asr_words = engine.transcribe_words(cand_mp3_path)
-                    score = compute_word_match_score(target_tokens, asr_words)
+                    comp, f1, wpm = score_candidate_naturalness(target_tokens, asr_words, dur_ms)
 
-                if score > best_score:
-                    best_score = score
+                if comp > best_comp:
+                    best_comp = comp
+                    best_f1 = f1
+                    best_wpm = wpm
                     best_mp3 = cand_mp3_path
                     best_words = asr_words
                     best_dur = dur_ms
 
-                if score >= min_qa:
-                    break
+                if f1 >= min_qa:
+                    valid_takes += 1
+                    if valid_takes >= candidates:
+                        break
 
             if best_mp3 is None or not best_mp3.exists():
-                raise RuntimeError(f"Failed to synthesize {slug} {pid} after {max_attempts} attempts")
+                raise RuntimeError(f"Failed to synthesize {slug} {pid} after {total_budget} attempts")
 
             shutil.copy2(best_mp3, mp3_path)
             timings[pid] = align_whisper_words_to_cues(target_tokens, best_words, best_dur)
             manifest[pid] = {
                 "sig": sig,
-                "qa": round(best_score, 4),
+                "qa": round(best_f1, 4),
+                "naturalScore": round(best_comp, 4),
+                "wpm": round(best_wpm, 1),
                 "durationMs": best_dur,
+                "sizeBytes": mp3_path.stat().st_size,
                 "voice": voice,
                 "multiVoice": multi_voice,
             }
@@ -623,12 +685,14 @@ def generate_story(
             manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
 
             elapsed = time.monotonic() - t0
-            flag = "OK" if best_score >= min_qa else "LOW_QA"
-            if best_score < min_qa:
-                stats["low_qa"].append({"page": pid, "qa": round(best_score, 3), "text": plain_en(raw_en)})
+            flag = "OK" if best_f1 >= min_qa else "LOW_QA"
+            if best_f1 < min_qa:
+                stats["low_qa"].append({"page": pid, "qa": round(best_f1, 3), "text": plain_en(raw_en)})
             stats["generated"] += 1
+            kb = mp3_path.stat().st_size / 1024.0
             print(
-                f"  [{slug} {pid}] {flag} qa={best_score:.2f} dur={best_dur/1000:.1f}s ({elapsed:.1f}s)",
+                f"  [{slug} {pid}] {flag} nat={best_comp:.2f} f1={best_f1:.2f} wpm={best_wpm:.0f} "
+                f"dur={best_dur/1000:.1f}s ({kb:.1f}KB, {valid_takes}/{candidates} takes, {elapsed:.1f}s)",
                 flush=True,
             )
 
@@ -654,7 +718,7 @@ def package_audio_bundle(slugs: list[str], bundle_path: Path) -> None:
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
-    p = argparse.ArgumentParser(description="Generate natural Orpheus-3B English storybook audio + timings.json")
+    p = argparse.ArgumentParser(description="Generate ultra-natural Orpheus-3B English storybook audio + timings.json")
     p.add_argument("--all", action="store_true", help="Process all 30 stories (718 pages)")
     p.add_argument("--stories", type=str, default="", help="Comma-separated story slugs (e.g. flag-in-the-fog,mia-can-cook)")
     p.add_argument("--voice", type=str, default="tara", choices=BUILTIN_VOICES, help="Primary narrator built-in voice")
@@ -662,14 +726,15 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p.add_argument("--girl-voice", type=str, default="jess", choices=BUILTIN_VOICES, help="Female character dialogue voice")
     p.add_argument("--boy-voice", type=str, default="leo", choices=BUILTIN_VOICES, help="Male character dialogue voice")
     p.add_argument("--model", type=str, default=DEFAULT_MODEL_ID, help="HuggingFace Orpheus-3B model ID")
-    p.add_argument("--whisper-model", type=str, default="large-v3-turbo", help="faster-whisper model for QA & alignment")
-    p.add_argument("--temperature", type=float, default=0.55, help="Orpheus sampling temperature (0.45-0.65 recommended)")
-    p.add_argument("--top-p", type=float, default=0.92, help="Orpheus top-p")
-    p.add_argument("--repetition-penalty", type=float, default=1.12, help="Orpheus repetition penalty")
-    p.add_argument("--tempo", type=float, default=0.95, help="Gentle playback tempo via ffmpeg atempo (0.92-1.0)")
-    p.add_argument("--bitrate", type=str, default="64k", help="Output MP3 bitrate (default 64k)")
-    p.add_argument("--min-qa", type=float, default=0.86, help="Minimum Whisper F1 word-match score before retry")
-    p.add_argument("--max-attempts", type=int, default=4, help="Max Orpheus retries per page on QA miss")
+    p.add_argument("--whisper-model", type=str, default="large-v3", help="faster-whisper model for QA & alignment (default large-v3)")
+    p.add_argument("--temperature", type=float, default=0.64, help="Orpheus sampling temperature (0.62-0.66 most expressive)")
+    p.add_argument("--top-p", type=float, default=0.95, help="Orpheus top-p")
+    p.add_argument("--repetition-penalty", type=float, default=1.10, help="Orpheus repetition penalty")
+    p.add_argument("--tempo", type=float, default=1.0, help="Playback tempo (1.0 = zero time-stretching, most natural)")
+    p.add_argument("--bitrate", type=str, default="32k", help="Output MP3 bitrate ('32k', '40k', '48k', '64k', or 'vbr7')")
+    p.add_argument("--min-qa", type=float, default=0.90, help="Minimum Whisper F1 word-match score for a valid take")
+    p.add_argument("--candidates", type=int, default=3, help="Best-of-N valid takes to compare per page (default 3)")
+    p.add_argument("--max-attempts", type=int, default=6, help="Max total Orpheus draws per page")
     p.add_argument("--resume", action="store_true", help="Skip pages already generated with matching config & QA")
     p.add_argument("--package", type=str, default="", help="Optional tar.gz output path for generated MP3s + timings")
     return p.parse_args(argv)
@@ -679,8 +744,8 @@ def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
     slugs = load_story_list(args.stories, args.all)
     print(
-        f"Orpheus-3B Story Audio Pipeline | stories={len(slugs)} voice={args.voice} "
-        f"multi_voice={args.multi_voice} tempo={args.tempo} bitrate={args.bitrate}",
+        f"Orpheus-3B Ultra Pipeline | stories={len(slugs)} voice={args.voice} multi_voice={args.multi_voice} "
+        f"best_of={args.candidates} temp={args.temperature} tempo={args.tempo} bitrate={args.bitrate} whisper={args.whisper_model}",
         flush=True,
     )
 
@@ -709,6 +774,7 @@ def main(argv: list[str] | None = None) -> int:
             tempo=args.tempo,
             bitrate=args.bitrate,
             min_qa=args.min_qa,
+            candidates=args.candidates,
             max_attempts=args.max_attempts,
             resume=args.resume,
         )
