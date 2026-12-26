@@ -158,6 +158,42 @@ describe('followCue & parseEnSegments', () => {
     expect(multiMatched).toBe('sat on the mat')
     expect(findPhraseSegmentRange(segs, 'not in text')).toBeNull()
   })
+
+  it('keeps a single wordIndex across bolded stems with suffixes and matches phrases spanning them', () => {
+    const segs = parseEnSegments(
+      'The **fox** **wink**s. It **wag**s. Then it runs off!',
+      ['fox', 'wink', 'wag'],
+    )
+    const grouped: Record<number, string> = {}
+    for (const seg of segs) {
+      if (seg.wordIndex == null) continue
+      grouped[seg.wordIndex] = (grouped[seg.wordIndex] ?? '') + seg.text
+    }
+    expect(Object.keys(grouped).map(Number)).toEqual([0, 1, 2, 3, 4, 5, 6, 7, 8])
+    expect(Object.values(grouped)).toEqual([
+      'The',
+      'fox',
+      'winks',
+      'It',
+      'wags',
+      'Then',
+      'it',
+      'runs',
+      'off',
+    ])
+
+    const plumSegs = parseEnSegments(
+      'Mia sets out sweet **plum**s and cold **milk**.',
+      ['plum', 'milk'],
+    )
+    const plumRange = findPhraseSegmentRange(plumSegs, 'sweet plums')
+    expect(plumRange).not.toBeNull()
+    const plumMatched = plumSegs
+      .slice(plumRange![0], plumRange![1] + 1)
+      .map((s) => s.text)
+      .join('')
+    expect(plumMatched).toBe('sweet plums')
+  })
 })
 
 describe('game round & geometry helpers', () => {

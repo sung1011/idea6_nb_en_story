@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.6.170",
+    "date": "2026-12-26",
+    "summary": "Upgraded all 30 English storybooks (718 pages) to Orpheus-3B studio-quality narration with Whisper-aligned word timings (cutting English audio footprint by 41.6% from 22.2 MB to 13.0 MB) and fixed split-bold stem/suffix word indexing (e.g. **wink**s) so live karaoke and key-phrase highlights align cleanly across every page."
+  },
+  {
     "version": "0.6.169",
     "date": "2026-12-26",
     "summary": "Curated crisp 2–5 word verbatim key phrases across all 30 stories (718 pages) with synchronized neural English/Chinese phrase audio, live phrase-span highlighting inside the story sentence when played, and automated phrase quality checks."

@@ -26,30 +26,39 @@ export function speakWords(text: string): string[] {
   return String(text ?? '').match(SPEAK_WORD) ?? []
 }
 
-function splitForFollow(chunk: EnSegment, startIndex: number): { parts: EnSegment[]; next: number } {
+function splitForFollow(
+  chunk: EnSegment,
+  startIndex: number,
+  continuingWord: boolean,
+): { parts: EnSegment[]; next: number; endsWithWord: boolean } {
   const parts: EnSegment[] = []
   let index = startIndex
   const text = chunk.text
   let last = 0
+  let endsWithWord = continuingWord
   const re = new RegExp(SPEAK_WORD.source, 'g')
   let match: RegExpExecArray | null
   while ((match = re.exec(text))) {
     if (match.index > last) {
       parts.push({ text: text.slice(last, match.index), highlight: chunk.highlight })
+      endsWithWord = false
     }
+    const wordIdx = endsWithWord ? index - 1 : index
+    if (!endsWithWord) index += 1
     parts.push({
       text: match[0],
       highlight: chunk.highlight,
       learnWord: chunk.learnWord,
-      wordIndex: index,
+      wordIndex: wordIdx,
     })
-    index += 1
+    endsWithWord = true
     last = match.index + match[0].length
   }
   if (last < text.length) {
     parts.push({ text: text.slice(last), highlight: chunk.highlight })
+    endsWithWord = false
   }
-  return { parts, next: index }
+  return { parts, next: index, endsWithWord }
 }
 
 export function parseEnSegments(en: string, learnWords: string[] = []): EnSegment[] {
@@ -67,11 +76,13 @@ export function parseEnSegments(en: string, learnWords: string[] = []): EnSegmen
       return splitPlainByLearnWords(part, learnWords)
     })
   let wordIndex = 0
+  let continuingWord = false
   const out: EnSegment[] = []
   for (const chunk of chunks) {
-    const split = splitForFollow(chunk, wordIndex)
+    const split = splitForFollow(chunk, wordIndex, continuingWord)
     out.push(...split.parts)
     wordIndex = split.next
+    continuingWord = split.endsWithWord
   }
   return out
 }
@@ -83,11 +94,21 @@ export function findPhraseSegmentRange(
   const target = speakWords(String(phrase ?? '')).map((w) => w.toLowerCase())
   if (!target.length) return null
 
-  const wordSegs: Array<{ segIdx: number; word: string }> = []
+  const wordSegs: Array<{ startSeg: number; endSeg: number; wordIndex: number; word: string }> = []
   for (let i = 0; i < segments.length; i += 1) {
     const seg = segments[i]
-    if (seg.wordIndex != null) {
-      wordSegs.push({ segIdx: i, word: seg.text.toLowerCase() })
+    if (seg.wordIndex == null) continue
+    const prev = wordSegs[wordSegs.length - 1]
+    if (prev && prev.wordIndex === seg.wordIndex) {
+      prev.endSeg = i
+      prev.word += seg.text.toLowerCase()
+    } else {
+      wordSegs.push({
+        startSeg: i,
+        endSeg: i,
+        wordIndex: seg.wordIndex,
+        word: seg.text.toLowerCase(),
+      })
     }
   }
   if (wordSegs.length < target.length) return null
@@ -104,8 +125,8 @@ export function findPhraseSegmentRange(
       }
     }
     if (!matched) continue
-    const startSeg = wordSegs[i].segIdx
-    const endSeg = wordSegs[i + target.length - 1].segIdx
+    const startSeg = wordSegs[i].startSeg
+    const endSeg = wordSegs[i + target.length - 1].endSeg
     if (!fallback) fallback = [startSeg, endSeg]
     if (phraseHasSentenceEnd) return [startSeg, endSeg]
     const spanText = segments
