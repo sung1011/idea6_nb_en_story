@@ -433,49 +433,76 @@ class OrpheusEngine:
         self._whisper_device = "cpu"
         self.whisper = WhisperModel(self.cfg.whisper_model, device="cpu", compute_type="int8")
 
-    def synthesize_segment_batch(
+    def synthesize_prompts_batch(
         self,
-        text: str,
-        voice: str,
-        count: int = 1,
+        prompts: list[tuple[str, str]],
         temp_delta: float = 0.0,
+        max_batch: int = 16,
     ) -> list[Any]:
-        """Generate `count` parallel audio takes in a single GPU forward pass (nearly same speed as 1 take)."""
+        """Generate audio for a heterogeneous batch of (voice, text) prompts in parallel using left-padding.
+
+        Automatically splits into smaller sub-batches if `len(prompts) > max_batch` or if GPU OOM occurs.
+        """
         import numpy as np
         import torch
 
-        count = max(1, int(count))
-        prompt = f"{voice}: {text}"
-        input_ids = self.tokenizer(prompt, return_tensors="pt").input_ids
-        start_tok = torch.tensor([[START_OF_HUMAN]], dtype=torch.int64)
-        end_toks = torch.tensor([[END_OF_TEXT, END_OF_HUMAN]], dtype=torch.int64)
-        full_ids = torch.cat([start_tok, input_ids, end_toks], dim=1).to(self.device)
-        attn_mask = torch.ones_like(full_ids)
+        if not prompts:
+            return []
 
-        word_count = max(1, len(WORD_RE.findall(text)))
-        # Dynamic upper bound (~2x headroom for normal speech, prevents runaway gibberish from stalling a batch)
-        max_tokens = min(self.cfg.max_new_tokens, max(490, word_count * 70))
+        if len(prompts) > max_batch:
+            out: list[Any] = []
+            for start in range(0, len(prompts), max_batch):
+                out.extend(self.synthesize_prompts_batch(prompts[start : start + max_batch], temp_delta=temp_delta, max_batch=max_batch))
+            return out
 
+        encoded: list[list[int]] = []
+        max_words = 1
+        for voice, text in prompts:
+            p_str = f"{voice}: {text}"
+            toks = self.tokenizer(p_str, return_tensors=None)["input_ids"]
+            encoded.append([START_OF_HUMAN, *toks, END_OF_TEXT, END_OF_HUMAN])
+            max_words = max(max_words, len(WORD_RE.findall(text)))
+
+        max_len = max(len(seq) for seq in encoded)
+        padded_ids: list[list[int]] = []
+        attn_masks: list[list[int]] = []
+        for seq in encoded:
+            pad_n = max_len - len(seq)
+            padded_ids.append([PAD_TOKEN] * pad_n + seq)
+            attn_masks.append([0] * pad_n + [1] * len(seq))
+
+        input_ids = torch.tensor(padded_ids, dtype=torch.int64, device=self.device)
+        attn_mask = torch.tensor(attn_masks, dtype=torch.int64, device=self.device)
+
+        # Dynamic upper bound (~2x headroom for longest prompt in batch, caps runaway gibberish)
+        max_tokens = min(self.cfg.max_new_tokens, max(490, max_words * 68))
         temp = max(0.25, min(0.85, self.cfg.temperature + temp_delta))
-        with torch.inference_mode():
-            generated = self.model.generate(
-                input_ids=full_ids,
-                attention_mask=attn_mask,
-                max_new_tokens=max_tokens,
-                do_sample=True,
-                temperature=temp,
-                top_p=self.cfg.top_p,
-                repetition_penalty=self.cfg.repetition_penalty,
-                eos_token_id=END_OF_SPEECH,
-                pad_token_id=PAD_TOKEN,
-                num_return_sequences=count,
-                use_cache=True,
-            )
+
+        try:
+            with torch.inference_mode():
+                generated = self.model.generate(
+                    input_ids=input_ids,
+                    attention_mask=attn_mask,
+                    max_new_tokens=max_tokens,
+                    do_sample=True,
+                    temperature=temp,
+                    top_p=self.cfg.top_p,
+                    repetition_penalty=self.cfg.repetition_penalty,
+                    eos_token_id=END_OF_SPEECH,
+                    pad_token_id=PAD_TOKEN,
+                    use_cache=True,
+                )
+        except torch.cuda.OutOfMemoryError:
+            torch.cuda.empty_cache()
+            if len(prompts) > 1:
+                half = max(1, len(prompts) // 2)
+                print(f"[WARN] GPU OOM at batch={len(prompts)}; retrying with sub-batch={half}...", flush=True)
+                return self.synthesize_prompts_batch(prompts, temp_delta=temp_delta, max_batch=half)
+            raise
 
         wavs: list[Any] = []
-        prompt_len = full_ids.shape[1]
         for row_idx in range(generated.shape[0]):
-            new_tokens = generated[row_idx, prompt_len:]
+            new_tokens = generated[row_idx, max_len:]
             sos_pos = (new_tokens == START_OF_SPEECH).nonzero(as_tuple=True)[0]
             if len(sos_pos) > 0:
                 new_tokens = new_tokens[sos_pos[-1].item() + 1 :]
@@ -492,8 +519,83 @@ class OrpheusEngine:
             wavs.append(np.zeros(0, dtype=np.float32) if wav is None else wav.astype(np.float32))
         return wavs
 
+    def synthesize_segment_batch(
+        self,
+        text: str,
+        voice: str,
+        count: int = 1,
+        temp_delta: float = 0.0,
+    ) -> list[Any]:
+        """Generate `count` parallel audio takes for a single segment."""
+        return self.synthesize_prompts_batch([(voice, text)] * max(1, int(count)), temp_delta=temp_delta)
+
     def synthesize_segment(self, text: str, voice: str, temp_delta: float = 0.0) -> Any:
         return self.synthesize_segment_batch(text, voice, count=1, temp_delta=temp_delta)[0]
+
+    def synthesize_multi_pages_batch(
+        self,
+        page_requests: list[tuple[str, int]],
+        *,
+        narrator_voice: str,
+        multi_voice: bool,
+        girl_voice: str,
+        boy_voice: str,
+        temp_delta: float = 0.0,
+        max_batch: int = 16,
+    ) -> list[list[Any]]:
+        """Synthesize multiple pages × multiple takes together in ONE GPU batch.
+
+        `page_requests`: list of `(raw_en, take_count)` for each page in the chunk.
+        Returns a parallel list where entry `i` is a list of `take_count` waveforms for page `i`.
+        """
+        import numpy as np
+
+        flat_prompts: list[tuple[str, str]] = []
+        # Map each (page_idx, take_idx) -> list of indices into flat_prompts
+        mapping: list[list[list[int]]] = []
+        for raw_en, take_count in page_requests:
+            if multi_voice:
+                turns = split_dialogue_segments(raw_en, narrator_voice, girl_voice, boy_voice)
+            else:
+                turns = [(narrator_voice, plain_en(raw_en))]
+            clean_turns: list[tuple[str, str]] = []
+            for v, seg_text in turns:
+                if seg_text and seg_text[-1] not in ".!?":
+                    seg_text = f"{seg_text}."
+                clean_turns.append((v, seg_text))
+
+            page_takes_map: list[list[int]] = []
+            for _ in range(max(0, int(take_count))):
+                turn_indices: list[int] = []
+                for v, seg_text in clean_turns:
+                    turn_indices.append(len(flat_prompts))
+                    flat_prompts.append((v, seg_text))
+                page_takes_map.append(turn_indices)
+            mapping.append(page_takes_map)
+
+        flat_wavs = self.synthesize_prompts_batch(flat_prompts, temp_delta=temp_delta, max_batch=max_batch)
+
+        pause_samples = int(SAMPLE_RATE * 0.12)
+        results: list[list[Any]] = []
+        for page_takes_map in mapping:
+            page_wavs: list[Any] = []
+            for turn_indices in page_takes_map:
+                chunks: list[Any] = []
+                ok = True
+                for t_idx, flat_idx in enumerate(turn_indices):
+                    w = flat_wavs[flat_idx]
+                    if len(w) == 0:
+                        ok = False
+                        break
+                    chunks.append(w)
+                    if t_idx < len(turn_indices) - 1:
+                        chunks.append(np.zeros(pause_samples, dtype=np.float32))
+                if not ok or not chunks:
+                    page_wavs.append(np.zeros(0, dtype=np.float32))
+                else:
+                    page_wavs.append(np.concatenate(chunks) if len(chunks) > 1 else chunks[0])
+            results.append(page_wavs)
+        return results
 
     def synthesize_page_batch(
         self,
@@ -505,38 +607,14 @@ class OrpheusEngine:
         count: int = 1,
         temp_delta: float = 0.0,
     ) -> list[Any]:
-        import numpy as np
-
-        count = max(1, int(count))
-        if multi_voice:
-            turns = split_dialogue_segments(raw_en, narrator_voice, girl_voice, boy_voice)
-        else:
-            turns = [(narrator_voice, plain_en(raw_en))]
-
-        turn_batches: list[list[Any]] = []
-        for v, seg_text in turns:
-            if seg_text and seg_text[-1] not in ".!?":
-                seg_text = f"{seg_text}."
-            turn_batches.append(self.synthesize_segment_batch(seg_text, v, count=count, temp_delta=temp_delta))
-
-        pause_samples = int(SAMPLE_RATE * 0.12)
-        results: list[Any] = []
-        for k in range(count):
-            chunks: list[Any] = []
-            ok = True
-            for t_idx, batch_wavs in enumerate(turn_batches):
-                w = batch_wavs[k]
-                if len(w) == 0:
-                    ok = False
-                    break
-                chunks.append(w)
-                if t_idx < len(turn_batches) - 1:
-                    chunks.append(np.zeros(pause_samples, dtype=np.float32))
-            if not ok or not chunks:
-                results.append(np.zeros(0, dtype=np.float32))
-            else:
-                results.append(np.concatenate(chunks) if len(chunks) > 1 else chunks[0])
-        return results
+        return self.synthesize_multi_pages_batch(
+            [(raw_en, max(1, int(count)))],
+            narrator_voice=narrator_voice,
+            multi_voice=multi_voice,
+            girl_voice=girl_voice,
+            boy_voice=boy_voice,
+            temp_delta=temp_delta,
+        )[0]
 
     def synthesize_page(
         self,
@@ -584,13 +662,14 @@ class OrpheusEngine:
             return words
 
         def _run_openai() -> list[dict[str, Any]]:
+            # verbose=None disables BOTH text logging and tqdm frame progress bars in openai-whisper
             res = self.whisper_pt.transcribe(
                 audio_16k,
                 language="en",
                 word_timestamps=True,
                 fp16=(self._whisper_device == "cuda"),
                 beam_size=5,
-                verbose=False,
+                verbose=None,
             )
             words: list[dict[str, Any]] = []
             for seg in res.get("segments") or []:
@@ -841,9 +920,11 @@ def generate_story(
     candidates: int,
     max_attempts: int,
     resume: bool,
+    page_batch: int = 4,
     tracker: ProgressTracker | None = None,
     story_idx: int = 1,
 ) -> dict[str, Any]:
+    from concurrent.futures import ThreadPoolExecutor
     import soundfile as sf
 
     story_path = STORIES_DIR / f"{slug}.json"
@@ -867,149 +948,199 @@ def generate_story(
         tracker.story_idx = story_idx
         tracker.story_slug = slug
 
-    with tempfile.TemporaryDirectory(prefix="orpheus_") as tmp:
-        tmp_dir = Path(tmp)
-        for page in pages:
-            pid = str(page["id"])  # e.g. "P01"
-            mp3_path = out_dir / f"{pid.lower()}-en.mp3"
-            raw_en = str(page.get("en") or "")
-            target_tokens = tokenize_story_en(raw_en)
-            sig = f"{voice}|mv={int(multi_voice)}|t={tempo}|br={bitrate}|n={candidates}|{plain_en(raw_en)}"
-
+    pending: list[dict[str, Any]] = []
+    for page in pages:
+        pid = str(page["id"])  # e.g. "P01"
+        mp3_path = out_dir / f"{pid.lower()}-en.mp3"
+        raw_en = str(page.get("en") or "")
+        sig = f"{voice}|mv={int(multi_voice)}|t={tempo}|br={bitrate}|n={candidates}|{plain_en(raw_en)}"
+        if (
+            resume
+            and mp3_path.exists()
+            and mp3_path.stat().st_size > 1000
+            and manifest.get(pid, {}).get("sig") == sig
+            and manifest.get(pid, {}).get("qa", 0.0) >= min_qa
+            and pid in timings
+        ):
+            stats["skipped"] += 1
             if tracker is not None:
                 tracker.page_id = pid
+                tracker.skipped_pages += 1
+                tracker.done_pages += 1
+                tracker.emit("generating", f"已跳过（断点命中） {slug} {pid}")
+            continue
+        pending.append(
+            {
+                "pid": pid,
+                "mp3_path": mp3_path,
+                "raw_en": raw_en,
+                "target_tokens": tokenize_story_en(raw_en),
+                "sig": sig,
+                "best_comp": -1.0,
+                "best_f1": -1.0,
+                "best_wpm": 0.0,
+                "best_mp3": None,
+                "best_words": [],
+                "best_dur": 2000,
+                "valid_takes": 0,
+                "attempts_used": 0,
+            }
+        )
 
-            if (
-                resume
-                and mp3_path.exists()
-                and mp3_path.stat().st_size > 1000
-                and manifest.get(pid, {}).get("sig") == sig
-                and manifest.get(pid, {}).get("qa", 0.0) >= min_qa
-                and pid in timings
-            ):
-                stats["skipped"] += 1
-                if tracker is not None:
-                    tracker.skipped_pages += 1
-                    tracker.done_pages += 1
-                    tracker.emit("generating", f"已跳过（断点命中） {slug} {pid}")
-                continue
+    total_budget = max(max_attempts, candidates)
+    chunk_size = max(1, int(page_batch))
+    gpu_max_batch = max(16, chunk_size * (candidates + 1))
 
-            best_comp = -1.0
-            best_f1 = -1.0
-            best_wpm = 0.0
-            best_mp3: Path | None = None
-            best_words: list[dict[str, Any]] = []
-            best_dur = 2000
-            valid_takes = 0
-
-            t0 = time.monotonic()
-            total_budget = max(max_attempts, candidates)
-            attempts_used = 0
+    with tempfile.TemporaryDirectory(prefix="orpheus_") as tmp, ThreadPoolExecutor(max_workers=4) as pool:
+        tmp_dir = Path(tmp)
+        for chunk_start in range(0, len(pending), chunk_size):
+            chunk = pending[chunk_start : chunk_start + chunk_size]
+            t_chunk = time.monotonic()
             round_idx = 0
             deltas = (0.0, -0.04, 0.04, -0.08)
-            while attempts_used < total_budget and valid_takes < candidates:
-                needed = min(total_budget - attempts_used, candidates - valid_takes)
+
+            while True:
+                active = [st for st in chunk if st["valid_takes"] < candidates and st["attempts_used"] < total_budget]
+                if not active:
+                    break
+
+                # Round 0 over-provisions +1 spare take per page so >92% of pages finish in 1 GPU pass with 0 retries
+                reqs: list[tuple[dict[str, Any], int]] = []
+                for st in active:
+                    rem = total_budget - st["attempts_used"]
+                    if round_idx == 0 and candidates >= 2:
+                        want = min(rem, candidates + 1)
+                    else:
+                        want = min(rem, candidates - st["valid_takes"])
+                    reqs.append((st, max(1, want)))
+
+                total_seqs = sum(n for _, n in reqs)
+                span_label = active[0]["pid"] if len(active) == 1 else f"{active[0]['pid']}..{active[-1]['pid']}"
                 if tracker is not None:
+                    tracker.page_id = span_label
                     tracker.emit(
                         "generating",
-                        f"GPU 并行合成 {needed} 条候选（已合格 {valid_takes}/{candidates}）...",
+                        f"GPU 并行 {len(active)} 页 × {total_seqs} 条候选 (第 {round_idx + 1} 轮)...",
                     )
+
                 delta = deltas[round_idx % len(deltas)]
                 round_idx += 1
-                wav_batch = engine.synthesize_page_batch(
-                    raw_en,
+                wav_groups = engine.synthesize_multi_pages_batch(
+                    [(st["raw_en"], n) for st, n in reqs],
                     narrator_voice=voice,
                     multi_voice=multi_voice,
                     girl_voice=girl_voice,
                     boy_voice=boy_voice,
-                    count=needed,
                     temp_delta=delta,
+                    max_batch=gpu_max_batch,
                 )
-                for wav in wav_batch:
-                    attempt = attempts_used
-                    attempts_used += 1
-                    if len(wav) < SAMPLE_RATE * 0.25:
-                        continue
 
-                    raw_wav_path = tmp_dir / f"{pid}_a{attempt}.wav"
-                    cand_mp3_path = tmp_dir / f"{pid}_a{attempt}.mp3"
-                    sf.write(str(raw_wav_path), wav, SAMPLE_RATE)
-                    dur_ms = master_to_mp3(raw_wav_path, cand_mp3_path, tempo=tempo, bitrate=bitrate)
+                # Master all non-empty candidate WAVs in parallel via ffmpeg worker pool
+                master_jobs: list[tuple[int, int, Any, Path, Path]] = []
+                for g_idx, ((st, _n), wavs) in enumerate(zip(reqs, wav_groups)):
+                    for wav in wavs:
+                        attempt = st["attempts_used"]
+                        st["attempts_used"] += 1
+                        if len(wav) < SAMPLE_RATE * 0.25:
+                            continue
+                        raw_wav = tmp_dir / f"{st['pid']}_a{attempt}.wav"
+                        cand_mp3 = tmp_dir / f"{st['pid']}_a{attempt}.mp3"
+                        master_jobs.append((g_idx, attempt, wav, raw_wav, cand_mp3))
 
-                    # Reject runaway gibberish loops
-                    word_cnt = max(1, len(target_tokens))
-                    if dur_ms > max(9000, word_cnt * 1350):
-                        comp, f1, wpm = (0.10, 0.15, 0.0)
-                        asr_words = []
-                    else:
-                        asr_words = engine.transcribe_words(cand_mp3_path)
-                        comp, f1, wpm = score_candidate_naturalness(target_tokens, asr_words, dur_ms)
+                def _do_master(job: tuple[int, int, Any, Path, Path]) -> tuple[int, Path, int]:
+                    g_i, _att, w_arr, w_path, m_path = job
+                    sf.write(str(w_path), w_arr, SAMPLE_RATE)
+                    d_ms = master_to_mp3(w_path, m_path, tempo=tempo, bitrate=bitrate)
+                    return (g_i, m_path, d_ms)
 
-                    if comp > best_comp:
-                        best_comp = comp
-                        best_f1 = f1
-                        best_wpm = wpm
-                        best_mp3 = cand_mp3_path
-                        best_words = asr_words
-                        best_dur = dur_ms
+                mastered_by_group: dict[int, list[tuple[Path, int]]] = {i: [] for i in range(len(reqs))}
+                for g_i, m_path, d_ms in pool.map(_do_master, master_jobs):
+                    mastered_by_group[g_i].append((m_path, d_ms))
 
-                    if f1 >= min_qa:
-                        valid_takes += 1
+                # Whisper QA on GPU with early-stop per page once `candidates` valid takes are collected
+                for g_idx, (st, _n) in enumerate(reqs):
                     if tracker is not None:
-                        tracker.emit(
-                            "generating",
-                            f"质检候选 {attempts_used}/{total_budget} (f1={f1:.2f}, nat={comp:.2f} · 合格 {valid_takes}/{candidates})",
-                        )
-                    if valid_takes >= candidates:
-                        break
+                        tracker.page_id = st["pid"]
+                    word_cnt = max(1, len(st["target_tokens"]))
+                    for cand_mp3, dur_ms in mastered_by_group[g_idx]:
+                        if st["valid_takes"] >= candidates:
+                            break
+                        if dur_ms > max(9000, word_cnt * 1350):
+                            comp, f1, wpm = (0.10, 0.15, 0.0)
+                            asr_words: list[dict[str, Any]] = []
+                        else:
+                            asr_words = engine.transcribe_words(cand_mp3)
+                            comp, f1, wpm = score_candidate_naturalness(st["target_tokens"], asr_words, dur_ms)
 
-            if best_mp3 is None or not best_mp3.exists():
-                raise RuntimeError(f"Failed to synthesize {slug} {pid} after {total_budget} attempts")
+                        if comp > st["best_comp"]:
+                            st["best_comp"] = comp
+                            st["best_f1"] = f1
+                            st["best_wpm"] = wpm
+                            st["best_mp3"] = cand_mp3
+                            st["best_words"] = asr_words
+                            st["best_dur"] = dur_ms
 
-            shutil.copy2(best_mp3, mp3_path)
-            timings[pid] = align_whisper_words_to_cues(target_tokens, best_words, best_dur)
-            manifest[pid] = {
-                "sig": sig,
-                "qa": round(best_f1, 4),
-                "naturalScore": round(best_comp, 4),
-                "wpm": round(best_wpm, 1),
-                "durationMs": best_dur,
-                "sizeBytes": mp3_path.stat().st_size,
-                "voice": voice,
-                "multiVoice": multi_voice,
-            }
-            # Persist incrementally after each page so Colab disconnects never lose work
+                        if f1 >= min_qa:
+                            st["valid_takes"] += 1
+                        if tracker is not None:
+                            tracker.emit(
+                                "generating",
+                                f"GPU 质检 {st['pid']} (f1={f1:.2f}, nat={comp:.2f} · 合格 {st['valid_takes']}/{candidates})",
+                            )
+
+            chunk_elapsed = time.monotonic() - t_chunk
+            per_page_elapsed = chunk_elapsed / max(1, len(chunk))
+            for st in chunk:
+                pid = st["pid"]
+                best_mp3 = st["best_mp3"]
+                if best_mp3 is None or not best_mp3.exists():
+                    raise RuntimeError(f"Failed to synthesize {slug} {pid} after {total_budget} attempts")
+
+                shutil.copy2(best_mp3, st["mp3_path"])
+                timings[pid] = align_whisper_words_to_cues(st["target_tokens"], st["best_words"], st["best_dur"])
+                manifest[pid] = {
+                    "sig": st["sig"],
+                    "qa": round(st["best_f1"], 4),
+                    "naturalScore": round(st["best_comp"], 4),
+                    "wpm": round(st["best_wpm"], 1),
+                    "durationMs": st["best_dur"],
+                    "sizeBytes": st["mp3_path"].stat().st_size,
+                    "voice": voice,
+                    "multiVoice": multi_voice,
+                }
+
+                flag = "OK" if st["best_f1"] >= min_qa else "LOW_QA"
+                if st["best_f1"] < min_qa:
+                    stats["low_qa"].append({"page": pid, "qa": round(st["best_f1"], 3), "text": plain_en(st["raw_en"])})
+                stats["generated"] += 1
+                kb = st["mp3_path"].stat().st_size / 1024.0
+
+                prefix = ""
+                if tracker is not None:
+                    tracker.page_id = pid
+                    tracker.generated_pages += 1
+                    tracker.done_pages += 1
+                    tracker.gen_seconds_sum += per_page_elapsed
+                    if st["best_f1"] < min_qa:
+                        tracker.low_qa_count += 1
+                    eta_s = tracker.eta_seconds()
+                    eta_str = f"ETA {format_duration(eta_s)}" if eta_s is not None else "ETA --:--"
+                    pct = (tracker.done_pages / tracker.total_pages) * 100.0
+                    prefix = f"[{tracker.done_pages}/{tracker.total_pages} {pct:4.1f}% | {eta_str}] "
+                    tracker.emit(
+                        "generating",
+                        f"完成 {slug} {pid} ({flag} nat={st['best_comp']:.2f} f1={st['best_f1']:.2f} ~{per_page_elapsed:.1f}s/页)",
+                    )
+
+                print(
+                    f"  {prefix}[{slug} {pid}] {flag} nat={st['best_comp']:.2f} f1={st['best_f1']:.2f} wpm={st['best_wpm']:.0f} "
+                    f"dur={st['best_dur']/1000:.1f}s ({kb:.1f}KB, {st['valid_takes']}/{candidates} takes, ~{per_page_elapsed:.1f}s/页)",
+                    flush=True,
+                )
+
+            # Persist incrementally after each chunk so Colab disconnects never lose work
             timings_path.write_text(json.dumps(timings, separators=(",", ":")), encoding="utf-8")
             manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
-
-            elapsed = time.monotonic() - t0
-            flag = "OK" if best_f1 >= min_qa else "LOW_QA"
-            if best_f1 < min_qa:
-                stats["low_qa"].append({"page": pid, "qa": round(best_f1, 3), "text": plain_en(raw_en)})
-            stats["generated"] += 1
-            kb = mp3_path.stat().st_size / 1024.0
-
-            prefix = ""
-            if tracker is not None:
-                tracker.generated_pages += 1
-                tracker.done_pages += 1
-                tracker.gen_seconds_sum += elapsed
-                if best_f1 < min_qa:
-                    tracker.low_qa_count += 1
-                eta_s = tracker.eta_seconds()
-                eta_str = f"ETA {format_duration(eta_s)}" if eta_s is not None else "ETA --:--"
-                pct = (tracker.done_pages / tracker.total_pages) * 100.0
-                prefix = f"[{tracker.done_pages}/{tracker.total_pages} {pct:4.1f}% | {eta_str}] "
-                tracker.emit(
-                    "generating",
-                    f"完成 {slug} {pid} ({flag} nat={best_comp:.2f} f1={best_f1:.2f} {elapsed:.1f}s)",
-                )
-
-            print(
-                f"  {prefix}[{slug} {pid}] {flag} nat={best_comp:.2f} f1={best_f1:.2f} wpm={best_wpm:.0f} "
-                f"dur={best_dur/1000:.1f}s ({kb:.1f}KB, {valid_takes}/{candidates} takes, {elapsed:.1f}s)",
-                flush=True,
-            )
 
     return stats
 
@@ -1044,7 +1175,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p.add_argument("--girl-voice", type=str, default="jess", choices=BUILTIN_VOICES, help="Female character dialogue voice")
     p.add_argument("--boy-voice", type=str, default="leo", choices=BUILTIN_VOICES, help="Male character dialogue voice")
     p.add_argument("--model", type=str, default=DEFAULT_MODEL_ID, help="HuggingFace Orpheus-3B model ID")
-    p.add_argument("--whisper-model", type=str, default="large-v3", help="Whisper model for QA & alignment (default large-v3)")
+    p.add_argument("--whisper-model", type=str, default="large-v3-turbo", help="Whisper model for QA & alignment (default large-v3-turbo)")
     p.add_argument("--temperature", type=float, default=0.64, help="Orpheus sampling temperature (0.62-0.66 most expressive)")
     p.add_argument("--top-p", type=float, default=0.95, help="Orpheus top-p")
     p.add_argument("--repetition-penalty", type=float, default=1.10, help="Orpheus repetition penalty")
@@ -1053,6 +1184,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p.add_argument("--min-qa", type=float, default=0.90, help="Minimum Whisper F1 word-match score for a valid take")
     p.add_argument("--candidates", type=int, default=3, help="Best-of-N valid takes to compare per page (default 3)")
     p.add_argument("--max-attempts", type=int, default=6, help="Max total Orpheus draws per page")
+    p.add_argument("--page-batch", type=int, default=4, help="Pages synthesized in parallel per GPU batch (default 4 -> 16 seqs)")
     p.add_argument("--resume", action="store_true", help="Skip pages already generated with matching config & QA")
     p.add_argument("--package", type=str, default="", help="Optional tar.gz output path for generated MP3s + timings")
     p.add_argument("--progress-json", action="store_true", help="Emit @@PROGRESS JSON lines for live Colab progress bar")
@@ -1065,8 +1197,9 @@ def main(argv: list[str] | None = None) -> int:
     total_pages = count_total_pages(slugs)
     tracker = ProgressTracker(len(slugs), total_pages, emit_json=args.progress_json)
     print(
-        f"Orpheus-3B Ultra Pipeline | stories={len(slugs)} pages={total_pages} voice={args.voice} multi_voice={args.multi_voice} "
-        f"best_of={args.candidates} temp={args.temperature} tempo={args.tempo} bitrate={args.bitrate} whisper={args.whisper_model}",
+        f"Orpheus-3B Ultra Pipeline | stories={len(slugs)} pages={total_pages} page_batch={args.page_batch} "
+        f"voice={args.voice} multi_voice={args.multi_voice} best_of={args.candidates} temp={args.temperature} "
+        f"tempo={args.tempo} bitrate={args.bitrate} whisper={args.whisper_model}",
         flush=True,
     )
     tracker.emit("loading", "正在初始化模型...")
@@ -1101,6 +1234,7 @@ def main(argv: list[str] | None = None) -> int:
             candidates=args.candidates,
             max_attempts=args.max_attempts,
             resume=args.resume,
+            page_batch=args.page_batch,
             tracker=tracker,
             story_idx=idx,
         )
