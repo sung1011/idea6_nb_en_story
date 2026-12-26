@@ -6,8 +6,8 @@
       "hotspots": [
         {
           "id": "top-hut",
-          "x": 49,
-          "y": 13,
+          "x": 37,
+          "y": 18,
           "r": 10,
           "label": "hut",
           "word": "hut",
@@ -15,8 +15,8 @@
         },
         {
           "id": "hundred-sign",
-          "x": 16,
-          "y": 64,
+          "x": 20,
+          "y": 65,
           "r": 11,
           "label": "100 steps",
           "line": "One hundred steps up the green hill!"
@@ -27,8 +27,8 @@
       "hotspots": [
         {
           "id": "leaf-ants",
-          "x": 30,
-          "y": 68,
+          "x": 38,
+          "y": 76,
           "r": 12,
           "label": "ant",
           "word": "ant",
@@ -40,7 +40,7 @@
         "id": "s5-p05-hop-steps",
         "prompt": "Tap the steps 3 times to count and hop up with Mia!",
         "promptZh": "点 3 下石阶，跟着米娅边数数边蹦上山！",
-        "targetX": 58,
+        "targetX": 34,
         "targetY": 56,
         "targetR": 13,
         "taps": 3,
@@ -53,8 +53,8 @@
       "hotspots": [
         {
           "id": "wood-deck",
-          "x": 43,
-          "y": 62,
+          "x": 52,
+          "y": 86,
           "r": 12,
           "label": "deck",
           "word": "deck",
@@ -66,8 +66,8 @@
       "hotspots": [
         {
           "id": "spider-web",
-          "x": 52,
-          "y": 48,
+          "x": 84,
+          "y": 74,
           "r": 12,
           "label": "web",
           "word": "web",
@@ -102,8 +102,8 @@
       "hotspots": [
         {
           "id": "stone-well",
-          "x": 34,
-          "y": 68,
+          "x": 72,
+          "y": 76,
           "r": 12,
           "label": "well",
           "word": "well",
@@ -111,8 +111,8 @@
         },
         {
           "id": "trail-bug",
-          "x": 42,
-          "y": 56,
+          "x": 72,
+          "y": 54,
           "r": 10,
           "label": "bug",
           "word": "bug",
@@ -124,8 +124,8 @@
       "hotspots": [
         {
           "id": "rock-fox",
-          "x": 69,
-          "y": 25,
+          "x": 68,
+          "y": 38,
           "r": 12,
           "label": "fox",
           "word": "fox",
@@ -137,8 +137,8 @@
       "hotspots": [
         {
           "id": "nan-desk",
-          "x": 22,
-          "y": 74,
+          "x": 78,
+          "y": 62,
           "r": 11,
           "label": "desk",
           "word": "desk",
@@ -146,8 +146,8 @@
         },
         {
           "id": "hut-fox",
-          "x": 47,
-          "y": 54,
+          "x": 74,
+          "y": 78,
           "r": 10,
           "label": "fox",
           "word": "fox",
@@ -161,8 +161,8 @@
         "id": "s5-p23-noodle-wok",
         "prompt": "Dinner time! Drag the hot wok of noodles to Nan's stove!",
         "promptZh": "爬完一百级台阶好饿呀！把热面条炒锅拖到灶台上吧！",
-        "targetX": 18,
-        "targetY": 64,
+        "targetX": 78,
+        "targetY": 48,
         "targetR": 14,
         "targetLabel": "Cook noodles in wok",
         "successLine": "Yum! Hot noodles in a wok at the mountain top!",
@@ -195,8 +195,8 @@
       "hotspots": [
         {
           "id": "sunset-tent",
-          "x": 26,
-          "y": 60,
+          "x": 22,
+          "y": 55,
           "r": 12,
           "label": "tent",
           "word": "tent",
@@ -204,7 +204,7 @@
         },
         {
           "id": "winking-fox",
-          "x": 66,
+          "x": 76,
           "y": 72,
           "r": 10,
           "label": "wink",
