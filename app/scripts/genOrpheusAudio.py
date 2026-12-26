@@ -281,6 +281,40 @@ def decode_snac_frames(code_list: list[int], snac_model: Any, device: str) -> An
     return audio_hat.detach().squeeze().float().cpu().numpy()
 
 
+def load_audio_16k_mono(audio_path: Path) -> Any:
+    """Decode any audio file (MP3/WAV) into a 16kHz mono float32 NumPy array via ffmpeg.
+
+    Bypasses PyAV (`av.open`), avoiding the faster-whisper 1.2.1 + PyAV 19 `metadata_errors` crash.
+    """
+    import numpy as np
+
+    ffmpeg = shutil.which("ffmpeg")
+    if not ffmpeg:
+        raise RuntimeError("ffmpeg is required to decode audio for Whisper QA/alignment.")
+    cmd = [
+        ffmpeg,
+        "-nostdin",
+        "-threads",
+        "0",
+        "-i",
+        str(audio_path),
+        "-f",
+        "f32le",
+        "-ac",
+        "1",
+        "-acodec",
+        "pcm_f32le",
+        "-ar",
+        "16000",
+        "pipe:1",
+    ]
+    res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    if res.returncode != 0 or not res.stdout:
+        err = res.stderr.decode("utf-8", errors="replace")[-300:]
+        raise RuntimeError(f"ffmpeg 16kHz decode failed for {audio_path}: {err}")
+    return np.frombuffer(res.stdout, dtype=np.float32).copy()
+
+
 @dataclass
 class EngineConfig:
     model_id: str
@@ -296,6 +330,7 @@ class OrpheusEngine:
 
     def __init__(self, cfg: EngineConfig) -> None:
         import torch
+        import transformers
         from faster_whisper import WhisperModel
         from snac import SNAC
         from transformers import AutoModelForCausalLM, AutoTokenizer
@@ -308,12 +343,16 @@ class OrpheusEngine:
         use_bf16 = self.device == "cuda" and torch.cuda.is_bf16_supported()
         dtype = torch.bfloat16 if use_bf16 else (torch.float16 if self.device == "cuda" else torch.float32)
 
-        print(f"Loading Orpheus-3B model `{cfg.model_id}` ({dtype}) on {self.device}...", flush=True)
+        # transformers >= 4.56 / v5 prefers `dtype=` over deprecated `torch_dtype=`
+        tf_ver = tuple(int(x) for x in re.findall(r"\d+", transformers.__version__)[:2])
+        dtype_kw = {"dtype": dtype} if tf_ver >= (4, 56) else {"torch_dtype": dtype}
+
+        print(f"Loading Orpheus-3B model `{cfg.model_id}` ({dtype}, transformers {transformers.__version__}) on {self.device}...", flush=True)
         self.tokenizer = AutoTokenizer.from_pretrained(cfg.model_id)
         self.model = AutoModelForCausalLM.from_pretrained(
             cfg.model_id,
-            torch_dtype=dtype,
             attn_implementation="sdpa" if self.device == "cuda" else "eager",
+            **dtype_kw,
         ).to(self.device)
         self.model.eval()
 
@@ -322,8 +361,17 @@ class OrpheusEngine:
         self.snac.eval()
 
         print(f"Loading Whisper QA/Alignment `{cfg.whisper_model}`...", flush=True)
+        self._whisper_device = self.device
         compute_type = "float16" if self.device == "cuda" else "int8"
-        self.whisper = WhisperModel(cfg.whisper_model, device=self.device, compute_type=compute_type)
+        try:
+            self.whisper = WhisperModel(cfg.whisper_model, device=self.device, compute_type=compute_type)
+        except Exception as exc:
+            if self.device == "cuda":
+                print(f"[WARN] Whisper CUDA init failed ({exc}); falling back to CPU int8...", flush=True)
+                self._whisper_device = "cpu"
+                self.whisper = WhisperModel(cfg.whisper_model, device="cpu", compute_type="int8")
+            else:
+                raise
         print("All models ready!", flush=True)
 
     def synthesize_segment(self, text: str, voice: str, temp_delta: float = 0.0) -> Any:
@@ -402,28 +450,44 @@ class OrpheusEngine:
                 chunks.append(np.zeros(pause_samples, dtype=np.float32))
         return np.concatenate(chunks) if len(chunks) > 1 else chunks[0]
 
-    def transcribe_words(self, wav_path: Path) -> list[dict[str, Any]]:
-        segments, _info = self.whisper.transcribe(
-            str(wav_path),
-            language="en",
-            word_timestamps=True,
-            vad_filter=False,
-            beam_size=5,
-        )
-        words: list[dict[str, Any]] = []
-        for seg in segments:
-            if not seg.words:
-                continue
-            for w in seg.words:
-                words.append(
-                    {
-                        "word": w.word,
-                        "start": w.start,
-                        "end": w.end,
-                        "prob": float(getattr(w, "probability", 0.9) or 0.9),
-                    }
-                )
-        return words
+    def transcribe_words(self, audio_path: Path) -> list[dict[str, Any]]:
+        from faster_whisper import WhisperModel
+
+        audio_16k = load_audio_16k_mono(audio_path)
+
+        def _run() -> list[dict[str, Any]]:
+            segments, _info = self.whisper.transcribe(
+                audio_16k,
+                language="en",
+                word_timestamps=True,
+                vad_filter=False,
+                beam_size=5,
+            )
+            words: list[dict[str, Any]] = []
+            for seg in segments:
+                if not seg.words:
+                    continue
+                for w in seg.words:
+                    words.append(
+                        {
+                            "word": w.word,
+                            "start": w.start,
+                            "end": w.end,
+                            "prob": float(getattr(w, "probability", 0.9) or 0.9),
+                        }
+                    )
+            return words
+
+        try:
+            return _run()
+        except Exception as exc:
+            err_low = str(exc).lower()
+            if self._whisper_device == "cuda" and any(k in err_low for k in ("cudnn", "cublas", "cuda", "libcudnn", "libcublas")):
+                print(f"[WARN] Whisper CUDA runtime error ({exc}); switching Whisper to CPU int8...", flush=True)
+                self._whisper_device = "cpu"
+                self.whisper = WhisperModel(self.cfg.whisper_model, device="cpu", compute_type="int8")
+                return _run()
+            raise
 
 
 def score_candidate_naturalness(
