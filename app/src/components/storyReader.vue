@@ -30,6 +30,7 @@ const props = defineProps<{
 const emit = defineEmits<{
   practice: []
   reviewWeak: []
+  openQuiz: []
   island: []
   trophies: [storyId?: string]
 }>()
@@ -308,6 +309,7 @@ onUnmounted(() => {
             :cache-label="cacheLabel"
             :cache-fade="cacheFade"
             @review-weak="emit('reviewWeak')"
+            @open-quiz="emit('openQuiz')"
           />
         </div>
       </div>

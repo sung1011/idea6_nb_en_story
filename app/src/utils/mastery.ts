@@ -1,10 +1,128 @@
 import { computed, ref } from 'vue'
-import { GAME_WORD_ONLY_KEY, MASTERY_KEY, STORAGE_PREFIX, progressKey } from '@/utils/appStorage'
+import { GAME_WORD_ONLY_KEY, MASTERY_KEY, SRS_PACE_KEY, STORAGE_PREFIX, progressKey } from '@/utils/appStorage'
+
+export type SrsStage = 0 | 1 | 2 | 3 | 4
+export type SrsPace = 'standard' | 'intensive'
+export type AtlasCardTier = 'locked' | 'growing' | 'gold' | 'diamond'
 
 export interface WordStat {
   hits: number
   misses: number
   gloss: number
+  /** SRS memory stage: 0=untested, 1=sprout(copper), 2=bud(silver), 3=gold unlocked, 4=diamond */
+  stage?: SrsStage
+  /** Epoch ms when the next spaced review becomes due */
+  nextReviewAt?: number
+  /** Epoch ms of most recent SRS test or review */
+  lastReviewAt?: number
+  /** Consecutive correct spaced reviews */
+  streak?: number
+  /** Epoch ms when Gold Atlas Card (stage >= 3) was first stably unlocked */
+  unlockedAt?: number
+  /** Gentle review reminder on an already-unlocked Gold/Diamond card after a miss */
+  needsWater?: boolean
+  /** Whether the learner has seen/interacted with this word */
+  seen?: boolean
+}
+
+export interface WordSrsSnapshot {
+  stage: SrsStage
+  tier: AtlasCardTier
+  hits: number
+  misses: number
+  gloss: number
+  streak: number
+  nextReviewAt: number
+  lastReviewAt: number
+  unlockedAt: number
+  needsWater: boolean
+  seen: boolean
+  isDue: boolean
+  isUnlockedGold: boolean
+}
+
+export interface SrsReviewOutcome {
+  word: string
+  correct: boolean
+  prevStage: SrsStage
+  nextStage: SrsStage
+  prevTier: AtlasCardTier
+  nextTier: AtlasCardTier
+  promoted: boolean
+  justUnlockedGold: boolean
+  watered: boolean
+  warmupOnly: boolean
+  nextReviewAt: number
+}
+
+const HOUR_MS = 60 * 60 * 1000
+const DAY_MS = 24 * HOUR_MS
+
+/**
+ * Child-friendly forgetting-curve intervals.
+ * - Standard: Stage 1 uses a 16h "next-day" window so studying at 8pm today & 1pm tomorrow is due;
+ *   followed by 3d -> 7d -> 21d.
+ * - Intensive (Holiday / Fast): 4h -> 20h -> 3d -> 7d.
+ */
+export const SRS_INTERVALS_MS: Record<SrsPace, Record<1 | 2 | 3 | 4, number>> = {
+  standard: {
+    1: 16 * HOUR_MS,
+    2: 3 * DAY_MS,
+    3: 7 * DAY_MS,
+    4: 21 * DAY_MS,
+  },
+  intensive: {
+    1: 4 * HOUR_MS,
+    2: 20 * HOUR_MS,
+    3: 3 * DAY_MS,
+    4: 7 * DAY_MS,
+  },
+}
+
+function readSrsPace(): SrsPace {
+  if (typeof localStorage === 'undefined') return 'standard'
+  return localStorage.getItem(SRS_PACE_KEY) === 'intensive' ? 'intensive' : 'standard'
+}
+
+const srsPaceState = ref<SrsPace>(readSrsPace())
+
+export function getSrsPace(): SrsPace {
+  return srsPaceState.value
+}
+
+export function setSrsPace(next: SrsPace) {
+  srsPaceState.value = next
+  if (typeof localStorage !== 'undefined') {
+    try {
+      localStorage.setItem(SRS_PACE_KEY, next)
+    } catch {
+      /* ignore */
+    }
+  }
+}
+
+export function useSrsPace() {
+  return {
+    pace: srsPaceState,
+    setPace: setSrsPace,
+    toggle: () => setSrsPace(srsPaceState.value === 'standard' ? 'intensive' : 'standard'),
+    label: computed(() =>
+      srsPaceState.value === 'intensive' ? 'Fast · 4h/1d/3d/7d' : 'Standard · 1d/3d/7d/21d',
+    ),
+    shortLabel: computed(() => (srsPaceState.value === 'intensive' ? '强化 4h·1·3·7天' : '标准 1·3·7·21天')),
+  }
+}
+
+export function intervalForStage(stage: SrsStage, pace: SrsPace = srsPaceState.value): number {
+  if (stage === 0) return 0
+  return SRS_INTERVALS_MS[pace][stage]
+}
+
+export function tierForStage(stage: SrsStage): AtlasCardTier {
+  if (stage >= 4) return 'diamond'
+  if (stage >= 3) return 'gold'
+  if (stage >= 1) return 'growing'
+  return 'locked'
 }
 
 export interface MasteryData {
@@ -85,6 +203,54 @@ function ensureWord(key: string): WordStat {
   return entry
 }
 
+function clampStage(val: number): SrsStage {
+  if (val >= 4) return 4
+  if (val === 3) return 3
+  if (val === 2) return 2
+  if (val === 1) return 1
+  return 0
+}
+
+/** Derive effective SRS stage from a WordStat (with smooth migration for legacy stats). */
+function effectiveStage(stat?: WordStat): SrsStage {
+  if (!stat) return 0
+  if (typeof stat.stage === 'number') return clampStage(stat.stage)
+  // Smooth legacy migration: previously practiced words start as Stage 1 (due for spaced check)
+  if (stat.hits >= 2 && stat.hits >= stat.misses * 2) return 1
+  return 0
+}
+
+export function getWordSrs(word: string, now = Date.now()): WordSrsSnapshot {
+  const key = normWord(word)
+  const stat = state.value.words[key]
+  const stage = effectiveStage(stat)
+  const nextReviewAt = stat?.nextReviewAt ?? 0
+  const lastReviewAt = stat?.lastReviewAt ?? 0
+  const unlockedAt = stat?.unlockedAt ?? 0
+  const needsWater = Boolean(stat?.needsWater)
+  const hits = stat?.hits ?? 0
+  const misses = stat?.misses ?? 0
+  const gloss = stat?.gloss ?? 0
+  const streak = stat?.streak ?? 0
+  const seen = Boolean(stat?.seen || hits > 0 || misses > 0 || gloss > 0 || stage > 0)
+  const isDue = stage > 0 && (needsWater || nextReviewAt <= 0 || now >= nextReviewAt)
+  return {
+    stage,
+    tier: tierForStage(stage),
+    hits,
+    misses,
+    gloss,
+    streak,
+    nextReviewAt,
+    lastReviewAt,
+    unlockedAt,
+    needsWater,
+    seen,
+    isDue,
+    isUnlockedGold: stage >= 3,
+  }
+}
+
 export function recordStoryVisit(storyId: string, pageIndex: number, pageCount: number) {
   if (!storyId || pageCount <= 0) return
   const clamped = Math.min(Math.max(1, pageIndex), pageCount)
@@ -107,6 +273,16 @@ export function markStoryCompleted(storyId: string, pageCount: number) {
   state.value.maxPage[storyId] = Math.max(state.value.maxPage[storyId] ?? 0, pageCount)
   state.value.completed[storyId] = true
   saveMastery()
+}
+
+export function hasStartedStory(storyId: string): boolean {
+  const data = state.value
+  if (data.completed[storyId] || (data.maxPage[storyId] ?? 0) > 0) return true
+  if (typeof localStorage !== 'undefined') {
+    const raw = Number(localStorage.getItem(progressKey(storyId)))
+    if (Number.isInteger(raw) && raw >= 1) return true
+  }
+  return false
 }
 
 export function getStoryProgress(storyId: string, pageCount?: number) {
@@ -167,25 +343,224 @@ export function recordWordGloss(word: string) {
   touchActivityDay()
   const stat = ensureWord(key)
   stat.gloss += 1
+  stat.seen = true
+  if (stat.stage === undefined) stat.stage = 0
   saveMastery()
 }
 
-export function recordWordHit(word: string) {
+export function recordWordHit(word: string, now = Date.now()) {
   const key = normWord(word)
   if (!key) return
   touchActivityDay()
   const stat = ensureWord(key)
+  const curStage = effectiveStage(stat)
   stat.hits += 1
+  stat.seen = true
+  // First exposure hit lights up the Stage 1 Copper Growing card in the Atlas
+  if (curStage === 0) {
+    stat.stage = 1
+    stat.streak = 1
+    stat.lastReviewAt = now
+    stat.nextReviewAt = now + intervalForStage(1)
+  } else if (curStage === 1 && (!stat.nextReviewAt || now >= stat.nextReviewAt)) {
+    // Spaced hit in games can also gently advance Stage 1 -> Stage 2
+    stat.stage = 2
+    stat.streak = (stat.streak ?? 1) + 1
+    stat.lastReviewAt = now
+    stat.nextReviewAt = now + intervalForStage(2)
+  } else if (curStage >= 3 && stat.needsWater) {
+    stat.needsWater = false
+    stat.lastReviewAt = now
+    stat.nextReviewAt = now + intervalForStage(curStage)
+  }
   saveMastery()
 }
 
-export function recordWordMiss(word: string) {
+export function recordWordMiss(word: string, now = Date.now()) {
   const key = normWord(word)
   if (!key) return
   touchActivityDay()
   const stat = ensureWord(key)
+  const curStage = effectiveStage(stat)
   stat.misses += 1
+  stat.seen = true
+  stat.streak = 0
+  if (curStage >= 3) {
+    // Never revoke an unlocked Gold/Diamond card — apply gentle dewdrop reminder instead
+    stat.stage = curStage
+    stat.needsWater = true
+    stat.nextReviewAt = now
+  } else if (curStage === 2) {
+    stat.stage = 1
+    stat.nextReviewAt = now
+  } else if (stat.stage === undefined) {
+    stat.stage = curStage
+    if (curStage > 0) stat.nextReviewAt = now
+  }
   saveMastery()
+}
+
+/**
+ * Record the result of a formal Memory Curve Quiz question.
+ * Enforces spaced intervals (same-day early warmups never skip stages) and
+ * unlocks the Gold Atlas Card upon stably passing the Stage 2 -> 3 spaced check.
+ */
+export function recordSrsQuizResult(
+  word: string,
+  correct: boolean,
+  now = Date.now(),
+  pace: SrsPace = srsPaceState.value,
+): SrsReviewOutcome {
+  const key = normWord(word)
+  const prevSnap = getWordSrs(key, now)
+  const prevStage = prevSnap.stage
+  const prevTier = prevSnap.tier
+
+  if (!key) {
+    return {
+      word,
+      correct,
+      prevStage: 0,
+      nextStage: 0,
+      prevTier: 'locked',
+      nextTier: 'locked',
+      promoted: false,
+      justUnlockedGold: false,
+      watered: false,
+      warmupOnly: false,
+      nextReviewAt: 0,
+    }
+  }
+
+  touchActivityDay()
+  const stat = ensureWord(key)
+  stat.seen = true
+  stat.stage = prevStage
+
+  if (correct) {
+    stat.hits += 1
+    if (prevStage === 0) {
+      const nextStage: SrsStage = 1
+      const nextReviewAt = now + intervalForStage(nextStage, pace)
+      stat.stage = nextStage
+      stat.streak = 1
+      stat.lastReviewAt = now
+      stat.nextReviewAt = nextReviewAt
+      stat.needsWater = false
+      saveMastery()
+      return {
+        word: key,
+        correct: true,
+        prevStage,
+        nextStage,
+        prevTier,
+        nextTier: tierForStage(nextStage),
+        promoted: true,
+        justUnlockedGold: false,
+        watered: false,
+        warmupOnly: false,
+        nextReviewAt,
+      }
+    }
+
+    if (prevSnap.needsWater && prevStage >= 3) {
+      const nextReviewAt = now + intervalForStage(prevStage, pace)
+      stat.needsWater = false
+      stat.streak = (stat.streak ?? 0) + 1
+      stat.lastReviewAt = now
+      stat.nextReviewAt = nextReviewAt
+      saveMastery()
+      return {
+        word: key,
+        correct: true,
+        prevStage,
+        nextStage: prevStage,
+        prevTier,
+        nextTier: prevTier,
+        promoted: false,
+        justUnlockedGold: false,
+        watered: true,
+        warmupOnly: false,
+        nextReviewAt,
+      }
+    }
+
+    if (prevSnap.isDue) {
+      const nextStage = clampStage(prevStage + 1)
+      const nextReviewAt = now + intervalForStage(nextStage, pace)
+      const justUnlockedGold = prevStage < 3 && nextStage >= 3
+      stat.stage = nextStage
+      stat.streak = (stat.streak ?? 0) + 1
+      stat.lastReviewAt = now
+      stat.nextReviewAt = nextReviewAt
+      stat.needsWater = false
+      if (justUnlockedGold && !stat.unlockedAt) {
+        stat.unlockedAt = now
+      }
+      saveMastery()
+      return {
+        word: key,
+        correct: true,
+        prevStage,
+        nextStage,
+        prevTier,
+        nextTier: tierForStage(nextStage),
+        promoted: nextStage > prevStage,
+        justUnlockedGold,
+        watered: false,
+        warmupOnly: false,
+        nextReviewAt,
+      }
+    }
+
+    // Practiced before interval elapsed: counts as positive warm-up without skipping forgetting curve
+    stat.lastReviewAt = now
+    saveMastery()
+    return {
+      word: key,
+      correct: true,
+      prevStage,
+      nextStage: prevStage,
+      prevTier,
+      nextTier: prevTier,
+      promoted: false,
+      justUnlockedGold: false,
+      watered: false,
+      warmupOnly: true,
+      nextReviewAt: stat.nextReviewAt ?? now,
+    }
+  }
+
+  // Incorrect answer: gentle recovery, never drop Stage 2 below 1 and never revoke Gold/Diamond
+  stat.misses += 1
+  stat.streak = 0
+  stat.lastReviewAt = now
+  let nextStage: SrsStage = prevStage
+  if (prevStage >= 3) {
+    stat.needsWater = true
+    stat.nextReviewAt = now
+  } else if (prevStage === 2) {
+    nextStage = 1
+    stat.stage = 1
+    stat.nextReviewAt = now
+  } else {
+    stat.stage = prevStage
+    if (prevStage === 1) stat.nextReviewAt = now
+  }
+  saveMastery()
+  return {
+    word: key,
+    correct: false,
+    prevStage,
+    nextStage,
+    prevTier,
+    nextTier: tierForStage(nextStage),
+    promoted: false,
+    justUnlockedGold: false,
+    watered: false,
+    warmupOnly: false,
+    nextReviewAt: stat.nextReviewAt ?? now,
+  }
 }
 
 export function getWordStat(word: string): WordStat {
@@ -200,6 +575,7 @@ export function getAllWordStats(): Record<string, WordStat> {
 export function isWordMastered(word: string): boolean {
   const stat = state.value.words[normWord(word)]
   if (!stat) return false
+  if (typeof stat.stage === 'number' && stat.stage >= 3) return true
   return stat.hits >= 2 && stat.hits >= stat.misses * 2
 }
 
@@ -209,6 +585,28 @@ export function getMasteredWordCount(): number {
     if (isWordMastered(word)) count += 1
   }
   return count
+}
+
+export function getAtlasSummaryCounts(now = Date.now()) {
+  let gold = 0
+  let diamond = 0
+  let growing = 0
+  let due = 0
+  let needsWater = 0
+  for (const word of Object.keys(state.value.words)) {
+    const snap = getWordSrs(word, now)
+    if (snap.tier === 'diamond') {
+      gold += 1
+      diamond += 1
+    } else if (snap.tier === 'gold') {
+      gold += 1
+    } else if (snap.tier === 'growing') {
+      growing += 1
+    }
+    if (snap.isDue) due += 1
+    if (snap.needsWater) needsWater += 1
+  }
+  return { gold, diamond, growing, due, needsWater }
 }
 
 export function getStudyStreak(now = new Date()): number {
@@ -227,10 +625,12 @@ export function getStudyStreak(now = new Date()): number {
   return streak
 }
 
-export function wordNeedScore(word: string): number {
+export function wordNeedScore(word: string, now = Date.now()): number {
   const stat = state.value.words[normWord(word)]
   if (!stat) return 0
-  return stat.misses * 3 + stat.gloss * 1.4 - stat.hits * 0.7
+  const snap = getWordSrs(word, now)
+  const srsBoost = snap.needsWater ? 4.5 : snap.isDue && snap.stage >= 1 ? 2.8 : 0
+  return stat.misses * 3 + stat.gloss * 1.4 - stat.hits * 0.7 + srsBoost
 }
 
 export function getWeakWords<T extends { word: string }>(items: readonly T[], limit = 12): T[] {
@@ -241,14 +641,17 @@ export function getWeakWords<T extends { word: string }>(items: readonly T[], li
   return ranked.slice(0, limit).map((row) => row.item)
 }
 
-export function wordPracticeWeight(word: string): number {
+export function wordPracticeWeight(word: string, now = Date.now()): number {
   const key = normWord(word)
   const stat = state.value.words[key]
   if (!stat) return 1.15
+  const snap = getWordSrs(key, now)
+  if (snap.needsWater) return 3.4
   if (stat.misses > 0) {
     const netMiss = Math.max(0, stat.misses - Math.floor(stat.hits / 2))
     if (netMiss > 0) return Math.min(3.2, 1.8 + netMiss * 0.6)
   }
+  if (snap.isDue && snap.stage >= 1) return 2.4
   if (stat.gloss > 0 && stat.hits < 2) return 2.1
   if (stat.hits >= 3 && stat.misses === 0) return 0.65
   return 1
@@ -393,5 +796,6 @@ export function importProgressCode(raw: string): { ok: boolean; message: string 
 
 export function resetMasteryForTests() {
   state.value = emptyMastery()
+  setSrsPace('standard')
   saveMastery()
 }

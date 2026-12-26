@@ -10,6 +10,8 @@ import { REVIEW_STORY_ID } from './utils/storyWordPool'
 const loadPracticeGames = () => import('./components/practiceGames.vue')
 const PracticeGames = defineAsyncComponent(loadPracticeGames)
 const TrophyRoom = defineAsyncComponent(() => import('./components/trophyRoom.vue'))
+const WordAtlas = defineAsyncComponent(() => import('./components/wordAtlas.vue'))
+const MemoryQuiz = defineAsyncComponent(() => import('./components/memoryQuiz.vue'))
 const WormholeOrchard = defineAsyncComponent(() => import('./components/wormholeOrchard.vue'))
 const WordMatchGarden = defineAsyncComponent(() => import('./components/wordMatchGarden.vue'))
 const WormholeSpotlight = defineAsyncComponent(() => import('./components/wormholeSpotlight.vue'))
@@ -18,7 +20,7 @@ const WordRainBasket = defineAsyncComponent(() => import('./components/wordRainB
 const SubTreasureClaw = defineAsyncComponent(() => import('./components/subTreasureClaw.vue'))
 const PhonicsTileBuilder = defineAsyncComponent(() => import('./components/phonicsTileBuilder.vue'))
 
-type Mode = 'island' | 'story' | 'practice' | 'trophies'
+type Mode = 'island' | 'story' | 'practice' | 'trophies' | 'atlas' | 'quiz'
 type PracticeView = 'games' | 'orchard' | 'garden' | 'spotlight' | 'slingshot' | 'basket' | 'claw' | 'tiles'
 
 const GAME_ID_TO_VIEW: Record<string, Exclude<PracticeView, 'games'>> = {
@@ -48,6 +50,9 @@ const error = ref('')
 const readerGen = ref(0)
 const mode = ref<Mode>('island')
 const returnMode = ref<'island' | 'story'>('island')
+const quizReturnMode = ref<'island' | 'atlas' | 'story' | 'practice'>('island')
+const quizStoryId = ref('')
+const quizFocusWord = ref('')
 const practiceView = ref<PracticeView>('games')
 const practiceStoryId = ref('')
 const activeGameStoryId = ref('')
@@ -55,6 +60,12 @@ const trophyStoryId = ref('')
 
 const activeStoryId = computed(() => story.value?.id || lastStoryId.value || catalog.value[0]?.id || '')
 const returnLabel = computed(() => (returnMode.value === 'story' && story.value ? 'Story' : 'Island'))
+const quizReturnLabel = computed(() => {
+  if (quizReturnMode.value === 'atlas') return 'Atlas'
+  if (quizReturnMode.value === 'practice') return 'Games'
+  if (quizReturnMode.value === 'story' && story.value) return 'Story'
+  return 'Island'
+})
 
 let navDepth = 0
 let ignorePopCount = 0
@@ -89,6 +100,12 @@ function buildLocationUrl(): string {
     if (trophyStoryId.value) {
       url.searchParams.set('trophy', trophyStoryId.value)
     }
+  } else if (mode.value === 'atlas') {
+    url.searchParams.set('view', 'atlas')
+  } else if (mode.value === 'quiz') {
+    url.searchParams.set('view', 'quiz')
+    if (quizStoryId.value) url.searchParams.set('story', quizStoryId.value)
+    if (quizFocusWord.value) url.searchParams.set('word', quizFocusWord.value)
   }
   return `${url.pathname}${url.search}${url.hash}`
 }
@@ -177,6 +194,44 @@ function openTrophies(targetId?: string, from: 'island' | 'story' = 'story') {
   pushNavState()
 }
 
+function openAtlas(from: 'island' | 'story' = 'island') {
+  returnMode.value = from
+  mode.value = 'atlas'
+  practiceView.value = 'games'
+  activeGameStoryId.value = ''
+  pushNavState()
+}
+
+function openQuiz(
+  opts?: { storyId?: string; focusWord?: string },
+  from: 'island' | 'atlas' | 'story' | 'practice' = 'island',
+) {
+  quizReturnMode.value = from
+  quizStoryId.value = opts?.storyId || ''
+  quizFocusWord.value = opts?.focusWord || ''
+  mode.value = 'quiz'
+  practiceView.value = 'games'
+  activeGameStoryId.value = ''
+  pushNavState()
+}
+
+function backFromQuiz() {
+  if (quizReturnMode.value === 'atlas') {
+    mode.value = 'atlas'
+  } else if (quizReturnMode.value === 'practice') {
+    mode.value = 'practice'
+    practiceView.value = 'games'
+    activeGameStoryId.value = ''
+  } else if (quizReturnMode.value === 'story' && story.value) {
+    mode.value = 'story'
+  } else {
+    mode.value = 'island'
+  }
+  quizStoryId.value = ''
+  quizFocusWord.value = ''
+  popOrReplace()
+}
+
 function openWeakReview(from: 'island' | 'story' = 'story') {
   returnMode.value = from
   practiceStoryId.value = REVIEW_STORY_ID
@@ -217,6 +272,7 @@ async function syncFromLocation(entries: StoryIndexEntry[], isInitial = false) {
   const queryView = params.get('view')
   const queryGame = params.get('game')
   const queryTrophy = params.get('trophy')
+  const queryWord = params.get('word')
   const saved = localStorage.getItem(SELECTED_STORY_KEY)
   const isReviewParam = queryStory === REVIEW_STORY_ID
   const targetStory = pickStoryId(entries, isReviewParam ? saved : queryStory || saved)
@@ -241,6 +297,18 @@ async function syncFromLocation(entries: StoryIndexEntry[], isInitial = false) {
     returnMode.value = 'island'
     trophyStoryId.value = pickStoryId(entries, queryTrophy || targetStory)
     mode.value = 'trophies'
+    practiceView.value = 'games'
+    activeGameStoryId.value = ''
+  } else if (queryView === 'atlas') {
+    returnMode.value = 'island'
+    mode.value = 'atlas'
+    practiceView.value = 'games'
+    activeGameStoryId.value = ''
+  } else if (queryView === 'quiz') {
+    quizReturnMode.value = 'island'
+    quizStoryId.value = queryStory && entries.some((e) => e.id === queryStory) ? queryStory : ''
+    quizFocusWord.value = queryWord?.trim() || ''
+    mode.value = 'quiz'
     practiceView.value = 'games'
     activeGameStoryId.value = ''
   } else if (queryView === 'island' || !queryStory) {
@@ -317,8 +385,26 @@ onUnmounted(() => {
       :current-story-id="activeStoryId"
       @select-story="selectStory"
       @open-trophy="(id) => openTrophies(id, 'island')"
+      @open-atlas="openAtlas('island')"
+      @open-quiz="openQuiz(undefined, 'island')"
       @practice="openPractice('island')"
       @review-weak="openWeakReview('island')"
+    />
+    <WordAtlas
+      v-else-if="mode === 'atlas'"
+      :stories="catalog"
+      :return-label="returnLabel"
+      @back="backFromSubView"
+      @start-quiz="(opts) => openQuiz(opts, 'atlas')"
+      @open-story="selectStory"
+    />
+    <MemoryQuiz
+      v-else-if="mode === 'quiz'"
+      :story-id="quizStoryId || undefined"
+      :focus-word="quizFocusWord || undefined"
+      :return-label="quizReturnLabel"
+      @back="backFromQuiz"
+      @open-atlas="openAtlas('island')"
     />
     <TrophyRoom
       v-else-if="mode === 'trophies'"
@@ -339,6 +425,7 @@ onUnmounted(() => {
         @back="backFromSubView"
         @play="playGame"
         @switch-scope="(nextId) => (practiceStoryId = nextId)"
+        @open-quiz="openQuiz(undefined, 'practice')"
       />
       <WormholeOrchard
         v-else-if="practiceView === 'orchard'"
@@ -387,6 +474,7 @@ onUnmounted(() => {
       :stories="catalog"
       @practice="openPractice('story')"
       @review-weak="openWeakReview('story')"
+      @open-quiz="openQuiz({ storyId: story.id }, 'story')"
       @island="openIsland"
       @trophies="(id) => openTrophies(id, 'story')"
     />

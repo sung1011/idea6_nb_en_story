@@ -3,7 +3,7 @@ import { computed, onMounted, ref, toRef } from 'vue'
 import hashes from 'virtual:media-manifest'
 import type { StoryIndexEntry } from '@/types/storyIndex'
 import { mediaUrl } from '@/utils/mediaUrl'
-import { getStoryProgress, getStoryTotalStars } from '@/utils/mastery'
+import { getAtlasSummaryCounts, getStoryProgress, getStoryTotalStars } from '@/utils/mastery'
 import { playSparklePop } from '@/utils/correctChime'
 import { useIslandPreload } from '@/composables/useStoryPreload'
 import AppSettings from './appSettings.vue'
@@ -37,9 +37,13 @@ const props = defineProps<{
 const emit = defineEmits<{
   selectStory: [storyId: string]
   openTrophy: [storyId: string]
+  openAtlas: []
+  openQuiz: []
   practice: []
   reviewWeak: []
 }>()
+
+const atlasSummary = computed(() => getAtlasSummaryCounts())
 
 const mainLandmarks = ref<IslandLandmark[]>([])
 const s3Landmarks = ref<IslandLandmark[]>([])
@@ -356,6 +360,20 @@ onMounted(async () => {
       <div class="home-actions">
         <button
           type="button"
+          class="top-chip atlas-chip tap"
+          aria-label="Word Card Atlas"
+          title="Word Card Atlas · 单词卡图鉴"
+          @click="emit('openAtlas')"
+        >
+          <span class="chip-emoji" aria-hidden="true">📖</span>
+          <span class="chip-label">图鉴</span>
+          <span v-if="atlasSummary.due > 0" class="due-badge" :aria-label="`${atlasSummary.due} words due`">
+            {{ atlasSummary.due }}
+          </span>
+        </button>
+
+        <button
+          type="button"
           class="top-chip trophy-chip tap"
           aria-label="3D Clay Trophies"
           title="3D Clay Trophy Room"
@@ -380,7 +398,7 @@ onMounted(async () => {
           <span>Games</span>
         </button>
 
-        <AppSettings @review-weak="emit('reviewWeak')" />
+        <AppSettings @review-weak="emit('reviewWeak')" @open-quiz="emit('openQuiz')" />
       </div>
     </header>
 
@@ -418,6 +436,46 @@ onMounted(async () => {
         <span class="play-tri" aria-hidden="true">{{ continueStory.completed ? '↻' : '▶' }}</span>
         <span>{{ continueCtaLabel }}</span>
       </button>
+    </div>
+
+    <!-- Memory Curve Quiz & Word Card Atlas Callout -->
+    <div class="memory-banner">
+      <div class="memory-left">
+        <span class="memory-icon" aria-hidden="true">🧠</span>
+        <div class="memory-copy">
+          <div class="memory-title-row">
+            <strong class="memory-title">Memory Curve Quiz · 记忆曲线挑战</strong>
+            <span v-if="atlasSummary.due > 0" class="memory-due-pill">
+              🔔 {{ atlasSummary.due }} 待复习
+            </span>
+          </div>
+          <p class="memory-sub">
+            <template v-if="atlasSummary.gold > 0 || atlasSummary.growing > 0">
+              ⭐ 已解锁 <strong>{{ atlasSummary.gold }}</strong> 张金卡 · 🌱 成长中 <strong>{{ atlasSummary.growing }}</strong> 张
+              <template v-if="atlasSummary.needsWater > 0"> · 💧 {{ atlasSummary.needsWater }} 需浇水</template>
+            </template>
+            <template v-else>
+              按遗忘曲线闯关答对，点亮 442 张手绘单词卡典藏图鉴！
+            </template>
+          </p>
+        </div>
+      </div>
+      <div class="memory-actions">
+        <button
+          type="button"
+          class="memory-atlas-btn tap"
+          @click="emit('openAtlas')"
+        >
+          📖 单词卡图鉴
+        </button>
+        <button
+          type="button"
+          class="memory-quiz-btn tap"
+          @click="emit('openQuiz')"
+        >
+          {{ atlasSummary.due > 0 ? `复习 ${atlasSummary.due} 词 →` : '开始挑战 →' }}
+        </button>
+      </div>
     </div>
 
     <!-- Dual-Island Switcher & Day/Sunset Lighting Controls -->
@@ -718,6 +776,27 @@ h1 {
   transition: transform 90ms ease, box-shadow 90ms ease, filter 120ms ease;
 }
 
+.top-chip.atlas-chip {
+  position: relative;
+  background: linear-gradient(180deg, #e8fbf6 0%, #9ce0ce 100%);
+  color: #164f45;
+}
+
+.due-badge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: #e5533d;
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 900;
+  line-height: 1;
+  border: 1.5px solid var(--outline);
+}
+
 .top-chip.trophy-chip {
   background: linear-gradient(180deg, #fff6cf 0%, #f5d36c 100%);
   color: #6b4108;
@@ -786,13 +865,138 @@ h1 {
   justify-content: space-between;
   gap: 14px;
   padding: 12px 16px;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
   border-radius: 24px;
   border: 2.5px solid var(--outline);
   background: linear-gradient(135deg, #fffefb 0%, #fbf0da 65%, #f5e6c8 100%);
   box-shadow:
     inset 0 2px 0 rgba(255, 255, 255, 0.9),
     0 5px 0 rgba(43, 60, 56, 0.22);
+}
+
+/* ---------- Memory Curve Quiz & Word Card Atlas Banner ---------- */
+.memory-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 16px;
+  margin-bottom: 14px;
+  border-radius: 22px;
+  border: 2.5px solid var(--outline);
+  background: linear-gradient(135deg, #f3fcf9 0%, #e5f5ee 58%, #fbf2d8 100%);
+  box-shadow:
+    inset 0 2px 0 rgba(255, 255, 255, 0.85),
+    0 4px 0 rgba(43, 60, 56, 0.18);
+}
+
+.memory-left {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+  flex: 1 1 300px;
+}
+
+.memory-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  border: 2px solid var(--outline);
+  background: linear-gradient(180deg, #fff9de 0%, #f7d97b 100%);
+  font-size: 1.35rem;
+  box-shadow: 0 2px 0 var(--outline);
+}
+
+.memory-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.memory-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
+.memory-title {
+  font-size: 0.98rem;
+  font-weight: 900;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.memory-due-pill {
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 1.5px solid #c9472a;
+  background: #fde1d7;
+  color: #a1341a;
+  font-size: 0.74rem;
+  font-weight: 800;
+}
+
+.memory-sub {
+  margin: 0;
+  font-size: 0.83rem;
+  font-weight: 600;
+  color: var(--muted);
+  line-height: 1.35;
+}
+
+.memory-sub strong {
+  color: var(--ink);
+  font-weight: 900;
+}
+
+.memory-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.memory-atlas-btn,
+.memory-quiz-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 42px;
+  padding: 0 15px;
+  border-radius: 999px;
+  border: 2.5px solid var(--outline);
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    0 3px 0 var(--outline);
+}
+
+.memory-atlas-btn {
+  background: linear-gradient(180deg, #fffdf4 0%, #f5e6c3 100%);
+  color: var(--ink);
+}
+
+.memory-quiz-btn {
+  background: linear-gradient(180deg, #43b5a0 0%, #2b8e7b 100%);
+  color: #fff;
+  text-shadow: 0 1px 0 rgba(16, 62, 54, 0.35);
+}
+
+.memory-atlas-btn:active,
+.memory-quiz-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--outline);
 }
 
 .continue-left {

@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.6.166",
+    "date": "2026-12-26",
+    "summary": "Added Spaced-Repetition Memory Curve Quiz & 3-State Progressive Word Card Atlas (442 hand-painted cards): answer correctly across forgetting-curve intervals (listen-picture -> listen-word -> phonics spelling) to grow Copper/Silver Sprouts into shimmering Gold & Star Diamond cards, with 3D flip phonics/example cards and a Parent Settings memory pace toggle (Standard vs Fast)."
+  },
+  {
     "version": "0.6.165",
     "date": "2026-12-26",
     "summary": "100% Pure Style A Art Migration Complete! Redrew all 29 trophy shelf keepsakes, all 4 PWA/app icons (Mia portrait medallion), and the 4 Wormhole Orchard transparent UI sprites in unified warm 2D gouache & ink storybook art."

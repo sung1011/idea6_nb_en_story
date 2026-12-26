@@ -6,6 +6,7 @@ import { useInteractiveMode } from '@/composables/useInteractiveMode'
 import { VOICE_SPEED_MAX, VOICE_SPEED_MIN, VOICE_SPEED_STEP, useVoiceSpeed } from '@/composables/useVoiceSpeed'
 import { clearAppStorage } from '@/utils/appStorage'
 import { useSfxSetting } from '@/utils/correctChime'
+import { useSrsPace } from '@/utils/mastery'
 import {
   ADD_TO_HOME_COPY,
   addToHomeKind,
@@ -30,6 +31,7 @@ const { enabled: autoRead, toggle: toggleAutoRead, label: autoReadLabel } = useA
 const { enabled: readChinese, toggle: toggleReadChinese, label: readChineseLabel } = useReadChineseSetting()
 const { enabled: sfxEnabled, toggle: toggleSfx, label: sfxLabel } = useSfxSetting()
 const { interactiveEnabled, toggleInteractive, interactiveLabel } = useInteractiveMode()
+const { pace: srsPace, shortLabel: srsPaceShort, toggle: toggleSrsPace } = useSrsPace()
 const hideAddHome = ref(false)
 const addHomeKind = ref<AddToHomeKind>('inApp')
 const addHomeHint = ref<'ios' | 'inApp' | null>(null)
@@ -42,11 +44,17 @@ defineProps<{
 
 const emit = defineEmits<{
   reviewWeak: []
+  openQuiz: []
 }>()
 
 function onPracticeWeak() {
   close()
   emit('reviewWeak')
+}
+
+function onOpenQuiz() {
+  close()
+  emit('openQuiz')
 }
 
 function onVoiceInput(event: Event) {
@@ -284,6 +292,24 @@ onUnmounted(() => {
             {{ interactiveLabel }}
           </button>
         </div>
+        <div class="auto-read">
+          <div class="pace-text">
+            <p class="setting-label">🧠 Memory curve pace</p>
+            <p class="pace-sub">
+              {{ srsPace === 'intensive' ? '4h · 1d · 3d · 7d' : '1d · 3d · 7d · 21d' }}
+            </p>
+          </div>
+          <button
+            type="button"
+            class="switch pace-switch"
+            role="switch"
+            :aria-checked="srsPace === 'intensive'"
+            aria-label="Memory curve pace"
+            @click="toggleSrsPace"
+          >
+            {{ srsPaceShort }}
+          </button>
+        </div>
         <div class="voice-speed">
           <div class="voice-head">
             <p class="setting-label">Voice speed</p>
@@ -319,7 +345,7 @@ onUnmounted(() => {
       </div>
 
       <div v-else-if="tab === 'progress'" class="pane" role="tabpanel">
-        <LearningReport @practice-weak="onPracticeWeak" />
+        <LearningReport @practice-weak="onPracticeWeak" @open-quiz="onOpenQuiz" />
       </div>
 
       <div v-else-if="tab === 'version'" class="pane" role="tabpanel">
@@ -535,6 +561,26 @@ onUnmounted(() => {
 
 .auto-read .setting-label {
   margin: 0;
+}
+
+.pace-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.pace-sub {
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.pace-switch {
+  white-space: nowrap;
+  font-size: 0.86rem;
+  padding: 6px 12px;
 }
 
 .switch {

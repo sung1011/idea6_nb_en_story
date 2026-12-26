@@ -9,6 +9,7 @@ export const READ_CHINESE_KEY = `${STORAGE_PREFIX}readChinese`
 export const SFX_ENABLED_KEY = `${STORAGE_PREFIX}sfx`
 export const MASTERY_KEY = `${STORAGE_PREFIX}mastery`
 export const GAME_WORD_ONLY_KEY = `${STORAGE_PREFIX}gameWordOnly`
+export const SRS_PACE_KEY = `${STORAGE_PREFIX}srsPace`
 export const CACHED_STORIES_LRU_KEY = `${STORAGE_PREFIX}cachedStoriesLru`
 export const INTERACTIVE_MODE_KEY = `${STORAGE_PREFIX}interactiveMode`
 export const ZH_VOICE_KEY = `${STORAGE_PREFIX}zhVoice`

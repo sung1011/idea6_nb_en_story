@@ -7,6 +7,7 @@ import { parseStoryIndex } from '@/types/storyIndex'
 import { parseGamesIndex } from '@/types/games'
 import {
   exportProgressCode,
+  getAtlasSummaryCounts,
   getMasteredWordCount,
   getStoryProgress,
   getStoryTotalStars,
@@ -21,6 +22,7 @@ import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
 
 const emit = defineEmits<{
   practiceWeak: []
+  openQuiz: []
 }>()
 
 const stories = ref<StoryIndexEntry[]>([])
@@ -49,6 +51,7 @@ const totalStarsSummary = computed(() => {
 })
 
 const masteredCount = computed(() => getMasteredWordCount())
+const atlasSummary = computed(() => getAtlasSummaryCounts())
 const streakDays = computed(() => getStudyStreak())
 const weakWords = computed(() => getWeakWords(allWords.value, 10))
 
@@ -132,6 +135,26 @@ onMounted(async () => {
         <div class="kpi coral">
           <span class="kpi-val">{{ streakDays }}d</span>
           <span class="kpi-lbl">Study Streak</span>
+        </div>
+      </div>
+
+      <div class="section srs-box">
+        <div class="sec-row">
+          <p class="sec-title">🧠 Memory Curve Atlas · 记忆图鉴</p>
+          <button
+            type="button"
+            class="mini-cta quiz-cta tap"
+            @click="emit('openQuiz')"
+          >
+            Memory Quiz →
+          </button>
+        </div>
+        <div class="srs-pills">
+          <span class="srs-pill gold">⭐ Gold {{ atlasSummary.gold }}/{{ allWords.length }}</span>
+          <span class="srs-pill grow">🌱 Growing {{ atlasSummary.growing }}</span>
+          <span class="srs-pill due" :class="{ hot: atlasSummary.due > 0 }">
+            🔔 Due {{ atlasSummary.due }}
+          </span>
         </div>
       </div>
 
@@ -339,6 +362,52 @@ onMounted(async () => {
   font: inherit;
   font-size: 0.74rem;
   font-weight: 800;
+}
+
+.mini-cta.quiz-cta {
+  background: linear-gradient(180deg, #43b5a0 0%, #2b8e7b 100%);
+}
+
+.srs-box {
+  padding: 10px 12px;
+  border-radius: 16px;
+  border: 2px solid rgba(43, 60, 56, 0.18);
+  background: linear-gradient(180deg, #fffdf6 0%, #f6edd8 100%);
+}
+
+.srs-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.srs-pill {
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(43, 60, 56, 0.2);
+  background: #fffdf7;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.srs-pill.gold {
+  background: #fff2c2;
+  color: #7c4a06;
+  border-color: #d69c31;
+}
+
+.srs-pill.grow {
+  background: #e2f5ef;
+  color: #1e6c5c;
+  border-color: #54a894;
+}
+
+.srs-pill.due.hot {
+  background: #fde2d8;
+  color: #a93b1d;
+  border-color: #e26d4b;
 }
 
 .weak-list {

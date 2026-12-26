@@ -43,7 +43,14 @@ def wait_for_server(url: str, timeout_s: float = 12.0) -> None:
 def assert_images_loaded(page, label: str) -> None:
     bad = page.evaluate(
         """() => Array.from(document.querySelectorAll('img'))
-        .filter((img) => img.offsetParent !== null && (!img.complete || img.naturalWidth === 0))
+        .filter((img) => {
+          if (img.offsetParent === null) return false
+          if (img.loading === 'lazy') {
+            const rect = img.getBoundingClientRect()
+            if (rect.top > window.innerHeight + 100 || rect.bottom < -100) return false
+          }
+          return !img.complete || img.naturalWidth === 0
+        })
         .map((img) => img.src)"""
     )
     assert not bad, f"[{label}] Broken visible images: {bad}"
@@ -231,6 +238,60 @@ def main() -> int:
             page.keyboard.press("Escape")
             page.wait_for_selector(".beat-card", timeout=3000)
             print("✓ Living Clay Storybook interactive hotspots, choice beat, prop-drag, Story 30 finale, and Settings toggle verified")
+
+            # 10. Spaced-Repetition Memory Curve Quiz + 3-State Progressive Word Card Atlas + Pace Toggle
+            page.goto(BASE, wait_until="networkidle")
+            page.wait_for_selector("button[aria-label='Word Card Atlas']", timeout=5000)
+            # Toggle Memory curve pace in Settings
+            page.locator("button[aria-label='Settings']").click()
+            page.wait_for_selector("button[aria-label='Memory curve pace']", timeout=3000)
+            pace_btn = page.locator("button[aria-label='Memory curve pace']")
+            before_pace = pace_btn.get_attribute("aria-checked")
+            pace_btn.click()
+            assert pace_btn.get_attribute("aria-checked") != before_pace, "Memory curve pace switch should toggle"
+            pace_btn.click()  # restore Standard
+            page.keyboard.press("Escape")
+
+            # Open Word Card Atlas and verify 442 cards + 3D flip detail modal
+            page.goto(f"{BASE}?view=atlas", wait_until="networkidle")
+            page.wait_for_selector(".atlas-card", timeout=8000)
+            atlas_count = page.locator(".atlas-card").count()
+            assert atlas_count >= 400, f"Expected >=400 atlas cards, got {atlas_count}"
+            assert_images_loaded(page, "word_atlas_grid")
+            page.locator(".atlas-card").first.click()
+            page.wait_for_selector(".detail-dialog .flip-scene", timeout=3000)
+            page.locator(".detail-dialog button:has-text('翻转')").click()
+            page.wait_for_selector(".detail-dialog .flip-scene.flipped", timeout=3000)
+            page.locator(".detail-dialog .close-btn").click()
+
+            # Launch Memory Curve Quiz focused on a seeded due word ("flag" Stage 1 -> listen-word) & solve it
+            page.goto(f"{BASE}?view=quiz&word=flag", wait_until="networkidle")
+            page.wait_for_selector(".quiz-page .stage-card", timeout=8000)
+            if page.locator(".word-choice").count() > 0:
+                page.locator(".word-choice:has-text('flag')").first.click()
+            elif page.locator(".pic-choice").count() > 0:
+                # Click choices until correct reveal appears
+                for i in range(page.locator(".pic-choice").count()):
+                    if page.locator(".reveal-panel").count() > 0:
+                        break
+                    page.locator(".pic-choice").nth(i).click()
+                    page.wait_for_timeout(150)
+            else:
+                # Phonics fill fallback
+                for _ in range(12):
+                    if page.locator(".reveal-panel").count() > 0:
+                        break
+                    tiles = page.locator(".spell-tile:not([disabled])")
+                    if tiles.count() == 0:
+                        break
+                    for i in range(tiles.count()):
+                        if page.locator(".reveal-panel").count() > 0:
+                            break
+                        tiles.nth(i).click()
+                        page.wait_for_timeout(80)
+            page.wait_for_selector(".reveal-panel", timeout=4000)
+            assert_images_loaded(page, "memory_quiz_reveal")
+            print(f"✓ Word Card Atlas ({atlas_count} cards + 3D flip), Settings pace toggle, and Memory Curve Quiz verified")
 
             browser.close()
 

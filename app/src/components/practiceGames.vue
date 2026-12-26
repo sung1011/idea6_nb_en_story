@@ -18,6 +18,7 @@ const emit = defineEmits<{
   back: []
   play: [gameId: string, storyId: string]
   switchScope: [nextStoryId: string]
+  openQuiz: []
 }>()
 
 const { wordOnly, toggle: toggleWordOnly } = useWordOnlyMode()
@@ -137,6 +138,12 @@ onMounted(async () => {
           () => {
             showReport = false
             emit('switchScope', REVIEW_STORY_ID)
+          }
+        "
+        @open-quiz="
+          () => {
+            showReport = false
+            emit('openQuiz')
           }
         "
       />
