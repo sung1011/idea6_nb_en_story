@@ -11,10 +11,8 @@
     "doctor": "node scripts/storyDoctor.mjs",
     "smoke": "python3 scripts/smokeTest.py",
     "parse-stories": "node scripts/parseStory.mjs",
-    "gen-tts": "node scripts/genStoryTts.mjs",
     "gen-phrase-tts": "python3 scripts/genPhraseTts.py",
-    "gen-zh-tts": "python3 scripts/genZhTts.py",
-    "gen-en-timings": "node scripts/genEnTimings.mjs"
+    "gen-zh-tts": "python3 scripts/genZhTts.py"
   },
   "dependencies": {
     "@fontsource/fredoka": "^5.2.8",
