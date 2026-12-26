@@ -40,8 +40,8 @@
       "image": "images/the-big-tug/p01.webp",
       "audioEn": "audio/the-big-tug/p01-en.mp3",
       "audioZh": "audio/the-big-tug/p01-zh.mp3",
-      "phrase": "Mom and Dad go",
-      "phraseZh": "妈妈、爸爸出发啦"
+      "phrase": "hot sun",
+      "phraseZh": "烈日当空"
     },
     {
       "id": "P02",
@@ -102,7 +102,7 @@
       "audioEn": "audio/the-big-tug/p03-en.mp3",
       "audioZh": "audio/the-big-tug/p03-zh.mp3",
       "phrase": "a soft bed",
-      "phraseZh": "软软的小床"
+      "phraseZh": "一张软床"
     },
     {
       "id": "P04",
@@ -126,8 +126,8 @@
       "image": "images/the-big-tug/p04.webp",
       "audioEn": "audio/the-big-tug/p04-en.mp3",
       "audioZh": "audio/the-big-tug/p04-zh.mp3",
-      "phrase": "A fat lizard!",
-      "phraseZh": "一只胖沙蜥！"
+      "phrase": "a fat lizard",
+      "phraseZh": "一只胖沙蜥"
     },
     {
       "id": "P05",
@@ -159,8 +159,8 @@
       "image": "images/the-big-tug/p05.webp",
       "audioEn": "audio/the-big-tug/p05-en.mp3",
       "audioZh": "audio/the-big-tug/p05-zh.mp3",
-      "phrase": "My pet hen!",
-      "phraseZh": "我的宠物母鸡！"
+      "phrase": "run after it",
+      "phraseZh": "追上去"
     },
     {
       "id": "P06",
@@ -192,8 +192,8 @@
       "image": "images/the-big-tug/p06.webp",
       "audioEn": "audio/the-big-tug/p06-en.mp3",
       "audioZh": "audio/the-big-tug/p06-zh.mp3",
-      "phrase": "His leg hurts.",
-      "phraseZh": "他的腿受伤了。"
+      "phrase": "His leg hurts",
+      "phraseZh": "他的腿疼"
     },
     {
       "id": "P07",
@@ -231,8 +231,8 @@
       "image": "images/the-big-tug/p07.webp",
       "audioEn": "audio/the-big-tug/p07-en.mp3",
       "audioZh": "audio/the-big-tug/p07-zh.mp3",
-      "phrase": "Mom wraps his leg. \"Walk slow, Dad!\"",
-      "phraseZh": "妈妈包好爸爸的腿。“爸爸，慢慢走！”"
+      "phrase": "wraps his leg",
+      "phraseZh": "包扎他的腿"
     },
     {
       "id": "P08",
@@ -252,8 +252,8 @@
       "image": "images/the-big-tug/p08.webp",
       "audioEn": "audio/the-big-tug/p08-en.mp3",
       "audioZh": "audio/the-big-tug/p08-zh.mp3",
-      "phrase": "\"I can help!\" Mia leads. Mom and Dad come slow.",
-      "phraseZh": "“我来带路！”米娅走在前，爸妈慢慢跟在后。"
+      "phrase": "I can help!",
+      "phraseZh": "我能帮忙！"
     },
     {
       "id": "P09",
@@ -271,8 +271,8 @@
       "image": "images/the-big-tug/p09.webp",
       "audioEn": "audio/the-big-tug/p09-en.mp3",
       "audioZh": "audio/the-big-tug/p09-zh.mp3",
-      "phrase": "Mia is brave.",
-      "phraseZh": "米娅很勇敢"
+      "phrase": "goes thump",
+      "phraseZh": "怦怦直跳"
     },
     {
       "id": "P10",
@@ -310,8 +310,8 @@
       "image": "images/the-big-tug/p10.webp",
       "audioEn": "audio/the-big-tug/p10-en.mp3",
       "audioZh": "audio/the-big-tug/p10-zh.mp3",
-      "phrase": "Our things by its den! A bat, a mitt, a rag!",
-      "phraseZh": "我们的东西在洞口！球棒、手套、旧布！"
+      "phrase": "by its den",
+      "phraseZh": "在它洞口旁"
     },
     {
       "id": "P11",
@@ -344,8 +344,8 @@
       "image": "images/the-big-tug/p11.webp",
       "audioEn": "audio/the-big-tug/p11-en.mp3",
       "audioZh": "audio/the-big-tug/p11-zh.mp3",
-      "phrase": "Our gift box with a tag! The tag says G.",
-      "phraseZh": "还有我们带标签的礼物盒！标签上写着 G。"
+      "phrase": "our gift box",
+      "phraseZh": "我们的礼物盒"
     },
     {
       "id": "P12",
@@ -377,8 +377,8 @@
       "image": "images/the-big-tug/p12.webp",
       "audioEn": "audio/the-big-tug/p12-en.mp3",
       "audioZh": "audio/the-big-tug/p12-zh.mp3",
-      "phrase": "Mia opens the gift. Big pink gum!",
-      "phraseZh": "米娅打开礼物。一大块粉色泡泡糖！"
+      "phrase": "opens the gift",
+      "phraseZh": "打开礼物"
     },
     {
       "id": "P13",
@@ -402,8 +402,8 @@
       "image": "images/the-big-tug/p13.webp",
       "audioEn": "audio/the-big-tug/p13-en.mp3",
       "audioZh": "audio/the-big-tug/p13-zh.mp3",
-      "phrase": "Rumble! The lizard pops out and rolls a sand ball!",
-      "phraseZh": "轰隆隆！沙蜥钻出来，滚出一颗大沙球！"
+      "phrase": "pops out",
+      "phraseZh": "钻出来"
     },
     {
       "id": "P14",
@@ -435,8 +435,8 @@
       "image": "images/the-big-tug/p14.webp",
       "audioEn": "audio/the-big-tug/p14-en.mp3",
       "audioZh": "audio/the-big-tug/p14-zh.mp3",
-      "phrase": "Mia tosses the gum. A hit! The sand ball sticks!",
-      "phraseZh": "米娅把泡泡糖扔过去。正中！沙球粘住不动了！"
+      "phrase": "tosses the gum",
+      "phraseZh": "扔出泡泡糖"
     },
     {
       "id": "P15",
@@ -473,8 +473,8 @@
       "image": "images/the-big-tug/p15.webp",
       "audioEn": "audio/the-big-tug/p15-en.mp3",
       "audioZh": "audio/the-big-tug/p15-zh.mp3",
-      "phrase": "More sand balls fly! Mia swings the bat. A big hit!",
-      "phraseZh": "又飞来沙球！米娅挥棒，好一记大击球！"
+      "phrase": "swings the bat",
+      "phraseZh": "挥动球棒"
     },
     {
       "id": "P16",
@@ -505,8 +505,8 @@
       "image": "images/the-big-tug/p16.webp",
       "audioEn": "audio/the-big-tug/p16-en.mp3",
       "audioZh": "audio/the-big-tug/p16-zh.mp3",
-      "phrase": "Bonk! A bottle pops off the pile. Mia catches it in the mitt!",
-      "phraseZh": "砰！一个水瓶从杂物堆弹起来。米娅用手套接住了！"
+      "phrase": "in the mitt",
+      "phraseZh": "接进手套里"
     },
     {
       "id": "P17",
@@ -537,8 +537,8 @@
       "image": "images/the-big-tug/p17.webp",
       "audioEn": "audio/the-big-tug/p17-en.mp3",
       "audioZh": "audio/the-big-tug/p17-zh.mp3",
-      "phrase": "The lizard sits on the bags! Mia ties a rag rope.",
-      "phraseZh": "沙蜥压着包不放！米娅把旧布系成绳子。"
+      "phrase": "ties a rag rope",
+      "phraseZh": "系起布绳"
     },
     {
       "id": "P18",
@@ -569,8 +569,8 @@
       "image": "images/the-big-tug/p18.webp",
       "audioEn": "audio/the-big-tug/p18-en.mp3",
       "audioZh": "audio/the-big-tug/p18-zh.mp3",
-      "phrase": "Mia tugs the bag. The lizard sits tight. Oh no!",
-      "phraseZh": "米娅使劲拉包。沙蜥坐得稳稳的。哎呀！"
+      "phrase": "sits tight",
+      "phraseZh": "坐得稳稳的"
     },
     {
       "id": "P19",
@@ -604,8 +604,8 @@
       "image": "images/the-big-tug/p19.webp",
       "audioEn": "audio/the-big-tug/p19-en.mp3",
       "audioZh": "audio/the-big-tug/p19-zh.mp3",
-      "phrase": "\"Dad can help!\" Dad limps up. Mom comes too!",
-      "phraseZh": "“爸爸来帮忙！”爸爸一瘸一拐赶上来，妈妈也来了！"
+      "phrase": "limps up",
+      "phraseZh": "一瘸一拐赶来"
     },
     {
       "id": "P20",
@@ -632,8 +632,8 @@
       "image": "images/the-big-tug/p20.webp",
       "audioEn": "audio/the-big-tug/p20-en.mp3",
       "audioZh": "audio/the-big-tug/p20-zh.mp3",
-      "phrase": "\"We tug and tug!\" Pop! Out come the bags and Hen!",
-      "phraseZh": "“我们拉呀拉！”嘭！包和白母鸡都拉出来啦！"
+      "phrase": "We tug and tug!",
+      "phraseZh": "我们拉呀拉！"
     },
     {
       "id": "P21",
@@ -664,8 +664,8 @@
       "image": "images/the-big-tug/p21.webp",
       "audioEn": "audio/the-big-tug/p21-en.mp3",
       "audioZh": "audio/the-big-tug/p21-zh.mp3",
-      "phrase": "We win!",
-      "phraseZh": "我们赢了！"
+      "phrase": "looks so sad",
+      "phraseZh": "看起来好难过"
     },
     {
       "id": "P22",
@@ -697,7 +697,7 @@
       "audioEn": "audio/the-big-tug/p22-en.mp3",
       "audioZh": "audio/the-big-tug/p22-zh.mp3",
       "phrase": "in a sand bed",
-      "phraseZh": "沙窝小床里"
+      "phraseZh": "在沙窝小床里"
     },
     {
       "id": "P23",
@@ -716,7 +716,7 @@
       "audioEn": "audio/the-big-tug/p23-en.mp3",
       "audioZh": "audio/the-big-tug/p23-zh.mp3",
       "phrase": "water for its baby",
-      "phraseZh": "它想要水"
+      "phraseZh": "给宝宝的水"
     },
     {
       "id": "P24",
@@ -738,7 +738,7 @@
       "audioEn": "audio/the-big-tug/p24-en.mp3",
       "audioZh": "audio/the-big-tug/p24-zh.mp3",
       "phrase": "one bottle, then two",
-      "phraseZh": "一瓶水，又送一瓶"
+      "phraseZh": "一瓶又一瓶"
     },
     {
       "id": "P25",
@@ -770,7 +770,7 @@
       "audioEn": "audio/the-big-tug/p25-en.mp3",
       "audioZh": "audio/the-big-tug/p25-zh.mp3",
       "phrase": "We all win!",
-      "phraseZh": "大家都赢啦！"
+      "phraseZh": "我们都赢啦！"
     }
   ],
   "summarySkipWords": [

@@ -18,6 +18,58 @@ function existsNonEmpty(rel) {
   return fs.existsSync(abs) && fs.statSync(abs).size > 0
 }
 
+function plainSpeakText(text) {
+  return String(text || '')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
+function speakWordTokens(text) {
+  return plainSpeakText(text).toLowerCase().match(/[a-z0-9']+/g) ?? []
+}
+
+function isContiguousSubsequence(needle, haystack) {
+  if (!needle.length || needle.length > haystack.length) return false
+  for (let i = 0; i <= haystack.length - needle.length; i += 1) {
+    let ok = true
+    for (let j = 0; j < needle.length; j += 1) {
+      if (haystack[i + j] !== needle[j]) {
+        ok = false
+        break
+      }
+    }
+    if (ok) return true
+  }
+  return false
+}
+
+function phraseSlug(text) {
+  return plainSpeakText(text)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 56)
+}
+
+function zhClipHash(text) {
+  let h = 2166136261
+  for (const ch of plainSpeakText(text)) {
+    const cp = ch.codePointAt(0) ?? 0
+    h ^= cp & 0xff
+    h = Math.imul(h, 16777619)
+    if (cp > 0xff) {
+      h ^= (cp >>> 8) & 0xff
+      h = Math.imul(h, 16777619)
+      if (cp > 0xffff) {
+        h ^= (cp >>> 16) & 0xff
+        h = Math.imul(h, 16777619)
+      }
+    }
+  }
+  return (h >>> 0).toString(16).padStart(8, '0')
+}
+
 function main() {
   parseAndWriteStories()
   const indexFile = path.join(PUBLIC_DIR, 'stories', 'index.json')
@@ -25,6 +77,7 @@ function main() {
   const issues = []
   let totalPages = 0
   const uniqueWords = new Set()
+  const uniquePhrases = new Set()
 
   for (const entry of storiesIndex) {
     const slug = entry.id
@@ -46,6 +99,7 @@ function main() {
       : {}
 
     const story = JSON.parse(fs.readFileSync(storyFile, 'utf8'))
+    const storyPhraseKeys = new Set()
     for (const page of story.pages ?? []) {
       totalPages += 1
       if (!existsNonEmpty(page.image)) {
@@ -60,12 +114,55 @@ function main() {
       if (hasTimings && (!Array.isArray(timings[page.id]) || timings[page.id].length === 0)) {
         issues.push(`${slug} ${page.id}: missing word cues in ${timingsFile}`)
       }
+
+      const phrase = plainSpeakText(page.phrase)
+      const phraseZh = plainSpeakText(page.phraseZh)
+      const enPlain = plainSpeakText(page.en)
+      const phraseWords = speakWordTokens(phrase)
+      const enWords = speakWordTokens(enPlain)
+      if (!phrase || !phraseZh) {
+        issues.push(`${slug} ${page.id}: missing key phrase or phraseZh`)
+      } else {
+        uniquePhrases.add(phrase.toLowerCase())
+        if (phraseWords.length < 2 || phraseWords.length > 6) {
+          issues.push(`${slug} ${page.id}: key phrase word count ${phraseWords.length} out of [2..6] ("${phrase}")`)
+        }
+        if (/[.?!]\s+\S/.test(phrase)) {
+          issues.push(`${slug} ${page.id}: key phrase spans multiple sentences ("${phrase}")`)
+        }
+        if (enWords.length >= 6 && phraseWords.length >= enWords.length) {
+          issues.push(`${slug} ${page.id}: key phrase copies entire page sentence ("${phrase}")`)
+        }
+        if (!isContiguousSubsequence(phraseWords, enWords)) {
+          issues.push(`${slug} ${page.id}: key phrase is not a verbatim contiguous span of page.en ("${phrase}")`)
+        }
+        const phraseKey = phrase.toLowerCase()
+        if (storyPhraseKeys.has(phraseKey)) {
+          issues.push(`${slug} ${page.id}: duplicate key phrase within story ("${phrase}")`)
+        }
+        storyPhraseKeys.add(phraseKey)
+        const enPhraseMp3 = `audio/phrases/${phraseSlug(phrase)}.mp3`
+        if (!existsNonEmpty(enPhraseMp3)) {
+          issues.push(`${slug} ${page.id}: missing neural English phrase audio (${enPhraseMp3})`)
+        }
+        const zhPhraseMp3 = `audio/zh-clips/${zhClipHash(phraseZh)}.mp3`
+        if (!existsNonEmpty(zhPhraseMp3)) {
+          issues.push(`${slug} ${page.id}: missing neural Chinese phrase audio (${zhPhraseMp3})`)
+        }
+      }
+
       for (const item of page.learnItems ?? []) {
         const word = String(item.word || '').trim().toLowerCase()
         if (!word) continue
         uniqueWords.add(word)
-        if (!String(item.gloss || '').trim()) {
+        const gloss = plainSpeakText(item.gloss)
+        if (!gloss) {
           issues.push(`${slug} ${page.id}: empty gloss for "${word}"`)
+        } else {
+          const zhGlossMp3 = `audio/zh-clips/${zhClipHash(gloss)}.mp3`
+          if (!existsNonEmpty(zhGlossMp3)) {
+            issues.push(`${slug} ${page.id}: missing neural Chinese gloss audio (${zhGlossMp3})`)
+          }
         }
         if (!existsNonEmpty(item.image)) {
           issues.push(`${slug} ${page.id}: missing word image for "${word}" (${item.image})`)
@@ -141,7 +238,7 @@ function main() {
   }
 
   console.log(
-    `story-doctor ✓ verified ${storiesIndex.length} stories (${interactiveCount} interactive), ${totalPages} pages, ${uniqueWords.size} neural word MP3s, and ${(gamesIndex.games ?? []).length} game covers`,
+    `story-doctor ✓ verified ${storiesIndex.length} stories (${interactiveCount} interactive), ${totalPages} pages, ${uniquePhrases.size} key phrases (+EN/ZH audio), ${uniqueWords.size} neural word MP3s, and ${(gamesIndex.games ?? []).length} game covers`,
   )
 }
 

@@ -1,0 +1,2934 @@
+{
+  "flag-in-the-fog": {
+    "P01": [
+      "by the sea",
+      "在海边"
+    ],
+    "P02": [
+      "a red flag",
+      "一面红旗"
+    ],
+    "P03": [
+      "Where is the way?",
+      "路在哪里？"
+    ],
+    "P04": [
+      "We can walk!",
+      "我们能走！"
+    ],
+    "P05": [
+      "on a big rock",
+      "在一块大石头上"
+    ],
+    "P06": [
+      "a little tin",
+      "一个小铁盒"
+    ],
+    "P07": [
+      "Who is that?",
+      "那是谁？"
+    ],
+    "P08": [
+      "in his bag",
+      "在他的包里"
+    ],
+    "P09": [
+      "The fog lifts",
+      "雾散了"
+    ],
+    "P10": [
+      "a dark den",
+      "一个黑洞穴"
+    ],
+    "P11": [
+      "Can we go in?",
+      "我们能进去吗？"
+    ],
+    "P12": [
+      "Where is the tin?",
+      "铁盒在哪里？"
+    ],
+    "P13": [
+      "an empty sack",
+      "一个空袋子"
+    ],
+    "P14": [
+      "deep in the den",
+      "在洞穴深处"
+    ],
+    "P15": [
+      "Give it back!",
+      "还回来！"
+    ],
+    "P16": [
+      "Can we share?",
+      "我们能分享吗？"
+    ],
+    "P17": [
+      "a warm bun",
+      "一个热面包"
+    ],
+    "P18": [
+      "takes the bun",
+      "接过面包"
+    ],
+    "P19": [
+      "a key in it",
+      "里面有把钥匙"
+    ],
+    "P20": [
+      "gold coins",
+      "金币"
+    ],
+    "P21": [
+      "sit on the sand",
+      "坐在沙滩上"
+    ],
+    "P22": [
+      "What a day!",
+      "多棒的一天！"
+    ]
+  },
+  "spot-the-cub": {
+    "P01": [
+      "in the green woods",
+      "在绿树林里"
+    ],
+    "P02": [
+      "from the water",
+      "从水边传来"
+    ],
+    "P03": [
+      "on a log",
+      "在圆木上"
+    ],
+    "P04": [
+      "is wet",
+      "湿透了"
+    ],
+    "P05": [
+      "from his bag",
+      "从他的包里"
+    ],
+    "P06": [
+      "tug and tug",
+      "拉呀拉"
+    ],
+    "P07": [
+      "wants a nap",
+      "想打个盹"
+    ],
+    "P08": [
+      "Where is your mom?",
+      "你的妈妈在哪儿？"
+    ],
+    "P09": [
+      "We can help!",
+      "我们能帮忙！"
+    ],
+    "P10": [
+      "peeks out",
+      "探出头来"
+    ],
+    "P11": [
+      "run after her",
+      "追着她跑"
+    ],
+    "P12": [
+      "a mug with dots",
+      "带圆点的杯子"
+    ],
+    "P13": [
+      "flies on",
+      "继续往前飞"
+    ],
+    "P14": [
+      "Is it Mom?",
+      "是妈妈吗？"
+    ],
+    "P15": [
+      "in the river",
+      "在河里"
+    ],
+    "P16": [
+      "by a fence",
+      "在篱笆旁"
+    ],
+    "P17": [
+      "a big rug",
+      "一块大毯子"
+    ],
+    "P18": [
+      "sits down",
+      "坐下来"
+    ],
+    "P19": [
+      "can not see far",
+      "看不远"
+    ],
+    "P20": [
+      "fly up",
+      "飞上去"
+    ],
+    "P21": [
+      "It is Mom!",
+      "是妈妈！"
+    ],
+    "P22": [
+      "are glad",
+      "好开心"
+    ],
+    "P23": [
+      "Nap time",
+      "午睡时间"
+    ]
+  },
+  "a-lot-of-dots": {
+    "P01": [
+      "The sun is out",
+      "太阳出来了"
+    ],
+    "P02": [
+      "the gold cup",
+      "金奖杯"
+    ],
+    "P03": [
+      "a yellow wig",
+      "一顶黄假发"
+    ],
+    "P04": [
+      "a lot of pens",
+      "好多彩笔"
+    ],
+    "P05": [
+      "on Mia's table",
+      "在米娅的桌上"
+    ],
+    "P06": [
+      "holds up her pad",
+      "举起她的画本"
+    ],
+    "P07": [
+      "under the table",
+      "在桌子底下"
+    ],
+    "P08": [
+      "a lot of dots",
+      "好多点点"
+    ],
+    "P09": [
+      "No time!",
+      "没时间了！"
+    ],
+    "P10": [
+      "Do not worry!",
+      "别担心！"
+    ],
+    "P11": [
+      "all the pens",
+      "所有彩笔"
+    ],
+    "P12": [
+      "pins up",
+      "钉起来"
+    ],
+    "P13": [
+      "a yellow cab",
+      "小黄出租车"
+    ],
+    "P14": [
+      "has a plan",
+      "有个主意"
+    ],
+    "P15": [
+      "Get the twig",
+      "拿那根树枝"
+    ],
+    "P16": [
+      "with a twig",
+      "用小树枝"
+    ],
+    "P17": [
+      "a lot of rocks",
+      "好多石头"
+    ],
+    "P18": [
+      "More dots!",
+      "再来点点！"
+    ],
+    "P19": [
+      "pats paint",
+      "拍上颜料"
+    ],
+    "P20": [
+      "the red sock",
+      "红袜子"
+    ],
+    "P21": [
+      "Time is up",
+      "时间到了"
+    ],
+    "P22": [
+      "Is it a pup?",
+      "是小狗吗？"
+    ],
+    "P23": [
+      "full of figs",
+      "装满无花果"
+    ],
+    "P24": [
+      "One each!",
+      "每人一个！"
+    ]
+  },
+  "the-big-tug": {
+    "P01": [
+      "hot sun",
+      "烈日当空"
+    ],
+    "P02": [
+      "my pet hen",
+      "我的宠物母鸡"
+    ],
+    "P03": [
+      "a soft bed",
+      "一张软床"
+    ],
+    "P04": [
+      "a fat lizard",
+      "一只胖沙蜥"
+    ],
+    "P05": [
+      "run after it",
+      "追上去"
+    ],
+    "P06": [
+      "His leg hurts",
+      "他的腿疼"
+    ],
+    "P07": [
+      "wraps his leg",
+      "包扎他的腿"
+    ],
+    "P08": [
+      "I can help!",
+      "我能帮忙！"
+    ],
+    "P09": [
+      "goes thump",
+      "怦怦直跳"
+    ],
+    "P10": [
+      "by its den",
+      "在它洞口旁"
+    ],
+    "P11": [
+      "our gift box",
+      "我们的礼物盒"
+    ],
+    "P12": [
+      "opens the gift",
+      "打开礼物"
+    ],
+    "P13": [
+      "pops out",
+      "钻出来"
+    ],
+    "P14": [
+      "tosses the gum",
+      "扔出泡泡糖"
+    ],
+    "P15": [
+      "swings the bat",
+      "挥动球棒"
+    ],
+    "P16": [
+      "in the mitt",
+      "接进手套里"
+    ],
+    "P17": [
+      "ties a rag rope",
+      "系起布绳"
+    ],
+    "P18": [
+      "sits tight",
+      "坐得稳稳的"
+    ],
+    "P19": [
+      "limps up",
+      "一瘸一拐赶来"
+    ],
+    "P20": [
+      "We tug and tug!",
+      "我们拉呀拉！"
+    ],
+    "P21": [
+      "looks so sad",
+      "看起来好难过"
+    ],
+    "P22": [
+      "in a sand bed",
+      "在沙窝小床里"
+    ],
+    "P23": [
+      "water for its baby",
+      "给宝宝的水"
+    ],
+    "P24": [
+      "one bottle, then two",
+      "一瓶又一瓶"
+    ],
+    "P25": [
+      "We all win!",
+      "我们都赢啦！"
+    ]
+  },
+  "one-hundred-steps": {
+    "P01": [
+      "go up the hill",
+      "爬上小山"
+    ],
+    "P02": [
+      "one hundred steps",
+      "一百级台阶"
+    ],
+    "P03": [
+      "I can count!",
+      "我会数数！"
+    ],
+    "P04": [
+      "hop, hop, hop!",
+      "蹦、蹦、蹦！"
+    ],
+    "P05": [
+      "Look at the ants!",
+      "看那些蚂蚁！"
+    ],
+    "P06": [
+      "sits and waits",
+      "坐下来等"
+    ],
+    "P07": [
+      "Count to fifty!",
+      "数到五十！"
+    ],
+    "P08": [
+      "rests on Mom's lap",
+      "靠在妈妈腿上歇息"
+    ],
+    "P09": [
+      "What is that?",
+      "那是什么？"
+    ],
+    "P10": [
+      "a red tail",
+      "一条红尾巴"
+    ],
+    "P11": [
+      "Look at the web!",
+      "看那张蜘蛛网！"
+    ],
+    "P12": [
+      "by the well",
+      "在水井旁"
+    ],
+    "P13": [
+      "holds up the fur",
+      "举起那撮毛"
+    ],
+    "P14": [
+      "at the big rock",
+      "在大石头那儿"
+    ],
+    "P15": [
+      "runs off",
+      "跑开了"
+    ],
+    "P16": [
+      "can not see",
+      "看不见"
+    ],
+    "P17": [
+      "My legs hurt",
+      "我的腿疼"
+    ],
+    "P18": [
+      "a white tip",
+      "一截白尾巴尖"
+    ],
+    "P19": [
+      "gets up",
+      "站起来"
+    ],
+    "P20": [
+      "The top!",
+      "到山顶啦！"
+    ],
+    "P21": [
+      "in the hut",
+      "在小屋里"
+    ],
+    "P22": [
+      "at the desk",
+      "在书桌前"
+    ],
+    "P23": [
+      "hot noodles",
+      "热腾腾的面条"
+    ],
+    "P24": [
+      "winks at Mia",
+      "朝米娅眨眨眼"
+    ]
+  },
+  "mia-can-cook": {
+    "P01": [
+      "cook red jam",
+      "做红果酱"
+    ],
+    "P02": [
+      "sweet red berries",
+      "甜甜的红莓果"
+    ],
+    "P03": [
+      "comes to help",
+      "过来帮忙"
+    ],
+    "P04": [
+      "Wash the berries first!",
+      "先把莓果洗干净！"
+    ],
+    "P05": [
+      "puts them back",
+      "把它们放回去"
+    ],
+    "P06": [
+      "the wet bag rips",
+      "湿纸袋破了"
+    ],
+    "P07": [
+      "all over the floor",
+      "滚得满地都是"
+    ],
+    "P08": [
+      "is sad",
+      "好难过"
+    ],
+    "P09": [
+      "peeks in",
+      "探头往里看"
+    ],
+    "P10": [
+      "a soft basket trap",
+      "软软的小篮子陷阱"
+    ],
+    "P11": [
+      "fresh berries",
+      "新鲜莓果"
+    ],
+    "P12": [
+      "add sweet berries",
+      "添上甜莓果"
+    ],
+    "P13": [
+      "in the pot",
+      "倒进锅里"
+    ],
+    "P14": [
+      "taps a beat",
+      "敲出节拍"
+    ],
+    "P15": [
+      "the pot is hot",
+      "锅热乎乎的"
+    ],
+    "P16": [
+      "lifts the lid",
+      "顶起锅盖"
+    ],
+    "P17": [
+      "on hot toast",
+      "在热吐司上"
+    ],
+    "P18": [
+      "dip in the jam",
+      "蘸一蘸果酱"
+    ],
+    "P19": [
+      "cool juice",
+      "凉爽的果汁"
+    ],
+    "P20": [
+      "Clap, clap!",
+      "拍手鼓掌！"
+    ],
+    "P21": [
+      "I can cook!",
+      "我会做饭啦！"
+    ],
+    "P22": [
+      "a red jam jar",
+      "一罐红果酱"
+    ],
+    "P23": [
+      "the sunny hill",
+      "阳光小山坡"
+    ],
+    "P24": [
+      "share the red jam",
+      "分享红果酱"
+    ]
+  },
+  "camp-by-the-pond": {
+    "P01": [
+      "set up camp",
+      "搭起营地"
+    ],
+    "P02": [
+      "sweet plums",
+      "甜甜的李子"
+    ],
+    "P03": [
+      "plays a red drum",
+      "敲响小红鼓"
+    ],
+    "P04": [
+      "a bright lamp",
+      "一盏亮灯"
+    ],
+    "P05": [
+      "out of the pond",
+      "跳出池塘"
+    ],
+    "P06": [
+      "jump and swim",
+      "会跳也会游泳"
+    ],
+    "P07": [
+      "under the plant",
+      "在植物底下"
+    ],
+    "P08": [
+      "jump high",
+      "跳得高"
+    ],
+    "P09": [
+      "skip and spin",
+      "蹦跳和转圈"
+    ],
+    "P10": [
+      "into the pond",
+      "掉进池塘里"
+    ],
+    "P11": [
+      "a little nest",
+      "一个小鸟巢"
+    ],
+    "P12": [
+      "a baby bird",
+      "一只小鸟宝宝"
+    ],
+    "P13": [
+      "reaches out her hand",
+      "伸出她的手"
+    ],
+    "P14": [
+      "can't swim far",
+      "游不到那么远"
+    ],
+    "P15": [
+      "I can swim!",
+      "我会游泳！"
+    ],
+    "P16": [
+      "pushes the lamp",
+      "推动露营灯"
+    ],
+    "P17": [
+      "spins over fast",
+      "飞快转过来"
+    ],
+    "P18": [
+      "pulls the lamp up",
+      "把灯拉上来"
+    ],
+    "P19": [
+      "jumps back",
+      "跳回岸边"
+    ],
+    "P20": [
+      "in her hand",
+      "捧在手里"
+    ],
+    "P21": [
+      "share sweet plums",
+      "分享甜李子"
+    ],
+    "P22": [
+      "skips around",
+      "围着圈蹦跳"
+    ],
+    "P23": [
+      "spins fast",
+      "转得飞快"
+    ],
+    "P24": [
+      "a happy pond",
+      "快乐的池塘"
+    ]
+  },
+  "shop-by-the-ship": {
+    "P01": [
+      "on a sunny path",
+      "在阳光小路上"
+    ],
+    "P02": [
+      "a big ship",
+      "一艘大船"
+    ],
+    "P03": [
+      "a cozy shop",
+      "一间温馨小店"
+    ],
+    "P04": [
+      "rings a gold bell",
+      "摇响金色铃铛"
+    ],
+    "P05": [
+      "my toy shop",
+      "我的玩具小店"
+    ],
+    "P06": [
+      "on the wall",
+      "挂在墙上"
+    ],
+    "P07": [
+      "a red truck",
+      "一辆红卡车"
+    ],
+    "P08": [
+      "a pink dress",
+      "粉色连衣裙"
+    ],
+    "P09": [
+      "three ducks",
+      "三只鸭子"
+    ],
+    "P10": [
+      "five shells",
+      "五个贝壳"
+    ],
+    "P11": [
+      "opens soon",
+      "马上就开张"
+    ],
+    "P12": [
+      "a toy box",
+      "一箱玩具"
+    ],
+    "P13": [
+      "roll on grass",
+      "滚到草地上"
+    ],
+    "P14": [
+      "mud gets on",
+      "沾上了泥点"
+    ],
+    "P15": [
+      "feels so sad",
+      "难过极了"
+    ],
+    "P16": [
+      "make a bath",
+      "准备泡泡澡"
+    ],
+    "P17": [
+      "the warm bath",
+      "暖暖的澡盆"
+    ],
+    "P18": [
+      "with a soft brush",
+      "用一把软刷子"
+    ],
+    "P19": [
+      "clean the pink dress",
+      "洗干净粉裙子"
+    ],
+    "P20": [
+      "is clean",
+      "干干净净啦"
+    ],
+    "P21": [
+      "Right on time!",
+      "刚刚好准时！"
+    ],
+    "P22": [
+      "by the path",
+      "在小路旁"
+    ],
+    "P23": [
+      "shiny trucks",
+      "亮晶晶的卡车"
+    ],
+    "P24": [
+      "this is our shop",
+      "这是我们的小店"
+    ]
+  },
+  "band-on-the-bench": {
+    "P01": [
+      "sunny river bank",
+      "阳光河岸边"
+    ],
+    "P02": [
+      "sit on the bench",
+      "坐在长椅上"
+    ],
+    "P03": [
+      "a shiny gold ring",
+      "闪亮的金戒指"
+    ],
+    "P04": [
+      "by the park sink",
+      "在公园水槽旁"
+    ],
+    "P05": [
+      "washes cups",
+      "洗杯子"
+    ],
+    "P06": [
+      "on a swing",
+      "在秋千上"
+    ],
+    "P07": [
+      "sets out lunch",
+      "摆出午餐"
+    ],
+    "P08": [
+      "a frothy pink drink",
+      "冒泡的粉色饮料"
+    ],
+    "P09": [
+      "The pink one!",
+      "粉色的那杯！"
+    ],
+    "P10": [
+      "hits her chin",
+      "沾在她下巴上"
+    ],
+    "P11": [
+      "a tiny yellow chick",
+      "一只嫩黄小鸡"
+    ],
+    "P12": [
+      "a tiny crunchy chip",
+      "一根香脆小薯条"
+    ],
+    "P13": [
+      "rolls away",
+      "咕噜滚走了"
+    ],
+    "P14": [
+      "rubs her chin",
+      "摸着下巴"
+    ],
+    "P15": [
+      "Which way did it go?",
+      "它往哪边去了？"
+    ],
+    "P16": [
+      "down the bank",
+      "冲下河岸"
+    ],
+    "P17": [
+      "spots the gold ring",
+      "发现金戒指"
+    ],
+    "P18": [
+      "one little wing",
+      "一只小翅膀"
+    ],
+    "P19": [
+      "hands the ring",
+      "递还戒指"
+    ],
+    "P20": [
+      "in our band",
+      "在我们乐队里"
+    ],
+    "P21": [
+      "for lunch",
+      "当午餐吃"
+    ],
+    "P22": [
+      "a whisk beat",
+      "打蛋器节拍"
+    ],
+    "P23": [
+      "is singing",
+      "正在唱歌"
+    ],
+    "P24": [
+      "a happy river bank",
+      "快乐的河岸"
+    ]
+  },
+  "cake-by-the-lake": {
+    "P01": [
+      "by a blue lake",
+      "在蓝湖边"
+    ],
+    "P02": [
+      "rides his red bike",
+      "骑他的红自行车"
+    ],
+    "P03": [
+      "with a big smile",
+      "带着大大的微笑"
+    ],
+    "P04": [
+      "gives a warm wave",
+      "热情地挥挥手"
+    ],
+    "P05": [
+      "bake a birthday cake",
+      "烤一个生日蛋糕"
+    ],
+    "P06": [
+      "add some grapes",
+      "加一些葡萄"
+    ],
+    "P07": [
+      "Do you like lime",
+      "你喜欢青柠吗"
+    ],
+    "P08": [
+      "on a big plate",
+      "放在大盘子上"
+    ],
+    "P09": [
+      "play a game",
+      "玩个游戏"
+    ],
+    "P10": [
+      "flying his bright kite",
+      "放亮丽的风筝"
+    ],
+    "P11": [
+      "sparkling lake wave",
+      "闪亮的湖浪"
+    ],
+    "P12": [
+      "the tall slide",
+      "高高的滑梯"
+    ],
+    "P13": [
+      "zips down the slide",
+      "嗖地滑下滑梯"
+    ],
+    "P14": [
+      "into the tall pine",
+      "吹进高松树里"
+    ],
+    "P15": [
+      "My kite is stuck!",
+      "我的风筝卡住了！"
+    ],
+    "P16": [
+      "does not hide",
+      "不躲藏了"
+    ],
+    "P17": [
+      "the kite string",
+      "风筝线"
+    ],
+    "P18": [
+      "glides free",
+      "顺顺滑出来"
+    ],
+    "P19": [
+      "smiles wide",
+      "笑得很灿烂"
+    ],
+    "P20": [
+      "from the gate",
+      "从大门边"
+    ],
+    "P21": [
+      "sit by the lake",
+      "坐在湖边"
+    ],
+    "P22": [
+      "lime cake",
+      "青柠蛋糕"
+    ],
+    "P23": [
+      "a warm smile",
+      "温暖的微笑"
+    ],
+    "P24": [
+      "sunny lake and pines",
+      "阳光湖泊与松树"
+    ]
+  },
+  "tune-at-home": {
+    "P01": [
+      "cozy at home",
+      "在家舒舒服服"
+    ],
+    "P02": [
+      "play a tune",
+      "奏一首曲子"
+    ],
+    "P03": [
+      "a blue toy whale",
+      "蓝色玩具鲸鱼"
+    ],
+    "P04": [
+      "It is mine!",
+      "是我的！"
+    ],
+    "P05": [
+      "a smooth grey stone",
+      "光滑的灰石头"
+    ],
+    "P06": [
+      "by your globe",
+      "在你的地球仪旁"
+    ],
+    "P07": [
+      "two red cubes",
+      "两个红方块"
+    ],
+    "P08": [
+      "All done!",
+      "全部搞定！"
+    ],
+    "P09": [
+      "checks the shelf",
+      "查看架子"
+    ],
+    "P10": [
+      "Where can it be?",
+      "它会在哪儿呢？"
+    ],
+    "P11": [
+      "drops his bone",
+      "放下他的骨头"
+    ],
+    "P12": [
+      "Whose bone is this?",
+      "这是谁的骨头？"
+    ],
+    "P13": [
+      "a red rose",
+      "一朵红玫瑰"
+    ],
+    "P14": [
+      "her rose",
+      "她的玫瑰"
+    ],
+    "P15": [
+      "above the globe",
+      "在地球仪上方"
+    ],
+    "P16": [
+      "a clue",
+      "一条线索"
+    ],
+    "P17": [
+      "a long brown tube",
+      "一根棕色长圆管"
+    ],
+    "P18": [
+      "Move that rope!",
+      "拉开那根绳子！"
+    ],
+    "P19": [
+      "a tiny music note",
+      "小小音符便条"
+    ],
+    "P20": [
+      "Whose flute is this?",
+      "这是谁的长笛？"
+    ],
+    "P21": [
+      "on a cube",
+      "敲在方块上"
+    ],
+    "P22": [
+      "plays her flute",
+      "吹响她的长笛"
+    ],
+    "P23": [
+      "a sweet cone",
+      "香甜的甜筒"
+    ],
+    "P24": [
+      "at home",
+      "在家里"
+    ]
+  },
+  "prince-on-stage": {
+    "P01": [
+      "at the market",
+      "在集市上"
+    ],
+    "P02": [
+      "warm rice",
+      "热腾腾的米饭"
+    ],
+    "P03": [
+      "cups of juice",
+      "一杯杯果汁"
+    ],
+    "P04": [
+      "a bright slice",
+      "一片亮橙子"
+    ],
+    "P05": [
+      "Once upon a time",
+      "很久很久以前"
+    ],
+    "P06": [
+      "in front of the stage",
+      "在舞台前面"
+    ],
+    "P07": [
+      "two mice",
+      "两只小老鼠"
+    ],
+    "P08": [
+      "tiny mice",
+      "小小老鼠"
+    ],
+    "P09": [
+      "behind the stage",
+      "在舞台后面"
+    ],
+    "P10": [
+      "dance on stage",
+      "在舞台上跳舞"
+    ],
+    "P11": [
+      "a fast race",
+      "一场快跑追逐"
+    ],
+    "P12": [
+      "a wild race",
+      "热闹的追逐赛"
+    ],
+    "P13": [
+      "the rice bowl",
+      "米饭碗"
+    ],
+    "P14": [
+      "cold ice",
+      "冰凉的小冰块"
+    ],
+    "P15": [
+      "a huge prop cage",
+      "巨大的道具笼子"
+    ],
+    "P16": [
+      "no space",
+      "没有空间了"
+    ],
+    "P17": [
+      "between the bars",
+      "在栏杆之间"
+    ],
+    "P18": [
+      "opens the cage",
+      "打开笼门"
+    ],
+    "P19": [
+      "Turn the page!",
+      "翻开下一页！"
+    ],
+    "P20": [
+      "in front of the page",
+      "在故事书页前"
+    ],
+    "P21": [
+      "the prince dances",
+      "小王子跳起舞"
+    ],
+    "P22": [
+      "dance happily",
+      "开心地跳舞"
+    ],
+    "P23": [
+      "an orange slice",
+      "一片橙子"
+    ],
+    "P24": [
+      "a huge smile",
+      "大大的笑容"
+    ]
+  },
+  "sunset-picnic": {
+    "P01": [
+      "by the windmill",
+      "在风车旁"
+    ],
+    "P02": [
+      "a sweet cupcake",
+      "甜甜的纸杯蛋糕"
+    ],
+    "P03": [
+      "a cold milkshake",
+      "冰凉的奶昔"
+    ],
+    "P04": [
+      "in the lunchbox",
+      "装进午餐盒"
+    ],
+    "P05": [
+      "his toy robot",
+      "他的玩具机器人"
+    ],
+    "P06": [
+      "pink handbag",
+      "粉色手提包"
+    ],
+    "P07": [
+      "the tall windmill",
+      "高大的风车"
+    ],
+    "P08": [
+      "laughed and chatted",
+      "又笑又聊"
+    ],
+    "P09": [
+      "a wooden sandbox",
+      "一个木沙坑"
+    ],
+    "P10": [
+      "into the sandbox",
+      "跳进沙坑里"
+    ],
+    "P11": [
+      "were hungry",
+      "觉得饿啦"
+    ],
+    "P12": [
+      "in the backpack",
+      "在双肩包里"
+    ],
+    "P13": [
+      "by the sandbox",
+      "在沙坑旁边"
+    ],
+    "P14": [
+      "saw nothing",
+      "什么也没看见"
+    ],
+    "P15": [
+      "looked up",
+      "抬起头看"
+    ],
+    "P16": [
+      "a shiny silk line",
+      "一根闪亮的丝线"
+    ],
+    "P17": [
+      "behind the windmill",
+      "在风车后面"
+    ],
+    "P18": [
+      "clean and safe",
+      "干净又安全"
+    ],
+    "P19": [
+      "a cool lemon milkshake",
+      "冰爽柠檬奶昔"
+    ],
+    "P20": [
+      "munched a hotdog",
+      "大口嚼热狗"
+    ],
+    "P21": [
+      "the helpful spider",
+      "乐于助人的小蜘蛛"
+    ],
+    "P22": [
+      "the golden sunset",
+      "金色的日落"
+    ],
+    "P23": [
+      "hugged her tiger",
+      "抱紧她的小老虎"
+    ],
+    "P24": [
+      "waved goodbye",
+      "挥手说再见"
+    ]
+  },
+  "sunny-bridge-fair": {
+    "P01": [
+      "the blue sky",
+      "蓝蓝的天空"
+    ],
+    "P02": [
+      "the wooden bridge",
+      "小木桥"
+    ],
+    "P03": [
+      "red apples",
+      "红苹果"
+    ],
+    "P04": [
+      "a gold badge",
+      "一枚金色徽章"
+    ],
+    "P05": [
+      "can fly",
+      "会飞"
+    ],
+    "P06": [
+      "a huge shiny bubble",
+      "亮晶晶的大泡泡"
+    ],
+    "P07": [
+      "Yes, please!",
+      "好的，谢谢！"
+    ],
+    "P08": [
+      "some candy",
+      "一点糖果"
+    ],
+    "P09": [
+      "very happy",
+      "非常开心"
+    ],
+    "P10": [
+      "the star puzzle",
+      "星形拼图"
+    ],
+    "P11": [
+      "a cold wind",
+      "一阵冷风"
+    ],
+    "P12": [
+      "into the sky",
+      "飞上天空"
+    ],
+    "P13": [
+      "win a badge",
+      "赢得徽章"
+    ],
+    "P14": [
+      "five minutes left",
+      "只剩五分钟"
+    ],
+    "P15": [
+      "too high",
+      "太高了"
+    ],
+    "P16": [
+      "above the bridge",
+      "在小桥上方"
+    ],
+    "P17": [
+      "the sunny sky",
+      "晴朗的天空"
+    ],
+    "P18": [
+      "pops the bubble",
+      "戳破泡泡"
+    ],
+    "P19": [
+      "onto the bridge",
+      "跑上小桥"
+    ],
+    "P20": [
+      "a great catch",
+      "稳稳接住"
+    ],
+    "P21": [
+      "is done",
+      "拼好啦"
+    ],
+    "P22": [
+      "gold badges",
+      "金色徽章"
+    ],
+    "P23": [
+      "an apple and candy",
+      "苹果和糖果"
+    ],
+    "P24": [
+      "over the bridge",
+      "在小桥上方"
+    ]
+  },
+  "stars-at-the-farm": {
+    "P01": [
+      "at the farm",
+      "在农场"
+    ],
+    "P02": [
+      "a green park",
+      "绿油油的公园"
+    ],
+    "P03": [
+      "clean white shirt",
+      "干净的白衬衫"
+    ],
+    "P04": [
+      "big red barn",
+      "大红谷仓"
+    ],
+    "P05": [
+      "by the barn",
+      "在谷仓旁"
+    ],
+    "P06": [
+      "our brown horse",
+      "我们的棕马"
+    ],
+    "P07": [
+      "sweet yellow corn",
+      "甜甜的黄玉米"
+    ],
+    "P08": [
+      "a green turtle",
+      "一只绿乌龟"
+    ],
+    "P09": [
+      "in tall trees",
+      "在高高的树上"
+    ],
+    "P10": [
+      "a plush shark",
+      "毛绒鲨鱼"
+    ],
+    "P11": [
+      "in the deep sea",
+      "在深海里"
+    ],
+    "P12": [
+      "What time is it",
+      "现在几点了"
+    ],
+    "P13": [
+      "warm corn",
+      "热玉米"
+    ],
+    "P14": [
+      "a sore wing",
+      "受伤的翅膀"
+    ],
+    "P15": [
+      "in the car",
+      "在汽车里"
+    ],
+    "P16": [
+      "with care",
+      "小心翼翼地"
+    ],
+    "P17": [
+      "runs fast",
+      "飞快地跑"
+    ],
+    "P18": [
+      "right away",
+      "立刻马上"
+    ],
+    "P19": [
+      "fresh water",
+      "清甜的水"
+    ],
+    "P20": [
+      "from the car",
+      "从汽车里"
+    ],
+    "P21": [
+      "over the farm",
+      "在农场上空"
+    ],
+    "P22": [
+      "with each fork",
+      "用叉子吃"
+    ],
+    "P23": [
+      "rest nearby",
+      "在旁边歇息"
+    ],
+    "P24": [
+      "visit the farm",
+      "再来参观农场"
+    ]
+  },
+  "rain-train-to-the-beach": {
+    "P01": [
+      "soft rain falls",
+      "绵绵细雨落下"
+    ],
+    "P02": [
+      "by train",
+      "坐火车"
+    ],
+    "P03": [
+      "a warm coat",
+      "暖和的外套"
+    ],
+    "P04": [
+      "sweet pink peaches",
+      "甜甜的粉水蜜桃"
+    ],
+    "P05": [
+      "the red train",
+      "红色的火车"
+    ],
+    "P06": [
+      "green hills",
+      "绿油油的山坡"
+    ],
+    "P07": [
+      "out the window",
+      "窗外"
+    ],
+    "P08": [
+      "white like snow",
+      "像雪一样白"
+    ],
+    "P09": [
+      "one wide leaf",
+      "一片宽树叶"
+    ],
+    "P10": [
+      "a fuzzy yellow bee",
+      "毛茸茸的小黄蜂"
+    ],
+    "P11": [
+      "makes them wet",
+      "把它们淋湿"
+    ],
+    "P12": [
+      "hard rain pours",
+      "大雨哗哗下"
+    ],
+    "P13": [
+      "block the path",
+      "挡住了路"
+    ],
+    "P14": [
+      "cold and tired",
+      "又冷又累"
+    ],
+    "P15": [
+      "a rain day",
+      "下雨天"
+    ],
+    "P16": [
+      "after rain",
+      "雨过之后"
+    ],
+    "P17": [
+      "a huge leaf",
+      "一片大树叶"
+    ],
+    "P18": [
+      "pulls up his coat",
+      "拉起外套"
+    ],
+    "P19": [
+      "by boat",
+      "坐小船"
+    ],
+    "P20": [
+      "bright golden sun",
+      "灿烂的金太阳"
+    ],
+    "P21": [
+      "reaches the beach",
+      "到达海滩"
+    ],
+    "P22": [
+      "the warm beach",
+      "暖暖的海滩"
+    ],
+    "P23": [
+      "on the green cliff",
+      "在绿海崖上"
+    ],
+    "P24": [
+      "a great day",
+      "超棒的一天"
+    ]
+  },
+  "moonlight-pie-camp": {
+    "P01": [
+      "the round moon",
+      "圆圆的月亮"
+    ],
+    "P02": [
+      "share food",
+      "分享食物"
+    ],
+    "P03": [
+      "warm fruit pie",
+      "热腾腾的水果派"
+    ],
+    "P04": [
+      "a big story book",
+      "一本大故事书"
+    ],
+    "P05": [
+      "the blue pool",
+      "蓝色小泳池"
+    ],
+    "P06": [
+      "on a small hook",
+      "挂在小挂钩上"
+    ],
+    "P07": [
+      "fresh fruit",
+      "新鲜水果"
+    ],
+    "P08": [
+      "a big boot",
+      "一只大靴子"
+    ],
+    "P09": [
+      "is brighter",
+      "更亮了"
+    ],
+    "P10": [
+      "one muddy foot",
+      "一只泥脚丫"
+    ],
+    "P11": [
+      "drops the book",
+      "弄掉了书"
+    ],
+    "P12": [
+      "toward the pool",
+      "滑向泳池边"
+    ],
+    "P13": [
+      "stays safe",
+      "安然无恙"
+    ],
+    "P14": [
+      "came off",
+      "松脱下来了"
+    ],
+    "P15": [
+      "in bright light",
+      "在明亮灯光下"
+    ],
+    "P16": [
+      "craft glue",
+      "手工胶水"
+    ],
+    "P17": [
+      "press softly",
+      "轻轻按住"
+    ],
+    "P18": [
+      "uses glue",
+      "涂上胶水"
+    ],
+    "P19": [
+      "puts on his boot",
+      "穿好他的靴子"
+    ],
+    "P20": [
+      "even brighter",
+      "照得更亮啦"
+    ],
+    "P21": [
+      "a clean spoon",
+      "一把干净的勺子"
+    ],
+    "P22": [
+      "the calm pool",
+      "平静的泳池"
+    ],
+    "P23": [
+      "the fixed book",
+      "修好的故事书"
+    ],
+    "P24": [
+      "under the moon",
+      "在月亮下"
+    ]
+  },
+  "crown-at-the-fair": {
+    "P01": [
+      "white clouds",
+      "朵朵白云"
+    ],
+    "P02": [
+      "a shiny gold crown",
+      "闪亮的金色皇冠"
+    ],
+    "P03": [
+      "warm bread",
+      "热腾腾的面包"
+    ],
+    "P04": [
+      "a cheerful boy",
+      "爱笑的男孩"
+    ],
+    "P05": [
+      "a shiny coin",
+      "一枚闪亮的硬币"
+    ],
+    "P06": [
+      "golden straw",
+      "金黄的稻草"
+    ],
+    "P07": [
+      "bright flowers",
+      "鲜艳的花朵"
+    ],
+    "P08": [
+      "on her head",
+      "戴在头上"
+    ],
+    "P09": [
+      "a tiny mouse",
+      "一只小小老鼠"
+    ],
+    "P10": [
+      "on the table",
+      "在桌子上"
+    ],
+    "P11": [
+      "into the soil",
+      "掉进泥土里"
+    ],
+    "P12": [
+      "a white cloud",
+      "一朵白云"
+    ],
+    "P13": [
+      "has soil on it",
+      "沾上泥土了"
+    ],
+    "P14": [
+      "We can fix it!",
+      "我们能修好它！"
+    ],
+    "P15": [
+      "with his paw",
+      "用他的小爪子"
+    ],
+    "P16": [
+      "landed safely",
+      "安稳地落下来"
+    ],
+    "P17": [
+      "the shy mouse",
+      "害羞的小老鼠"
+    ],
+    "P18": [
+      "some bread",
+      "一小块面包"
+    ],
+    "P19": [
+      "fresh straw",
+      "新鲜稻草"
+    ],
+    "P20": [
+      "with pride",
+      "骄傲地"
+    ],
+    "P21": [
+      "the sparkling crown",
+      "闪亮的皇冠"
+    ],
+    "P22": [
+      "our queen",
+      "我们的女王"
+    ],
+    "P23": [
+      "likes drawing",
+      "喜欢画画"
+    ],
+    "P24": [
+      "waved his paw",
+      "挥挥小爪子"
+    ]
+  },
+  "castle-on-the-cliff": {
+    "P01": [
+      "sunny stone castle",
+      "阳光石城堡"
+    ],
+    "P02": [
+      "climb up",
+      "往上爬"
+    ],
+    "P03": [
+      "write a note",
+      "写一张小卡片"
+    ],
+    "P04": [
+      "a neat knot",
+      "一个整齐的绳结"
+    ],
+    "P05": [
+      "climb slowly",
+      "慢慢往上爬"
+    ],
+    "P06": [
+      "taller and higher",
+      "更高更陡"
+    ],
+    "P07": [
+      "a fluffy white lamb",
+      "毛茸茸的小白羊"
+    ],
+    "P08": [
+      "a flower wreath",
+      "一个鲜花花环"
+    ],
+    "P09": [
+      "on one knee",
+      "单膝打颤"
+    ],
+    "P10": [
+      "Don't be scared!",
+      "别害怕！"
+    ],
+    "P11": [
+      "the tight knot",
+      "那个紧绳结"
+    ],
+    "P12": [
+      "a small comb",
+      "一把小梳子"
+    ],
+    "P13": [
+      "a sweet crumb",
+      "一小块甜面包屑"
+    ],
+    "P14": [
+      "smiles at Ben",
+      "朝本笑了"
+    ],
+    "P15": [
+      "the fastest guide",
+      "最快的向导"
+    ],
+    "P16": [
+      "climb bravely",
+      "勇敢攀爬"
+    ],
+    "P17": [
+      "a shiny knob",
+      "亮晶晶的门把手"
+    ],
+    "P18": [
+      "raises his wrist",
+      "抬起手腕"
+    ],
+    "P19": [
+      "inside the castle",
+      "在城堡里面"
+    ],
+    "P20": [
+      "hangs the flower wreath",
+      "挂上鲜花花环"
+    ],
+    "P21": [
+      "cozy garden",
+      "温馨花圃"
+    ],
+    "P22": [
+      "wraps a gift",
+      "包装好礼物"
+    ],
+    "P23": [
+      "big thumbs-up",
+      "竖起大拇指"
+    ],
+    "P24": [
+      "the tallest cliff",
+      "最高的悬崖"
+    ]
+  },
+  "star-island-parade": {
+    "P01": [
+      "so cheerful",
+      "欢快极了"
+    ],
+    "P02": [
+      "the big parade shed",
+      "大巡游仓库"
+    ],
+    "P03": [
+      "warm paper lanterns",
+      "温暖的纸灯笼"
+    ],
+    "P04": [
+      "a colorful rainbow float",
+      "五彩彩虹花车"
+    ],
+    "P05": [
+      "a silky ribbon",
+      "顺滑的丝带"
+    ],
+    "P06": [
+      "colorful balloons",
+      "五彩气球"
+    ],
+    "P07": [
+      "glowing lanterns",
+      "发光的灯笼"
+    ],
+    "P08": [
+      "the music starts",
+      "音乐响起"
+    ],
+    "P09": [
+      "a wild sea breeze",
+      "调皮的大海风"
+    ],
+    "P10": [
+      "twist and tangle",
+      "拧成一团缠住"
+    ],
+    "P11": [
+      "gets scratched",
+      "被刮花了"
+    ],
+    "P12": [
+      "starts soon",
+      "马上就要开始"
+    ],
+    "P13": [
+      "rebuild and repaint",
+      "重建并重新涂色"
+    ],
+    "P14": [
+      "ribbon knot",
+      "丝带结"
+    ],
+    "P15": [
+      "float high again",
+      "重新高高飘起"
+    ],
+    "P16": [
+      "stronger and taller",
+      "更结实更高大"
+    ],
+    "P17": [
+      "colorful stripes",
+      "五彩条纹"
+    ],
+    "P18": [
+      "fresh lanterns",
+      "崭新的灯笼"
+    ],
+    "P19": [
+      "a real rainbow",
+      "一道真正的彩虹"
+    ],
+    "P20": [
+      "Time for the parade!",
+      "大巡游时间到！"
+    ],
+    "P21": [
+      "rolls out",
+      "隆重出发啦"
+    ],
+    "P22": [
+      "glow softly",
+      "柔柔地发光"
+    ],
+    "P23": [
+      "under the rainbow",
+      "在彩虹下面"
+    ],
+    "P24": [
+      "keep reading",
+      "继续快乐阅读"
+    ]
+  },
+  "secret-of-the-lighthouse": {
+    "P01": [
+      "the quiet harbor",
+      "宁静的海港"
+    ],
+    "P02": [
+      "the wooden pier",
+      "木栈桥"
+    ],
+    "P03": [
+      "an old sailor",
+      "一位老水手"
+    ],
+    "P04": [
+      "shiny brass spyglass",
+      "闪亮的黄铜望远镜"
+    ],
+    "P05": [
+      "through my spyglass",
+      "透过我的望远镜"
+    ],
+    "P06": [
+      "the dark cave",
+      "幽暗的海洞"
+    ],
+    "P07": [
+      "Someone needs help!",
+      "有人需要帮助！"
+    ],
+    "P08": [
+      "thick fog",
+      "浓浓的大雾"
+    ],
+    "P09": [
+      "climb the stairs",
+      "爬上楼梯"
+    ],
+    "P10": [
+      "inside the lighthouse",
+      "在灯塔里面"
+    ],
+    "P11": [
+      "a bright lamp",
+      "一盏明灯"
+    ],
+    "P12": [
+      "pocket compass",
+      "袖珍罗盘"
+    ],
+    "P13": [
+      "shine far",
+      "照得很远"
+    ],
+    "P14": [
+      "a golden beam",
+      "一道金色光束"
+    ],
+    "P15": [
+      "inside the cave",
+      "海洞里面"
+    ],
+    "P16": [
+      "heavy anchor",
+      "沉重的铁锚"
+    ],
+    "P17": [
+      "a mirror signal",
+      "镜面闪光信号"
+    ],
+    "P18": [
+      "Time for a rescue!",
+      "救援时间到！"
+    ],
+    "P19": [
+      "rescue boat",
+      "救援小船"
+    ],
+    "P20": [
+      "misty sea cave",
+      "迷雾海洞"
+    ],
+    "P21": [
+      "heave together",
+      "一起用力拉"
+    ],
+    "P22": [
+      "Thank you for the rescue!",
+      "谢谢你们来救我！"
+    ],
+    "P23": [
+      "warm cocoa cups",
+      "热腾腾的可可杯"
+    ],
+    "P24": [
+      "goes unseen",
+      "被错过"
+    ]
+  },
+  "the-clockwork-owl": {
+    "P01": [
+      "cozy wooden attic",
+      "温馨的木阁楼"
+    ],
+    "P02": [
+      "on a dusty shelf",
+      "在积灰的木架上"
+    ],
+    "P03": [
+      "clockwork owl",
+      "发条猫头鹰"
+    ],
+    "P04": [
+      "a wide tool drawer",
+      "宽宽的工具抽屉"
+    ],
+    "P05": [
+      "a small hammer",
+      "一把小锤子"
+    ],
+    "P06": [
+      "too loose",
+      "太松了"
+    ],
+    "P07": [
+      "turns the bolt tight",
+      "把螺栓拧紧"
+    ],
+    "P08": [
+      "a shiny golden gear",
+      "闪亮的金色齿轮"
+    ],
+    "P09": [
+      "the brass dial",
+      "黄铜表盘"
+    ],
+    "P10": [
+      "wakes up",
+      "醒过来了"
+    ],
+    "P11": [
+      "too fast",
+      "太快了"
+    ],
+    "P12": [
+      "a wooden broom",
+      "一把木扫帚"
+    ],
+    "P13": [
+      "off the shelf",
+      "从架子上碰掉"
+    ],
+    "P14": [
+      "just in time",
+      "刚好及时"
+    ],
+    "P15": [
+      "stops moving",
+      "卡住不动了"
+    ],
+    "P16": [
+      "peeks inside",
+      "往里一瞧"
+    ],
+    "P17": [
+      "too big",
+      "太大了"
+    ],
+    "P18": [
+      "a red horseshoe magnet",
+      "红色马蹄形磁铁"
+    ],
+    "P19": [
+      "straight out",
+      "直接吸出来"
+    ],
+    "P20": [
+      "not too slow",
+      "不太慢"
+    ],
+    "P21": [
+      "a happy hoot",
+      "开心的咕咕叫"
+    ],
+    "P22": [
+      "sweeps dust neatly",
+      "利落地扫灰尘"
+    ],
+    "P23": [
+      "warm teacup",
+      "温暖的茶杯"
+    ],
+    "P24": [
+      "the best inventors",
+      "最棒的发明家"
+    ]
+  },
+  "echo-in-the-crystal-cave": {
+    "P01": [
+      "crystal cavern",
+      "水晶洞穴"
+    ],
+    "P02": [
+      "a safe helmet",
+      "安全头盔"
+    ],
+    "P03": [
+      "the purple tunnel",
+      "紫色隧道"
+    ],
+    "P04": [
+      "soft green moss",
+      "柔软的绿苔藓"
+    ],
+    "P05": [
+      "split ahead",
+      "在前方分岔"
+    ],
+    "P06": [
+      "a musical echo",
+      "乐音般的回声"
+    ],
+    "P07": [
+      "clear blue stream",
+      "清澈的蓝溪流"
+    ],
+    "P08": [
+      "hops right across",
+      "一下跳过"
+    ],
+    "P09": [
+      "a smooth pebble",
+      "光滑的鹅卵石"
+    ],
+    "P10": [
+      "a pink gem",
+      "一颗粉色宝石"
+    ],
+    "P11": [
+      "in deep shadow",
+      "在浓重阴影里"
+    ],
+    "P12": [
+      "too narrow",
+      "太窄了"
+    ],
+    "P13": [
+      "do not have to be scared",
+      "不必害怕"
+    ],
+    "P14": [
+      "the clear prism",
+      "透明的棱镜"
+    ],
+    "P15": [
+      "rainbow light",
+      "绚丽的彩虹光"
+    ],
+    "P16": [
+      "the high ledge",
+      "高高的岩架"
+    ],
+    "P17": [
+      "three times",
+      "敲了三下"
+    ],
+    "P18": [
+      "bounce back",
+      "回荡下来"
+    ],
+    "P19": [
+      "swoops down",
+      "俯冲飞下来"
+    ],
+    "P20": [
+      "hugs Mom Bat warmly",
+      "紧紧抱住蝙蝠妈妈"
+    ],
+    "P21": [
+      "yellow helmet",
+      "黄色头盔"
+    ],
+    "P22": [
+      "do not have to rush",
+      "不必赶时间"
+    ],
+    "P23": [
+      "clicks off her torch",
+      "关掉她的手电筒"
+    ],
+    "P24": [
+      "a friendly echo",
+      "一声友好的回声"
+    ]
+  },
+  "the-midnight-bakery-race": {
+    "P01": [
+      "before sunrise",
+      "在日出之前"
+    ],
+    "P02": [
+      "red brick oven",
+      "红砖烤箱"
+    ],
+    "P03": [
+      "a sparkling gold trophy",
+      "闪亮的金色奖杯"
+    ],
+    "P04": [
+      "secret recipe book",
+      "秘密食谱书"
+    ],
+    "P05": [
+      "the brass timer",
+      "黄铜计时器"
+    ],
+    "P06": [
+      "white flour",
+      "雪白的面粉"
+    ],
+    "P07": [
+      "mixing the dough",
+      "搅拌面团"
+    ],
+    "P08": [
+      "warm golden dough",
+      "温热的金黄面团"
+    ],
+    "P09": [
+      "a shiny baking tray",
+      "闪亮的烤盘"
+    ],
+    "P10": [
+      "after ten minutes",
+      "十分钟之后"
+    ],
+    "P11": [
+      "not enough sugar",
+      "糖放得不够"
+    ],
+    "P12": [
+      "sweet white icing",
+      "甜甜的白糖霜"
+    ],
+    "P13": [
+      "too little butter",
+      "黄油太少了"
+    ],
+    "P14": [
+      "fifteen minutes left",
+      "只剩十五分钟"
+    ],
+    "P15": [
+      "walks across",
+      "走过广场"
+    ],
+    "P16": [
+      "more teamwork",
+      "多一点合作"
+    ],
+    "P17": [
+      "brand-new recipe",
+      "全新食谱"
+    ],
+    "P18": [
+      "spins the mixer",
+      "启动搅拌机"
+    ],
+    "P19": [
+      "just enough time",
+      "时间刚刚好够"
+    ],
+    "P20": [
+      "right on cue",
+      "恰好准时"
+    ],
+    "P21": [
+      "starry icing",
+      "星空糖霜"
+    ],
+    "P22": [
+      "More, please!",
+      "请再来一点！"
+    ],
+    "P23": [
+      "lift the gold trophy",
+      "高高举起金奖杯"
+    ],
+    "P24": [
+      "under sunny skies",
+      "在晴朗晨空下"
+    ]
+  },
+  "snow-fox-express": {
+    "P01": [
+      "high snowy peak",
+      "高高的雪峰"
+    ],
+    "P02": [
+      "mountain cabin",
+      "山顶木屋"
+    ],
+    "P03": [
+      "bring warm soup",
+      "送些热汤上去"
+    ],
+    "P04": [
+      "steaming vegetable soup",
+      "热气腾腾的蔬菜浓汤"
+    ],
+    "P05": [
+      "scarf and mittens",
+      "围巾和连指手套"
+    ],
+    "P06": [
+      "a sturdy snow shovel",
+      "一把结实的雪铲"
+    ],
+    "P07": [
+      "mountain cable car",
+      "高山缆车"
+    ],
+    "P08": [
+      "a blue glacier",
+      "湛蓝的冰川"
+    ],
+    "P09": [
+      "pulls a sled",
+      "拉着一台雪橇"
+    ],
+    "P10": [
+      "Hop onto my sled!",
+      "跳上我的雪橇！"
+    ],
+    "P11": [
+      "clear icicles",
+      "晶莹的冰柱"
+    ],
+    "P12": [
+      "too close",
+      "离得太近"
+    ],
+    "P13": [
+      "the narrow trail",
+      "窄窄的雪道"
+    ],
+    "P14": [
+      "thick frost",
+      "厚厚的霜雪"
+    ],
+    "P15": [
+      "dig together",
+      "一起挖雪"
+    ],
+    "P16": [
+      "stay warm",
+      "保持暖和"
+    ],
+    "P17": [
+      "Way to go!",
+      "太棒啦！"
+    ],
+    "P18": [
+      "cozy wooden cabin",
+      "温馨的木屋"
+    ],
+    "P19": [
+      "Knock, knock!",
+      "咚咚咚！"
+    ],
+    "P20": [
+      "steaming bowls",
+      "冒热气的碗"
+    ],
+    "P21": [
+      "by the warm fire",
+      "在暖融融的炉火旁"
+    ],
+    "P22": [
+      "Look outside!",
+      "快看窗外！"
+    ],
+    "P23": [
+      "in the snow",
+      "在雪地里"
+    ],
+    "P24": [
+      "always ready",
+      "随时整装待发"
+    ]
+  },
+  "garden-of-giant-pumpkins": {
+    "P01": [
+      "glass greenhouse",
+      "玻璃温室"
+    ],
+    "P02": [
+      "tiny pumpkin seed",
+      "小小南瓜种子"
+    ],
+    "P03": [
+      "a straw hat",
+      "一顶小草帽"
+    ],
+    "P04": [
+      "loosen soil",
+      "帮忙松土"
+    ],
+    "P05": [
+      "a rain puddle",
+      "一洼小水坑"
+    ],
+    "P06": [
+      "a blue bucket",
+      "一只蓝色水桶"
+    ],
+    "P07": [
+      "taking notes",
+      "认真记笔记"
+    ],
+    "P08": [
+      "day by day",
+      "一天又一天"
+    ],
+    "P09": [
+      "chasing butterflies",
+      "追蝴蝶"
+    ],
+    "P10": [
+      "one sunny morning",
+      "一个晴朗的早晨"
+    ],
+    "P11": [
+      "another bucket of rain",
+      "又一桶雨水"
+    ],
+    "P12": [
+      "bigger than a barrel",
+      "比大木桶还大"
+    ],
+    "P13": [
+      "harvest day",
+      "丰收日"
+    ],
+    "P14": [
+      "pushing hard",
+      "使劲推"
+    ],
+    "P15": [
+      "too heavy",
+      "太重了"
+    ],
+    "P16": [
+      "round wooden wheel",
+      "圆圆的大木轮"
+    ],
+    "P17": [
+      "on wheels",
+      "装上轮子"
+    ],
+    "P18": [
+      "four sturdy wheels",
+      "四个结实的木轮"
+    ],
+    "P19": [
+      "the giant pumpkin",
+      "巨型大南瓜"
+    ],
+    "P20": [
+      "glided easily",
+      "轻松滑行"
+    ],
+    "P21": [
+      "rolled by",
+      "滚过去了"
+    ],
+    "P22": [
+      "clapping wildly",
+      "热烈鼓掌"
+    ],
+    "P23": [
+      "ten golden seeds",
+      "十颗金色种子"
+    ],
+    "P24": [
+      "clever wheels",
+      "巧妙的车轮"
+    ]
+  },
+  "coral-reef-postal-boat": {
+    "P01": [
+      "blue coral reef",
+      "湛蓝的珊瑚礁"
+    ],
+    "P02": [
+      "the reef post",
+      "珊瑚礁邮政"
+    ],
+    "P03": [
+      "a waterproof stamp",
+      "防水邮票"
+    ],
+    "P04": [
+      "yellow glass boat",
+      "黄色玻璃底小船"
+    ],
+    "P05": [
+      "letter and parcel",
+      "信件和包裹"
+    ],
+    "P06": [
+      "four stops",
+      "四个投递站"
+    ],
+    "P07": [
+      "pink coral",
+      "粉红珊瑚"
+    ],
+    "P08": [
+      "the shell mailbox",
+      "贝壳邮箱"
+    ],
+    "P09": [
+      "tall green kelp",
+      "高高的绿海带"
+    ],
+    "P10": [
+      "a playful dolphin",
+      "爱玩的海豚"
+    ],
+    "P11": [
+      "with a cheer",
+      "欢呼一声"
+    ],
+    "P12": [
+      "a red starfish",
+      "一只红海星"
+    ],
+    "P13": [
+      "a coral stamp",
+      "珊瑚邮票"
+    ],
+    "P14": [
+      "washed away",
+      "被水冲掉了"
+    ],
+    "P15": [
+      "pearl seal",
+      "珍珠封章"
+    ],
+    "P16": [
+      "a shiny pearl",
+      "闪亮的珍珠"
+    ],
+    "P17": [
+      "the coral arch",
+      "珊瑚拱门"
+    ],
+    "P18": [
+      "turns the rudder",
+      "转动船舵"
+    ],
+    "P19": [
+      "a gentle oyster",
+      "温柔的大牡蛎"
+    ],
+    "P20": [
+      "dives down gently",
+      "轻巧地潜下去"
+    ],
+    "P21": [
+      "a birthday card",
+      "一张生日贺卡"
+    ],
+    "P22": [
+      "a glowing pearl pin",
+      "发光的珍珠徽章"
+    ],
+    "P23": [
+      "already done",
+      "全都送完啦"
+    ],
+    "P24": [
+      "best postal boat",
+      "最棒的邮递船"
+    ]
+  },
+  "paper-plane-olympics": {
+    "P01": [
+      "on sports day",
+      "在运动会当天"
+    ],
+    "P02": [
+      "blows his silver whistle",
+      "吹响银哨子"
+    ],
+    "P03": [
+      "bright yellow chalk",
+      "亮黄色粉笔"
+    ],
+    "P04": [
+      "target ring",
+      "靶心圆环"
+    ],
+    "P05": [
+      "with a grin",
+      "咧嘴一笑"
+    ],
+    "P06": [
+      "sharp fold",
+      "利落的折痕"
+    ],
+    "P07": [
+      "Three, two, one",
+      "三、二、一"
+    ],
+    "P08": [
+      "the wooden ruler",
+      "木头直尺"
+    ],
+    "P09": [
+      "steps up",
+      "走上前去"
+    ],
+    "P10": [
+      "in dizzy loops",
+      "晕头转向翻跟头"
+    ],
+    "P11": [
+      "the chalk line",
+      "粉笔线"
+    ],
+    "P12": [
+      "curves away",
+      "拐了个大弯"
+    ],
+    "P13": [
+      "Don't give up!",
+      "别放弃！"
+    ],
+    "P14": [
+      "measures both wings",
+      "量准两边机翼"
+    ],
+    "P15": [
+      "nose weight",
+      "机头配重"
+    ],
+    "P16": [
+      "aim flat",
+      "平着推飞"
+    ],
+    "P17": [
+      "ready on the runway",
+      "在跑道上就绪"
+    ],
+    "P18": [
+      "higher and higher",
+      "越飞越高"
+    ],
+    "P19": [
+      "How high it flies!",
+      "它飞得真高！"
+    ],
+    "P20": [
+      "toward the target",
+      "滑向靶心"
+    ],
+    "P21": [
+      "touches down softly",
+      "轻盈地降落"
+    ],
+    "P22": [
+      "the top score",
+      "全场最高分"
+    ],
+    "P23": [
+      "a shiny gold medal",
+      "闪亮的金色奖牌"
+    ],
+    "P24": [
+      "soar farther",
+      "飞得更远"
+    ]
+  },
+  "shadow-puppet-theater": {
+    "P01": [
+      "storm sky",
+      "暴风雨夜空"
+    ],
+    "P02": [
+      "went out",
+      "熄灭了"
+    ],
+    "P03": [
+      "movie night",
+      "电影之夜"
+    ],
+    "P04": [
+      "warm magic",
+      "温暖的魔力"
+    ],
+    "P05": [
+      "in front of the glowing candle",
+      "在发光蜡烛前"
+    ],
+    "P06": [
+      "across the cottage wall",
+      "在小屋墙上"
+    ],
+    "P07": [
+      "shadow puppet show",
+      "皮影木偶戏"
+    ],
+    "P08": [
+      "clean white sheet",
+      "洁白的床单"
+    ],
+    "P09": [
+      "a real curtain",
+      "真正的剧场帷幕"
+    ],
+    "P10": [
+      "a starry paper mask",
+      "星形纸面具"
+    ],
+    "P11": [
+      "a funny little script",
+      "搞笑的小剧本"
+    ],
+    "P12": [
+      "opened the red curtain",
+      "拉开红帷幕"
+    ],
+    "P13": [
+      "near the candle",
+      "靠近烛光"
+    ],
+    "P14": [
+      "wants a friend",
+      "想交个朋友"
+    ],
+    "P15": [
+      "bowed softly",
+      "温柔地鞠躬"
+    ],
+    "P16": [
+      "sound effects",
+      "剧场音效"
+    ],
+    "P17": [
+      "behind the sheet",
+      "在白床单后面"
+    ],
+    "P18": [
+      "the flying dragon",
+      "飞翔的喷火龙"
+    ],
+    "P19": [
+      "saves the day",
+      "成功救场"
+    ],
+    "P20": [
+      "danced together",
+      "一起起舞"
+    ],
+    "P21": [
+      "warm applause",
+      "热烈的掌声"
+    ],
+    "P22": [
+      "Encore, encore!",
+      "再来一个！"
+    ],
+    "P23": [
+      "turned back on",
+      "重新亮起来"
+    ],
+    "P24": [
+      "one more encore",
+      "再来一场安可"
+    ]
+  },
+  "sky-map-over-star-island": {
+    "P01": [
+      "a grand sky voyage",
+      "盛大的云端航行"
+    ],
+    "P02": [
+      "a sturdy woven basket",
+      "结实的藤编吊篮"
+    ],
+    "P03": [
+      "open travel journal",
+      "打开的旅行日记"
+    ],
+    "P04": [
+      "golden burner flame",
+      "金色喷火火焰"
+    ],
+    "P05": [
+      "from up here",
+      "从这么高看"
+    ],
+    "P06": [
+      "the sparkling coast",
+      "闪亮的海岸线"
+    ],
+    "P07": [
+      "Look down!",
+      "往下看！"
+    ],
+    "P08": [
+      "a sunny green valley",
+      "阳光翠绿山谷"
+    ],
+    "P09": [
+      "a quick neat sketch",
+      "精致的小素描"
+    ],
+    "P10": [
+      "the snowy summit",
+      "白雪皑皑的峰顶"
+    ],
+    "P11": [
+      "Have you ever seen",
+      "你有没有见过"
+    ],
+    "P12": [
+      "wide golden horizon",
+      "宽阔的金色地平线"
+    ],
+    "P13": [
+      "blocking the view",
+      "挡住了视线"
+    ],
+    "P14": [
+      "the last corner",
+      "最后一块角落"
+    ],
+    "P15": [
+      "fly up beside",
+      "飞到身旁来"
+    ],
+    "P16": [
+      "a dazzling panorama",
+      "令人惊叹的全景"
+    ],
+    "P17": [
+      "from summit to meadow",
+      "从雪峰到草地"
+    ],
+    "P18": [
+      "Look below!",
+      "快看下面！"
+    ],
+    "P19": [
+      "floats down",
+      "轻柔地降落"
+    ],
+    "P20": [
+      "run to the basket",
+      "奔向大吊篮"
+    ],
+    "P21": [
+      "her finished journal",
+      "画满的旅行日记"
+    ],
+    "P22": [
+      "every valley and volcano",
+      "每处山谷与火山"
+    ],
+    "P23": [
+      "a golden memory",
+      "珍贵的金色回忆"
+    ],
+    "P24": [
+      "new adventures wait",
+      "崭新的冒险在等待"
+    ]
+  }
+}

@@ -40,8 +40,8 @@
       "image": "images/sunset-picnic/p01.webp",
       "audioEn": "audio/sunset-picnic/p01-en.mp3",
       "audioZh": "audio/sunset-picnic/p01-zh.mp3",
-      "phrase": "Bright sunshine! Mia, Ben, and Cap planned a picnic by the windmill.",
-      "phraseZh": "阳光明媚！米娅、本和帽帽计划在风车旁野餐。"
+      "phrase": "by the windmill",
+      "phraseZh": "在风车旁"
     },
     {
       "id": "P02",
@@ -73,8 +73,8 @@
       "image": "images/sunset-picnic/p02.webp",
       "audioEn": "audio/sunset-picnic/p02-en.mp3",
       "audioZh": "audio/sunset-picnic/p02-zh.mp3",
-      "phrase": "Cap baked a sweet cupcake and a warm pancake for everyone.",
-      "phraseZh": "帽帽为大家烤了甜甜的纸杯蛋糕和暖暖的煎饼。"
+      "phrase": "a sweet cupcake",
+      "phraseZh": "甜甜的纸杯蛋糕"
     },
     {
       "id": "P03",
@@ -106,8 +106,8 @@
       "image": "images/sunset-picnic/p03.webp",
       "audioEn": "audio/sunset-picnic/p03-en.mp3",
       "audioZh": "audio/sunset-picnic/p03-zh.mp3",
-      "phrase": "Cap also grilled a hotdog and mixed a cold milkshake.",
-      "phraseZh": "帽帽还烤了热狗，调了一杯冰凉的奶昔。"
+      "phrase": "a cold milkshake",
+      "phraseZh": "冰凉的奶昔"
     },
     {
       "id": "P04",
@@ -145,8 +145,8 @@
       "image": "images/sunset-picnic/p04.webp",
       "audioEn": "audio/sunset-picnic/p04-en.mp3",
       "audioZh": "audio/sunset-picnic/p04-zh.mp3",
-      "phrase": "Mia packed a yellow lemon and two cupcakes in the lunchbox.",
-      "phraseZh": "米娅把一颗黄柠檬和两个纸杯蛋糕装进午餐盒。"
+      "phrase": "in the lunchbox",
+      "phraseZh": "装进午餐盒"
     },
     {
       "id": "P05",
@@ -178,8 +178,8 @@
       "image": "images/sunset-picnic/p05.webp",
       "audioEn": "audio/sunset-picnic/p05-en.mp3",
       "audioZh": "audio/sunset-picnic/p05-zh.mp3",
-      "phrase": "Ben packed his toy robot inside his big green backpack.",
-      "phraseZh": "本把他的玩具机器人装进大绿色双肩包里。"
+      "phrase": "his toy robot",
+      "phraseZh": "他的玩具机器人"
     },
     {
       "id": "P06",
@@ -211,8 +211,8 @@
       "image": "images/sunset-picnic/p06.webp",
       "audioEn": "audio/sunset-picnic/p06-en.mp3",
       "audioZh": "audio/sunset-picnic/p06-zh.mp3",
-      "phrase": "Mia tucked her plush tiger into her cute pink handbag.",
-      "phraseZh": "米娅把毛绒小老虎放进可爱的粉色手提包里。"
+      "phrase": "pink handbag",
+      "phraseZh": "粉色手提包"
     },
     {
       "id": "P07",
@@ -238,8 +238,8 @@
       "image": "images/sunset-picnic/p07.webp",
       "audioEn": "audio/sunset-picnic/p07-en.mp3",
       "audioZh": "audio/sunset-picnic/p07-zh.mp3",
-      "phrase": "They went up the sunny hill and looked at the tall windmill.",
-      "phraseZh": "他们走上阳光山坡，仰望高大的风车。"
+      "phrase": "the tall windmill",
+      "phraseZh": "高大的风车"
     },
     {
       "id": "P08",
@@ -265,8 +265,8 @@
       "image": "images/sunset-picnic/p08.webp",
       "audioEn": "audio/sunset-picnic/p08-en.mp3",
       "audioZh": "audio/sunset-picnic/p08-zh.mp3",
-      "phrase": "The sunshine was warm, and the friends laughed and chatted.",
-      "phraseZh": "阳光暖洋洋的，好朋友们一路又笑又聊。"
+      "phrase": "laughed and chatted",
+      "phraseZh": "又笑又聊"
     },
     {
       "id": "P09",
@@ -292,8 +292,8 @@
       "image": "images/sunset-picnic/p09.webp",
       "audioEn": "audio/sunset-picnic/p09-en.mp3",
       "audioZh": "audio/sunset-picnic/p09-zh.mp3",
-      "phrase": "First, they stopped and played by a wooden sandbox on the hill.",
-      "phraseZh": "他们先停下来，在山坡上的木沙坑旁玩耍。"
+      "phrase": "a wooden sandbox",
+      "phraseZh": "一个木沙坑"
     },
     {
       "id": "P10",
@@ -331,8 +331,8 @@
       "image": "images/sunset-picnic/p10.webp",
       "audioEn": "audio/sunset-picnic/p10-en.mp3",
       "audioZh": "audio/sunset-picnic/p10-zh.mp3",
-      "phrase": "Ben's robot and Mia's tiger jumped right into the sandbox!",
-      "phraseZh": "本的机器人和米娅的小老虎一头跳进沙坑里！"
+      "phrase": "into the sandbox",
+      "phraseZh": "跳进沙坑里"
     },
     {
       "id": "P11",
@@ -364,8 +364,8 @@
       "image": "images/sunset-picnic/p11.webp",
       "audioEn": "audio/sunset-picnic/p11-en.mp3",
       "audioZh": "audio/sunset-picnic/p11-zh.mp3",
-      "phrase": "Soon they were hungry! Mia wanted a pancake or a hotdog.",
-      "phraseZh": "很快大家饿啦！米娅想吃煎饼或者热狗。"
+      "phrase": "were hungry",
+      "phraseZh": "觉得饿啦"
     },
     {
       "id": "P12",
@@ -397,8 +397,8 @@
       "image": "images/sunset-picnic/p12.webp",
       "audioEn": "audio/sunset-picnic/p12-en.mp3",
       "audioZh": "audio/sunset-picnic/p12-zh.mp3",
-      "phrase": "Cap looked in the backpack, but the lunchbox was not there!",
-      "phraseZh": "帽帽往双肩包里一看，可是午餐盒不在里面！"
+      "phrase": "in the backpack",
+      "phraseZh": "在双肩包里"
     },
     {
       "id": "P13",
@@ -430,8 +430,8 @@
       "image": "images/sunset-picnic/p13.webp",
       "audioEn": "audio/sunset-picnic/p13-en.mp3",
       "audioZh": "audio/sunset-picnic/p13-zh.mp3",
-      "phrase": "\"Is it in the handbag or by the sandbox?\" asked Mia.",
-      "phraseZh": "“它是在手提包里，还是在沙坑旁边呢？”米娅问。"
+      "phrase": "by the sandbox",
+      "phraseZh": "在沙坑旁边"
     },
     {
       "id": "P14",
@@ -463,8 +463,8 @@
       "image": "images/sunset-picnic/p14.webp",
       "audioEn": "audio/sunset-picnic/p14-en.mp3",
       "audioZh": "audio/sunset-picnic/p14-zh.mp3",
-      "phrase": "They checked the handbag and the sandbox, but they saw nothing!",
-      "phraseZh": "他们找了手提包和沙坑，可什么也没看见！"
+      "phrase": "saw nothing",
+      "phraseZh": "什么也没看见"
     },
     {
       "id": "P15",
@@ -496,8 +496,8 @@
       "image": "images/sunset-picnic/p15.webp",
       "audioEn": "audio/sunset-picnic/p15-en.mp3",
       "audioZh": "audio/sunset-picnic/p15-zh.mp3",
-      "phrase": "Then Ben looked up and saw a tiny spider on the windmill!",
-      "phraseZh": "这时本抬起头，看见风车上有一只小小蜘蛛！"
+      "phrase": "looked up",
+      "phraseZh": "抬起头看"
     },
     {
       "id": "P16",
@@ -523,8 +523,8 @@
       "image": "images/sunset-picnic/p16.webp",
       "audioEn": "audio/sunset-picnic/p16-en.mp3",
       "audioZh": "audio/sunset-picnic/p16-zh.mp3",
-      "phrase": "The friendly spider dropped a shiny silk line down to the grass.",
-      "phraseZh": "友善的小蜘蛛向草地垂下一根闪亮的丝线。"
+      "phrase": "a shiny silk line",
+      "phraseZh": "一根闪亮的丝线"
     },
     {
       "id": "P17",
@@ -556,8 +556,8 @@
       "image": "images/sunset-picnic/p17.webp",
       "audioEn": "audio/sunset-picnic/p17-en.mp3",
       "audioZh": "audio/sunset-picnic/p17-zh.mp3",
-      "phrase": "They followed it behind the windmill and spotted the lunchbox!",
-      "phraseZh": "他们顺着丝线绕到风车后面，发现了午餐盒！"
+      "phrase": "behind the windmill",
+      "phraseZh": "在风车后面"
     },
     {
       "id": "P18",
@@ -583,8 +583,8 @@
       "image": "images/sunset-picnic/p18.webp",
       "audioEn": "audio/sunset-picnic/p18-en.mp3",
       "audioZh": "audio/sunset-picnic/p18-zh.mp3",
-      "phrase": "The lunchbox was closed tight, so every treat stayed clean and safe!",
-      "phraseZh": "午餐盒盖得严严实实的，每样点心都干干净净、完好无损！"
+      "phrase": "clean and safe",
+      "phraseZh": "干净又安全"
     },
     {
       "id": "P19",
@@ -616,8 +616,8 @@
       "image": "images/sunset-picnic/p19.webp",
       "audioEn": "audio/sunset-picnic/p19-en.mp3",
       "audioZh": "audio/sunset-picnic/p19-zh.mp3",
-      "phrase": "Cap popped it open and poured a cool lemon milkshake!",
-      "phraseZh": "帽帽啪地打开盒盖，倒出冰爽的柠檬奶昔！"
+      "phrase": "a cool lemon milkshake",
+      "phraseZh": "冰爽柠檬奶昔"
     },
     {
       "id": "P20",
@@ -655,8 +655,8 @@
       "image": "images/sunset-picnic/p20.webp",
       "audioEn": "audio/sunset-picnic/p20-en.mp3",
       "audioZh": "audio/sunset-picnic/p20-zh.mp3",
-      "phrase": "Ben munched a hotdog, and Mia shared a cupcake and a pancake!",
-      "phraseZh": "本大口嚼着热狗，米娅分享了纸杯蛋糕和煎饼！"
+      "phrase": "munched a hotdog",
+      "phraseZh": "大口嚼热狗"
     },
     {
       "id": "P21",
@@ -688,8 +688,8 @@
       "image": "images/sunset-picnic/p21.webp",
       "audioEn": "audio/sunset-picnic/p21-en.mp3",
       "audioZh": "audio/sunset-picnic/p21-zh.mp3",
-      "phrase": "Mia placed a tiny cupcake crumb near the helpful spider.",
-      "phraseZh": "米娅在乐于助人的小蜘蛛旁边放了一小粒纸杯蛋糕碎。"
+      "phrase": "the helpful spider",
+      "phraseZh": "乐于助人的小蜘蛛"
     },
     {
       "id": "P22",
@@ -721,8 +721,8 @@
       "image": "images/sunset-picnic/p22.webp",
       "audioEn": "audio/sunset-picnic/p22-en.mp3",
       "audioZh": "audio/sunset-picnic/p22-zh.mp3",
-      "phrase": "Soon the golden sunset glowed soft pink behind the windmill.",
-      "phraseZh": "不久，金色的日落在风车背后泛起柔和的粉光。"
+      "phrase": "the golden sunset",
+      "phraseZh": "金色的日落"
     },
     {
       "id": "P23",
@@ -754,8 +754,8 @@
       "image": "images/sunset-picnic/p23.webp",
       "audioEn": "audio/sunset-picnic/p23-en.mp3",
       "audioZh": "audio/sunset-picnic/p23-zh.mp3",
-      "phrase": "Mia hugged her tiger, Ben held his robot, and everyone smiled.",
-      "phraseZh": "米娅抱紧小老虎，本拿着机器人，大家都甜甜地笑了。"
+      "phrase": "hugged her tiger",
+      "phraseZh": "抱紧她的小老虎"
     },
     {
       "id": "P24",
@@ -787,8 +787,8 @@
       "image": "images/sunset-picnic/p24.webp",
       "audioEn": "audio/sunset-picnic/p24-en.mp3",
       "audioZh": "audio/sunset-picnic/p24-zh.mp3",
-      "phrase": "They packed the backpack and waved goodbye to the warm sunset!",
-      "phraseZh": "他们收拾好双肩包，向温暖的日落挥手说再见！"
+      "phrase": "waved goodbye",
+      "phraseZh": "挥手说再见"
     }
   ],
   "summarySkipWords": []

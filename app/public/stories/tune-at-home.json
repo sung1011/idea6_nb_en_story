@@ -34,8 +34,8 @@
       "image": "images/tune-at-home/p01.webp",
       "audioEn": "audio/tune-at-home/p01-en.mp3",
       "audioZh": "audio/tune-at-home/p01-zh.mp3",
-      "phrase": "The rain stops. Mia, Mom, Dad, and Pup are cozy at home.",
-      "phraseZh": "雨停了。米娅、妈妈、爸爸和帕普在家舒舒服服的。"
+      "phrase": "cozy at home",
+      "phraseZh": "在家舒舒服服"
     },
     {
       "id": "P02",
@@ -67,8 +67,8 @@
       "image": "images/tune-at-home/p02.webp",
       "audioEn": "audio/tune-at-home/p02-en.mp3",
       "audioZh": "audio/tune-at-home/p02-zh.mp3",
-      "phrase": "Mia sets a music note down. \"Let's play a tune at home!\"",
-      "phraseZh": "米娅放下一张乐谱音符。“我们在家奏一首曲子吧！”"
+      "phrase": "play a tune",
+      "phraseZh": "奏一首曲子"
     },
     {
       "id": "P03",
@@ -95,8 +95,8 @@
       "image": "images/tune-at-home/p03.webp",
       "audioEn": "audio/tune-at-home/p03-en.mp3",
       "audioZh": "audio/tune-at-home/p03-zh.mp3",
-      "phrase": "Mom lifts a blue toy whale. \"Whose whale is this?\"",
-      "phraseZh": "妈妈拿起一只蓝色玩具鲸鱼。“这是谁的鲸鱼呀？”"
+      "phrase": "a blue toy whale",
+      "phraseZh": "蓝色玩具鲸鱼"
     },
     {
       "id": "P04",
@@ -128,8 +128,8 @@
       "image": "images/tune-at-home/p04.webp",
       "audioEn": "audio/tune-at-home/p04-en.mp3",
       "audioZh": "audio/tune-at-home/p04-zh.mp3",
-      "phrase": "\"It is mine! That is my cute whale!\" says Mia.",
-      "phraseZh": "“是我的！那是我的可爱鲸鱼！”米娅说。"
+      "phrase": "It is mine!",
+      "phraseZh": "是我的！"
     },
     {
       "id": "P05",
@@ -156,8 +156,8 @@
       "image": "images/tune-at-home/p05.webp",
       "audioEn": "audio/tune-at-home/p05-en.mp3",
       "audioZh": "audio/tune-at-home/p05-zh.mp3",
-      "phrase": "Dad holds a smooth grey stone. \"Whose stone is this?\"",
-      "phraseZh": "爸爸拿着一块光滑的灰石头。“这是谁的石头呀？”"
+      "phrase": "a smooth grey stone",
+      "phraseZh": "光滑的灰石头"
     },
     {
       "id": "P06",
@@ -183,8 +183,8 @@
       "image": "images/tune-at-home/p06.webp",
       "audioEn": "audio/tune-at-home/p06-en.mp3",
       "audioZh": "audio/tune-at-home/p06-zh.mp3",
-      "phrase": "\"It is yours, Dad! It sits by your globe!\" says Mia.",
-      "phraseZh": "“是您的，爸爸！它摆在您的地球仪旁边！”米娅说。"
+      "phrase": "by your globe",
+      "phraseZh": "在你的地球仪旁"
     },
     {
       "id": "P07",
@@ -211,8 +211,8 @@
       "image": "images/tune-at-home/p07.webp",
       "audioEn": "audio/tune-at-home/p07-en.mp3",
       "audioZh": "audio/tune-at-home/p07-zh.mp3",
-      "phrase": "Mia finds two red cubes. \"Whose cubes are these?\"",
-      "phraseZh": "米娅找到两个红方块。“这些方块是谁的？”"
+      "phrase": "two red cubes",
+      "phraseZh": "两个红方块"
     },
     {
       "id": "P08",
@@ -238,8 +238,8 @@
       "image": "images/tune-at-home/p08.webp",
       "audioEn": "audio/tune-at-home/p08-en.mp3",
       "audioZh": "audio/tune-at-home/p08-zh.mp3",
-      "phrase": "\"They are mine! Put each cube here. All done!\"",
-      "phraseZh": "“是我的！把每个方块放这里。收拾完啦！”"
+      "phrase": "All done!",
+      "phraseZh": "全部搞定！"
     },
     {
       "id": "P09",
@@ -265,8 +265,8 @@
       "image": "images/tune-at-home/p09.webp",
       "audioEn": "audio/tune-at-home/p09-en.mp3",
       "audioZh": "audio/tune-at-home/p09-zh.mp3",
-      "phrase": "Mia checks the shelf. \"Oh no! I don't have my flute!\"",
-      "phraseZh": "米娅看了看架子。“糟了！我的长笛不见了！”"
+      "phrase": "checks the shelf",
+      "phraseZh": "查看架子"
     },
     {
       "id": "P10",
@@ -292,8 +292,8 @@
       "image": "images/tune-at-home/p10.webp",
       "audioEn": "audio/tune-at-home/p10-en.mp3",
       "audioZh": "audio/tune-at-home/p10-zh.mp3",
-      "phrase": "\"Mia doesn't have her flute! Where can it be?\" asks Mom.",
-      "phraseZh": "“米娅没有找到她的长笛！它会在哪儿呢？”妈妈问。"
+      "phrase": "Where can it be?",
+      "phraseZh": "它会在哪儿呢？"
     },
     {
       "id": "P11",
@@ -325,8 +325,8 @@
       "image": "images/tune-at-home/p11.webp",
       "audioEn": "audio/tune-at-home/p11-en.mp3",
       "audioZh": "audio/tune-at-home/p11-zh.mp3",
-      "phrase": "Pup sniffs with his pink nose. Pup drops his bone!",
-      "phraseZh": "帕普用粉鼻子到处闻，还放下了他的骨头！"
+      "phrase": "drops his bone",
+      "phraseZh": "放下他的骨头"
     },
     {
       "id": "P12",
@@ -353,8 +353,8 @@
       "image": "images/tune-at-home/p12.webp",
       "audioEn": "audio/tune-at-home/p12-en.mp3",
       "audioZh": "audio/tune-at-home/p12-zh.mp3",
-      "phrase": "\"Whose bone is this?\" asks Dad. \"It is his bone!\"",
-      "phraseZh": "“这是谁的骨头呀？”爸爸问。“是他的骨头！”"
+      "phrase": "Whose bone is this?",
+      "phraseZh": "这是谁的骨头？"
     },
     {
       "id": "P13",
@@ -386,8 +386,8 @@
       "image": "images/tune-at-home/p13.webp",
       "audioEn": "audio/tune-at-home/p13-en.mp3",
       "audioZh": "audio/tune-at-home/p13-zh.mp3",
-      "phrase": "Pup sniffs a red rose next to a brown rope.",
-      "phraseZh": "帕普闻了闻棕色绳子旁边的一朵红玫瑰。"
+      "phrase": "a red rose",
+      "phraseZh": "一朵红玫瑰"
     },
     {
       "id": "P14",
@@ -414,8 +414,8 @@
       "image": "images/tune-at-home/p14.webp",
       "audioEn": "audio/tune-at-home/p14-en.mp3",
       "audioZh": "audio/tune-at-home/p14-zh.mp3",
-      "phrase": "\"Whose rose is this?\" \"It is her rose, Dad!\"",
-      "phraseZh": "“这是谁的玫瑰呀？”“是她的玫瑰，爸爸！”"
+      "phrase": "her rose",
+      "phraseZh": "她的玫瑰"
     },
     {
       "id": "P15",
@@ -447,8 +447,8 @@
       "image": "images/tune-at-home/p15.webp",
       "audioEn": "audio/tune-at-home/p15-en.mp3",
       "audioZh": "audio/tune-at-home/p15-zh.mp3",
-      "phrase": "Dad's phone rings above the globe. \"Is a clue here?\"",
-      "phraseZh": "爸爸的电话在地球仪上方响了。“这里有线索吗？”"
+      "phrase": "above the globe",
+      "phraseZh": "在地球仪上方"
     },
     {
       "id": "P16",
@@ -474,8 +474,8 @@
       "image": "images/tune-at-home/p16.webp",
       "audioEn": "audio/tune-at-home/p16-en.mp3",
       "audioZh": "audio/tune-at-home/p16-zh.mp3",
-      "phrase": "\"No! My phone doesn't have a clue!\" smiles Dad.",
-      "phraseZh": "“不是哦！我的电话里可没有线索！”爸爸笑着说。"
+      "phrase": "a clue",
+      "phraseZh": "一条线索"
     },
     {
       "id": "P17",
@@ -507,8 +507,8 @@
       "image": "images/tune-at-home/p17.webp",
       "audioEn": "audio/tune-at-home/p17-en.mp3",
       "audioZh": "audio/tune-at-home/p17-zh.mp3",
-      "phrase": "Wait! Pup pokes a long brown tube with his nose!",
-      "phraseZh": "等等！帕普用鼻子顶了顶一根棕色长圆管！"
+      "phrase": "a long brown tube",
+      "phraseZh": "一根棕色长圆管"
     },
     {
       "id": "P18",
@@ -541,8 +541,8 @@
       "image": "images/tune-at-home/p18.webp",
       "audioEn": "audio/tune-at-home/p18-en.mp3",
       "audioZh": "audio/tune-at-home/p18-zh.mp3",
-      "phrase": "\"Move that rope!\" Pup tugs the rope on the tube.",
-      "phraseZh": "“拉开那根绳子！”帕普扯动圆管上的绳子。"
+      "phrase": "Move that rope!",
+      "phraseZh": "拉开那根绳子！"
     },
     {
       "id": "P19",
@@ -574,8 +574,8 @@
       "image": "images/tune-at-home/p19.webp",
       "audioEn": "audio/tune-at-home/p19-en.mp3",
       "audioZh": "audio/tune-at-home/p19-zh.mp3",
-      "phrase": "Out slides Mia's flute and a tiny music note!",
-      "phraseZh": "米娅的长笛和一张小小音符便条滑了出来！"
+      "phrase": "a tiny music note",
+      "phraseZh": "小小音符便条"
     },
     {
       "id": "P20",
@@ -601,8 +601,8 @@
       "image": "images/tune-at-home/p20.webp",
       "audioEn": "audio/tune-at-home/p20-en.mp3",
       "audioZh": "audio/tune-at-home/p20-zh.mp3",
-      "phrase": "\"Whose flute is this?\" grins Dad. \"It is mine!\"",
-      "phraseZh": "“这是谁的长笛呀？”爸爸笑眯眯地问。“是我的！”"
+      "phrase": "Whose flute is this?",
+      "phraseZh": "这是谁的长笛？"
     },
     {
       "id": "P21",
@@ -640,8 +640,8 @@
       "image": "images/tune-at-home/p21.webp",
       "audioEn": "audio/tune-at-home/p21-en.mp3",
       "audioZh": "audio/tune-at-home/p21-zh.mp3",
-      "phrase": "Dad taps a stone on a cube. Mom wears her rose.",
-      "phraseZh": "爸爸用石头敲着方块打节拍，妈妈戴上了她的玫瑰。"
+      "phrase": "on a cube",
+      "phraseZh": "敲在方块上"
     },
     {
       "id": "P22",
@@ -685,8 +685,8 @@
       "image": "images/tune-at-home/p22.webp",
       "audioEn": "audio/tune-at-home/p22-en.mp3",
       "audioZh": "audio/tune-at-home/p22-zh.mp3",
-      "phrase": "Mia plays her flute! The cute whale sits on the tube.",
-      "phraseZh": "米娅吹响长笛！可爱的小鲸鱼坐在圆管上听音乐。"
+      "phrase": "plays her flute",
+      "phraseZh": "吹响她的长笛"
     },
     {
       "id": "P23",
@@ -713,8 +713,8 @@
       "image": "images/tune-at-home/p23.webp",
       "audioEn": "audio/tune-at-home/p23-en.mp3",
       "audioZh": "audio/tune-at-home/p23-zh.mp3",
-      "phrase": "Bravo! Mom brings a sweet cone. \"Whose cone is this?\"",
-      "phraseZh": "太棒了！妈妈端来一只香甜的甜筒。“这是谁的甜筒呀？”"
+      "phrase": "a sweet cone",
+      "phraseZh": "香甜的甜筒"
     },
     {
       "id": "P24",
@@ -752,8 +752,8 @@
       "image": "images/tune-at-home/p24.webp",
       "audioEn": "audio/tune-at-home/p24-en.mp3",
       "audioZh": "audio/tune-at-home/p24-zh.mp3",
-      "phrase": "Mia loves her cone, and Pup loves his bone at home!",
-      "phraseZh": "米娅爱她的甜筒，帕普也爱他的骨头，真开心在家玩音乐！"
+      "phrase": "at home",
+      "phraseZh": "在家里"
     }
   ],
   "summarySkipWords": []

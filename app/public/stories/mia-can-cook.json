@@ -34,8 +34,8 @@
       "image": "images/mia-can-cook/p01.webp",
       "audioEn": "audio/mia-can-cook/p01-en.mp3",
       "audioZh": "audio/mia-can-cook/p01-zh.mp3",
-      "phrase": "Mia wants to cook red jam for Nan!",
-      "phraseZh": "米娅想给奶奶做红果酱！"
+      "phrase": "cook red jam",
+      "phraseZh": "做红果酱"
     },
     {
       "id": "P02",
@@ -53,8 +53,8 @@
       "image": "images/mia-can-cook/p02.webp",
       "audioEn": "audio/mia-can-cook/p02-en.mp3",
       "audioZh": "audio/mia-can-cook/p02-zh.mp3",
-      "phrase": "Ben brings sweet red berries in a bag.",
-      "phraseZh": "本用纸袋拎来甜甜的红莓果。"
+      "phrase": "sweet red berries",
+      "phraseZh": "甜甜的红莓果"
     },
     {
       "id": "P03",
@@ -80,8 +80,8 @@
       "image": "images/mia-can-cook/p03.webp",
       "audioEn": "audio/mia-can-cook/p03-en.mp3",
       "audioZh": "audio/mia-can-cook/p03-zh.mp3",
-      "phrase": "A little cook in a cap comes to help.",
-      "phraseZh": "戴帽子的小厨师帽帽来帮忙。"
+      "phrase": "comes to help",
+      "phraseZh": "过来帮忙"
     },
     {
       "id": "P04",
@@ -107,8 +107,8 @@
       "image": "images/mia-can-cook/p04.webp",
       "audioEn": "audio/mia-can-cook/p04-en.mp3",
       "audioZh": "audio/mia-can-cook/p04-zh.mp3",
-      "phrase": "\"Wash the berries first!\" says Cap.",
-      "phraseZh": "“先把莓果洗干净！”帽帽说。"
+      "phrase": "Wash the berries first!",
+      "phraseZh": "先把莓果洗干净！"
     },
     {
       "id": "P05",
@@ -134,8 +134,8 @@
       "image": "images/mia-can-cook/p05.webp",
       "audioEn": "audio/mia-can-cook/p05-en.mp3",
       "audioZh": "audio/mia-can-cook/p05-zh.mp3",
-      "phrase": "The berries are wet. Mia puts them back.",
-      "phraseZh": "莓果湿漉漉的。米娅把它们放回袋子。"
+      "phrase": "puts them back",
+      "phraseZh": "把它们放回去"
     },
     {
       "id": "P06",
@@ -168,8 +168,8 @@
       "image": "images/mia-can-cook/p06.webp",
       "audioEn": "audio/mia-can-cook/p06-en.mp3",
       "audioZh": "audio/mia-can-cook/p06-zh.mp3",
-      "phrase": "Oh no! The wet bag rips. Rip!",
-      "phraseZh": "糟了！湿纸袋破了。嘶啦！"
+      "phrase": "the wet bag rips",
+      "phraseZh": "湿纸袋破了"
     },
     {
       "id": "P07",
@@ -187,8 +187,8 @@
       "image": "images/mia-can-cook/p07.webp",
       "audioEn": "audio/mia-can-cook/p07-en.mp3",
       "audioZh": "audio/mia-can-cook/p07-zh.mp3",
-      "phrase": "Red berries roll all over the floor!",
-      "phraseZh": "红莓果滚得满地都是！"
+      "phrase": "all over the floor",
+      "phraseZh": "滚得满地都是"
     },
     {
       "id": "P08",
@@ -220,8 +220,8 @@
       "image": "images/mia-can-cook/p08.webp",
       "audioEn": "audio/mia-can-cook/p08-en.mp3",
       "audioZh": "audio/mia-can-cook/p08-zh.mp3",
-      "phrase": "Mia is sad. \"No jam for Nan?\"",
-      "phraseZh": "米娅好难过。“奶奶没果酱吃了吗？”"
+      "phrase": "is sad",
+      "phraseZh": "好难过"
     },
     {
       "id": "P09",
@@ -239,8 +239,8 @@
       "image": "images/mia-can-cook/p09.webp",
       "audioEn": "audio/mia-can-cook/p09-en.mp3",
       "audioZh": "audio/mia-can-cook/p09-zh.mp3",
-      "phrase": "Look! Pup peeks in at the berries.",
-      "phraseZh": "快看！小狗帕普探头看着莓果。"
+      "phrase": "peeks in",
+      "phraseZh": "探头往里看"
     },
     {
       "id": "P10",
@@ -272,8 +272,8 @@
       "image": "images/mia-can-cook/p10.webp",
       "audioEn": "audio/mia-can-cook/p10-en.mp3",
       "audioZh": "audio/mia-can-cook/p10-zh.mp3",
-      "phrase": "Cap sets a soft basket trap.",
-      "phraseZh": "帽帽支起一个软软的小篮子陷阱。"
+      "phrase": "a soft basket trap",
+      "phraseZh": "软软的小篮子陷阱"
     },
     {
       "id": "P11",
@@ -299,8 +299,8 @@
       "image": "images/mia-can-cook/p11.webp",
       "audioEn": "audio/mia-can-cook/p11-en.mp3",
       "audioZh": "audio/mia-can-cook/p11-zh.mp3",
-      "phrase": "Pup hops past the trap with fresh berries!",
-      "phraseZh": "帕普蹦过小陷阱，叼来一篮新鲜莓果！"
+      "phrase": "fresh berries",
+      "phraseZh": "新鲜莓果"
     },
     {
       "id": "P12",
@@ -326,8 +326,8 @@
       "image": "images/mia-can-cook/p12.webp",
       "audioEn": "audio/mia-can-cook/p12-en.mp3",
       "audioZh": "audio/mia-can-cook/p12-zh.mp3",
-      "phrase": "Mia smiles. Ben and Cap add sweet berries too.",
-      "phraseZh": "米娅笑了。本和帽帽也添了甜甜的莓果。"
+      "phrase": "add sweet berries",
+      "phraseZh": "添上甜莓果"
     },
     {
       "id": "P13",
@@ -354,8 +354,8 @@
       "image": "images/mia-can-cook/p13.webp",
       "audioEn": "audio/mia-can-cook/p13-en.mp3",
       "audioZh": "audio/mia-can-cook/p13-zh.mp3",
-      "phrase": "Tip the berries in the pot. Tip, tip!",
-      "phraseZh": "把莓果倒进锅里。倒呀倒！"
+      "phrase": "in the pot",
+      "phraseZh": "倒进锅里"
     },
     {
       "id": "P14",
@@ -388,8 +388,8 @@
       "image": "images/mia-can-cook/p14.webp",
       "audioEn": "audio/mia-can-cook/p14-en.mp3",
       "audioZh": "audio/mia-can-cook/p14-zh.mp3",
-      "phrase": "Tap, tap! Cap taps a beat to stir.",
-      "phraseZh": "哒哒哒！帽帽敲着节拍一起搅拌。"
+      "phrase": "taps a beat",
+      "phraseZh": "敲出节拍"
     },
     {
       "id": "P15",
@@ -421,8 +421,8 @@
       "image": "images/mia-can-cook/p15.webp",
       "audioEn": "audio/mia-can-cook/p15-en.mp3",
       "audioZh": "audio/mia-can-cook/p15-zh.mp3",
-      "phrase": "The pot is hot. The red jam bubbles!",
-      "phraseZh": "锅热乎乎的。红果酱咕嘟咕嘟冒泡啦！"
+      "phrase": "the pot is hot",
+      "phraseZh": "锅热乎乎的"
     },
     {
       "id": "P16",
@@ -448,8 +448,8 @@
       "image": "images/mia-can-cook/p16.webp",
       "audioEn": "audio/mia-can-cook/p16-en.mp3",
       "audioZh": "audio/mia-can-cook/p16-zh.mp3",
-      "phrase": "Puff! A sweet steam jet lifts the lid!",
-      "phraseZh": "噗嗤！一股香甜的蒸汽小喷柱顶起锅盖！"
+      "phrase": "lifts the lid",
+      "phraseZh": "顶起锅盖"
     },
     {
       "id": "P17",
@@ -481,8 +481,8 @@
       "image": "images/mia-can-cook/p17.webp",
       "audioEn": "audio/mia-can-cook/p17-en.mp3",
       "audioZh": "audio/mia-can-cook/p17-zh.mp3",
-      "phrase": "Red jam! Mia spoons it on hot toast.",
-      "phraseZh": "红果酱做好啦！米娅把它舀在热吐司上。"
+      "phrase": "on hot toast",
+      "phraseZh": "在热吐司上"
     },
     {
       "id": "P18",
@@ -521,8 +521,8 @@
       "image": "images/mia-can-cook/p18.webp",
       "audioEn": "audio/mia-can-cook/p18-en.mp3",
       "audioZh": "audio/mia-can-cook/p18-zh.mp3",
-      "phrase": "Dip, dip! Ben and Cap dip in the jam.",
-      "phraseZh": "蘸一蘸！本和帽帽蘸着果酱吃。"
+      "phrase": "dip in the jam",
+      "phraseZh": "蘸一蘸果酱"
     },
     {
       "id": "P19",
@@ -560,8 +560,8 @@
       "image": "images/mia-can-cook/p19.webp",
       "audioEn": "audio/mia-can-cook/p19-en.mp3",
       "audioZh": "audio/mia-can-cook/p19-zh.mp3",
-      "phrase": "Tip the big jug. Sip, sip cool juice!",
-      "phraseZh": "倾斜大水壶。啜一口凉爽果汁！"
+      "phrase": "cool juice",
+      "phraseZh": "凉爽的果汁"
     },
     {
       "id": "P20",
@@ -594,8 +594,8 @@
       "image": "images/mia-can-cook/p20.webp",
       "audioEn": "audio/mia-can-cook/p20-en.mp3",
       "audioZh": "audio/mia-can-cook/p20-zh.mp3",
-      "phrase": "Clap, clap! Ben and Cap clap. Pup hops!",
-      "phraseZh": "拍手拍手！本和帽帽鼓起掌，帕普蹦蹦跳！"
+      "phrase": "Clap, clap!",
+      "phraseZh": "拍手鼓掌！"
     },
     {
       "id": "P21",
@@ -621,8 +621,8 @@
       "image": "images/mia-can-cook/p21.webp",
       "audioEn": "audio/mia-can-cook/p21-en.mp3",
       "audioZh": "audio/mia-can-cook/p21-zh.mp3",
-      "phrase": "Mia is glad. \"I can cook!\" she cheers.",
-      "phraseZh": "米娅好开心。“我会做饭啦！”她欢呼道。"
+      "phrase": "I can cook!",
+      "phraseZh": "我会做饭啦！"
     },
     {
       "id": "P22",
@@ -648,8 +648,8 @@
       "image": "images/mia-can-cook/p22.webp",
       "audioEn": "audio/mia-can-cook/p22-en.mp3",
       "audioZh": "audio/mia-can-cook/p22-zh.mp3",
-      "phrase": "Mia packs a red jam jar for Nan.",
-      "phraseZh": "米娅给奶奶装好一罐红果酱。"
+      "phrase": "a red jam jar",
+      "phraseZh": "一罐红果酱"
     },
     {
       "id": "P23",
@@ -676,8 +676,8 @@
       "image": "images/mia-can-cook/p23.webp",
       "audioEn": "audio/mia-can-cook/p23-en.mp3",
       "audioZh": "audio/mia-can-cook/p23-zh.mp3",
-      "phrase": "Jog, jog! Mia jogs up the sunny hill.",
-      "phraseZh": "跑呀跑！米娅慢跑上阳光小山坡。"
+      "phrase": "the sunny hill",
+      "phraseZh": "阳光小山坡"
     },
     {
       "id": "P24",
@@ -709,8 +709,8 @@
       "image": "images/mia-can-cook/p24.webp",
       "audioEn": "audio/mia-can-cook/p24-en.mp3",
       "audioZh": "audio/mia-can-cook/p24-zh.mp3",
-      "phrase": "Nan is glad. They share the red jam!",
-      "phraseZh": "奶奶好开心。祖孙俩一起分享红果酱！"
+      "phrase": "share the red jam",
+      "phraseZh": "分享红果酱"
     }
   ],
   "summarySkipWords": [

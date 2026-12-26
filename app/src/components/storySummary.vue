@@ -210,7 +210,7 @@ function onFillPatternWord(word: string, idx: number) {
     </template>
 
     <div class="sec-head sentences-head">
-      <h2>Sentences</h2>
+      <h2>Phrases · 重点短语</h2>
       <span class="sec-badge">{{ phrases.length }}</span>
     </div>
     <ul class="phrases">

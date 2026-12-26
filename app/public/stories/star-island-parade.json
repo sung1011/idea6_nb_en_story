@@ -46,8 +46,8 @@
       "image": "images/star-island-parade/p01.webp",
       "audioEn": "audio/star-island-parade/p01-en.mp3",
       "audioZh": "audio/star-island-parade/p01-zh.mp3",
-      "phrase": "Today is the grand Star Island Parade! Everyone is so cheerful!",
-      "phraseZh": "今天是盛大的星词岛大巡游！每个人都欢快极了！"
+      "phrase": "so cheerful",
+      "phraseZh": "欢快极了"
     },
     {
       "id": "P02",
@@ -79,8 +79,8 @@
       "image": "images/star-island-parade/p02.webp",
       "audioEn": "audio/star-island-parade/p02-en.mp3",
       "audioZh": "audio/star-island-parade/p02-zh.mp3",
-      "phrase": "Mia and Ben are going to unlock the big parade shed.",
-      "phraseZh": "米娅和本正要去开锁打开大巡游仓库。"
+      "phrase": "the big parade shed",
+      "phraseZh": "大巡游仓库"
     },
     {
       "id": "P03",
@@ -118,8 +118,8 @@
       "image": "images/star-island-parade/p03.webp",
       "audioEn": "audio/star-island-parade/p03-en.mp3",
       "audioZh": "audio/star-island-parade/p03-zh.mp3",
-      "phrase": "Nan and Cap unpack bright balloons and warm paper lanterns.",
-      "phraseZh": "奶奶和帽帽拆箱取出亮丽的气球和温暖的纸灯笼。"
+      "phrase": "warm paper lanterns",
+      "phraseZh": "温暖的纸灯笼"
     },
     {
       "id": "P04",
@@ -151,8 +151,8 @@
       "image": "images/star-island-parade/p04.webp",
       "audioEn": "audio/star-island-parade/p04-en.mp3",
       "audioZh": "audio/star-island-parade/p04-zh.mp3",
-      "phrase": "\"We are going to make a colorful rainbow float!\" says Mia.",
-      "phraseZh": "“我们要做一辆五彩斑斓的彩虹花车！”米娅说。"
+      "phrase": "a colorful rainbow float",
+      "phraseZh": "五彩彩虹花车"
     },
     {
       "id": "P05",
@@ -184,8 +184,8 @@
       "image": "images/star-island-parade/p05.webp",
       "audioEn": "audio/star-island-parade/p05-en.mp3",
       "audioZh": "audio/star-island-parade/p05-zh.mp3",
-      "phrase": "Helpful Rat brings gold stars, and Figgy ties a silky ribbon.",
-      "phraseZh": "乐于助人的小老鼠抱来金色星星，菲吉系上顺滑的丝带。"
+      "phrase": "a silky ribbon",
+      "phraseZh": "顺滑的丝带"
     },
     {
       "id": "P06",
@@ -229,8 +229,8 @@
       "image": "images/star-island-parade/p06.webp",
       "audioEn": "audio/star-island-parade/p06-en.mp3",
       "audioZh": "audio/star-island-parade/p06-zh.mp3",
-      "phrase": "Playful Pup and cheerful Frog bounce with colorful balloons!",
-      "phraseZh": "爱玩的帕普和欢快的青蛙举着五彩气球蹦蹦跳跳！"
+      "phrase": "colorful balloons",
+      "phraseZh": "五彩气球"
     },
     {
       "id": "P07",
@@ -256,8 +256,8 @@
       "image": "images/star-island-parade/p07.webp",
       "audioEn": "audio/star-island-parade/p07-en.mp3",
       "audioZh": "audio/star-island-parade/p07-zh.mp3",
-      "phrase": "Crab and Red Tip hang glowing lanterns along the wooden arch.",
-      "phraseZh": "小螃蟹和红尾狐沿着木拱门挂起发光的灯笼。"
+      "phrase": "glowing lanterns",
+      "phraseZh": "发光的灯笼"
     },
     {
       "id": "P08",
@@ -283,8 +283,8 @@
       "image": "images/star-island-parade/p08.webp",
       "audioEn": "audio/star-island-parade/p08-en.mp3",
       "audioZh": "audio/star-island-parade/p08-zh.mp3",
-      "phrase": "When the music starts, the whole island is going to dance!",
-      "phraseZh": "当音乐响起时，整座海岛都会跟着起舞！"
+      "phrase": "the music starts",
+      "phraseZh": "音乐响起"
     },
     {
       "id": "P09",
@@ -310,8 +310,8 @@
       "image": "images/star-island-parade/p09.webp",
       "audioEn": "audio/star-island-parade/p09-en.mp3",
       "audioZh": "audio/star-island-parade/p09-zh.mp3",
-      "phrase": "Whoosh! A wild sea breeze sweeps across the sunny island!",
-      "phraseZh": "呼——！一阵调皮的大海风吹过阳光海岛！"
+      "phrase": "a wild sea breeze",
+      "phraseZh": "调皮的大海风"
     },
     {
       "id": "P10",
@@ -343,8 +343,8 @@
       "image": "images/star-island-parade/p10.webp",
       "audioEn": "audio/star-island-parade/p10-en.mp3",
       "audioZh": "audio/star-island-parade/p10-zh.mp3",
-      "phrase": "When the gust hits, the ribbons twist and tangle the balloons!",
-      "phraseZh": "当阵风吹来时，丝带拧成一团，把气球都缠住了！"
+      "phrase": "twist and tangle",
+      "phraseZh": "拧成一团缠住"
     },
     {
       "id": "P11",
@@ -370,8 +370,8 @@
       "image": "images/star-island-parade/p11.webp",
       "audioEn": "audio/star-island-parade/p11-en.mp3",
       "audioZh": "audio/star-island-parade/p11-zh.mp3",
-      "phrase": "Crash! The float arch tips, and the rainbow paint gets scratched!",
-      "phraseZh": "哗啦！花车拱门歪倒了，彩虹漆面也刮花了！"
+      "phrase": "gets scratched",
+      "phraseZh": "被刮花了"
     },
     {
       "id": "P12",
@@ -403,8 +403,8 @@
       "image": "images/star-island-parade/p12.webp",
       "audioEn": "audio/star-island-parade/p12-en.mp3",
       "audioZh": "audio/star-island-parade/p12-zh.mp3",
-      "phrase": "\"Oh no! The lanterns fell, and the parade starts soon!\"",
-      "phraseZh": "“糟了！灯笼掉了，巡游马上就要开始了！”"
+      "phrase": "starts soon",
+      "phraseZh": "马上就要开始"
     },
     {
       "id": "P13",
@@ -436,8 +436,8 @@
       "image": "images/star-island-parade/p13.webp",
       "audioEn": "audio/star-island-parade/p13-en.mp3",
       "audioZh": "audio/star-island-parade/p13-zh.mp3",
-      "phrase": "Mia smiles. \"We are going to rebuild and repaint it together!\"",
-      "phraseZh": "米娅笑了。“我们要一起把它重建并重新涂色！”"
+      "phrase": "rebuild and repaint",
+      "phraseZh": "重建并重新涂色"
     },
     {
       "id": "P14",
@@ -475,8 +475,8 @@
       "image": "images/star-island-parade/p14.webp",
       "audioEn": "audio/star-island-parade/p14-en.mp3",
       "audioZh": "audio/star-island-parade/p14-zh.mp3",
-      "phrase": "Helpful Crab snaps softly to untie every tangled ribbon knot!",
-      "phraseZh": "乐于助人的螃蟹轻轻用钳子解开每一个缠住的丝带结！"
+      "phrase": "ribbon knot",
+      "phraseZh": "丝带结"
     },
     {
       "id": "P15",
@@ -508,8 +508,8 @@
       "image": "images/star-island-parade/p15.webp",
       "audioEn": "audio/star-island-parade/p15-en.mp3",
       "audioZh": "audio/star-island-parade/p15-zh.mp3",
-      "phrase": "Red Tip helps untie the balloons so they float high again.",
-      "phraseZh": "红尾狐帮忙解开气球，让它们重新高高飘起来。"
+      "phrase": "float high again",
+      "phraseZh": "重新高高飘起"
     },
     {
       "id": "P16",
@@ -535,8 +535,8 @@
       "image": "images/star-island-parade/p16.webp",
       "audioEn": "audio/star-island-parade/p16-en.mp3",
       "audioZh": "audio/star-island-parade/p16-zh.mp3",
-      "phrase": "Ben and Cap rebuild the float arch stronger and taller!",
-      "phraseZh": "本和帽帽把花车拱门重建得更结实、更高大！"
+      "phrase": "stronger and taller",
+      "phraseZh": "更结实更高大"
     },
     {
       "id": "P17",
@@ -574,8 +574,8 @@
       "image": "images/star-island-parade/p17.webp",
       "audioEn": "audio/star-island-parade/p17-en.mp3",
       "audioZh": "audio/star-island-parade/p17-zh.mp3",
-      "phrase": "Figgy and Rat repaint the rainbow with colorful stripes!",
-      "phraseZh": "菲吉和小老鼠用五彩条纹把彩虹重新涂得亮闪闪！"
+      "phrase": "colorful stripes",
+      "phraseZh": "五彩条纹"
     },
     {
       "id": "P18",
@@ -619,8 +619,8 @@
       "image": "images/star-island-parade/p18.webp",
       "audioEn": "audio/star-island-parade/p18-en.mp3",
       "audioZh": "audio/star-island-parade/p18-zh.mp3",
-      "phrase": "Playful Pup and Frog unpack fresh lanterns and new ribbons.",
-      "phraseZh": "爱玩的帕普和青蛙拆出崭新的灯笼和新丝带。"
+      "phrase": "fresh lanterns",
+      "phraseZh": "崭新的灯笼"
     },
     {
       "id": "P19",
@@ -652,8 +652,8 @@
       "image": "images/star-island-parade/p19.webp",
       "audioEn": "audio/star-island-parade/p19-en.mp3",
       "audioZh": "audio/star-island-parade/p19-zh.mp3",
-      "phrase": "When they finish, a real rainbow shines above Star Island!",
-      "phraseZh": "当他们完工时，一道真正的彩虹闪耀在星词岛上空！"
+      "phrase": "a real rainbow",
+      "phraseZh": "一道真正的彩虹"
     },
     {
       "id": "P20",
@@ -685,8 +685,8 @@
       "image": "images/star-island-parade/p20.webp",
       "audioEn": "audio/star-island-parade/p20-en.mp3",
       "audioZh": "audio/star-island-parade/p20-zh.mp3",
-      "phrase": "Nan smiles and unlocks the grand gate. \"Time for the parade!\"",
-      "phraseZh": "奶奶微笑着开锁推开广场大门。“大巡游时间到！”"
+      "phrase": "Time for the parade!",
+      "phraseZh": "大巡游时间到！"
     },
     {
       "id": "P21",
@@ -724,8 +724,8 @@
       "image": "images/star-island-parade/p21.webp",
       "audioEn": "audio/star-island-parade/p21-en.mp3",
       "audioZh": "audio/star-island-parade/p21-zh.mp3",
-      "phrase": "Boom, boom! Cheerful music plays as the colorful parade rolls out!",
-      "phraseZh": "咚咚！欢快的音乐响起，五彩大巡游出发啦！"
+      "phrase": "rolls out",
+      "phraseZh": "隆重出发啦"
     },
     {
       "id": "P22",
@@ -763,8 +763,8 @@
       "image": "images/star-island-parade/p22.webp",
       "audioEn": "audio/star-island-parade/p22-en.mp3",
       "audioZh": "audio/star-island-parade/p22-zh.mp3",
-      "phrase": "Balloons bob, ribbons wave, and warm lanterns glow softly.",
-      "phraseZh": "气球轻轻晃动，丝带随风飘扬，温暖的灯笼柔柔发光。"
+      "phrase": "glow softly",
+      "phraseZh": "柔柔地发光"
     },
     {
       "id": "P23",
@@ -808,8 +808,8 @@
       "image": "images/star-island-parade/p23.webp",
       "audioEn": "audio/star-island-parade/p23-en.mp3",
       "audioZh": "audio/star-island-parade/p23-zh.mp3",
-      "phrase": "Helpful, playful, cheerful friends march together under the rainbow!",
-      "phraseZh": "乐于助人、爱玩又欢快的好朋友们在彩虹下并肩前行！"
+      "phrase": "under the rainbow",
+      "phraseZh": "在彩虹下面"
     },
     {
       "id": "P24",
@@ -835,8 +835,8 @@
       "image": "images/star-island-parade/p24.webp",
       "audioEn": "audio/star-island-parade/p24-en.mp3",
       "audioZh": "audio/star-island-parade/p24-zh.mp3",
-      "phrase": "We are going to keep reading on Star Island! Hooray!",
-      "phraseZh": "我们要继续在星词岛快乐阅读！万岁！"
+      "phrase": "keep reading",
+      "phraseZh": "继续快乐阅读"
     }
   ],
   "summarySkipWords": []

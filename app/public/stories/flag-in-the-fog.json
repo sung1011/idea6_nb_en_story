@@ -34,8 +34,8 @@
       "image": "images/flag-in-the-fog/p01.webp",
       "audioEn": "audio/flag-in-the-fog/p01-en.mp3",
       "audioZh": "audio/flag-in-the-fog/p01-zh.mp3",
-      "phrase": "an old map",
-      "phraseZh": "一张旧地图"
+      "phrase": "by the sea",
+      "phraseZh": "在海边"
     },
     {
       "id": "P02",
@@ -174,8 +174,8 @@
       "image": "images/flag-in-the-fog/p06.webp",
       "audioEn": "audio/flag-in-the-fog/p06-en.mp3",
       "audioZh": "audio/flag-in-the-fog/p06-zh.mp3",
-      "phrase": "A little tin is by the box. Ding! Ding!",
-      "phraseZh": "箱子旁有个小铁盒。叮咚！叮咚！"
+      "phrase": "a little tin",
+      "phraseZh": "一个小铁盒"
     },
     {
       "id": "P07",
@@ -207,8 +207,8 @@
       "image": "images/flag-in-the-fog/p07.webp",
       "audioEn": "audio/flag-in-the-fog/p07-en.mp3",
       "audioZh": "audio/flag-in-the-fog/p07-zh.mp3",
-      "phrase": "Yum! A rat sniffs Ben's bag. Who is that?",
-      "phraseZh": "真香！一只小老鼠闻着本的包。那是谁？"
+      "phrase": "Who is that?",
+      "phraseZh": "那是谁？"
     },
     {
       "id": "P08",
@@ -271,8 +271,8 @@
       "image": "images/flag-in-the-fog/p09.webp",
       "audioEn": "audio/flag-in-the-fog/p09-en.mp3",
       "audioZh": "audio/flag-in-the-fog/p09-zh.mp3",
-      "phrase": "to a hill",
-      "phraseZh": "通向一座小山"
+      "phrase": "The fog lifts",
+      "phraseZh": "雾散了"
     },
     {
       "id": "P10",
@@ -299,7 +299,7 @@
       "audioEn": "audio/flag-in-the-fog/p10-en.mp3",
       "audioZh": "audio/flag-in-the-fog/p10-zh.mp3",
       "phrase": "a dark den",
-      "phraseZh": "一个黑黑的洞"
+      "phraseZh": "一个黑洞穴"
     },
     {
       "id": "P11",
@@ -317,8 +317,8 @@
       "image": "images/flag-in-the-fog/p11.webp",
       "audioEn": "audio/flag-in-the-fog/p11-en.mp3",
       "audioZh": "audio/flag-in-the-fog/p11-zh.mp3",
-      "phrase": "go in",
-      "phraseZh": "进去"
+      "phrase": "Can we go in?",
+      "phraseZh": "我们能进去吗？"
     },
     {
       "id": "P12",
@@ -372,7 +372,7 @@
       "audioEn": "audio/flag-in-the-fog/p13-en.mp3",
       "audioZh": "audio/flag-in-the-fog/p13-zh.mp3",
       "phrase": "an empty sack",
-      "phraseZh": "一个空麻袋"
+      "phraseZh": "一个空袋子"
     },
     {
       "id": "P14",
@@ -404,7 +404,7 @@
       "audioEn": "audio/flag-in-the-fog/p14-en.mp3",
       "audioZh": "audio/flag-in-the-fog/p14-zh.mp3",
       "phrase": "deep in the den",
-      "phraseZh": "在洞的深处"
+      "phraseZh": "在洞穴深处"
     },
     {
       "id": "P15",
@@ -423,7 +423,7 @@
       "audioEn": "audio/flag-in-the-fog/p15-en.mp3",
       "audioZh": "audio/flag-in-the-fog/p15-zh.mp3",
       "phrase": "Give it back!",
-      "phraseZh": "还给我们！"
+      "phraseZh": "还回来！"
     },
     {
       "id": "P16",
@@ -442,7 +442,7 @@
       "audioEn": "audio/flag-in-the-fog/p16-en.mp3",
       "audioZh": "audio/flag-in-the-fog/p16-zh.mp3",
       "phrase": "Can we share?",
-      "phraseZh": "我们可以分享吗？"
+      "phraseZh": "我们能分享吗？"
     },
     {
       "id": "P17",
@@ -469,7 +469,7 @@
       "audioEn": "audio/flag-in-the-fog/p17-en.mp3",
       "audioZh": "audio/flag-in-the-fog/p17-zh.mp3",
       "phrase": "a warm bun",
-      "phraseZh": "一个热乎乎的面包"
+      "phraseZh": "一个热面包"
     },
     {
       "id": "P18",
@@ -503,8 +503,8 @@
       "image": "images/flag-in-the-fog/p18.webp",
       "audioEn": "audio/flag-in-the-fog/p18-en.mp3",
       "audioZh": "audio/flag-in-the-fog/p18-zh.mp3",
-      "phrase": "Here is the tin.",
-      "phraseZh": "铁盒在这儿。"
+      "phrase": "takes the bun",
+      "phraseZh": "接过面包"
     },
     {
       "id": "P19",
@@ -529,7 +529,7 @@
       "audioEn": "audio/flag-in-the-fog/p19-en.mp3",
       "audioZh": "audio/flag-in-the-fog/p19-zh.mp3",
       "phrase": "a key in it",
-      "phraseZh": "里面有一把钥匙"
+      "phraseZh": "里面有把钥匙"
     },
     {
       "id": "P20",

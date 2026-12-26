@@ -136,11 +136,12 @@ def main() -> int:
             assert phonemes.count() >= 2
             phonemes.first.click()
             page.locator("[data-gloss-panel] .close").click()
-            if page.locator(".chip.phrase").count() > 0:
-                page.locator(".chip.phrase").first.click()
-                page.wait_for_timeout(250)
+            assert page.locator(".chip.phrase").count() == 1, "Expected 1 key phrase chip on reader page"
+            page.locator(".chip.phrase").first.click()
+            page.wait_for_selector(".line.en .phrase-hl", timeout=3000)
+            page.wait_for_timeout(250)
             assert_images_loaded(page, "reader_echo_phonics")
-            print("✓ Reader EchoRecorder + clickable phonics tiles + neural phrase verified")
+            print("✓ Reader EchoRecorder + clickable phonics tiles + neural phrase span highlight verified")
 
             # 4. Story Summary + Interactive multi-blank Pattern Builder
             page.evaluate("() => localStorage.setItem('idea6_nb_en_story:progress:one-hundred-steps', '24')")

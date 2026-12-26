@@ -3,7 +3,7 @@ import { computed, onUnmounted, ref, toRef, watch } from 'vue'
 import type { LearnItem, Story, StoryPhrase } from '@/types/story'
 import type { StoryIndexEntry } from '@/types/storyIndex'
 import { markStoryCompleted, recordStoryVisit } from '@/utils/mastery'
-import { parseEnSegments } from '@/utils/parseEn'
+import { findPhraseSegmentRange, parseEnSegments } from '@/utils/parseEn'
 import { useStoryProgress } from '@/composables/useStoryProgress'
 import { usePageSpeech } from '@/composables/usePageSpeech'
 import { useStoryPreload } from '@/composables/useStoryPreload'
@@ -124,6 +124,11 @@ function openTrophies(targetId?: string) {
 const learnItems = computed(() => page.value?.learnItems ?? [])
 const learnWords = computed(() => learnItems.value.map((item) => item.word))
 const enSegments = computed(() => parseEnSegments(page.value?.en ?? '', learnWords.value))
+const activePhraseRange = computed(() => {
+  const phrase = page.value?.phrase?.trim()
+  if (!phrase || playingPhrase.value !== phrase) return null
+  return findPhraseSegmentRange(enSegments.value, phrase)
+})
 const uniqueWords = computed(() => {
   const seen = new Set<string>()
   const items: LearnItem[] = []
@@ -375,6 +380,9 @@ onUnmounted(() => {
                   hl: seg.highlight,
                   word: seg.wordIndex != null,
                   follow: followIndex === seg.wordIndex,
+                  'phrase-hl': activePhraseRange != null && i >= activePhraseRange[0] && i <= activePhraseRange[1],
+                  'phrase-hl-start': activePhraseRange != null && i === activePhraseRange[0],
+                  'phrase-hl-end': activePhraseRange != null && i === activePhraseRange[1],
                 }"
               >{{ seg.text }}</span>
             </template>
@@ -853,8 +861,30 @@ h1 {
   background-color: rgba(29, 138, 127, 0.18);
 }
 
+.line.en .phrase-hl {
+  background-color: rgba(29, 138, 127, 0.19);
+  box-shadow: inset 0 -2.5px 0 rgba(19, 102, 94, 0.52);
+  padding: 0.04em 0;
+  transition: background-color 140ms ease, box-shadow 140ms ease;
+}
+
+.line.en .phrase-hl-start {
+  border-top-left-radius: 0.28em;
+  border-bottom-left-radius: 0.28em;
+  padding-left: 0.14em;
+  margin-left: -0.14em;
+}
+
+.line.en .phrase-hl-end {
+  border-top-right-radius: 0.28em;
+  border-bottom-right-radius: 0.28em;
+  padding-right: 0.14em;
+  margin-right: -0.14em;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .line.en .word {
+  .line.en .word,
+  .line.en .phrase-hl {
     transition: none;
   }
 }

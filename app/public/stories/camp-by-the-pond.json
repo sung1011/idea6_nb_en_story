@@ -40,8 +40,8 @@
       "image": "images/camp-by-the-pond/p01.webp",
       "audioEn": "audio/camp-by-the-pond/p01-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p01-zh.mp3",
-      "phrase": "Mia and Ben set up camp next to a blue pond.",
-      "phraseZh": "米娅和本在蓝色池塘边搭起营地。"
+      "phrase": "set up camp",
+      "phraseZh": "搭起营地"
     },
     {
       "id": "P02",
@@ -73,8 +73,8 @@
       "image": "images/camp-by-the-pond/p02.webp",
       "audioEn": "audio/camp-by-the-pond/p02-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p02-zh.mp3",
-      "phrase": "Mia sets out sweet plums and cold milk.",
-      "phraseZh": "米娅摆出甜甜的李子和冰凉的牛奶。"
+      "phrase": "sweet plums",
+      "phraseZh": "甜甜的李子"
     },
     {
       "id": "P03",
@@ -106,8 +106,8 @@
       "image": "images/camp-by-the-pond/p03.webp",
       "audioEn": "audio/camp-by-the-pond/p03-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p03-zh.mp3",
-      "phrase": "Ben plays a red drum. \"Time for a camp song!\"",
-      "phraseZh": "本敲响红小鼓。“营地音乐会时间到！”"
+      "phrase": "plays a red drum",
+      "phraseZh": "敲响小红鼓"
     },
     {
       "id": "P04",
@@ -139,8 +139,8 @@
       "image": "images/camp-by-the-pond/p04.webp",
       "audioEn": "audio/camp-by-the-pond/p04-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p04-zh.mp3",
-      "phrase": "Mia sets a bright lamp next to a tall plant.",
-      "phraseZh": "米娅把一盏亮亮的露营灯放在高高的植物旁。"
+      "phrase": "a bright lamp",
+      "phraseZh": "一盏亮灯"
     },
     {
       "id": "P05",
@@ -172,8 +172,8 @@
       "image": "images/camp-by-the-pond/p05.webp",
       "audioEn": "audio/camp-by-the-pond/p05-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p05-zh.mp3",
-      "phrase": "Plop! A green frog hops out of the pond.",
-      "phraseZh": "扑通！一只绿青蛙从池塘里蹦了出来。"
+      "phrase": "out of the pond",
+      "phraseZh": "跳出池塘"
     },
     {
       "id": "P06",
@@ -211,8 +211,8 @@
       "image": "images/camp-by-the-pond/p06.webp",
       "audioEn": "audio/camp-by-the-pond/p06-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p06-zh.mp3",
-      "phrase": "\"I can jump and swim!\" says the frog.",
-      "phraseZh": "“我会跳，也会游泳！”青蛙说。"
+      "phrase": "jump and swim",
+      "phraseZh": "会跳也会游泳"
     },
     {
       "id": "P07",
@@ -244,8 +244,8 @@
       "image": "images/camp-by-the-pond/p07.webp",
       "audioEn": "audio/camp-by-the-pond/p07-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p07-zh.mp3",
-      "phrase": "Click, clack! A red crab walks under the plant.",
-      "phraseZh": "咔嗒咔嗒！一只红螃蟹从植物底下走过来。"
+      "phrase": "under the plant",
+      "phraseZh": "在植物底下"
     },
     {
       "id": "P08",
@@ -283,8 +283,8 @@
       "image": "images/camp-by-the-pond/p08.webp",
       "audioEn": "audio/camp-by-the-pond/p08-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p08-zh.mp3",
-      "phrase": "\"I can't jump high, but I can spin!\" says the crab.",
-      "phraseZh": "“我跳不高，但我会转圈！”螃蟹说。"
+      "phrase": "jump high",
+      "phraseZh": "跳得高"
     },
     {
       "id": "P09",
@@ -316,8 +316,8 @@
       "image": "images/camp-by-the-pond/p09.webp",
       "audioEn": "audio/camp-by-the-pond/p09-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p09-zh.mp3",
-      "phrase": "Pup wants to play! Pup can skip and spin too.",
-      "phraseZh": "帕普也想玩！帕普也会蹦跳和转圈。"
+      "phrase": "skip and spin",
+      "phraseZh": "蹦跳和转圈"
     },
     {
       "id": "P10",
@@ -349,8 +349,8 @@
       "image": "images/camp-by-the-pond/p10.webp",
       "audioEn": "audio/camp-by-the-pond/p10-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p10-zh.mp3",
-      "phrase": "Whoosh! Wind tips the lamp into the pond!",
-      "phraseZh": "呼——！一阵大风把露营灯吹进了池塘！"
+      "phrase": "into the pond",
+      "phraseZh": "掉进池塘里"
     },
     {
       "id": "P11",
@@ -382,8 +382,8 @@
       "image": "images/camp-by-the-pond/p11.webp",
       "audioEn": "audio/camp-by-the-pond/p11-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p11-zh.mp3",
-      "phrase": "Oh no! The lamp floats next to a little nest!",
-      "phraseZh": "糟了！露营灯飘到了一个小鸟巢旁边！"
+      "phrase": "a little nest",
+      "phraseZh": "一个小鸟巢"
     },
     {
       "id": "P12",
@@ -409,8 +409,8 @@
       "image": "images/camp-by-the-pond/p12.webp",
       "audioEn": "audio/camp-by-the-pond/p12-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p12-zh.mp3",
-      "phrase": "\"Look! A baby bird is in that nest!\" says Mia.",
-      "phraseZh": "“快看！鸟巢里有一只小鸟宝宝！”米娅说。"
+      "phrase": "a baby bird",
+      "phraseZh": "一只小鸟宝宝"
     },
     {
       "id": "P13",
@@ -436,8 +436,8 @@
       "image": "images/camp-by-the-pond/p13.webp",
       "audioEn": "audio/camp-by-the-pond/p13-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p13-zh.mp3",
-      "phrase": "Mia reaches out her hand, but she can't get it.",
-      "phraseZh": "米娅伸长手，可是够不到它。"
+      "phrase": "reaches out her hand",
+      "phraseZh": "伸出她的手"
     },
     {
       "id": "P14",
@@ -463,8 +463,8 @@
       "image": "images/camp-by-the-pond/p14.webp",
       "audioEn": "audio/camp-by-the-pond/p14-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p14-zh.mp3",
-      "phrase": "\"Ben can't swim far. Pup can't reach it!\"",
-      "phraseZh": "“本游不到那么远，帕普也够不到！”"
+      "phrase": "can't swim far",
+      "phraseZh": "游不到那么远"
     },
     {
       "id": "P15",
@@ -502,8 +502,8 @@
       "image": "images/camp-by-the-pond/p15.webp",
       "audioEn": "audio/camp-by-the-pond/p15-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p15-zh.mp3",
-      "phrase": "\"I can swim!\" says the frog. Splash into the pond!",
-      "phraseZh": "“我会游泳！”青蛙说。扑通跳进池塘！"
+      "phrase": "I can swim!",
+      "phraseZh": "我会游泳！"
     },
     {
       "id": "P16",
@@ -535,8 +535,8 @@
       "image": "images/camp-by-the-pond/p16.webp",
       "audioEn": "audio/camp-by-the-pond/p16-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p16-zh.mp3",
-      "phrase": "The frog pushes the lamp, but it can't lift it.",
-      "phraseZh": "青蛙把灯推到了岸边，可是它抬不上去。"
+      "phrase": "pushes the lamp",
+      "phraseZh": "推动露营灯"
     },
     {
       "id": "P17",
@@ -568,8 +568,8 @@
       "image": "images/camp-by-the-pond/p17.webp",
       "audioEn": "audio/camp-by-the-pond/p17-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p17-zh.mp3",
-      "phrase": "\"I can help!\" says the crab. It spins over fast!",
-      "phraseZh": "“我能帮忙！”螃蟹说。它飞快地转过来！"
+      "phrase": "spins over fast",
+      "phraseZh": "飞快转过来"
     },
     {
       "id": "P18",
@@ -601,8 +601,8 @@
       "image": "images/camp-by-the-pond/p18.webp",
       "audioEn": "audio/camp-by-the-pond/p18-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p18-zh.mp3",
-      "phrase": "The crab has big claws! It pulls the lamp up!",
-      "phraseZh": "螃蟹有大钳子！它把露营灯拉了上来！"
+      "phrase": "pulls the lamp up",
+      "phraseZh": "把灯拉上来"
     },
     {
       "id": "P19",
@@ -640,8 +640,8 @@
       "image": "images/camp-by-the-pond/p19.webp",
       "audioEn": "audio/camp-by-the-pond/p19-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p19-zh.mp3",
-      "phrase": "The frog jumps back. The little nest is safe!",
-      "phraseZh": "青蛙跳回岸边。小鸟巢安全啦！"
+      "phrase": "jumps back",
+      "phraseZh": "跳回岸边"
     },
     {
       "id": "P20",
@@ -673,8 +673,8 @@
       "image": "images/camp-by-the-pond/p20.webp",
       "audioEn": "audio/camp-by-the-pond/p20-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p20-zh.mp3",
-      "phrase": "Mia holds the lamp in her hand. \"Thank you!\"",
-      "phraseZh": "米娅手里捧着露营灯。“谢谢你们！”"
+      "phrase": "in her hand",
+      "phraseZh": "捧在手里"
     },
     {
       "id": "P21",
@@ -712,8 +712,8 @@
       "image": "images/camp-by-the-pond/p21.webp",
       "audioEn": "audio/camp-by-the-pond/p21-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p21-zh.mp3",
-      "phrase": "They share sweet plums and milk under the plant.",
-      "phraseZh": "大家在植物下分享甜甜的李子和牛奶。"
+      "phrase": "share sweet plums",
+      "phraseZh": "分享甜李子"
     },
     {
       "id": "P22",
@@ -745,8 +745,8 @@
       "image": "images/camp-by-the-pond/p22.webp",
       "audioEn": "audio/camp-by-the-pond/p22-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p22-zh.mp3",
-      "phrase": "Boom, boom! Ben plays the drum. Pup skips around!",
-      "phraseZh": "咚咚！本敲起小鼓，帕普围着圈蹦蹦跳！"
+      "phrase": "skips around",
+      "phraseZh": "围着圈蹦跳"
     },
     {
       "id": "P23",
@@ -790,8 +790,8 @@
       "image": "images/camp-by-the-pond/p23.webp",
       "audioEn": "audio/camp-by-the-pond/p23-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p23-zh.mp3",
-      "phrase": "The frog jumps high. The crab spins fast!",
-      "phraseZh": "青蛙跳得高高的，螃蟹转得飞快！"
+      "phrase": "spins fast",
+      "phraseZh": "转得飞快"
     },
     {
       "id": "P24",
@@ -823,8 +823,8 @@
       "image": "images/camp-by-the-pond/p24.webp",
       "audioEn": "audio/camp-by-the-pond/p24-en.mp3",
       "audioZh": "audio/camp-by-the-pond/p24-zh.mp3",
-      "phrase": "Everyone can help at camp! What a happy pond!",
-      "phraseZh": "营地里每个人都能帮上忙！多快乐的池塘！"
+      "phrase": "a happy pond",
+      "phraseZh": "快乐的池塘"
     }
   ],
   "summarySkipWords": []

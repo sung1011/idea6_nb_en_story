@@ -75,3 +75,45 @@ export function parseEnSegments(en: string, learnWords: string[] = []): EnSegmen
   }
   return out
 }
+
+export function findPhraseSegmentRange(
+  segments: EnSegment[],
+  phrase?: string | null,
+): [number, number] | null {
+  const target = speakWords(String(phrase ?? '')).map((w) => w.toLowerCase())
+  if (!target.length) return null
+
+  const wordSegs: Array<{ segIdx: number; word: string }> = []
+  for (let i = 0; i < segments.length; i += 1) {
+    const seg = segments[i]
+    if (seg.wordIndex != null) {
+      wordSegs.push({ segIdx: i, word: seg.text.toLowerCase() })
+    }
+  }
+  if (wordSegs.length < target.length) return null
+
+  const phraseHasSentenceEnd = /[.?!]/.test(String(phrase ?? ''))
+  let fallback: [number, number] | null = null
+
+  for (let i = 0; i <= wordSegs.length - target.length; i += 1) {
+    let matched = true
+    for (let j = 0; j < target.length; j += 1) {
+      if (wordSegs[i + j].word !== target[j]) {
+        matched = false
+        break
+      }
+    }
+    if (!matched) continue
+    const startSeg = wordSegs[i].segIdx
+    const endSeg = wordSegs[i + target.length - 1].segIdx
+    if (!fallback) fallback = [startSeg, endSeg]
+    if (phraseHasSentenceEnd) return [startSeg, endSeg]
+    const spanText = segments
+      .slice(startSeg, endSeg + 1)
+      .map((s) => s.text)
+      .join('')
+    if (!/[.?!]/.test(spanText)) return [startSeg, endSeg]
+  }
+  return fallback
+}
+

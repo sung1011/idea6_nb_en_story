@@ -34,8 +34,8 @@
       "image": "images/garden-of-giant-pumpkins/p01.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p01-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p01-zh.mp3",
-      "phrase": "Warm sunlight glowed inside Nan's glass greenhouse on Saturday morning.",
-      "phraseZh": "周六清晨，温暖的阳光洒在奶奶的玻璃温室里。"
+      "phrase": "glass greenhouse",
+      "phraseZh": "玻璃温室"
     },
     {
       "id": "P02",
@@ -73,8 +73,8 @@
       "image": "images/garden-of-giant-pumpkins/p02.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p02-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p02-zh.mp3",
-      "phrase": "Nan was planting one tiny pumpkin seed with her silver trowel.",
-      "phraseZh": "奶奶正用银色小园艺铲种下一颗小小的南瓜种子。"
+      "phrase": "tiny pumpkin seed",
+      "phraseZh": "小小南瓜种子"
     },
     {
       "id": "P03",
@@ -100,8 +100,8 @@
       "image": "images/garden-of-giant-pumpkins/p03.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p03-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p03-zh.mp3",
-      "phrase": "Wise tortoise Bramble wore a straw hat while mixing rich dark compost.",
-      "phraseZh": "博学的陆龟布兰布尔戴着小草帽，一边拌着肥沃的黑堆肥。"
+      "phrase": "a straw hat",
+      "phraseZh": "一顶小草帽"
     },
     {
       "id": "P04",
@@ -133,8 +133,8 @@
       "image": "images/garden-of-giant-pumpkins/p04.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p04-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p04-zh.mp3",
-      "phrase": "A wiggly pink worm was helping loosen soil near the crisp red radishes!",
-      "phraseZh": "一条扭来扭去的粉色小蚯蚓正帮忙在脆红萝卜旁松土呢！"
+      "phrase": "loosen soil",
+      "phraseZh": "帮忙松土"
     },
     {
       "id": "P05",
@@ -166,8 +166,8 @@
       "image": "images/garden-of-giant-pumpkins/p05.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p05-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p05-zh.mp3",
-      "phrase": "Pup was splashing in a rain puddle beside the tall wooden rain barrel!",
-      "phraseZh": "帕普正踩在雨水大木桶旁的一洼雨水坑里溅水花！"
+      "phrase": "a rain puddle",
+      "phraseZh": "一洼小水坑"
     },
     {
       "id": "P06",
@@ -199,8 +199,8 @@
       "image": "images/garden-of-giant-pumpkins/p06.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p06-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p06-zh.mp3",
-      "phrase": "Nan filled a blue bucket from the rain barrel for their garden test.",
-      "phraseZh": "奶奶从雨水桶里接满一蓝桶水，准备做他们的菜园成长实验。"
+      "phrase": "a blue bucket",
+      "phraseZh": "一只蓝色水桶"
     },
     {
       "id": "P07",
@@ -226,8 +226,8 @@
       "image": "images/garden-of-giant-pumpkins/p07.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p07-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p07-zh.mp3",
-      "phrase": "Soon a bright green sprout popped up while Bramble was taking notes!",
-      "phraseZh": "很快，就在布兰布尔记笔记时，一颗嫩绿的小芽冒出来啦！"
+      "phrase": "taking notes",
+      "phraseZh": "认真记笔记"
     },
     {
       "id": "P08",
@@ -259,8 +259,8 @@
       "image": "images/garden-of-giant-pumpkins/p08.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p08-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p08-zh.mp3",
-      "phrase": "Day by day, a curly green vine crept out of the greenhouse door!",
-      "phraseZh": "一天又一天，一根卷卷的绿藤蔓悄悄爬出了温室门！"
+      "phrase": "day by day",
+      "phraseZh": "一天又一天"
     },
     {
       "id": "P09",
@@ -286,8 +286,8 @@
       "image": "images/garden-of-giant-pumpkins/p09.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p09-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p09-zh.mp3",
-      "phrase": "Pup was chasing butterflies while the vine grew thicker and longer!",
-      "phraseZh": "就在帕普追蝴蝶的时候，藤蔓长得越来越粗、越来越长！"
+      "phrase": "chasing butterflies",
+      "phraseZh": "追蝴蝶"
     },
     {
       "id": "P10",
@@ -319,8 +319,8 @@
       "image": "images/garden-of-giant-pumpkins/p10.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p10-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p10-zh.mp3",
-      "phrase": "One sunny morning, they saw a tiny orange pumpkin shining on the vine!",
-      "phraseZh": "一个晴朗的早晨，他们看见藤蔓上闪耀着一颗橙色小南瓜！"
+      "phrase": "one sunny morning",
+      "phraseZh": "一个晴朗的早晨"
     },
     {
       "id": "P11",
@@ -352,8 +352,8 @@
       "image": "images/garden-of-giant-pumpkins/p11.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p11-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p11-zh.mp3",
-      "phrase": "Bramble added more compost while Nan poured another bucket of rain!",
-      "phraseZh": "布兰布尔添上更多堆肥，同时奶奶又浇了一桶雨水！"
+      "phrase": "another bucket of rain",
+      "phraseZh": "又一桶雨水"
     },
     {
       "id": "P12",
@@ -385,8 +385,8 @@
       "image": "images/garden-of-giant-pumpkins/p12.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p12-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p12-zh.mp3",
-      "phrase": "Whoa! The orange pumpkin grew bigger than a barrel—even bigger than Pup!",
-      "phraseZh": "哇！大橙南瓜长得比雨水木桶还大——甚至比帕普还高大！"
+      "phrase": "bigger than a barrel",
+      "phraseZh": "比大木桶还大"
     },
     {
       "id": "P13",
@@ -424,8 +424,8 @@
       "image": "images/garden-of-giant-pumpkins/p13.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p13-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p13-zh.mp3",
-      "phrase": "Now it was harvest day! Nan picked crunchy radishes with her trowel.",
-      "phraseZh": "终于到了丰收日！奶奶用小园艺铲挖起脆生生的红萝卜。"
+      "phrase": "harvest day",
+      "phraseZh": "丰收日"
     },
     {
       "id": "P14",
@@ -451,8 +451,8 @@
       "image": "images/garden-of-giant-pumpkins/p14.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p14-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p14-zh.mp3",
-      "phrase": "Nan and Bramble were pushing hard, but the giant pumpkin would not budge!",
-      "phraseZh": "奶奶和布兰布尔使劲推，可巨型南瓜纹丝不动！"
+      "phrase": "pushing hard",
+      "phraseZh": "使劲推"
     },
     {
       "id": "P15",
@@ -484,8 +484,8 @@
       "image": "images/garden-of-giant-pumpkins/p15.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p15-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p15-zh.mp3",
-      "phrase": "\"Too heavy for a bucket, and too wide for my wagon!\" laughed Nan.",
-      "phraseZh": "“水桶装不下，我的小拖车也太窄了！”奶奶忍不住笑起来。"
+      "phrase": "too heavy",
+      "phraseZh": "太重了"
     },
     {
       "id": "P16",
@@ -517,8 +517,8 @@
       "image": "images/garden-of-giant-pumpkins/p16.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p16-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p16-zh.mp3",
-      "phrase": "Pup barked by a round wooden wheel leaning next to the greenhouse!",
-      "phraseZh": "帕普冲着靠在温室旁的一只圆圆大木轮汪汪叫起来！"
+      "phrase": "round wooden wheel",
+      "phraseZh": "圆圆的大木轮"
     },
     {
       "id": "P17",
@@ -556,8 +556,8 @@
       "image": "images/garden-of-giant-pumpkins/p17.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p17-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p17-zh.mp3",
-      "phrase": "\"Aha!\" cheered Bramble. \"We can build a giant pumpkin wagon on wheels!\"",
-      "phraseZh": "“啊哈！”布兰布尔欢呼，“我们可以给大南瓜装上轮子做成南瓜拖车！”"
+      "phrase": "on wheels",
+      "phraseZh": "装上轮子"
     },
     {
       "id": "P18",
@@ -589,8 +589,8 @@
       "image": "images/garden-of-giant-pumpkins/p18.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p18-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p18-zh.mp3",
-      "phrase": "While Pup was guarding the radish basket, Nan rolled four sturdy wheels over.",
-      "phraseZh": "就在帕普看守萝卜篮子时，奶奶滚来四个结实的大木轮。"
+      "phrase": "four sturdy wheels",
+      "phraseZh": "四个结实的木轮"
     },
     {
       "id": "P19",
@@ -622,8 +622,8 @@
       "image": "images/garden-of-giant-pumpkins/p19.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p19-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p19-zh.mp3",
-      "phrase": "Carefully they lifted the giant pumpkin onto a wide flat wagon frame!",
-      "phraseZh": "他们齐心小心翼翼把巨型南瓜挪上了宽大平整的木拖车架！"
+      "phrase": "the giant pumpkin",
+      "phraseZh": "巨型大南瓜"
     },
     {
       "id": "P20",
@@ -661,8 +661,8 @@
       "image": "images/garden-of-giant-pumpkins/p20.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p20-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p20-zh.mp3",
-      "phrase": "Roll, roll! The giant pumpkin wagon glided easily past every garden puddle!",
-      "phraseZh": "咕噜噜！巨型南瓜车轻松滚过菜园里的每一处小水洼！"
+      "phrase": "glided easily",
+      "phraseZh": "轻松滑行"
     },
     {
       "id": "P21",
@@ -700,8 +700,8 @@
       "image": "images/garden-of-giant-pumpkins/p21.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p21-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p21-zh.mp3",
-      "phrase": "Even the tiny pink worm and green sprout waved as the harvest rolled by!",
-      "phraseZh": "连粉色小蚯蚓和绿嫩芽都在微风中摆动，目送丰收车滚过！"
+      "phrase": "rolled by",
+      "phraseZh": "滚过去了"
     },
     {
       "id": "P22",
@@ -733,8 +733,8 @@
       "image": "images/garden-of-giant-pumpkins/p22.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p22-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p22-zh.mp3",
-      "phrase": "Town friends were clapping wildly when the giant pumpkin arrived for harvest!",
-      "phraseZh": "当巨型南瓜车驶进丰收广场时，全镇朋友们都热烈鼓掌！"
+      "phrase": "clapping wildly",
+      "phraseZh": "热烈鼓掌"
     },
     {
       "id": "P23",
@@ -772,8 +772,8 @@
       "image": "images/garden-of-giant-pumpkins/p23.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p23-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p23-zh.mp3",
-      "phrase": "Nan saved ten golden seeds from the pumpkin for next spring's greenhouse.",
-      "phraseZh": "奶奶从大南瓜里留出十颗金色种子，准备明年春天在温室再种！"
+      "phrase": "ten golden seeds",
+      "phraseZh": "十颗金色种子"
     },
     {
       "id": "P24",
@@ -811,8 +811,8 @@
       "image": "images/garden-of-giant-pumpkins/p24.webp",
       "audioEn": "audio/garden-of-giant-pumpkins/p24-en.mp3",
       "audioZh": "audio/garden-of-giant-pumpkins/p24-zh.mp3",
-      "phrase": "With rain, compost, and clever wheels, what a giant harvest day!",
-      "phraseZh": "有了雨水、堆肥和巧妙的车轮，多么了不起的大丰收日！"
+      "phrase": "clever wheels",
+      "phraseZh": "巧妙的车轮"
     }
   ],
   "summarySkipWords": []

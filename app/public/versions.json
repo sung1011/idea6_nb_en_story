@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.6.169",
+    "date": "2026-12-26",
+    "summary": "Curated crisp 2–5 word verbatim key phrases across all 30 stories (718 pages) with synchronized neural English/Chinese phrase audio, live phrase-span highlighting inside the story sentence when played, and automated phrase quality checks."
+  },
+  {
     "version": "0.6.168",
     "date": "2026-12-26",
     "summary": "Removed zoom control buttons from the Star Word Island diorama map for a cleaner full-view illustration."

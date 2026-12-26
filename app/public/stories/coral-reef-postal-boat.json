@@ -34,8 +34,8 @@
       "image": "images/coral-reef-postal-boat/p01.webp",
       "audioEn": "audio/coral-reef-postal-boat/p01-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p01-zh.mp3",
-      "phrase": "Bright sunbeams dance across the clear blue coral reef this morning!",
-      "phraseZh": "今天清晨，明亮的阳光在清澈湛蓝的珊瑚礁上跳跃起舞！"
+      "phrase": "blue coral reef",
+      "phraseZh": "湛蓝的珊瑚礁"
     },
     {
       "id": "P02",
@@ -61,8 +61,8 @@
       "image": "images/coral-reef-postal-boat/p02.webp",
       "audioEn": "audio/coral-reef-postal-boat/p02-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p02-zh.mp3",
-      "phrase": "Ben meets Otto, the cheerful orange octopus who runs the reef post!",
-      "phraseZh": "本见到了奥托——那只管理珊瑚礁邮政的快乐橘色章鱼！"
+      "phrase": "the reef post",
+      "phraseZh": "珊瑚礁邮政"
     },
     {
       "id": "P03",
@@ -94,8 +94,8 @@
       "image": "images/coral-reef-postal-boat/p03.webp",
       "audioEn": "audio/coral-reef-postal-boat/p03-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p03-zh.mp3",
-      "phrase": "Otto puts a waterproof stamp on each bright envelope with eight arms!",
-      "phraseZh": "奥托挥动八只腕足，飞快地给每只亮色信封贴上防水邮票！"
+      "phrase": "a waterproof stamp",
+      "phraseZh": "防水邮票"
     },
     {
       "id": "P04",
@@ -121,8 +121,8 @@
       "image": "images/coral-reef-postal-boat/p04.webp",
       "audioEn": "audio/coral-reef-postal-boat/p04-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p04-zh.mp3",
-      "phrase": "Crab holds a yellow glass boat which has a shiny wooden rudder.",
-      "phraseZh": "小螃蟹稳住一艘装有闪亮木船舵的黄色玻璃底小船。"
+      "phrase": "yellow glass boat",
+      "phraseZh": "黄色玻璃底小船"
     },
     {
       "id": "P05",
@@ -154,8 +154,8 @@
       "image": "images/coral-reef-postal-boat/p05.webp",
       "audioEn": "audio/coral-reef-postal-boat/p05-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p05-zh.mp3",
-      "phrase": "\"Have we packed every letter and parcel yet?\" asks Ben happily.",
-      "phraseZh": "“我们已经把每一封信和包裹都装好了吗？”本开心地问。"
+      "phrase": "letter and parcel",
+      "phraseZh": "信件和包裹"
     },
     {
       "id": "P06",
@@ -181,8 +181,8 @@
       "image": "images/coral-reef-postal-boat/p06.webp",
       "audioEn": "audio/coral-reef-postal-boat/p06-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p06-zh.mp3",
-      "phrase": "\"Yes! I have already sorted four stops!\" grins the busy octopus.",
-      "phraseZh": "“是的！我已经分拣好四个投递站啦！”忙碌的小章鱼笑道。"
+      "phrase": "four stops",
+      "phraseZh": "四个投递站"
     },
     {
       "id": "P07",
@@ -214,8 +214,8 @@
       "image": "images/coral-reef-postal-boat/p07.webp",
       "audioEn": "audio/coral-reef-postal-boat/p07-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p07-zh.mp3",
-      "phrase": "Through the glass boat floor, they spot a tiny seahorse by pink coral!",
-      "phraseZh": "透过玻璃船底，他们看见粉红珊瑚旁有一只小小海马！"
+      "phrase": "pink coral",
+      "phraseZh": "粉红珊瑚"
     },
     {
       "id": "P08",
@@ -247,8 +247,8 @@
       "image": "images/coral-reef-postal-boat/p08.webp",
       "audioEn": "audio/coral-reef-postal-boat/p08-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p08-zh.mp3",
-      "phrase": "Stop one! Otto slips a blue letter into the shell mailbox neatly.",
-      "phraseZh": "第一站！奥托利落地把蓝色信件投进贝壳邮箱里。"
+      "phrase": "the shell mailbox",
+      "phraseZh": "贝壳邮箱"
     },
     {
       "id": "P09",
@@ -280,8 +280,8 @@
       "image": "images/coral-reef-postal-boat/p09.webp",
       "audioEn": "audio/coral-reef-postal-boat/p09-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p09-zh.mp3",
-      "phrase": "Next, Ben steers the rudder toward tall green kelp swaying underwater.",
-      "phraseZh": "接着，本转动船舵，驶向水下摇曳的高高绿海带林。"
+      "phrase": "tall green kelp",
+      "phraseZh": "高高的绿海带"
     },
     {
       "id": "P10",
@@ -313,8 +313,8 @@
       "image": "images/coral-reef-postal-boat/p10.webp",
       "audioEn": "audio/coral-reef-postal-boat/p10-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p10-zh.mp3",
-      "phrase": "Splash! A playful dolphin leaps right where the kelp forest opens!",
-      "phraseZh": "哗啦！一只爱玩的海豚正好在海带林敞开的地方跃出水面！"
+      "phrase": "a playful dolphin",
+      "phraseZh": "爱玩的海豚"
     },
     {
       "id": "P11",
@@ -346,8 +346,8 @@
       "image": "images/coral-reef-postal-boat/p11.webp",
       "audioEn": "audio/coral-reef-postal-boat/p11-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p11-zh.mp3",
-      "phrase": "Stop two! The happy dolphin catches a waterproof envelope with a cheer!",
-      "phraseZh": "第二站！开心的海豚欢呼着稳稳接住一只防水信封！"
+      "phrase": "with a cheer",
+      "phraseZh": "欢呼一声"
     },
     {
       "id": "P12",
@@ -379,8 +379,8 @@
       "image": "images/coral-reef-postal-boat/p12.webp",
       "audioEn": "audio/coral-reef-postal-boat/p12-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p12-zh.mp3",
-      "phrase": "Soon a friendly diver waves from a rock where a red starfish rests!",
-      "phraseZh": "很快，一位友善的潜水员从红海星歇息的礁石旁向他们挥手！"
+      "phrase": "a red starfish",
+      "phraseZh": "一只红海星"
     },
     {
       "id": "P13",
@@ -412,8 +412,8 @@
       "image": "images/coral-reef-postal-boat/p13.webp",
       "audioEn": "audio/coral-reef-postal-boat/p13-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p13-zh.mp3",
-      "phrase": "Stop three! Crab hands the starfish a postcard with a coral stamp.",
-      "phraseZh": "第三站！小螃蟹把一张贴着珊瑚邮票的明信片递给红海星。"
+      "phrase": "a coral stamp",
+      "phraseZh": "珊瑚邮票"
     },
     {
       "id": "P14",
@@ -439,8 +439,8 @@
       "image": "images/coral-reef-postal-boat/p14.webp",
       "audioEn": "audio/coral-reef-postal-boat/p14-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p14-zh.mp3",
-      "phrase": "Wait! One shiny parcel is not delivered yet—the name washed away!",
-      "phraseZh": "等等！还有一只闪亮包裹还没送出——收件人名字被海水冲糊了！"
+      "phrase": "washed away",
+      "phraseZh": "被水冲掉了"
     },
     {
       "id": "P15",
@@ -472,8 +472,8 @@
       "image": "images/coral-reef-postal-boat/p15.webp",
       "audioEn": "audio/coral-reef-postal-boat/p15-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p15-zh.mp3",
-      "phrase": "Look! A tiny round pearl seal sparkles on the mysterious parcel ribbon!",
-      "phraseZh": "看！神秘包裹的丝带上闪耀着一枚圆圆的小珍珠封章！"
+      "phrase": "pearl seal",
+      "phraseZh": "珍珠封章"
     },
     {
       "id": "P16",
@@ -499,8 +499,8 @@
       "image": "images/coral-reef-postal-boat/p16.webp",
       "audioEn": "audio/coral-reef-postal-boat/p16-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p16-zh.mp3",
-      "phrase": "\"Who is the ocean friend who guards a shiny pearl?\" asks Ben.",
-      "phraseZh": "“哪位海洋朋友专门守护闪亮的珍珠呢？”本问。"
+      "phrase": "a shiny pearl",
+      "phraseZh": "闪亮的珍珠"
     },
     {
       "id": "P17",
@@ -532,8 +532,8 @@
       "image": "images/coral-reef-postal-boat/p17.webp",
       "audioEn": "audio/coral-reef-postal-boat/p17-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p17-zh.mp3",
-      "phrase": "\"An oyster!\" cheers Crab. \"I know the coral arch where she lives!\"",
-      "phraseZh": "“是牡蛎！”小螃蟹欢呼，“我知道她住在哪个珊瑚拱门下！”"
+      "phrase": "the coral arch",
+      "phraseZh": "珊瑚拱门"
     },
     {
       "id": "P18",
@@ -565,8 +565,8 @@
       "image": "images/coral-reef-postal-boat/p18.webp",
       "audioEn": "audio/coral-reef-postal-boat/p18-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p18-zh.mp3",
-      "phrase": "Ben turns the rudder smoothly to the quiet arch where kelp glows.",
-      "phraseZh": "本平稳转动船舵，驶向海带泛着微光的宁静珊瑚拱门。"
+      "phrase": "turns the rudder",
+      "phraseZh": "转动船舵"
     },
     {
       "id": "P19",
@@ -598,8 +598,8 @@
       "image": "images/coral-reef-postal-boat/p19.webp",
       "audioEn": "audio/coral-reef-postal-boat/p19-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p19-zh.mp3",
-      "phrase": "Below the glass floor sits a gentle oyster beside a pink mailbox!",
-      "phraseZh": "玻璃船底下方，一只温柔的大牡蛎正坐在粉色贝壳邮箱旁！"
+      "phrase": "a gentle oyster",
+      "phraseZh": "温柔的大牡蛎"
     },
     {
       "id": "P20",
@@ -631,8 +631,8 @@
       "image": "images/coral-reef-postal-boat/p20.webp",
       "audioEn": "audio/coral-reef-postal-boat/p20-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p20-zh.mp3",
-      "phrase": "Otto dives down gently like a diver and delivers the special parcel!",
-      "phraseZh": "奥托像潜水员一样轻巧潜下去，亲手送出这份特别的包裹！"
+      "phrase": "dives down gently",
+      "phraseZh": "轻巧地潜下去"
     },
     {
       "id": "P21",
@@ -664,8 +664,8 @@
       "image": "images/coral-reef-postal-boat/p21.webp",
       "audioEn": "audio/coral-reef-postal-boat/p21-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p21-zh.mp3",
-      "phrase": "The oyster opens her shell—inside lies a birthday card from starfish!",
-      "phraseZh": "大牡蛎轻轻张开贝壳——包裹里竟是红海星寄来的生日贺卡！"
+      "phrase": "a birthday card",
+      "phraseZh": "一张生日贺卡"
     },
     {
       "id": "P22",
@@ -697,8 +697,8 @@
       "image": "images/coral-reef-postal-boat/p22.webp",
       "audioEn": "audio/coral-reef-postal-boat/p22-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p22-zh.mp3",
-      "phrase": "Grateful oyster gives Otto a glowing pearl pin for his postal cap!",
-      "phraseZh": "感激的大牡蛎送给奥托一枚发光珍珠徽章别在他的邮差帽上！"
+      "phrase": "a glowing pearl pin",
+      "phraseZh": "发光的珍珠徽章"
     },
     {
       "id": "P23",
@@ -724,8 +724,8 @@
       "image": "images/coral-reef-postal-boat/p23.webp",
       "audioEn": "audio/coral-reef-postal-boat/p23-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p23-zh.mp3",
-      "phrase": "\"All four stops are already done!\" cheers Ben as the dolphin leaps beside them!",
-      "phraseZh": "“四个站点全都送完啦！”本欢呼，海豚在船边欢快跃起伴游！"
+      "phrase": "already done",
+      "phraseZh": "全都送完啦"
     },
     {
       "id": "P24",
@@ -763,8 +763,8 @@
       "image": "images/coral-reef-postal-boat/p24.webp",
       "audioEn": "audio/coral-reef-postal-boat/p24-en.mp3",
       "audioZh": "audio/coral-reef-postal-boat/p24-zh.mp3",
-      "phrase": "Seahorse, oyster, and coral friends wave—best postal boat on Star Island!",
-      "phraseZh": "海马、牡蛎和珊瑚朋友们齐声挥手——星词岛最棒的邮递船！"
+      "phrase": "best postal boat",
+      "phraseZh": "最棒的邮递船"
     }
   ],
   "summarySkipWords": []

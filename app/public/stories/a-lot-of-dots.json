@@ -34,8 +34,8 @@
       "image": "images/a-lot-of-dots/p01.webp",
       "audioEn": "audio/a-lot-of-dots/p01-en.mp3",
       "audioZh": "audio/a-lot-of-dots/p01-zh.mp3",
-      "phrase": "runs up",
-      "phraseZh": "跑上去"
+      "phrase": "The sun is out",
+      "phraseZh": "太阳出来了"
     },
     {
       "id": "P02",
@@ -100,8 +100,8 @@
       "image": "images/a-lot-of-dots/p03.webp",
       "audioEn": "audio/a-lot-of-dots/p03-en.mp3",
       "audioZh": "audio/a-lot-of-dots/p03-zh.mp3",
-      "phrase": "yellow wig",
-      "phraseZh": "黄色假发"
+      "phrase": "a yellow wig",
+      "phraseZh": "一顶黄假发"
     },
     {
       "id": "P04",
@@ -167,7 +167,7 @@
       "audioEn": "audio/a-lot-of-dots/p05-en.mp3",
       "audioZh": "audio/a-lot-of-dots/p05-zh.mp3",
       "phrase": "on Mia's table",
-      "phraseZh": "在米娅的桌子上"
+      "phraseZh": "在米娅的桌上"
     },
     {
       "id": "P06",
@@ -238,8 +238,8 @@
       "image": "images/a-lot-of-dots/p07.webp",
       "audioEn": "audio/a-lot-of-dots/p07-en.mp3",
       "audioZh": "audio/a-lot-of-dots/p07-zh.mp3",
-      "phrase": "Pup jumps!",
-      "phraseZh": "小狗扑过去！"
+      "phrase": "under the table",
+      "phraseZh": "在桌子底下"
     },
     {
       "id": "P08",
@@ -271,8 +271,8 @@
       "image": "images/a-lot-of-dots/p08.webp",
       "audioEn": "audio/a-lot-of-dots/p08-en.mp3",
       "audioZh": "audio/a-lot-of-dots/p08-zh.mp3",
-      "phrase": "Oh no!",
-      "phraseZh": "糟了！"
+      "phrase": "a lot of dots",
+      "phraseZh": "好多点点"
     },
     {
       "id": "P09",
@@ -290,8 +290,8 @@
       "image": "images/a-lot-of-dots/p09.webp",
       "audioEn": "audio/a-lot-of-dots/p09-en.mp3",
       "audioZh": "audio/a-lot-of-dots/p09-zh.mp3",
-      "phrase": "a lot of dots",
-      "phraseZh": "好多点点"
+      "phrase": "No time!",
+      "phraseZh": "没时间了！"
     },
     {
       "id": "P10",
@@ -317,8 +317,8 @@
       "image": "images/a-lot-of-dots/p10.webp",
       "audioEn": "audio/a-lot-of-dots/p10-en.mp3",
       "audioZh": "audio/a-lot-of-dots/p10-zh.mp3",
-      "phrase": "not a lot of time",
-      "phraseZh": "时间不多了"
+      "phrase": "Do not worry!",
+      "phraseZh": "别担心！"
     },
     {
       "id": "P11",
@@ -350,8 +350,8 @@
       "image": "images/a-lot-of-dots/p11.webp",
       "audioEn": "audio/a-lot-of-dots/p11-en.mp3",
       "audioZh": "audio/a-lot-of-dots/p11-zh.mp3",
-      "phrase": "All the pens are out",
-      "phraseZh": "所有彩笔都倒出来"
+      "phrase": "all the pens",
+      "phraseZh": "所有彩笔"
     },
     {
       "id": "P12",
@@ -384,8 +384,8 @@
       "image": "images/a-lot-of-dots/p12.webp",
       "audioEn": "audio/a-lot-of-dots/p12-en.mp3",
       "audioZh": "audio/a-lot-of-dots/p12-zh.mp3",
-      "phrase": "The pin is out!",
-      "phraseZh": "图钉掉了！"
+      "phrase": "pins up",
+      "phraseZh": "钉起来"
     },
     {
       "id": "P13",
@@ -430,8 +430,8 @@
       "image": "images/a-lot-of-dots/p14.webp",
       "audioEn": "audio/a-lot-of-dots/p14-en.mp3",
       "audioZh": "audio/a-lot-of-dots/p14-zh.mp3",
-      "phrase": "hop up",
-      "phraseZh": "跳上去"
+      "phrase": "has a plan",
+      "phraseZh": "有个主意"
     },
     {
       "id": "P15",
@@ -470,8 +470,8 @@
       "image": "images/a-lot-of-dots/p15.webp",
       "audioEn": "audio/a-lot-of-dots/p15-en.mp3",
       "audioZh": "audio/a-lot-of-dots/p15-zh.mp3",
-      "phrase": "Get the twig, Pup!",
-      "phraseZh": "小狗，拿树枝！"
+      "phrase": "Get the twig",
+      "phraseZh": "拿那根树枝"
     },
     {
       "id": "P16",
@@ -538,8 +538,8 @@
       "image": "images/a-lot-of-dots/p17.webp",
       "audioEn": "audio/a-lot-of-dots/p17-en.mp3",
       "audioZh": "audio/a-lot-of-dots/p17-zh.mp3",
-      "phrase": "A lot of rocks!",
-      "phraseZh": "好多好多石头！"
+      "phrase": "a lot of rocks",
+      "phraseZh": "好多石头"
     },
     {
       "id": "P18",
@@ -573,7 +573,7 @@
       "audioEn": "audio/a-lot-of-dots/p18-en.mp3",
       "audioZh": "audio/a-lot-of-dots/p18-zh.mp3",
       "phrase": "More dots!",
-      "phraseZh": "再多点点！"
+      "phraseZh": "再来点点！"
     },
     {
       "id": "P19",
@@ -644,7 +644,7 @@
       "image": "images/a-lot-of-dots/p20.webp",
       "audioEn": "audio/a-lot-of-dots/p20-en.mp3",
       "audioZh": "audio/a-lot-of-dots/p20-zh.mp3",
-      "phrase": "red sock",
+      "phrase": "the red sock",
       "phraseZh": "红袜子"
     },
     {
@@ -704,7 +704,7 @@
       "audioEn": "audio/a-lot-of-dots/p22-en.mp3",
       "audioZh": "audio/a-lot-of-dots/p22-zh.mp3",
       "phrase": "Is it a pup?",
-      "phraseZh": "是小狗？"
+      "phraseZh": "是小狗吗？"
     },
     {
       "id": "P23",
@@ -736,8 +736,8 @@
       "image": "images/a-lot-of-dots/p23.webp",
       "audioEn": "audio/a-lot-of-dots/p23-en.mp3",
       "audioZh": "audio/a-lot-of-dots/p23-zh.mp3",
-      "phrase": "the gold cup",
-      "phraseZh": "金奖杯"
+      "phrase": "full of figs",
+      "phraseZh": "装满无花果"
     },
     {
       "id": "P24",
@@ -763,8 +763,8 @@
       "image": "images/a-lot-of-dots/p24.webp",
       "audioEn": "audio/a-lot-of-dots/p24-en.mp3",
       "audioZh": "audio/a-lot-of-dots/p24-zh.mp3",
-      "phrase": "All the figs are out",
-      "phraseZh": "无花果全倒出来了"
+      "phrase": "One each!",
+      "phraseZh": "每人一个！"
     }
   ],
   "summarySkipWords": [

@@ -108,19 +108,37 @@ function loadExistingPages(outFile) {
   }
 }
 
+/** @returns {Record<string, Record<string, [string, string]>>} */
+function loadCuratedPhrases() {
+  const file = path.join(STORIES_DIR, 'phrases.json')
+  try {
+    return JSON.parse(fs.readFileSync(file, 'utf8'))
+  } catch {
+    return {}
+  }
+}
+
 /**
- * Keep phrase / phraseZh in the story JSON. Parsing from markdown copies them
- * from the previous JSON so they are not dropped. Phrase chips use Web Speech.
+ * Apply curated 2-6 word key phrases (`phrase` / `phraseZh`) from stories/phrases.json
+ * into each story JSON. Refuses silent whole-page sentence fallback so future stories stay clean.
  * @param {{ id: string, pages: Array<Record<string, unknown>> }} story
  * @param {Map<string, Record<string, unknown>>} existingById
  */
 function applyPhraseFields(story, existingById = new Map()) {
+  const curatedByStory = loadCuratedPhrases()[story.id] ?? {}
   for (const page of story.pages ?? []) {
     delete page.audioPhrase
+    const curated = curatedByStory[String(page.id)]
     const fromExisting = existingById.get(page.id) ?? {}
-    const phrase = String(page.phrase ?? fromExisting.phrase ?? plainSpeakText(page.en) ?? '').trim()
-    const phraseZh = String(page.phraseZh ?? fromExisting.phraseZh ?? page.zh ?? '').trim()
-    if (!phrase) throw new Error(`Missing phrase for ${story.id} ${page.id}`)
+    const phrase = String(
+      (Array.isArray(curated) ? curated[0] : undefined) ?? page.phrase ?? fromExisting.phrase ?? '',
+    ).trim()
+    const phraseZh = String(
+      (Array.isArray(curated) ? curated[1] : undefined) ?? page.phraseZh ?? fromExisting.phraseZh ?? '',
+    ).trim()
+    if (!phrase) {
+      throw new Error(`Missing curated key phrase for ${story.id} ${page.id} (add it to stories/phrases.json)`)
+    }
     page.phrase = phrase
     page.phraseZh = phraseZh
   }

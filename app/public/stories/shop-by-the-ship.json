@@ -40,8 +40,8 @@
       "image": "images/shop-by-the-ship/p01.webp",
       "audioEn": "audio/shop-by-the-ship/p01-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p01-zh.mp3",
-      "phrase": "Mia and Ben walk on a sunny path by green grass.",
-      "phraseZh": "米娅和本走在绿草地旁的阳光小路上。"
+      "phrase": "on a sunny path",
+      "phraseZh": "在阳光小路上"
     },
     {
       "id": "P02",
@@ -67,8 +67,8 @@
       "image": "images/shop-by-the-ship/p02.webp",
       "audioEn": "audio/shop-by-the-ship/p02-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p02-zh.mp3",
-      "phrase": "\"Look! That is a big ship!\" says Ben.",
-      "phraseZh": "“快看！那是一艘大船！”本说。"
+      "phrase": "a big ship",
+      "phraseZh": "一艘大船"
     },
     {
       "id": "P03",
@@ -100,8 +100,8 @@
       "image": "images/shop-by-the-ship/p03.webp",
       "audioEn": "audio/shop-by-the-ship/p03-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p03-zh.mp3",
-      "phrase": "Next to the ship, Pelly has a cozy shop!",
-      "phraseZh": "大船旁边，鹈鹕佩利开了一间温馨的小店！"
+      "phrase": "a cozy shop",
+      "phraseZh": "一间温馨小店"
     },
     {
       "id": "P04",
@@ -133,8 +133,8 @@
       "image": "images/shop-by-the-ship/p04.webp",
       "audioEn": "audio/shop-by-the-ship/p04-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p04-zh.mp3",
-      "phrase": "Ding! Mia rings a gold bell by the blue wall.",
-      "phraseZh": "叮！米娅摇响蓝色墙壁旁的金色铃铛。"
+      "phrase": "rings a gold bell",
+      "phraseZh": "摇响金色铃铛"
     },
     {
       "id": "P05",
@@ -160,8 +160,8 @@
       "image": "images/shop-by-the-ship/p05.webp",
       "audioEn": "audio/shop-by-the-ship/p05-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p05-zh.mp3",
-      "phrase": "\"Welcome!\" says Pelly. \"This is my toy shop!\"",
-      "phraseZh": "“欢迎光临！”佩利说。“这是我的玩具小店！”"
+      "phrase": "my toy shop",
+      "phraseZh": "我的玩具小店"
     },
     {
       "id": "P06",
@@ -193,8 +193,8 @@
       "image": "images/shop-by-the-ship/p06.webp",
       "audioEn": "audio/shop-by-the-ship/p06-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p06-zh.mp3",
-      "phrase": "There is a big round clock on the wall.",
-      "phraseZh": "墙上挂着一个大大的圆时钟。"
+      "phrase": "on the wall",
+      "phraseZh": "挂在墙上"
     },
     {
       "id": "P07",
@@ -226,8 +226,8 @@
       "image": "images/shop-by-the-ship/p07.webp",
       "audioEn": "audio/shop-by-the-ship/p07-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p07-zh.mp3",
-      "phrase": "\"This is a red truck. That is a blue ball!\"",
-      "phraseZh": "“这是一辆红卡车。那是一个蓝球！”"
+      "phrase": "a red truck",
+      "phraseZh": "一辆红卡车"
     },
     {
       "id": "P08",
@@ -259,8 +259,8 @@
       "image": "images/shop-by-the-ship/p08.webp",
       "audioEn": "audio/shop-by-the-ship/p08-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p08-zh.mp3",
-      "phrase": "Mia sees a cute doll in a pink dress.",
-      "phraseZh": "米娅看见一个穿着粉色连衣裙的可爱玩偶。"
+      "phrase": "a pink dress",
+      "phraseZh": "粉色连衣裙"
     },
     {
       "id": "P09",
@@ -287,8 +287,8 @@
       "image": "images/shop-by-the-ship/p09.webp",
       "audioEn": "audio/shop-by-the-ship/p09-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p09-zh.mp3",
-      "phrase": "\"How many ducks are there?\" \"There are three ducks!\"",
-      "phraseZh": "“那里有几只鸭子？”“有三只鸭子！”"
+      "phrase": "three ducks",
+      "phraseZh": "三只鸭子"
     },
     {
       "id": "P10",
@@ -315,8 +315,8 @@
       "image": "images/shop-by-the-ship/p10.webp",
       "audioEn": "audio/shop-by-the-ship/p10-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p10-zh.mp3",
-      "phrase": "\"How many shells are there?\" \"There are five shells!\"",
-      "phraseZh": "“那里有几个贝壳？”“有五个贝壳！”"
+      "phrase": "five shells",
+      "phraseZh": "五个贝壳"
     },
     {
       "id": "P11",
@@ -348,8 +348,8 @@
       "image": "images/shop-by-the-ship/p11.webp",
       "audioEn": "audio/shop-by-the-ship/p11-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p11-zh.mp3",
-      "phrase": "Tick-tock! Look at the clock. The shop opens soon!",
-      "phraseZh": "滴答滴答！看看时钟，小店马上就要开张啦！"
+      "phrase": "opens soon",
+      "phraseZh": "马上就开张"
     },
     {
       "id": "P12",
@@ -375,8 +375,8 @@
       "image": "images/shop-by-the-ship/p12.webp",
       "audioEn": "audio/shop-by-the-ship/p12-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p12-zh.mp3",
-      "phrase": "Pelly runs out on the path with a toy box.",
-      "phraseZh": "佩利抱着一箱玩具跑出小路。"
+      "phrase": "a toy box",
+      "phraseZh": "一箱玩具"
     },
     {
       "id": "P13",
@@ -414,8 +414,8 @@
       "image": "images/shop-by-the-ship/p13.webp",
       "audioEn": "audio/shop-by-the-ship/p13-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p13-zh.mp3",
-      "phrase": "Oops! Pelly trips! The ball and truck roll on grass!",
-      "phraseZh": "哎呀！佩利绊了一跤！蓝球和红卡车滚到了草地上！"
+      "phrase": "roll on grass",
+      "phraseZh": "滚到草地上"
     },
     {
       "id": "P14",
@@ -447,8 +447,8 @@
       "image": "images/shop-by-the-ship/p14.webp",
       "audioEn": "audio/shop-by-the-ship/p14-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p14-zh.mp3",
-      "phrase": "Oh no! Mud gets on the doll and her dress!",
-      "phraseZh": "糟了！玩偶和她的粉裙子都沾上了泥点！"
+      "phrase": "mud gets on",
+      "phraseZh": "沾上了泥点"
     },
     {
       "id": "P15",
@@ -474,8 +474,8 @@
       "image": "images/shop-by-the-ship/p15.webp",
       "audioEn": "audio/shop-by-the-ship/p15-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p15-zh.mp3",
-      "phrase": "The ducks have mud too. Pelly feels so sad.",
-      "phraseZh": "小鸭子们也沾了泥。佩利难过极了。"
+      "phrase": "feels so sad",
+      "phraseZh": "难过极了"
     },
     {
       "id": "P16",
@@ -501,8 +501,8 @@
       "image": "images/shop-by-the-ship/p16.webp",
       "audioEn": "audio/shop-by-the-ship/p16-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p16-zh.mp3",
-      "phrase": "\"We can help!\" says Mia. \"Let's make a bath!\"",
-      "phraseZh": "“我们来帮忙！”米娅说。“我们给它们洗个澡吧！”"
+      "phrase": "make a bath",
+      "phraseZh": "准备泡泡澡"
     },
     {
       "id": "P17",
@@ -540,8 +540,8 @@
       "image": "images/shop-by-the-ship/p17.webp",
       "audioEn": "audio/shop-by-the-ship/p17-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p17-zh.mp3",
-      "phrase": "Ben puts the ducks and truck into the warm bath.",
-      "phraseZh": "本把小鸭子和红卡车放进暖暖的泡泡澡盆里。"
+      "phrase": "the warm bath",
+      "phraseZh": "暖暖的澡盆"
     },
     {
       "id": "P18",
@@ -573,8 +573,8 @@
       "image": "images/shop-by-the-ship/p18.webp",
       "audioEn": "audio/shop-by-the-ship/p18-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p18-zh.mp3",
-      "phrase": "Mia scrubs the ball with a soft brush.",
-      "phraseZh": "米娅用一把软刷子把蓝球刷干净。"
+      "phrase": "with a soft brush",
+      "phraseZh": "用一把软刷子"
     },
     {
       "id": "P19",
@@ -606,8 +606,8 @@
       "image": "images/shop-by-the-ship/p19.webp",
       "audioEn": "audio/shop-by-the-ship/p19-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p19-zh.mp3",
-      "phrase": "Pelly uses a little brush to clean the pink dress.",
-      "phraseZh": "佩利用一把小刷子把粉连衣裙仔细刷干净。"
+      "phrase": "clean the pink dress",
+      "phraseZh": "洗干净粉裙子"
     },
     {
       "id": "P20",
@@ -639,8 +639,8 @@
       "image": "images/shop-by-the-ship/p20.webp",
       "audioEn": "audio/shop-by-the-ship/p20-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p20-zh.mp3",
-      "phrase": "Now the doll is clean! They hang pretty shells up.",
-      "phraseZh": "现在玩偶干干净净啦！他们把漂亮的贝壳挂了起来。"
+      "phrase": "is clean",
+      "phraseZh": "干干净净啦"
     },
     {
       "id": "P21",
@@ -672,8 +672,8 @@
       "image": "images/shop-by-the-ship/p21.webp",
       "audioEn": "audio/shop-by-the-ship/p21-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p21-zh.mp3",
-      "phrase": "Look at the clock on the wall. Right on time!",
-      "phraseZh": "看看墙上的时钟。刚刚好准时！"
+      "phrase": "Right on time!",
+      "phraseZh": "刚刚好准时！"
     },
     {
       "id": "P22",
@@ -705,8 +705,8 @@
       "image": "images/shop-by-the-ship/p22.webp",
       "audioEn": "audio/shop-by-the-ship/p22-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p22-zh.mp3",
-      "phrase": "Ding! Pelly rings the gold bell by the path.",
-      "phraseZh": "叮！佩利摇响小路旁的金色铃铛。"
+      "phrase": "by the path",
+      "phraseZh": "在小路旁"
     },
     {
       "id": "P23",
@@ -738,8 +738,8 @@
       "image": "images/shop-by-the-ship/p23.webp",
       "audioEn": "audio/shop-by-the-ship/p23-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p23-zh.mp3",
-      "phrase": "\"Look! There are shiny trucks and dolls!\" says Ben.",
-      "phraseZh": "“快看！有亮晶晶的卡车和玩偶！”本说。"
+      "phrase": "shiny trucks",
+      "phraseZh": "亮晶晶的卡车"
     },
     {
       "id": "P24",
@@ -771,8 +771,8 @@
       "image": "images/shop-by-the-ship/p24.webp",
       "audioEn": "audio/shop-by-the-ship/p24-en.mp3",
       "audioZh": "audio/shop-by-the-ship/p24-zh.mp3",
-      "phrase": "\"That is a big ship, and this is our shop!\"",
-      "phraseZh": "“那是一艘大船，这是我们的小店！”"
+      "phrase": "this is our shop",
+      "phraseZh": "这是我们的小店"
     }
   ],
   "summarySkipWords": []

@@ -34,8 +34,8 @@
       "image": "images/the-clockwork-owl/p01.webp",
       "audioEn": "audio/the-clockwork-owl/p01-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p01-zh.mp3",
-      "phrase": "Golden morning sun fills the cozy wooden attic above Mia's house.",
-      "phraseZh": "金色晨光洒满了米娅家屋顶上温馨的木头阁楼。"
+      "phrase": "cozy wooden attic",
+      "phraseZh": "温馨的木阁楼"
     },
     {
       "id": "P02",
@@ -67,8 +67,8 @@
       "image": "images/the-clockwork-owl/p02.webp",
       "audioEn": "audio/the-clockwork-owl/p02-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p02-zh.mp3",
-      "phrase": "High on a dusty shelf, Mia spots a tiny brass and wood owl!",
-      "phraseZh": "在高高的积灰木架上，米娅发现了一只小小的木铜猫头鹰！"
+      "phrase": "on a dusty shelf",
+      "phraseZh": "在积灰的木架上"
     },
     {
       "id": "P03",
@@ -94,8 +94,8 @@
       "image": "images/the-clockwork-owl/p03.webp",
       "audioEn": "audio/the-clockwork-owl/p03-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p03-zh.mp3",
-      "phrase": "\"That is Grandpa's clockwork owl, Milo!\" smiles Dad. \"Let's fix him!\"",
-      "phraseZh": "“那是爷爷的发条猫头鹰米洛！”爸爸笑道，“我们修好他吧！”"
+      "phrase": "clockwork owl",
+      "phraseZh": "发条猫头鹰"
     },
     {
       "id": "P04",
@@ -127,8 +127,8 @@
       "image": "images/the-clockwork-owl/p04.webp",
       "audioEn": "audio/the-clockwork-owl/p04-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p04-zh.mp3",
-      "phrase": "First, Dad opens a wide tool drawer under the sunny attic bench.",
-      "phraseZh": "首先，爸爸拉开阳光阁楼工作台下面宽宽的工具抽屉。"
+      "phrase": "a wide tool drawer",
+      "phraseZh": "宽宽的工具抽屉"
     },
     {
       "id": "P05",
@@ -160,8 +160,8 @@
       "image": "images/the-clockwork-owl/p05.webp",
       "audioEn": "audio/the-clockwork-owl/p05-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p05-zh.mp3",
-      "phrase": "Next, Mia hands Dad a shiny silver wrench and a small hammer.",
-      "phraseZh": "接着，米娅递给爸爸一把闪亮的银扳手和一把小锤子。"
+      "phrase": "a small hammer",
+      "phraseZh": "一把小锤子"
     },
     {
       "id": "P06",
@@ -193,8 +193,8 @@
       "image": "images/the-clockwork-owl/p06.webp",
       "audioEn": "audio/the-clockwork-owl/p06-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p06-zh.mp3",
-      "phrase": "\"One brass bolt is too loose, and this spring is too bent!\"",
-      "phraseZh": "“一颗黄铜螺栓太松了，这根弹簧也弯得太厉害了！”"
+      "phrase": "too loose",
+      "phraseZh": "太松了"
     },
     {
       "id": "P07",
@@ -226,8 +226,8 @@
       "image": "images/the-clockwork-owl/p07.webp",
       "audioEn": "audio/the-clockwork-owl/p07-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p07-zh.mp3",
-      "phrase": "Tap, tap! Dad uses the hammer gently and turns the bolt tight.",
-      "phraseZh": "叮咚！爸爸轻轻用锤子敲平，再用扳手拧紧螺栓。"
+      "phrase": "turns the bolt tight",
+      "phraseZh": "把螺栓拧紧"
     },
     {
       "id": "P08",
@@ -259,8 +259,8 @@
       "image": "images/the-clockwork-owl/p08.webp",
       "audioEn": "audio/the-clockwork-owl/p08-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p08-zh.mp3",
-      "phrase": "Then Mia snaps a shiny golden gear right beside the coiled spring.",
-      "phraseZh": "然后米娅把一个闪亮的金色齿轮卡进卷曲的弹簧旁边。"
+      "phrase": "a shiny golden gear",
+      "phraseZh": "闪亮的金色齿轮"
     },
     {
       "id": "P09",
@@ -294,8 +294,8 @@
       "image": "images/the-clockwork-owl/p09.webp",
       "audioEn": "audio/the-clockwork-owl/p09-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p09-zh.mp3",
-      "phrase": "Mia turns the brass dial on Milo's chest. Tick, tick, tick!",
-      "phraseZh": "米娅转动米洛胸口的黄铜表盘。滴答、滴答、滴答！"
+      "phrase": "the brass dial",
+      "phraseZh": "黄铜表盘"
     },
     {
       "id": "P10",
@@ -321,8 +321,8 @@
       "image": "images/the-clockwork-owl/p10.webp",
       "audioEn": "audio/the-clockwork-owl/p10-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p10-zh.mp3",
-      "phrase": "Pop! A bright golden spark blinks in Milo's eyes—he wakes up!",
-      "phraseZh": "啪！一道明亮的金色小火花在米洛眼里闪过——他醒啦！"
+      "phrase": "wakes up",
+      "phraseZh": "醒过来了"
     },
     {
       "id": "P11",
@@ -354,8 +354,8 @@
       "image": "images/the-clockwork-owl/p11.webp",
       "audioEn": "audio/the-clockwork-owl/p11-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p11-zh.mp3",
-      "phrase": "Whoa! The spring is too strong! Milo spins too fast across the attic!",
-      "phraseZh": "哇！弹簧太紧了！米洛在阁楼里转得太快啦！"
+      "phrase": "too fast",
+      "phraseZh": "太快了"
     },
     {
       "id": "P12",
@@ -381,8 +381,8 @@
       "image": "images/the-clockwork-owl/p12.webp",
       "audioEn": "audio/the-clockwork-owl/p12-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p12-zh.mp3",
-      "phrase": "Milo grabs a wooden broom and zooms in silly circles! Whoosh!",
-      "phraseZh": "米洛抓起一把木扫帚，滑稽地转起圈来！呼呼！"
+      "phrase": "a wooden broom",
+      "phraseZh": "一把木扫帚"
     },
     {
       "id": "P13",
@@ -420,8 +420,8 @@
       "image": "images/the-clockwork-owl/p13.webp",
       "audioEn": "audio/the-clockwork-owl/p13-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p13-zh.mp3",
-      "phrase": "Oops! His spinning broom nudges Dad's blue teacup off the shelf!",
-      "phraseZh": "哎呀！他旋转的扫帚把爸爸的蓝色茶杯从架子上碰下来了！"
+      "phrase": "off the shelf",
+      "phraseZh": "从架子上碰掉"
     },
     {
       "id": "P14",
@@ -447,8 +447,8 @@
       "image": "images/the-clockwork-owl/p14.webp",
       "audioEn": "audio/the-clockwork-owl/p14-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p14-zh.mp3",
-      "phrase": "Dad dives and catches the teacup just in time! \"Too wild, Milo!\"",
-      "phraseZh": "爸爸一个俯冲及时接住了茶杯！“太狂野啦，米洛！”"
+      "phrase": "just in time",
+      "phraseZh": "刚好及时"
     },
     {
       "id": "P15",
@@ -480,8 +480,8 @@
       "image": "images/the-clockwork-owl/p15.webp",
       "audioEn": "audio/the-clockwork-owl/p15-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p15-zh.mp3",
-      "phrase": "Clink, clank! Milo's tick turns wobbly, and one gear stops moving!",
-      "phraseZh": "哐当！米洛的滴答声变得歪歪扭扭，一个齿轮卡住不动了！"
+      "phrase": "stops moving",
+      "phraseZh": "卡住不动了"
     },
     {
       "id": "P16",
@@ -513,8 +513,8 @@
       "image": "images/the-clockwork-owl/p16.webp",
       "audioEn": "audio/the-clockwork-owl/p16-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p16-zh.mp3",
-      "phrase": "Mia peeks inside with a lamp. \"Aha! A stray bolt jammed the gear!\"",
-      "phraseZh": "米娅拿灯往里一瞧。“啊哈！一颗多余的小螺栓卡住齿轮了！”"
+      "phrase": "peeks inside",
+      "phraseZh": "往里一瞧"
     },
     {
       "id": "P17",
@@ -540,8 +540,8 @@
       "image": "images/the-clockwork-owl/p17.webp",
       "audioEn": "audio/the-clockwork-owl/p17-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p17-zh.mp3",
-      "phrase": "Mia's fingers are too big, and the wrench is too wide to reach it.",
-      "phraseZh": "米娅的手指太大，扳手也太宽，伸不进去夹出来。"
+      "phrase": "too big",
+      "phraseZh": "太大了"
     },
     {
       "id": "P18",
@@ -573,8 +573,8 @@
       "image": "images/the-clockwork-owl/p18.webp",
       "audioEn": "audio/the-clockwork-owl/p18-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p18-zh.mp3",
-      "phrase": "\"I know!\" grins Mia. She finds a red horseshoe magnet in the drawer!",
-      "phraseZh": "“我有办法！”米娅笑道。她在抽屉里找到了一块红色马蹄形磁铁！"
+      "phrase": "a red horseshoe magnet",
+      "phraseZh": "红色马蹄形磁铁"
     },
     {
       "id": "P19",
@@ -606,8 +606,8 @@
       "image": "images/the-clockwork-owl/p19.webp",
       "audioEn": "audio/the-clockwork-owl/p19-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p19-zh.mp3",
-      "phrase": "Click! The strong magnet pulls the tiny iron bolt straight out!",
-      "phraseZh": "咔哒！强力磁铁把那颗小小的铁螺栓直接吸了出来！"
+      "phrase": "straight out",
+      "phraseZh": "直接吸出来"
     },
     {
       "id": "P20",
@@ -633,8 +633,8 @@
       "image": "images/the-clockwork-owl/p20.webp",
       "audioEn": "audio/the-clockwork-owl/p20-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p20-zh.mp3",
-      "phrase": "Dad sets the dial gently—not too fast and not too slow!",
-      "phraseZh": "爸爸轻轻调好表盘——不太快，也不太慢！"
+      "phrase": "not too slow",
+      "phraseZh": "不太慢"
     },
     {
       "id": "P21",
@@ -666,8 +666,8 @@
       "image": "images/the-clockwork-owl/p21.webp",
       "audioEn": "audio/the-clockwork-owl/p21-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p21-zh.mp3",
-      "phrase": "Soft tick, gentle spark! Milo flutters smoothly with a happy hoot!",
-      "phraseZh": "轻柔的滴答声，温和的微光！米洛开心地咕咕叫着平稳拍翼！"
+      "phrase": "a happy hoot",
+      "phraseZh": "开心的咕咕叫"
     },
     {
       "id": "P22",
@@ -699,8 +699,8 @@
       "image": "images/the-clockwork-owl/p22.webp",
       "audioEn": "audio/the-clockwork-owl/p22-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p22-zh.mp3",
-      "phrase": "Finally, the clever owl sweeps dust neatly with his little broom.",
-      "phraseZh": "终于，聪明的猫头鹰拿着小扫帚利落地扫净了灰尘。"
+      "phrase": "sweeps dust neatly",
+      "phraseZh": "利落地扫灰尘"
     },
     {
       "id": "P23",
@@ -732,8 +732,8 @@
       "image": "images/the-clockwork-owl/p23.webp",
       "audioEn": "audio/the-clockwork-owl/p23-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p23-zh.mp3",
-      "phrase": "Milo even sets Dad's warm teacup safely back on the wooden shelf!",
-      "phraseZh": "米洛甚至把爸爸温暖的茶杯稳稳放回了木架上！"
+      "phrase": "warm teacup",
+      "phraseZh": "温暖的茶杯"
     },
     {
       "id": "P24",
@@ -766,8 +766,8 @@
       "image": "images/the-clockwork-owl/p24.webp",
       "audioEn": "audio/the-clockwork-owl/p24-en.mp3",
       "audioZh": "audio/the-clockwork-owl/p24-zh.mp3",
-      "phrase": "Tick, tick! Mia, Dad, and Milo are the best inventors in the attic!",
-      "phraseZh": "滴答、滴答！米娅、爸爸和米洛是阁楼里最棒的发明家！"
+      "phrase": "the best inventors",
+      "phraseZh": "最棒的发明家"
     }
   ],
   "summarySkipWords": []

@@ -26,7 +26,7 @@
       "image": "images/spot-the-cub/p01.webp",
       "audioEn": "audio/spot-the-cub/p01-en.mp3",
       "phrase": "in the green woods",
-      "phraseZh": "在绿绿的树林里",
+      "phraseZh": "在绿树林里",
       "audioZh": "audio/spot-the-cub/p01-zh.mp3"
     },
     {
@@ -44,8 +44,8 @@
       "learnItems": [],
       "image": "images/spot-the-cub/p02.webp",
       "audioEn": "audio/spot-the-cub/p02-en.mp3",
-      "phrase": "Help! Help!",
-      "phraseZh": "救命！救命！",
+      "phrase": "from the water",
+      "phraseZh": "从水边传来",
       "audioZh": "audio/spot-the-cub/p02-zh.mp3"
     },
     {
@@ -78,7 +78,7 @@
       "image": "images/spot-the-cub/p03.webp",
       "audioEn": "audio/spot-the-cub/p03-en.mp3",
       "phrase": "on a log",
-      "phraseZh": "在一根木头上",
+      "phraseZh": "在圆木上",
       "audioZh": "audio/spot-the-cub/p03-zh.mp3"
     },
     {
@@ -104,8 +104,8 @@
       ],
       "image": "images/spot-the-cub/p04.webp",
       "audioEn": "audio/spot-the-cub/p04-en.mp3",
-      "phrase": "The cub is wet.",
-      "phraseZh": "小豹湿透了。",
+      "phrase": "is wet",
+      "phraseZh": "湿透了",
       "audioZh": "audio/spot-the-cub/p04-zh.mp3"
     },
     {
@@ -183,8 +183,8 @@
       ],
       "image": "images/spot-the-cub/p07.webp",
       "audioEn": "audio/spot-the-cub/p07-en.mp3",
-      "phrase": "soft spots",
-      "phraseZh": "软软的斑点",
+      "phrase": "wants a nap",
+      "phraseZh": "想打个盹",
       "audioZh": "audio/spot-the-cub/p07-zh.mp3"
     },
     {
@@ -211,7 +211,7 @@
       "image": "images/spot-the-cub/p08.webp",
       "audioEn": "audio/spot-the-cub/p08-en.mp3",
       "phrase": "Where is your mom?",
-      "phraseZh": "你的妈妈在哪里？",
+      "phraseZh": "你的妈妈在哪儿？",
       "audioZh": "audio/spot-the-cub/p08-zh.mp3"
     },
     {
@@ -256,8 +256,8 @@
       ],
       "image": "images/spot-the-cub/p10.webp",
       "audioEn": "audio/spot-the-cub/p10-en.mp3",
-      "phrase": "a little red bug",
-      "phraseZh": "一只小红虫",
+      "phrase": "peeks out",
+      "phraseZh": "探出头来",
       "audioZh": "audio/spot-the-cub/p10-zh.mp3"
     },
     {
@@ -276,7 +276,7 @@
       "image": "images/spot-the-cub/p11.webp",
       "audioEn": "audio/spot-the-cub/p11-en.mp3",
       "phrase": "run after her",
-      "phraseZh": "跟着她跑",
+      "phraseZh": "追着她跑",
       "audioZh": "audio/spot-the-cub/p11-zh.mp3"
     },
     {
@@ -309,7 +309,7 @@
       "image": "images/spot-the-cub/p12.webp",
       "audioEn": "audio/spot-the-cub/p12-en.mp3",
       "phrase": "a mug with dots",
-      "phraseZh": "一个有圆点的杯子",
+      "phraseZh": "带圆点的杯子",
       "audioZh": "audio/spot-the-cub/p12-zh.mp3"
     },
     {
@@ -327,8 +327,8 @@
       "learnItems": [],
       "image": "images/spot-the-cub/p13.webp",
       "audioEn": "audio/spot-the-cub/p13-en.mp3",
-      "phrase": "I will find her!",
-      "phraseZh": "我一定会找到她！",
+      "phrase": "flies on",
+      "phraseZh": "继续往前飞",
       "audioZh": "audio/spot-the-cub/p13-zh.mp3"
     },
     {
@@ -415,7 +415,7 @@
       "image": "images/spot-the-cub/p16.webp",
       "audioEn": "audio/spot-the-cub/p16-en.mp3",
       "phrase": "by a fence",
-      "phraseZh": "在篱笆旁边",
+      "phraseZh": "在篱笆旁",
       "audioZh": "audio/spot-the-cub/p16-zh.mp3"
     },
     {
@@ -452,8 +452,8 @@
       "learnItems": [],
       "image": "images/spot-the-cub/p18.webp",
       "audioEn": "audio/spot-the-cub/p18-en.mp3",
-      "phrase": "I want Mom!",
-      "phraseZh": "我要妈妈！",
+      "phrase": "sits down",
+      "phraseZh": "坐下来",
       "audioZh": "audio/spot-the-cub/p18-zh.mp3"
     },
     {
@@ -471,8 +471,8 @@
       "learnItems": [],
       "image": "images/spot-the-cub/p19.webp",
       "audioEn": "audio/spot-the-cub/p19-en.mp3",
-      "phrase": "I can not see far.",
-      "phraseZh": "我看不远。",
+      "phrase": "can not see far",
+      "phraseZh": "看不远",
       "audioZh": "audio/spot-the-cub/p19-zh.mp3"
     },
     {
@@ -490,8 +490,8 @@
       "learnItems": [],
       "image": "images/spot-the-cub/p20.webp",
       "audioEn": "audio/spot-the-cub/p20-en.mp3",
-      "phrase": "up, up, up",
-      "phraseZh": "飞呀飞，越飞越高",
+      "phrase": "fly up",
+      "phraseZh": "飞上去",
       "audioZh": "audio/spot-the-cub/p20-zh.mp3"
     },
     {
@@ -509,8 +509,8 @@
       "learnItems": [],
       "image": "images/spot-the-cub/p21.webp",
       "audioEn": "audio/spot-the-cub/p21-en.mp3",
-      "phrase": "Yes! It is Mom!",
-      "phraseZh": "是的！是妈妈！",
+      "phrase": "It is Mom!",
+      "phraseZh": "是妈妈！",
       "audioZh": "audio/spot-the-cub/p21-zh.mp3"
     },
     {
@@ -542,8 +542,8 @@
       ],
       "image": "images/spot-the-cub/p22.webp",
       "audioEn": "audio/spot-the-cub/p22-en.mp3",
-      "phrase": "Mom and cub hug.",
-      "phraseZh": "妈妈和小豹抱在一起。",
+      "phrase": "are glad",
+      "phraseZh": "好开心",
       "audioZh": "audio/spot-the-cub/p22-zh.mp3"
     },
     {

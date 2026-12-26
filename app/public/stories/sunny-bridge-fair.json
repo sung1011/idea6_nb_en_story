@@ -46,8 +46,8 @@
       "image": "images/sunny-bridge-fair/p01.webp",
       "audioEn": "audio/sunny-bridge-fair/p01-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p01-zh.mp3",
-      "phrase": "Mia checks her watch. \"It is sunny today! Look at the blue sky!\"",
-      "phraseZh": "米娅看看手表。“今天好晴朗！快看蓝蓝的天空！”"
+      "phrase": "the blue sky",
+      "phraseZh": "蓝蓝的天空"
     },
     {
       "id": "P02",
@@ -85,8 +85,8 @@
       "image": "images/sunny-bridge-fair/p02.webp",
       "audioEn": "audio/sunny-bridge-fair/p02-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p02-zh.mp3",
-      "phrase": "Ben walks to the wooden bridge. \"It is sunny, but a bit cold today!\"",
-      "phraseZh": "本走向小木桥。“今天很晴朗，但有点冷呢！”"
+      "phrase": "the wooden bridge",
+      "phraseZh": "小木桥"
     },
     {
       "id": "P03",
@@ -124,8 +124,8 @@
       "image": "images/sunny-bridge-fair/p03.webp",
       "audioEn": "audio/sunny-bridge-fair/p03-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p03-zh.mp3",
-      "phrase": "They set red apples and sweet candy on a fair table.",
-      "phraseZh": "他们把红苹果和甜甜的糖果摆在园游会桌子上。"
+      "phrase": "red apples",
+      "phraseZh": "红苹果"
     },
     {
       "id": "P04",
@@ -163,8 +163,8 @@
       "image": "images/sunny-bridge-fair/p04.webp",
       "audioEn": "audio/sunny-bridge-fair/p04-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p04-zh.mp3",
-      "phrase": "Every child who finishes the big puzzle wins a gold badge!",
-      "phraseZh": "每个拼完大拼图的小朋友都能赢得一枚金色徽章！"
+      "phrase": "a gold badge",
+      "phraseZh": "一枚金色徽章"
     },
     {
       "id": "P05",
@@ -190,8 +190,8 @@
       "image": "images/sunny-bridge-fair/p05.webp",
       "audioEn": "audio/sunny-bridge-fair/p05-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p05-zh.mp3",
-      "phrase": "Buzz! Little Bug can fly! She lands right on Mia's shoulder.",
-      "phraseZh": "嗡！小瓢虫 Bug 会飞！她稳稳落在米娅肩膀上。"
+      "phrase": "can fly",
+      "phraseZh": "会飞"
     },
     {
       "id": "P06",
@@ -223,8 +223,8 @@
       "image": "images/sunny-bridge-fair/p06.webp",
       "audioEn": "audio/sunny-bridge-fair/p06-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p06-zh.mp3",
-      "phrase": "Ben blows a huge shiny bubble over the table. Pop, pop!",
-      "phraseZh": "本在桌子上方吹出一个亮晶晶的大泡泡。啪，啪！"
+      "phrase": "a huge shiny bubble",
+      "phraseZh": "亮晶晶的大泡泡"
     },
     {
       "id": "P07",
@@ -250,8 +250,8 @@
       "image": "images/sunny-bridge-fair/p07.webp",
       "audioEn": "audio/sunny-bridge-fair/p07-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p07-zh.mp3",
-      "phrase": "Mia smiles. \"Would you like an apple, Ben?\" \"Yes, please!\"",
-      "phraseZh": "米娅笑着问：“本，你想要一个苹果吗？”“好的，谢谢！”"
+      "phrase": "Yes, please!",
+      "phraseZh": "好的，谢谢！"
     },
     {
       "id": "P08",
@@ -277,8 +277,8 @@
       "image": "images/sunny-bridge-fair/p08.webp",
       "audioEn": "audio/sunny-bridge-fair/p08-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p08-zh.mp3",
-      "phrase": "Ben asks Bug, \"Would you like some candy?\" Bug nods yes!",
-      "phraseZh": "本问小瓢虫：“你想要一点糖果吗？”Bug 点点头！"
+      "phrase": "some candy",
+      "phraseZh": "一点糖果"
     },
     {
       "id": "P09",
@@ -310,8 +310,8 @@
       "image": "images/sunny-bridge-fair/p09.webp",
       "audioEn": "audio/sunny-bridge-fair/p09-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p09-zh.mp3",
-      "phrase": "Bug eats a tiny bit of candy. She is very happy!",
-      "phraseZh": "Bug 吃了一小口糖果。她非常开心！"
+      "phrase": "very happy",
+      "phraseZh": "非常开心"
     },
     {
       "id": "P10",
@@ -343,8 +343,8 @@
       "image": "images/sunny-bridge-fair/p10.webp",
       "audioEn": "audio/sunny-bridge-fair/p10-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p10-zh.mp3",
-      "phrase": "Now they work on the star puzzle on the fair table.",
-      "phraseZh": "现在他们在园游会桌子上专心拼星形拼图。"
+      "phrase": "the star puzzle",
+      "phraseZh": "星形拼图"
     },
     {
       "id": "P11",
@@ -376,8 +376,8 @@
       "image": "images/sunny-bridge-fair/p11.webp",
       "audioEn": "audio/sunny-bridge-fair/p11-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p11-zh.mp3",
-      "phrase": "Whoosh! A cold wind sweeps right over the bridge!",
-      "phraseZh": "呼——！一阵冷风呼地吹过小桥！"
+      "phrase": "a cold wind",
+      "phraseZh": "一阵冷风"
     },
     {
       "id": "P12",
@@ -415,8 +415,8 @@
       "image": "images/sunny-bridge-fair/p12.webp",
       "audioEn": "audio/sunny-bridge-fair/p12-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p12-zh.mp3",
-      "phrase": "Oh no! A big bubble lifts the last gold piece into the sky!",
-      "phraseZh": "糟了！一个大泡泡把最后一块金色拼图卷上了天空！"
+      "phrase": "into the sky",
+      "phraseZh": "飞上天空"
     },
     {
       "id": "P13",
@@ -448,8 +448,8 @@
       "image": "images/sunny-bridge-fair/p13.webp",
       "audioEn": "audio/sunny-bridge-fair/p13-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p13-zh.mp3",
-      "phrase": "\"We need that piece for the puzzle! Could we still win a badge?\"",
-      "phraseZh": "“拼图就差那一块！我们还能赢得徽章吗？”"
+      "phrase": "win a badge",
+      "phraseZh": "赢得徽章"
     },
     {
       "id": "P14",
@@ -475,8 +475,8 @@
       "image": "images/sunny-bridge-fair/p14.webp",
       "audioEn": "audio/sunny-bridge-fair/p14-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p14-zh.mp3",
-      "phrase": "Mia looks at her watch. \"We only have five minutes left!\"",
-      "phraseZh": "米娅看了一眼手表。“我们只剩下五分钟了！”"
+      "phrase": "five minutes left",
+      "phraseZh": "只剩五分钟"
     },
     {
       "id": "P15",
@@ -508,8 +508,8 @@
       "image": "images/sunny-bridge-fair/p15.webp",
       "audioEn": "audio/sunny-bridge-fair/p15-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p15-zh.mp3",
-      "phrase": "Mia and Ben jump to catch the bubble, but it is too high!",
-      "phraseZh": "米娅和本跳起来想接住泡泡，可是它飘得太高了！"
+      "phrase": "too high",
+      "phraseZh": "太高了"
     },
     {
       "id": "P16",
@@ -541,8 +541,8 @@
       "image": "images/sunny-bridge-fair/p16.webp",
       "audioEn": "audio/sunny-bridge-fair/p16-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p16-zh.mp3",
-      "phrase": "\"I can fly!\" says Bug. She zooms up above the bridge!",
-      "phraseZh": "“我会飞！”Bug 说。她嗖地飞到了小桥上方！"
+      "phrase": "above the bridge",
+      "phraseZh": "在小桥上方"
     },
     {
       "id": "P17",
@@ -574,8 +574,8 @@
       "image": "images/sunny-bridge-fair/p17.webp",
       "audioEn": "audio/sunny-bridge-fair/p17-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p17-zh.mp3",
-      "phrase": "Bug zooms high into the sunny sky. She does not fear any wind!",
-      "phraseZh": "Bug 高高飞进晴朗的天空。她一点儿也不怕任何大风！"
+      "phrase": "the sunny sky",
+      "phraseZh": "晴朗的天空"
     },
     {
       "id": "P18",
@@ -613,8 +613,8 @@
       "image": "images/sunny-bridge-fair/p18.webp",
       "audioEn": "audio/sunny-bridge-fair/p18-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p18-zh.mp3",
-      "phrase": "Tap! Bug pops the bubble! Down drops the gold puzzle piece!",
-      "phraseZh": "轻点一下！Bug 戳破泡泡！金色拼图块往下落啦！"
+      "phrase": "pops the bubble",
+      "phraseZh": "戳破泡泡"
     },
     {
       "id": "P19",
@@ -646,8 +646,8 @@
       "image": "images/sunny-bridge-fair/p19.webp",
       "audioEn": "audio/sunny-bridge-fair/p19-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p19-zh.mp3",
-      "phrase": "\"Catch it, Ben!\" yells Mia. Ben runs onto the bridge fast!",
-      "phraseZh": "“接住它，本！”米娅大喊。本飞快跑上小桥！"
+      "phrase": "onto the bridge",
+      "phraseZh": "跑上小桥"
     },
     {
       "id": "P20",
@@ -679,8 +679,8 @@
       "image": "images/sunny-bridge-fair/p20.webp",
       "audioEn": "audio/sunny-bridge-fair/p20-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p20-zh.mp3",
-      "phrase": "Ben dives and makes a great catch! The gold piece is safe!",
-      "phraseZh": "本飞身一扑稳稳接住！金色拼图块安全啦！"
+      "phrase": "a great catch",
+      "phraseZh": "稳稳接住"
     },
     {
       "id": "P21",
@@ -718,8 +718,8 @@
       "image": "images/sunny-bridge-fair/p21.webp",
       "audioEn": "audio/sunny-bridge-fair/p21-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p21-zh.mp3",
-      "phrase": "Snap! The puzzle is done on the table. Mia's watch chimes!",
-      "phraseZh": "咔嗒！桌子上的拼图拼好啦。米娅的手表正好响了！"
+      "phrase": "is done",
+      "phraseZh": "拼好啦"
     },
     {
       "id": "P22",
@@ -763,8 +763,8 @@
       "image": "images/sunny-bridge-fair/p22.webp",
       "audioEn": "audio/sunny-bridge-fair/p22-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p22-zh.mp3",
-      "phrase": "It is warm, not cold now! They are happy with gold badges!",
-      "phraseZh": "现在暖洋洋的，不冷啦！大家戴上金色徽章真开心！"
+      "phrase": "gold badges",
+      "phraseZh": "金色徽章"
     },
     {
       "id": "P23",
@@ -796,8 +796,8 @@
       "image": "images/sunny-bridge-fair/p23.webp",
       "audioEn": "audio/sunny-bridge-fair/p23-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p23-zh.mp3",
-      "phrase": "\"Would you like an apple and candy, Bug?\" \"Yes, please!\"",
-      "phraseZh": "“Bug，你想要苹果和糖果吗？”“好的，谢谢！”"
+      "phrase": "an apple and candy",
+      "phraseZh": "苹果和糖果"
     },
     {
       "id": "P24",
@@ -847,8 +847,8 @@
       "image": "images/sunny-bridge-fair/p24.webp",
       "audioEn": "audio/sunny-bridge-fair/p24-en.mp3",
       "audioZh": "audio/sunny-bridge-fair/p24-zh.mp3",
-      "phrase": "Bubbles fly in the sky over the bridge. All three are happy!",
-      "phraseZh": "泡泡在小桥上方的天空里飞舞。三个好朋友都好开心！"
+      "phrase": "over the bridge",
+      "phraseZh": "在小桥上方"
     }
   ],
   "summarySkipWords": []

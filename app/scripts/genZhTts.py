@@ -103,11 +103,35 @@ def collect_clips() -> list[tuple[str, str]]:
     return clips
 
 
+def collect_interaction_zh_hashes() -> set[str]:
+    keep: set[str] = set()
+    inter_dir = STORIES_DIR / "interactions"
+    if not inter_dir.exists():
+        return keep
+
+    def walk(obj: object) -> None:
+        if isinstance(obj, str):
+            text = plain_speak_text(obj)
+            if text and re.search(r"[\u4e00-\u9fff]", text):
+                keep.add(zh_clip_hash(text))
+        elif isinstance(obj, list):
+            for item in obj:
+                walk(item)
+        elif isinstance(obj, dict):
+            for val in obj.values():
+                walk(val)
+
+    for path in sorted(inter_dir.glob("*.json")):
+        walk(json.loads(path.read_text(encoding="utf-8")))
+    return keep
+
+
 async def main() -> int:
     force = "--force" in sys.argv[1:]
+    prune = "--prune" in sys.argv[1:]
     ffmpeg = shutil.which("ffmpeg")
     clips = collect_clips()
-    print(f"Chinese neural TTS ({ZH_VOICE} {ZH_RATE}): {len(clips)} total clips, force={force}", flush=True)
+    print(f"Chinese neural TTS ({ZH_VOICE} {ZH_RATE}): {len(clips)} total clips, force={force}, prune={prune}", flush=True)
 
     sem = asyncio.Semaphore(10)
     made = 0
@@ -145,9 +169,22 @@ async def main() -> int:
                 print(f"progress {done}/{len(clips)} made={made} skipped={skipped} failed={len(failed)}", flush=True)
 
     await asyncio.gather(*(synth_one(rel, text) for rel, text in clips))
+    pruned = 0
+    if prune and not failed:
+        keep_zh = {
+            Path(rel).stem
+            for rel, _ in clips
+            if rel.startswith("audio/zh-clips/")
+        } | collect_interaction_zh_hashes()
+        zh_clips_dir = PUBLIC_DIR / "audio" / "zh-clips"
+        if zh_clips_dir.exists():
+            for mp3 in zh_clips_dir.glob("*.mp3"):
+                if mp3.stem not in keep_zh:
+                    mp3.unlink()
+                    pruned += 1
     total_bytes = sum((PUBLIC_DIR / rel).stat().st_size for rel, _ in clips if (PUBLIC_DIR / rel).exists())
     print(
-        f"DONE: {len(clips)} clips, {made} new, {skipped} skipped, {len(failed)} failed, {total_bytes / (1024 * 1024):.2f} MB",
+        f"DONE: {len(clips)} clips, {made} new, {skipped} skipped, {pruned} pruned, {len(failed)} failed, {total_bytes / (1024 * 1024):.2f} MB",
         flush=True,
     )
     if failed:

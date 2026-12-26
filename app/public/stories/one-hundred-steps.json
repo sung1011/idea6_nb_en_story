@@ -34,8 +34,8 @@
       "image": "images/one-hundred-steps/p01.webp",
       "audioEn": "audio/one-hundred-steps/p01-en.mp3",
       "audioZh": "audio/one-hundred-steps/p01-zh.mp3",
-      "phrase": "Mia and Mom go up the hill",
-      "phraseZh": "米娅和妈妈出发爬山啦"
+      "phrase": "go up the hill",
+      "phraseZh": "爬上小山"
     },
     {
       "id": "P02",
@@ -63,8 +63,8 @@
       "image": "images/one-hundred-steps/p02.webp",
       "audioEn": "audio/one-hundred-steps/p02-en.mp3",
       "audioZh": "audio/one-hundred-steps/p02-zh.mp3",
-      "phrase": "A hut is on top",
-      "phraseZh": "山顶有座小屋"
+      "phrase": "one hundred steps",
+      "phraseZh": "一百级台阶"
     },
     {
       "id": "P03",
@@ -83,7 +83,7 @@
       "audioEn": "audio/one-hundred-steps/p03-en.mp3",
       "audioZh": "audio/one-hundred-steps/p03-zh.mp3",
       "phrase": "I can count!",
-      "phraseZh": "我会数！"
+      "phraseZh": "我会数数！"
     },
     {
       "id": "P04",
@@ -157,8 +157,8 @@
       "image": "images/one-hundred-steps/p06.webp",
       "audioEn": "audio/one-hundred-steps/p06-en.mp3",
       "audioZh": "audio/one-hundred-steps/p06-zh.mp3",
-      "phrase": "The ants go by.",
-      "phraseZh": "蚂蚁们走过去了。"
+      "phrase": "sits and waits",
+      "phraseZh": "坐下来等"
     },
     {
       "id": "P07",
@@ -186,8 +186,8 @@
       "image": "images/one-hundred-steps/p07.webp",
       "audioEn": "audio/one-hundred-steps/p07-en.mp3",
       "audioZh": "audio/one-hundred-steps/p07-zh.mp3",
-      "phrase": "Mia is at the deck.",
-      "phraseZh": "米娅到了木平台。"
+      "phrase": "Count to fifty!",
+      "phraseZh": "数到五十！"
     },
     {
       "id": "P08",
@@ -205,8 +205,8 @@
       "image": "images/one-hundred-steps/p08.webp",
       "audioEn": "audio/one-hundred-steps/p08-en.mp3",
       "audioZh": "audio/one-hundred-steps/p08-zh.mp3",
-      "phrase": "Mia rests on Mom's lap",
-      "phraseZh": "米娅靠着妈妈歇一会儿"
+      "phrase": "rests on Mom's lap",
+      "phraseZh": "靠在妈妈腿上歇息"
     },
     {
       "id": "P09",
@@ -245,7 +245,7 @@
       "image": "images/one-hundred-steps/p10.webp",
       "audioEn": "audio/one-hundred-steps/p10-en.mp3",
       "audioZh": "audio/one-hundred-steps/p10-zh.mp3",
-      "phrase": "A red tail",
+      "phrase": "a red tail",
       "phraseZh": "一条红尾巴"
     },
     {
@@ -307,8 +307,8 @@
       "image": "images/one-hundred-steps/p12.webp",
       "audioEn": "audio/one-hundred-steps/p12-en.mp3",
       "audioZh": "audio/one-hundred-steps/p12-zh.mp3",
-      "phrase": "Wind blows the fur by the well. A bug peeks out!",
-      "phraseZh": "风把红毛吹到了水井旁。一只小瓢虫探出头！"
+      "phrase": "by the well",
+      "phraseZh": "在水井旁"
     },
     {
       "id": "P13",
@@ -334,8 +334,8 @@
       "image": "images/one-hundred-steps/p13.webp",
       "audioEn": "audio/one-hundred-steps/p13-en.mp3",
       "audioZh": "audio/one-hundred-steps/p13-zh.mp3",
-      "phrase": "Mia holds up the fur. The bug nods up the hill.",
-      "phraseZh": "米娅举起红毛问它。小瓢虫朝山上点点头。"
+      "phrase": "holds up the fur",
+      "phraseZh": "举起那撮毛"
     },
     {
       "id": "P14",
@@ -362,8 +362,8 @@
       "image": "images/one-hundred-steps/p14.webp",
       "audioEn": "audio/one-hundred-steps/p14-en.mp3",
       "audioZh": "audio/one-hundred-steps/p14-zh.mp3",
-      "phrase": "A fox!",
-      "phraseZh": "一只狐狸！"
+      "phrase": "at the big rock",
+      "phraseZh": "在大石头那儿"
     },
     {
       "id": "P15",
@@ -401,8 +401,8 @@
       "image": "images/one-hundred-steps/p15.webp",
       "audioEn": "audio/one-hundred-steps/p15-en.mp3",
       "audioZh": "audio/one-hundred-steps/p15-zh.mp3",
-      "phrase": "The fox winks.",
-      "phraseZh": "狐狸眨眨眼"
+      "phrase": "runs off",
+      "phraseZh": "跑开了"
     },
     {
       "id": "P16",
@@ -422,8 +422,8 @@
       "image": "images/one-hundred-steps/p16.webp",
       "audioEn": "audio/one-hundred-steps/p16-en.mp3",
       "audioZh": "audio/one-hundred-steps/p16-zh.mp3",
-      "phrase": "Mia can not see.",
-      "phraseZh": "米娅看不见路。"
+      "phrase": "can not see",
+      "phraseZh": "看不见"
     },
     {
       "id": "P17",
@@ -441,8 +441,8 @@
       "image": "images/one-hundred-steps/p17.webp",
       "audioEn": "audio/one-hundred-steps/p17-en.mp3",
       "audioZh": "audio/one-hundred-steps/p17-zh.mp3",
-      "phrase": "My legs hurt.",
-      "phraseZh": "我腿好疼"
+      "phrase": "My legs hurt",
+      "phraseZh": "我的腿疼"
     },
     {
       "id": "P18",
@@ -470,8 +470,8 @@
       "image": "images/one-hundred-steps/p18.webp",
       "audioEn": "audio/one-hundred-steps/p18-en.mp3",
       "audioZh": "audio/one-hundred-steps/p18-zh.mp3",
-      "phrase": "Wag, wag!",
-      "phraseZh": "摇呀摇！"
+      "phrase": "a white tip",
+      "phraseZh": "一截白尾巴尖"
     },
     {
       "id": "P19",
@@ -491,8 +491,8 @@
       "image": "images/one-hundred-steps/p19.webp",
       "audioEn": "audio/one-hundred-steps/p19-en.mp3",
       "audioZh": "audio/one-hundred-steps/p19-zh.mp3",
-      "phrase": "Count to ninety!",
-      "phraseZh": "数到九十！"
+      "phrase": "gets up",
+      "phraseZh": "站起来"
     },
     {
       "id": "P20",
@@ -512,8 +512,8 @@
       "image": "images/one-hundred-steps/p20.webp",
       "audioEn": "audio/one-hundred-steps/p20-en.mp3",
       "audioZh": "audio/one-hundred-steps/p20-zh.mp3",
-      "phrase": "one hundred! The top!",
-      "phraseZh": "一百！到山顶啦！"
+      "phrase": "The top!",
+      "phraseZh": "到山顶啦！"
     },
     {
       "id": "P21",
@@ -539,8 +539,8 @@
       "image": "images/one-hundred-steps/p21.webp",
       "audioEn": "audio/one-hundred-steps/p21-en.mp3",
       "audioZh": "audio/one-hundred-steps/p21-zh.mp3",
-      "phrase": "Who lives in the hut?",
-      "phraseZh": "谁住在小屋里？"
+      "phrase": "in the hut",
+      "phraseZh": "在小屋里"
     },
     {
       "id": "P22",
@@ -573,8 +573,8 @@
       "image": "images/one-hundred-steps/p22.webp",
       "audioEn": "audio/one-hundred-steps/p22-en.mp3",
       "audioZh": "audio/one-hundred-steps/p22-zh.mp3",
-      "phrase": "Nan is at the desk.",
-      "phraseZh": "奶奶坐在书桌前。"
+      "phrase": "at the desk",
+      "phraseZh": "在书桌前"
     },
     {
       "id": "P23",
@@ -600,8 +600,8 @@
       "image": "images/one-hundred-steps/p23.webp",
       "audioEn": "audio/one-hundred-steps/p23-en.mp3",
       "audioZh": "audio/one-hundred-steps/p23-zh.mp3",
-      "phrase": "Hot noodles in a wok!",
-      "phraseZh": "炒锅里有热面条！"
+      "phrase": "hot noodles",
+      "phraseZh": "热腾腾的面条"
     },
     {
       "id": "P24",
@@ -633,8 +633,8 @@
       "image": "images/one-hundred-steps/p24.webp",
       "audioEn": "audio/one-hundred-steps/p24-en.mp3",
       "audioZh": "audio/one-hundred-steps/p24-zh.mp3",
-      "phrase": "Our tent is up.",
-      "phraseZh": "我们的帐篷搭好了。"
+      "phrase": "winks at Mia",
+      "phraseZh": "朝米娅眨眨眼"
     }
   ],
   "summarySkipWords": [

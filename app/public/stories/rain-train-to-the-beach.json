@@ -40,8 +40,8 @@
       "image": "images/rain-train-to-the-beach/p01.webp",
       "audioEn": "audio/rain-train-to-the-beach/p01-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p01-zh.mp3",
-      "phrase": "Pitter-patter! Soft rain falls on this gray day, yet Mia smiles!",
-      "phraseZh": "嘀嗒嘀嗒！灰蒙蒙的这一天下着绵绵细雨，可米娅笑得好开心！"
+      "phrase": "soft rain falls",
+      "phraseZh": "绵绵细雨落下"
     },
     {
       "id": "P02",
@@ -73,8 +73,8 @@
       "image": "images/rain-train-to-the-beach/p02.webp",
       "audioEn": "audio/rain-train-to-the-beach/p02-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p02-zh.mp3",
-      "phrase": "\"We go to the beach by train today!\" says Mom with a grin.",
-      "phraseZh": "“我们今天坐火车去海滩玩！”妈妈笑着说。"
+      "phrase": "by train",
+      "phraseZh": "坐火车"
     },
     {
       "id": "P03",
@@ -106,8 +106,8 @@
       "image": "images/rain-train-to-the-beach/p03.webp",
       "audioEn": "audio/rain-train-to-the-beach/p03-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p03-zh.mp3",
-      "phrase": "\"Why do we wear a warm coat?\" asks Ben. \"Because of the rain!\"",
-      "phraseZh": "“我们为什么要穿暖外套呀？”本问。“因为下雨了呀！”"
+      "phrase": "a warm coat",
+      "phraseZh": "暖和的外套"
     },
     {
       "id": "P04",
@@ -139,8 +139,8 @@
       "image": "images/rain-train-to-the-beach/p04.webp",
       "audioEn": "audio/rain-train-to-the-beach/p04-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p04-zh.mp3",
-      "phrase": "Mom zips her coat and packs sweet pink peaches in a bag.",
-      "phraseZh": "妈妈拉好外套拉链，往野餐袋里装满甜甜的粉水蜜桃。"
+      "phrase": "sweet pink peaches",
+      "phraseZh": "甜甜的粉水蜜桃"
     },
     {
       "id": "P05",
@@ -166,8 +166,8 @@
       "image": "images/rain-train-to-the-beach/p05.webp",
       "audioEn": "audio/rain-train-to-the-beach/p05-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p05-zh.mp3",
-      "phrase": "Choo-choo! Mia, Ben, and Mom step on the red train with happy people.",
-      "phraseZh": "呜呜！米娅、本和妈妈跟开心的乘客们一起登上红火车。"
+      "phrase": "the red train",
+      "phraseZh": "红色的火车"
     },
     {
       "id": "P06",
@@ -199,8 +199,8 @@
       "image": "images/rain-train-to-the-beach/p06.webp",
       "audioEn": "audio/rain-train-to-the-beach/p06-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p06-zh.mp3",
-      "phrase": "The train rolls past green hills and tall wet trees by the sea.",
-      "phraseZh": "小火车沿着海边驶过绿山坡和高高湿润的大树。"
+      "phrase": "green hills",
+      "phraseZh": "绿油油的山坡"
     },
     {
       "id": "P07",
@@ -232,8 +232,8 @@
       "image": "images/rain-train-to-the-beach/p07.webp",
       "audioEn": "audio/rain-train-to-the-beach/p07-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p07-zh.mp3",
-      "phrase": "Out the window, white sheep eat grass and wag each fluffy tail!",
-      "phraseZh": "窗外，白绵羊正吃着青草，摇着毛茸茸的小尾巴！"
+      "phrase": "out the window",
+      "phraseZh": "窗外"
     },
     {
       "id": "P08",
@@ -265,8 +265,8 @@
       "image": "images/rain-train-to-the-beach/p08.webp",
       "audioEn": "audio/rain-train-to-the-beach/p08-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p08-zh.mp3",
-      "phrase": "\"Why are those sheep so bright?\" \"Because they look white like snow!\"",
-      "phraseZh": "“那些绵羊为什么那么亮白？”“因为它们像雪一样白呀！”"
+      "phrase": "white like snow",
+      "phraseZh": "像雪一样白"
     },
     {
       "id": "P09",
@@ -298,8 +298,8 @@
       "image": "images/rain-train-to-the-beach/p09.webp",
       "audioEn": "audio/rain-train-to-the-beach/p09-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p09-zh.mp3",
-      "phrase": "At a tiny stop, Mia spots a snail resting under one wide leaf.",
-      "phraseZh": "在一个小站台，米娅发现一只蜗牛正躲在宽宽的树叶下歇息。"
+      "phrase": "one wide leaf",
+      "phraseZh": "一片宽树叶"
     },
     {
       "id": "P10",
@@ -337,8 +337,8 @@
       "image": "images/rain-train-to-the-beach/p10.webp",
       "audioEn": "audio/rain-train-to-the-beach/p10-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p10-zh.mp3",
-      "phrase": "A fuzzy yellow bee hides under a tree leaf right next to it!",
-      "phraseZh": "一只毛茸茸的黄蜜蜂也躲在旁边大树的树叶底下！"
+      "phrase": "a fuzzy yellow bee",
+      "phraseZh": "毛茸茸的小黄蜂"
     },
     {
       "id": "P11",
@@ -376,8 +376,8 @@
       "image": "images/rain-train-to-the-beach/p11.webp",
       "audioEn": "audio/rain-train-to-the-beach/p11-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p11-zh.mp3",
-      "phrase": "\"Why do the snail and bee hide?\" \"Because rain makes them wet!\"",
-      "phraseZh": "“蜗牛和蜜蜂为什么躲起来？”“因为雨水会把它们淋湿呀！”"
+      "phrase": "makes them wet",
+      "phraseZh": "把它们淋湿"
     },
     {
       "id": "P12",
@@ -409,8 +409,8 @@
       "image": "images/rain-train-to-the-beach/p12.webp",
       "audioEn": "audio/rain-train-to-the-beach/p12-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p12-zh.mp3",
-      "phrase": "Ding! They reach the bay near the beach, but hard rain pours down!",
-      "phraseZh": "叮！他们到了靠近海滩的海湾，可大雨哗哗下起来了！"
+      "phrase": "hard rain pours",
+      "phraseZh": "大雨哗哗下"
     },
     {
       "id": "P13",
@@ -442,8 +442,8 @@
       "image": "images/rain-train-to-the-beach/p13.webp",
       "audioEn": "audio/rain-train-to-the-beach/p13-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p13-zh.mp3",
-      "phrase": "Wet twigs block the path to the boat. People cannot play yet.",
-      "phraseZh": "湿树枝挡住了去小船的路。大家还不能去玩呢。"
+      "phrase": "block the path",
+      "phraseZh": "挡住了路"
     },
     {
       "id": "P14",
@@ -481,8 +481,8 @@
       "image": "images/rain-train-to-the-beach/p14.webp",
       "audioEn": "audio/rain-train-to-the-beach/p14-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p14-zh.mp3",
-      "phrase": "A wet bee sits on a sweet peach under a tree, cold and tired.",
-      "phraseZh": "一只淋湿的小蜜蜂停在树下的甜桃子上，又冷又累。"
+      "phrase": "cold and tired",
+      "phraseZh": "又冷又累"
     },
     {
       "id": "P15",
@@ -520,8 +520,8 @@
       "image": "images/rain-train-to-the-beach/p15.webp",
       "audioEn": "audio/rain-train-to-the-beach/p15-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p15-zh.mp3",
-      "phrase": "\"Why did we come on a rain day?\" asks Ben. \"I want to play!\"",
-      "phraseZh": "“我们为什么挑下雨天来呀？”本问。“我想去玩呢！”"
+      "phrase": "a rain day",
+      "phraseZh": "下雨天"
     },
     {
       "id": "P16",
@@ -547,8 +547,8 @@
       "image": "images/rain-train-to-the-beach/p16.webp",
       "audioEn": "audio/rain-train-to-the-beach/p16-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p16-zh.mp3",
-      "phrase": "\"I know a trick!\" says Mom. \"Because after rain, sun shines again!\"",
-      "phraseZh": "“我知道个小秘密！”妈妈说。“因为雨过之后，太阳就会再出来呀！”"
+      "phrase": "after rain",
+      "phraseZh": "雨过之后"
     },
     {
       "id": "P17",
@@ -586,8 +586,8 @@
       "image": "images/rain-train-to-the-beach/p17.webp",
       "audioEn": "audio/rain-train-to-the-beach/p17-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p17-zh.mp3",
-      "phrase": "Mia holds a huge leaf over each tiny friend—the bee and snail!",
-      "phraseZh": "米娅举起一片大树叶，替蜜蜂和蜗牛两位小朋友挡雨！"
+      "phrase": "a huge leaf",
+      "phraseZh": "一片大树叶"
     },
     {
       "id": "P18",
@@ -619,8 +619,8 @@
       "image": "images/rain-train-to-the-beach/p18.webp",
       "audioEn": "audio/rain-train-to-the-beach/p18-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p18-zh.mp3",
-      "phrase": "Ben pulls up his coat hood and helps Mom clear every wet leaf.",
-      "phraseZh": "本拉起外套兜帽，帮妈妈把路上的湿树叶全清开。"
+      "phrase": "pulls up his coat",
+      "phraseZh": "拉起外套"
     },
     {
       "id": "P19",
@@ -647,8 +647,8 @@
       "image": "images/rain-train-to-the-beach/p19.webp",
       "audioEn": "audio/rain-train-to-the-beach/p19-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p19-zh.mp3",
-      "phrase": "\"Now we go by boat!\" cheers Ben. The little boat glides across!",
-      "phraseZh": "“现在我们坐小船出发啦！”本欢呼。小船轻快地滑过海湾！"
+      "phrase": "by boat",
+      "phraseZh": "坐小船"
     },
     {
       "id": "P20",
@@ -680,8 +680,8 @@
       "image": "images/rain-train-to-the-beach/p20.webp",
       "audioEn": "audio/rain-train-to-the-beach/p20-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p20-zh.mp3",
-      "phrase": "Look! No rain and no snow! Bright golden sun warms the blue bay!",
-      "phraseZh": "快看！没有雨也没有雪！灿烂的金太阳暖暖照亮蓝海湾！"
+      "phrase": "bright golden sun",
+      "phraseZh": "灿烂的金太阳"
     },
     {
       "id": "P21",
@@ -731,8 +731,8 @@
       "image": "images/rain-train-to-the-beach/p21.webp",
       "audioEn": "audio/rain-train-to-the-beach/p21-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p21-zh.mp3",
-      "phrase": "The boat reaches the beach! The bee and snail rest on a tree.",
-      "phraseZh": "小船靠上海滩啦！小蜜蜂和小蜗牛安稳歇在岸边树上。"
+      "phrase": "reaches the beach",
+      "phraseZh": "到达海滩"
     },
     {
       "id": "P22",
@@ -770,8 +770,8 @@
       "image": "images/rain-train-to-the-beach/p22.webp",
       "audioEn": "audio/rain-train-to-the-beach/p22-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p22-zh.mp3",
-      "phrase": "Mia, Ben, and Mom share sweet peaches and play on the warm beach!",
-      "phraseZh": "米娅、本和妈妈分享甜甜的水蜜桃，在暖暖的海滩上开心玩耍！"
+      "phrase": "the warm beach",
+      "phraseZh": "暖暖的海滩"
     },
     {
       "id": "P23",
@@ -809,8 +809,8 @@
       "image": "images/rain-train-to-the-beach/p23.webp",
       "audioEn": "audio/rain-train-to-the-beach/p23-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p23-zh.mp3",
-      "phrase": "On the green cliff, fluffy sheep wag each white tail beside a train!",
-      "phraseZh": "绿油油的海崖上，蓬松的白绵羊在小火车旁摇着白尾巴！"
+      "phrase": "on the green cliff",
+      "phraseZh": "在绿海崖上"
     },
     {
       "id": "P24",
@@ -848,8 +848,8 @@
       "image": "images/rain-train-to-the-beach/p24.webp",
       "audioEn": "audio/rain-train-to-the-beach/p24-en.mp3",
       "audioZh": "audio/rain-train-to-the-beach/p24-zh.mp3",
-      "phrase": "\"Why is this a great day?\" \"Because we go by train and boat!\"",
-      "phraseZh": "“为什么今天是超棒的一天？”“因为我们坐了火车又坐了小船呀！”"
+      "phrase": "a great day",
+      "phraseZh": "超棒的一天"
     }
   ],
   "summarySkipWords": []

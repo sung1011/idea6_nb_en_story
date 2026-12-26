@@ -18,7 +18,7 @@ import {
   resetMasteryForTests,
   wordPracticeWeight,
 } from '@/utils/mastery'
-import { parseEnSegments } from '@/utils/parseEn'
+import { findPhraseSegmentRange, parseEnSegments } from '@/utils/parseEn'
 import { phonicsSpeakCue, segmentPhonics } from '@/utils/phonics'
 import { buildTilePuzzle } from '@/utils/phonicsTileBuilder'
 import { clawMetrics, makeClawRound } from '@/utils/subTreasureClaw'
@@ -136,6 +136,27 @@ describe('followCue & parseEnSegments', () => {
     const segs = parseEnSegments('An old **map** is by the **sand**.', ['map', 'sand'])
     const highlighted = segs.filter((s) => s.highlight).map((s) => s.text)
     expect(highlighted).toEqual(['map', 'sand'])
+  })
+
+  it('locates verbatim phrase segment ranges across bolded words and avoids sentence boundaries', () => {
+    const segs = parseEnSegments('An old **map** is by the **sand**.', ['map', 'sand'])
+    const range = findPhraseSegmentRange(segs, 'by the sand')
+    expect(range).not.toBeNull()
+    const matched = segs
+      .slice(range![0], range![1] + 1)
+      .map((s) => s.text)
+      .join('')
+    expect(matched).toBe('by the sand')
+
+    const multi = parseEnSegments('Ben sat. Look! Ben sat on the **mat**.', ['mat'])
+    const multiRange = findPhraseSegmentRange(multi, 'sat on the mat')
+    expect(multiRange).not.toBeNull()
+    const multiMatched = multi
+      .slice(multiRange![0], multiRange![1] + 1)
+      .map((s) => s.text)
+      .join('')
+    expect(multiMatched).toBe('sat on the mat')
+    expect(findPhraseSegmentRange(segs, 'not in text')).toBeNull()
   })
 })
 
