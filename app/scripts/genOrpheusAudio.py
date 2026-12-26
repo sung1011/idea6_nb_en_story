@@ -328,12 +328,17 @@ class EngineConfig:
 class OrpheusEngine:
     """Wraps Orpheus-3B (transformers bf16/fp16) + SNAC 24kHz + faster-whisper QA/alignment."""
 
-    def __init__(self, cfg: EngineConfig) -> None:
+    def __init__(self, cfg: EngineConfig, on_status: Any = None) -> None:
         import torch
         import transformers
         from faster_whisper import WhisperModel
         from snac import SNAC
         from transformers import AutoModelForCausalLM, AutoTokenizer
+
+        def _notify(msg: str) -> None:
+            print(msg, flush=True)
+            if on_status is not None:
+                on_status(msg)
 
         self.cfg = cfg
         self.device = "cuda" if torch.cuda.is_available() else "cpu"
@@ -347,7 +352,7 @@ class OrpheusEngine:
         tf_ver = tuple(int(x) for x in re.findall(r"\d+", transformers.__version__)[:2])
         dtype_kw = {"dtype": dtype} if tf_ver >= (4, 56) else {"torch_dtype": dtype}
 
-        print(f"Loading Orpheus-3B model `{cfg.model_id}` ({dtype}, transformers {transformers.__version__}) on {self.device}...", flush=True)
+        _notify(f"Loading Orpheus-3B `{cfg.model_id}` ({dtype}, transformers {transformers.__version__}) on {self.device}...")
         self.tokenizer = AutoTokenizer.from_pretrained(cfg.model_id)
         self.model = AutoModelForCausalLM.from_pretrained(
             cfg.model_id,
@@ -356,11 +361,11 @@ class OrpheusEngine:
         ).to(self.device)
         self.model.eval()
 
-        print(f"Loading SNAC 24kHz decoder `{SNAC_MODEL_ID}`...", flush=True)
+        _notify(f"Loading SNAC 24kHz decoder `{SNAC_MODEL_ID}`...")
         self.snac = SNAC.from_pretrained(SNAC_MODEL_ID).to(self.device)
         self.snac.eval()
 
-        print(f"Loading Whisper QA/Alignment `{cfg.whisper_model}`...", flush=True)
+        _notify(f"Loading Whisper QA/Alignment `{cfg.whisper_model}`...")
         self._whisper_device = self.device
         compute_type = "float16" if self.device == "cuda" else "int8"
         try:
@@ -372,7 +377,7 @@ class OrpheusEngine:
                 self.whisper = WhisperModel(cfg.whisper_model, device="cpu", compute_type="int8")
             else:
                 raise
-        print("All models ready!", flush=True)
+        _notify("All models ready!")
 
     def synthesize_segment(self, text: str, voice: str, temp_delta: float = 0.0) -> Any:
         import numpy as np
@@ -623,6 +628,81 @@ def load_story_list(stories_arg: str | None, all_stories: bool) -> list[str]:
     return wanted
 
 
+def count_total_pages(slugs: list[str]) -> int:
+    total = 0
+    for slug in slugs:
+        story = json.loads((STORIES_DIR / f"{slug}.json").read_text(encoding="utf-8"))
+        total += len(story.get("pages") or [])
+    return total
+
+
+def format_duration(seconds: float) -> str:
+    sec = max(0, int(round(seconds)))
+    h, rem = divmod(sec, 3600)
+    m, s = divmod(rem, 60)
+    if h > 0:
+        return f"{h:02d}:{m:02d}:{s:02d}"
+    return f"{m:02d}:{s:02d}"
+
+
+class ProgressTracker:
+    """Tracks global page progress, rolling speed, and ETA; optionally emits @@PROGRESS JSON lines."""
+
+    def __init__(self, total_stories: int, total_pages: int, emit_json: bool = False) -> None:
+        self.total_stories = max(1, total_stories)
+        self.total_pages = max(1, total_pages)
+        self.emit_json = emit_json
+        self.t_boot = time.monotonic()
+        self.t_gen_start: float | None = None
+        self.done_pages = 0
+        self.generated_pages = 0
+        self.skipped_pages = 0
+        self.low_qa_count = 0
+        self.gen_seconds_sum = 0.0
+        self.story_idx = 0
+        self.story_slug = ""
+        self.page_id = ""
+
+    def sec_per_page(self) -> float:
+        if self.generated_pages <= 0:
+            return 0.0
+        return self.gen_seconds_sum / self.generated_pages
+
+    def eta_seconds(self) -> float | None:
+        remaining = max(0, self.total_pages - self.done_pages)
+        if remaining == 0:
+            return 0.0
+        spp = self.sec_per_page()
+        if spp <= 0.0:
+            return None
+        return remaining * spp
+
+    def emit(self, stage: str, detail: str = "") -> None:
+        if not self.emit_json:
+            return
+        pct = min(100.0, (self.done_pages / self.total_pages) * 100.0)
+        elapsed_s = time.monotonic() - (self.t_gen_start or self.t_boot)
+        eta_s = self.eta_seconds()
+        payload = {
+            "stage": stage,
+            "done": self.done_pages,
+            "total": self.total_pages,
+            "pct": round(pct, 1),
+            "storyIdx": self.story_idx,
+            "totalStories": self.total_stories,
+            "slug": self.story_slug,
+            "page": self.page_id,
+            "detail": detail,
+            "generated": self.generated_pages,
+            "skipped": self.skipped_pages,
+            "lowQa": self.low_qa_count,
+            "elapsedS": round(elapsed_s, 1),
+            "secPerPage": round(self.sec_per_page(), 1),
+            "etaS": None if eta_s is None else round(eta_s, 1),
+        }
+        print("@@PROGRESS " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")), flush=True)
+
+
 def generate_story(
     engine: OrpheusEngine,
     slug: str,
@@ -637,6 +717,8 @@ def generate_story(
     candidates: int,
     max_attempts: int,
     resume: bool,
+    tracker: ProgressTracker | None = None,
+    story_idx: int = 1,
 ) -> dict[str, Any]:
     import soundfile as sf
 
@@ -657,6 +739,10 @@ def generate_story(
     pages = story.get("pages") or []
     stats = {"slug": slug, "pages": len(pages), "generated": 0, "skipped": 0, "low_qa": []}
 
+    if tracker is not None:
+        tracker.story_idx = story_idx
+        tracker.story_slug = slug
+
     with tempfile.TemporaryDirectory(prefix="orpheus_") as tmp:
         tmp_dir = Path(tmp)
         for page in pages:
@@ -665,6 +751,9 @@ def generate_story(
             raw_en = str(page.get("en") or "")
             target_tokens = tokenize_story_en(raw_en)
             sig = f"{voice}|mv={int(multi_voice)}|t={tempo}|br={bitrate}|n={candidates}|{plain_en(raw_en)}"
+
+            if tracker is not None:
+                tracker.page_id = pid
 
             if (
                 resume
@@ -675,6 +764,10 @@ def generate_story(
                 and pid in timings
             ):
                 stats["skipped"] += 1
+                if tracker is not None:
+                    tracker.skipped_pages += 1
+                    tracker.done_pages += 1
+                    tracker.emit("generating", f"已跳过（断点命中） {slug} {pid}")
                 continue
 
             best_comp = -1.0
@@ -688,6 +781,11 @@ def generate_story(
             t0 = time.monotonic()
             total_budget = max(max_attempts, candidates)
             for attempt in range(total_budget):
+                if tracker is not None:
+                    tracker.emit(
+                        "generating",
+                        f"合成候选 {attempt + 1}/{total_budget}（已合格 {valid_takes}/{candidates}）...",
+                    )
                 # Subtle temperature variation across Best-of-N takes for prosodic diversity
                 deltas = (0.0, -0.04, 0.04, -0.08, 0.06, -0.10)
                 delta = deltas[attempt % len(deltas)]
@@ -726,8 +824,13 @@ def generate_story(
 
                 if f1 >= min_qa:
                     valid_takes += 1
-                    if valid_takes >= candidates:
-                        break
+                if tracker is not None:
+                    tracker.emit(
+                        "generating",
+                        f"候选 {attempt + 1}/{total_budget} 完成 (f1={f1:.2f}, nat={comp:.2f} · 合格 {valid_takes}/{candidates})",
+                    )
+                if valid_takes >= candidates:
+                    break
 
             if best_mp3 is None or not best_mp3.exists():
                 raise RuntimeError(f"Failed to synthesize {slug} {pid} after {total_budget} attempts")
@@ -754,8 +857,25 @@ def generate_story(
                 stats["low_qa"].append({"page": pid, "qa": round(best_f1, 3), "text": plain_en(raw_en)})
             stats["generated"] += 1
             kb = mp3_path.stat().st_size / 1024.0
+
+            prefix = ""
+            if tracker is not None:
+                tracker.generated_pages += 1
+                tracker.done_pages += 1
+                tracker.gen_seconds_sum += elapsed
+                if best_f1 < min_qa:
+                    tracker.low_qa_count += 1
+                eta_s = tracker.eta_seconds()
+                eta_str = f"ETA {format_duration(eta_s)}" if eta_s is not None else "ETA --:--"
+                pct = (tracker.done_pages / tracker.total_pages) * 100.0
+                prefix = f"[{tracker.done_pages}/{tracker.total_pages} {pct:4.1f}% | {eta_str}] "
+                tracker.emit(
+                    "generating",
+                    f"完成 {slug} {pid} ({flag} nat={best_comp:.2f} f1={best_f1:.2f} {elapsed:.1f}s)",
+                )
+
             print(
-                f"  [{slug} {pid}] {flag} nat={best_comp:.2f} f1={best_f1:.2f} wpm={best_wpm:.0f} "
+                f"  {prefix}[{slug} {pid}] {flag} nat={best_comp:.2f} f1={best_f1:.2f} wpm={best_wpm:.0f} "
                 f"dur={best_dur/1000:.1f}s ({kb:.1f}KB, {valid_takes}/{candidates} takes, {elapsed:.1f}s)",
                 flush=True,
             )
@@ -801,17 +921,21 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p.add_argument("--max-attempts", type=int, default=6, help="Max total Orpheus draws per page")
     p.add_argument("--resume", action="store_true", help="Skip pages already generated with matching config & QA")
     p.add_argument("--package", type=str, default="", help="Optional tar.gz output path for generated MP3s + timings")
+    p.add_argument("--progress-json", action="store_true", help="Emit @@PROGRESS JSON lines for live Colab progress bar")
     return p.parse_args(argv)
 
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
     slugs = load_story_list(args.stories, args.all)
+    total_pages = count_total_pages(slugs)
+    tracker = ProgressTracker(len(slugs), total_pages, emit_json=args.progress_json)
     print(
-        f"Orpheus-3B Ultra Pipeline | stories={len(slugs)} voice={args.voice} multi_voice={args.multi_voice} "
+        f"Orpheus-3B Ultra Pipeline | stories={len(slugs)} pages={total_pages} voice={args.voice} multi_voice={args.multi_voice} "
         f"best_of={args.candidates} temp={args.temperature} tempo={args.tempo} bitrate={args.bitrate} whisper={args.whisper_model}",
         flush=True,
     )
+    tracker.emit("loading", "正在初始化模型...")
 
     engine = OrpheusEngine(
         EngineConfig(
@@ -821,13 +945,15 @@ def main(argv: list[str] | None = None) -> int:
             top_p=args.top_p,
             repetition_penalty=args.repetition_penalty,
             max_new_tokens=1400,
-        )
+        ),
+        on_status=lambda msg: tracker.emit("loading", msg),
     )
 
     all_stats = []
     t_start = time.monotonic()
+    tracker.t_gen_start = t_start
     for idx, slug in enumerate(slugs, 1):
-        print(f"\n=== [{idx}/{len(slugs)}] {slug} ===", flush=True)
+        print(f"\n=== [{idx}/{len(slugs)}] {slug} ({tracker.done_pages}/{total_pages}) ===", flush=True)
         st = generate_story(
             engine,
             slug,
@@ -841,8 +967,16 @@ def main(argv: list[str] | None = None) -> int:
             candidates=args.candidates,
             max_attempts=args.max_attempts,
             resume=args.resume,
+            tracker=tracker,
+            story_idx=idx,
         )
         all_stats.append(st)
+        eta_s = tracker.eta_seconds()
+        eta_txt = f" | 预计剩余 {format_duration(eta_s)}" if eta_s is not None else ""
+        print(
+            f"✓ [{idx}/{len(slugs)}] {slug} 完成 (生成 {st['generated']} / 跳过 {st['skipped']} / 总进度 {tracker.done_pages}/{total_pages}{eta_txt})",
+            flush=True,
+        )
 
     total_gen = sum(s["generated"] for s in all_stats)
     total_skip = sum(s["skipped"] for s in all_stats)
@@ -858,8 +992,10 @@ def main(argv: list[str] | None = None) -> int:
             print(f"  - {item['page']} (qa={item['qa']}): {item['text']}")
 
     if args.package:
+        tracker.emit("packaging", f"正在打包全部音频 -> {args.package} ...")
         package_audio_bundle(slugs, Path(args.package))
 
+    tracker.emit("done", f"全部完成！共 {total_pages} 页（用时 {elapsed_min:.1f} 分钟）")
     return 0
 
 
