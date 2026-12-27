@@ -42,19 +42,35 @@ def wait_for_server(url: str, timeout_s: float = 12.0) -> None:
     raise RuntimeError(f"Preview server did not become ready at {url}")
 
 
-def assert_images_loaded(page, label: str) -> None:
-    bad = page.evaluate(
-        """() => Array.from(document.querySelectorAll('img'))
-        .filter((img) => {
-          if (img.offsetParent === null) return false
-          if (img.loading === 'lazy') {
-            const rect = img.getBoundingClientRect()
-            if (rect.top > window.innerHeight + 100 || rect.bottom < -100) return false
-          }
-          return !img.complete || img.naturalWidth === 0
-        })
-        .map((img) => img.src)"""
-    )
+def assert_images_loaded(page, label: str, timeout_s: float = 3.0) -> None:
+    deadline = time.time() + timeout_s
+    bad: list[str] = []
+    while True:
+        state = page.evaluate(
+            """() => {
+              const broken = []
+              const pending = []
+              for (const img of document.querySelectorAll('img')) {
+                if (img.offsetParent === null) continue
+                if (img.loading === 'lazy') {
+                  const rect = img.getBoundingClientRect()
+                  if (rect.top > window.innerHeight + 100 || rect.bottom < -100) continue
+                }
+                if (!img.complete) pending.push(img.src)
+                else if (img.naturalWidth === 0) broken.push(img.src)
+              }
+              return { broken, pending }
+            }"""
+        )
+        if state["broken"]:
+            bad = state["broken"]
+            break
+        if not state["pending"]:
+            return
+        if time.time() >= deadline:
+            bad = state["pending"]
+            break
+        page.wait_for_timeout(100)
     assert not bad, f"[{label}] Broken visible images: {bad}"
 
 
