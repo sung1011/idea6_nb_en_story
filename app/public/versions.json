@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.6.173",
+    "date": "2026-12-26",
+    "summary": "Unified all 442 vocabulary word flashcards and 718 key-phrase clips (1,160 MP3s) to the Orpheus-3B (tara) storyteller voice matching full-page narration, mastered to -16 LUFS at 24 kHz mono (cutting combined word/phrase audio size by 60.3% from 12.23 MB to 4.86 MB) with full waveform integrity and low-QA audio verification."
+  },
+  {
     "version": "0.6.172",
     "date": "2026-12-26",
     "summary": "Architecture, bundle & quality upgrade: externalized the 239 KB media manifest into a preloaded content-hashed JSON file (cutting main JS bundle by 52.5% from 450 KB to 214 KB), split large reader/atlas/map views into focused components and extracted shared useGameLoop/useCanvasStage game composables, added ESLint + Prettier with CI lint gating, expanded automated unit/composable/component tests to 70 passing tests (90.6% src/utils statement coverage), and added an Orpheus-3B Google Colab task for unifying all 442 words and 718 phrases to the tara storyteller voice."

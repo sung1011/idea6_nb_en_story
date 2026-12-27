@@ -69,7 +69,7 @@ npm run parse-stories
 
 页级英文朗读与逐词时间轴（`audio/<story-id>/pNN-en.mp3` 与 `timings.json`）已全量升级为 **Orpheus-3B（`tara`）自然人声 + Whisper 词级对齐**，通过 Google Colab Notebook [colab_orpheus_tts.ipynb](app/scripts/colab_orpheus_tts.ipynb) 调用 [genOrpheusAudio.py](app/scripts/genOrpheusAudio.py) 批量生成（32k MP3）。
 
-442 个单词闪卡（`games/wormhole-orchard/audio/<word>.mp3`）与 718 条重点短语（`audio/phrases/<slug>.mp3`）亦配备独立的 Orpheus-3B 音色统一 Colab 任务 [colab_orpheus_words_phrases.ipynb](app/scripts/colab_orpheus_words_phrases.ipynb) 与脚本 [genOrpheusWordPhraseAudio.py](app/scripts/genOrpheusWordPhraseAudio.py)（支持同音词安全 Whisper 质检、`-16 LUFS` 响度统一与 Drive 自动断点续跑）。
+442 个单词闪卡（`games/wormhole-orchard/audio/<word>.mp3`）与 718 条重点短语（`audio/phrases/<slug>.mp3`）亦已全量升级为 **Orpheus-3B（`tara`）自然人声**（与绘本正文音色完全一致，`-16 LUFS` 响度统一、32k 24kHz 单声道 MP3），通过独立 Colab 任务 [colab_orpheus_words_phrases.ipynb](app/scripts/colab_orpheus_words_phrases.ipynb) 与脚本 [genOrpheusWordPhraseAudio.py](app/scripts/genOrpheusWordPhraseAudio.py) 批量生成（支持同音词安全 Whisper 质检与 Drive 自动断点续跑）。
 
 若需临时回退 Edge Neural TTS 补齐重点短语或中文页级/短语/词义配音（`audio/<story-id>/pNN-zh.mp3`、`audio/zh-clips/<hash>.mp3`，`zh-CN-XiaoxiaoNeural`），可用以下命令：
 
@@ -142,7 +142,7 @@ npm run gen-zh-tts -- --prune
 - 互动故事（Interactive Storybook）：外挂式互动剧本图层（`app/public/stories/interactions/<story-id>.json`，现已覆盖 Season 1–3 **全 30/30 本绘本**，书架全部点亮 `✨ Interactive` 徽章），在不改动正文 Markdown 与 100% 复用现有 `16:9` 插图/手绘词卡的前提下支持四大内嵌互动：① **画面热点寻宝**（点触插画物象触发微光气泡与神经词音）、② **道具入画解谜**（拖拽或点选词卡币进入画面虚线光圈帮主角过关）、③ **关键情节点剧情问答与殊途同归微选择**、④ **高潮页节拍连点与自然拼读魔法锁**。阅读页顶部与 Settings → **General** 提供 **Interactive / Read only** 一键切换，URL 带 `?author=1` 开启点击画面自动复制 `(x, y)` 百分比坐标工具
 - Games：阅读器进入当前故事的游戏列表（带 URL History 栈、通关三星徽章统计、家长成长报告、**全岛错词复习**与**脱图进阶模式**，错词与查词自动加权优先抽查）。已开放 **Worm Hole Orchard / 虫洞果园**（Season 1）、**Word Match Garden / 词卡小园**、**Wormhole Spotlight / 虫洞探照灯**、**Star Slingshot / 星星弹弓**、**Word Rain Basket / 小篮子接词**、**Submarine Treasure / 海底寻宝潜艇** 以及第 7 款拼读编码游戏 **Phonics Tile Builder / 拼词工坊**（6 款词卡类游戏已全部支持 Stories 1–30 全 30 册与全岛复习）。七款游戏答对时从画面中心爆开暖金、珊瑚和薄荷色小星星与纸屑，金色光环扩开淡出，弹性表扬胶囊弹出随机英文短句并响轻柔双音提示，整局结束后场景保留并叠庆祝条。
 
-进度按本故事写入 `localStorage`（并支持成长报告内 `SWI1:` 跨设备备份与恢复码）。每次有意义的发布请在 `app/public/versions.json` 顶部追加 `{ id, version, date, summary }`（新条目用英文）。当前版本 **0.6.172**。
+进度按本故事写入 `localStorage`（并支持成长报告内 `SWI1:` 跨设备备份与恢复码）。每次有意义的发布请在 `app/public/versions.json` 顶部追加 `{ id, version, date, summary }`（新条目用英文）。当前版本 **0.6.173**。
 
 ## 安装到主屏幕（PWA）
 
