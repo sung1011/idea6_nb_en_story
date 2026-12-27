@@ -101,7 +101,7 @@ export default defineConfig({
         id: APP_BASE,
         name: 'Star Word Island',
         short_name: 'Star Words',
-        description: 'Interactive soft-clay English picture books and phonics practice games for kids.',
+        description: 'Interactive illustrated English picture books and phonics practice games for kids.',
         lang: 'en',
         start_url: APP_BASE,
         scope: APP_BASE,
@@ -216,6 +216,18 @@ export default defineConfig({
       },
     }),
   ],
+  build: {
+    chunkSizeWarningLimit: 700,
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes('node_modules/three/')) {
+            return 'three'
+          }
+        },
+      },
+    },
+  },
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url)),

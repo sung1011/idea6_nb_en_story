@@ -3,14 +3,16 @@
 
 Verifies zero console errors, zero page errors, zero 4xx/5xx network responses,
 and zero broken visible images across:
-  1. Reader + Story Switcher (all 20 Season 1 & Season 2 stories)
-  2. Season 2 Finale (Story 20: Star Island Parade!)
+  1. Reader + Story Switcher (all 30 Season 1–3 stories + Starlight Horizon S3 island)
+  2. Latest story rendering + zero broken images
   3. Reader EchoRecorder + GlossPanel clickable phonics tiles + neural phrase chip
   4. Story Summary uniform word cards + interactive multi-blank pattern builder
-  5. Games Hub (7 games; 6 word-pool games unlocked for Season 2 stories)
-  6. Parent Learning Report drawer + SWI1 progress backup export/import round-trip
+  5. Games Hub (7 games; 6 word-pool games unlocked for Season 2/3 stories)
+  6. Parent Learning Report drawer + weak words
   7. Phonics Tile Builder live tile placement
   8. Word Match Garden in Word-Only + All-Island Review (__review__) mode
+  9. Interactive story mode (hotspots, choice, prop-drag, Story 30 finale, settings toggle)
+  10. Memory Curve Quiz + Word Card Atlas + pace toggle
 """
 
 import json

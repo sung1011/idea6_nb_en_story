@@ -1,7 +1,7 @@
 {
   "name": "idea6-nb-en-story",
   "private": true,
-  "version": "0.6.170",
+  "version": "0.6.171",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -23,9 +23,14 @@
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.1",
     "typescript": "~5.9.3",
-    "vite": "^7.1.9",
+    "vite": "^7.3.8",
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.1.2",
     "vue-tsc": "^3.1.1"
+  },
+  "overrides": {
+    "workbox-build": {
+      "glob": "^15.0.15"
+    }
   }
 }

@@ -2,7 +2,7 @@
 
 story-first English learning stories for Star Words App
 
-Vue 3 绘本阅读器，完整收录 **Season 1（Stories 1–6）× Season 2（Stories 7–20）× Season 3（Stories 21–30）共 30 册互动双语绘本**（衔接 UFLI Foundations × Cambridge Pre A1 Starters → A1 Movers 双轨课标，涵盖 718 页软陶插画与 442 个去重核心词）。
+Vue 3 绘本阅读器，完整收录 **Season 1（Stories 1–6）× Season 2（Stories 7–20）× Season 3（Stories 21–30）共 30 册互动双语绘本**（衔接 UFLI Foundations × Cambridge Pre A1 Starters → A1 Movers 双轨课标，涵盖 718 页暖色水粉手绘插画与 442 个去重核心词）。
 
 线上地址（启用 GitHub Pages 后）：
 
@@ -89,55 +89,55 @@ npm run gen-zh-tts -- --prune
 | `docs/story-schema.md` | 页字段说明（en / zh / pattern / phrase / image / audioEn 等） |
 | `app/scripts/parseStory.mjs` | Markdown + `stories/phrases.json` → 阅读器 JSON |
 | `app/scripts/mediaManifest.mjs` | 给 `images/`、`audio/`、`games/` 与 `models/` 算内容哈希，构建时打进 JS |
-| `app/scripts/blender/render_island_map.py` | Blender 4.0 Cycles 脚本：渲染 2.5D 软陶星词岛主岛地图（S1–S2 白昼/日落）并投影 20 个地标坐标 |
-| `app/scripts/blender/render_island_s3.py` | Blender 4.0 Cycles 脚本：渲染 2.5D 软陶星海秘境岛地图（S3 白昼/日落）并投影 9 个地标坐标 |
-| `app/scripts/blender/build_trophies.py` | Blender 4.0 脚本：生成全 29 座专属 3D 黏土故事奖杯（`.glb`）与棚拍缩略图 |
+| `app/scripts/blender/render_island_map.py` | Blender 4.0 Cycles 脚本：渲染 2.5D 星词岛主岛地图底图（S1–S2 白昼/日落）并投影 20 个地标坐标 |
+| `app/scripts/blender/render_island_s3.py` | Blender 4.0 Cycles 脚本：渲染 2.5D 星海秘境岛地图底图（S3 白昼/日落）并投影 10 个地标坐标 |
+| `app/scripts/blender/build_trophies.py` | Blender 4.0 脚本：生成全 29 座专属 3D 故事奖杯（`.glb`）与棚拍缩略图 |
 | `app/scripts/genOrpheusAudio.py` | Orpheus-3B 自然英文朗读与 Whisper 逐词时间轴生成管线（配套 `colab_orpheus_tts.ipynb`） |
 | `app/scripts/genPhraseTts.py` | 按故事 JSON 生成重点短语神经英文音频 `audio/phrases/*.mp3` |
 | `app/scripts/genZhTts.py` | 按故事 JSON 生成全部中文页级/词义/短语神经音频 `pNN-zh.mp3` 与 `audio/zh-clips/*.mp3` |
 | `app/public/stories/flag-in-the-fog.json` | Flag in the Fog 阅读器 JSON |
 | `app/public/stories/spot-the-cub.json` | Spot the Cub 阅读器 JSON |
 | `app/public/stories/a-lot-of-dots.json` | A Lot of Dots! 阅读器 JSON |
-| `app/public/images/island/` | Blender 2.5D 双岛地图（S1–S2 星词岛 + S3 星海秘境岛，白昼/日落）与地标坐标 `landmarks.json` / `landmarks-s3.json` |
-| `app/public/images/trophies/` | 29 座 Blender 3D 黏土奖杯缩略图与 `catalog.json` |
+| `app/public/images/island/` | 双岛暖色水粉地图（S1–S2 星词岛 + S3 星海秘境岛，白昼/日落）与地标坐标 `landmarks.json` / `landmarks-s3.json` |
+| `app/public/images/trophies/` | 29 座 3D 故事奖杯缩略图与 `catalog.json` |
 | `app/public/models/trophies/` | 29 座按需懒加载的 3D 奖杯 `.glb` 模型（Three.js 360° 观赏） |
-| `app/public/images/flag-in-the-fog/` | 各页软陶风插图（`p01.webp` … `p22.webp`） |
+| `app/public/images/flag-in-the-fog/` | 各页水粉手绘插图（`p01.webp` … `p22.webp`） |
 | `app/public/images/spot-the-cub/` | Spot the Cub 插图（`p01.webp` … `p23.webp`） |
 | `app/public/images/a-lot-of-dots/` | A Lot of Dots! 插图（`p01.webp` … `p24.webp`）与词图 |
 | `app/public/audio/flag-in-the-fog/` | 预生成页级英文朗读（`p01-en.mp3` …）和 `timings.json` |
 | `app/public/audio/spot-the-cub/` | Spot the Cub 页级英文朗读和 `timings.json` |
 | `app/public/audio/a-lot-of-dots/` | A Lot of Dots! 页级英文朗读（`p01-en.mp3` … `p24-en.mp3`） |
 | `app/public/versions.json` | 版本记录（最新在前）；每次有意义的发布追加一条 |
-| `app/public/games/index.json` | Games 目录：虫洞果园、词卡小园、虫洞探照灯、星星弹弓、小篮子接词、海底寻宝潜艇 |
-| `app/src/components/gameWinBanner.vue` | 六款游戏共用的局末庆祝条：叠在仍可见的场景上，Play again / Back to Games |
+| `app/public/games/index.json` | Games 目录：虫洞果园、词卡小园、虫洞探照灯、星星弹弓、小篮子接词、海底寻宝潜艇、拼词工坊 |
+| `app/src/components/gameWinBanner.vue` | 七款游戏共用的局末庆祝条：叠在仍可见的场景上，Play again / Back to Games |
 | `app/src/components/wormholeSpotlight.vue` | 虫洞探照灯：听目标词，在可拖动圆形灯光里点 3 张词图之一 |
 | `app/src/components/starSlingshot.vue` | 星星弹弓：听目标词，拖动或点按瞄准，把星星弹进对应词图气泡 |
 | `app/src/components/wordRainBasket.vue` | 小篮子接词：听目标词，左右滑动篮子接住飘下来的词图 |
 | `app/src/components/subTreasureClaw.vue` | 海底寻宝潜艇：听目标词，点一下放下摆动的爪子，抓住海底对应的词图宝贝 |
-| `app/assets/icon-master.png` | 软陶风应用图标母版（1024，不进 public） |
+| `app/assets/icon-master.png` | 旧版应用图标母版备份（1024，不进 public） |
 | `app/scripts/makePwaIcons.py` | 从母版生成 `pwa512` / `pwa192` / `appleTouchIcon` / `favicon.png` |
-| `app/public/pwa192.png` / `pwa512.png` | PWA 安装图标（Mia 软陶风） |
+| `app/public/pwa192.png` / `pwa512.png` | PWA 安装图标（Mia 暖色水粉手绘风） |
 | `app/public/appleTouchIcon.png` | iOS 添加到主屏幕图标 |
 | `app/public/favicon.png` | 站点 favicon（48×48 PNG） |
 | `app/` | Vue 3 + Vite + TypeScript 阅读器（`vite-plugin-pwa`） |
-| `.github/workflows/deployPages.yml` | 推送到 `main` 后构建并发布 GitHub Pages |
+| `.github/workflows/deployPages.yml` | 推送到 `main` 后执行 doctor、单测、构建、Playwright smoke 测试并发布 GitHub Pages |
 
 ## 阅读器（Stage 6）
 
 - 始终中英对照：英文标题后紧跟较小的浅色中文标题（可换行）；正文只显示英文（固定两行高度），**CN** 是句首约 32px 高的胶囊按钮（气泡图标 + CN，浅底深描边，按下略缩小；无中文时隐藏），点开弹层并朗读，不触发英文朗读；换行齐左、无悬挂缩进
-- 换故事：左上角故事书架展示全部绘本软陶封皮、序号、在读/已读完角标与阅读进度条。切换故事会保留各本故事独立的阅读页码，随时切回续读
+- 换故事：左上角故事书架展示全部 30 册绘本水粉手绘封皮、序号、在读/已读完角标与阅读进度条。切换故事会保留各本故事独立的阅读页码，随时切回续读
 - 续读：刷新或重开应用后夹紧在 1..N 页，打开直接回到**当前故事**上次页（无提示条）；Home 键回到第 1 页
-- 插图：各页绑定 `images/<story-id>/pNN.webp`（三本故事均已接入）；缺图时回退 16:9 奶油色软陶风 SVG 占位。画稿上不叠关键词或页码。画稿需压缩后再入库。三本故事的释义气泡和总结页词卡在有词图时显示软陶小图
+- 插图：各页绑定 `images/<story-id>/pNN.webp`（全 30 册均已接入）；缺图时回退 16:9 奶油色绘本风 SVG 占位。画稿上不叠关键词或页码。画稿需压缩后再入库。各册故事的释义气泡和总结页词卡在有词图时显示手绘小图
 - 朗读：打开一页后自动先读英文、停约 0.5 秒再用中文朗读译文。Settings → **General** 的 **Auto read** 默认开。**Read Chinese** 也默认开；关掉后自动朗读只读英文，不读中文。点 **CN**、词卡中文和短语中文不受影响。点英文句子只读英文；**CN** 弹出译文并朗读中文。整页英文朗读（点句子、自动朗读、再点重播）用语速 **Voice speed**（50%–100%，步进 10，默认 100%），作用在 Orpheus mp3 的 `playbackRate` 和缺文件时的系统英文声；词卡、短语和中文仍是正常语速。有英文 mp3 和 `timings.json` 时，任意语速都按时间轴给当前词加一层很淡的底色（约 120ms 淡入；不改字号、字重或对比；翻页/停止/读完会清掉）。缺 `audioEn` 走系统英文声时不跟读。`prefers-reduced-motion` 时底色仍在，只去掉过渡。手动点读或翻页会立刻停掉自动队列。浏览器拦截自动播放时，等第一次点击后再读当前页
 - 点词：句中加粗焦点词只作标记（可保留复数等表面形式），点击句子任意处（含加粗词）播放整句英文；点辅词芯片弹出释义气泡（词图 + 自然拼读音素块 + 中文短义，词卡上无 **CN**，释义占出空位）。词卡一律用原形：句子高亮 `pens` 时，卡片写 `pen`、神经语音 mp3 读 `pen`、图用 `pen.webp`。打开词卡或再点英文词：优先播放神经英文词音，约 300ms 后再读中文释义。关卡、换卡、翻页或开始整页朗读会立刻停掉这串。页级译文弹层仍保留 **CN**。每页一条短语芯片（英文 + 较小浅色中文），点按先用神经英文声读短语并同步高亮正文对应短语区间，约 300ms 后再读中文释义；整段播放期间芯片保持按下态。新的点按、翻页或其他朗读会立刻停掉这串朗读和自动朗读。短语芯片尽量单行显示
 - 翻页：支持插画/正文左右横滑翻页与大触摸热区的 Prev / Next（iPad 等宽屏横置视口自动切换左右双页对开绘本布局）。点一下仍翻一页；按住 Prev 约 0.5 秒跳到第 1 页（与 Home / Read again 相同），按住 Next 约 0.5 秒跳到最后一页正文（与 End 相同，不进 Summary）。总结页按住 Prev 也回第 1 页；按钮禁用时不响应长按。整页英文朗读（Orpheus mp3，或缺 `audioEn` 时的系统英文声，含跟读）期间 Prev / Next 变淡并禁用（不隐藏、不改布局），长按跳页、方向键 / Home / End 与滑动均不翻页；词卡、短语等短朗读不锁。读完、出错、停止或回退读完立刻解锁，最长 20 秒自动解锁。首页 / Summary 的原有 Prev、Next 规则不变。最后一页再点 Next 进入本课总结（页码仍为 Summary，进度停在最后一页）。总结页 **Words** 网格为去重关键词（首次出现顺序），点卡片打开与阅读器相同的释义气泡；**Patterns** 展示本课核心句式；**Phrases · 重点短语** 列出去重短语（首次出现顺序），可点朗读。**Read again** 回到第 1 页，Prev 回到最后一页
 - 阅读卡标题行右侧 **Settings** 齿轮：齿轮上方有淡淡的 `Cached N/M pages`（按页计；该页图、英 mp3、时间轴和词音词图都齐才算一页）。`General` 顶部有 **Add to Home Screen** 卡片（已是独立窗口或安装完成后隐藏；从不自动弹窗）。`General` 里还有 **Auto read**、**Read Chinese**（默认开；关掉后自动朗读跳过中文）、**Sound effects**（音效开关）和 **Voice speed**（50%–100%，步进 10，默认 100%；只作用于整页英文朗读）。下一页未缓存完时 Next 略微变暗，仍可点。`Version` 显示已安装版本，并始终列出最近 10 个按版本号合并的更新（同号多条摘要合成一行）；可 **Check for updates**（立刻拉取 `versions.json`，无新版本 toast **You're up to date.**，有则 **Update available**）和 **Clear cache**（toast **Cache cleared.** 约 2 秒后注销 Service Worker、清空 Cache Storage 并硬刷新，不碰 localStorage）。Settings 内没有 **Update**。`GM` 可 **Reset all data**（清空本应用全部 localStorage 后重载）
 - 更新弹层：每 10 秒带 cache-bust 拉取 `versions.json`，若有比已安装版本号更新的组，齿轮关闭时在设置外弹出这些版本行，顶部一个 **Update**（写入已确认版本、清缓存、保留进度、硬刷新）。已是最新则不显示弹层
-- PWA：可安装到主屏幕（`standalone`）；预缓存阅读器壳 + 故事 JSON，游戏组件按路由异步分包。页级英文 mp3、插图 webp 和 `timings.json` 走运行时 Cache First，不进预缓存。地址带内容哈希 `?v=`，文件改了就会拉新资源，不必清缓存。翻页时后台预取后两页的图和英文 mp3；故事打开后在空闲时低并发把本章资源写入缓存（省流量模式跳过），并启用最近 3 本绘本 LRU 缓存自动淘汰策略，防止全 20 册媒体触发 iOS Safari 容量上限。`versions.json` 用 Network First，以免挡住更新检测
-- 互动故事（Living Clay Storybook）：外挂式互动剧本图层（`app/public/stories/interactions/<story-id>.json`，现已覆盖 Season 1–3 **全 30/30 本绘本**，书架全部点亮 `✨ Interactive` 徽章），在不改动正文 Markdown 与 100% 复用现有 `16:9` 插图/软陶词卡的前提下支持四大内嵌互动：① **画面热点寻宝**（点触插画物象触发微光气泡与神经词音）、② **软陶道具入画解谜**（拖拽或点选软陶词卡币进入画面虚线光圈帮主角过关）、③ **关键情节点剧情问答与殊途同归微选择**、④ **高潮页节拍连点与自然拼读魔法锁**。阅读页顶部与 Settings → **General** 提供 **Interactive / Read only** 一键切换，URL 带 `?author=1` 开启点击画面自动复制 `(x, y)` 百分比坐标工具
-- Games：阅读器进入当前故事的游戏列表（带 URL History 栈、通关三星徽章统计、家长成长报告、**全岛错词复习**与**脱图进阶模式**，错词与查词自动加权优先抽查）。已开放 **Worm Hole Orchard / 虫洞果园**（Season 1）、**Word Match Garden / 词卡小园**、**Wormhole Spotlight / 虫洞探照灯**、**Star Slingshot / 星星弹弓**、**Word Rain Basket / 小篮子接词**、**Submarine Treasure / 海底寻宝潜艇** 以及第 7 款拼读编码游戏 **Phonics Tile Builder / 软陶拼词工坊**（6 款词卡类游戏已全部支持 Stories 1–30 全 30 册与全岛复习）。七款游戏答对时从画面中心爆开暖金、珊瑚和薄荷色小星星与纸屑，金色光环扩开淡出，弹性表扬胶囊弹出随机英文短句并响轻柔双音提示，整局结束后场景保留并叠庆祝条。
+- PWA：可安装到主屏幕（`standalone`）；预缓存阅读器壳 + 故事 JSON，游戏组件与 Three.js 按路由异步分包。页级英文 mp3、插图 webp 和 `timings.json` 走运行时 Cache First，不进预缓存。地址带内容哈希 `?v=`，文件改了就会拉新资源，不必清缓存。翻页时后台预取后两页的图和英文 mp3；故事打开后在空闲时低并发把本章资源写入缓存（省流量模式跳过），并启用最近 3 本绘本 LRU 缓存自动淘汰策略，防止全 30 册媒体触发 iOS Safari 容量上限。`versions.json` 用 Network First，以免挡住更新检测
+- 互动故事（Interactive Storybook）：外挂式互动剧本图层（`app/public/stories/interactions/<story-id>.json`，现已覆盖 Season 1–3 **全 30/30 本绘本**，书架全部点亮 `✨ Interactive` 徽章），在不改动正文 Markdown 与 100% 复用现有 `16:9` 插图/手绘词卡的前提下支持四大内嵌互动：① **画面热点寻宝**（点触插画物象触发微光气泡与神经词音）、② **道具入画解谜**（拖拽或点选词卡币进入画面虚线光圈帮主角过关）、③ **关键情节点剧情问答与殊途同归微选择**、④ **高潮页节拍连点与自然拼读魔法锁**。阅读页顶部与 Settings → **General** 提供 **Interactive / Read only** 一键切换，URL 带 `?author=1` 开启点击画面自动复制 `(x, y)` 百分比坐标工具
+- Games：阅读器进入当前故事的游戏列表（带 URL History 栈、通关三星徽章统计、家长成长报告、**全岛错词复习**与**脱图进阶模式**，错词与查词自动加权优先抽查）。已开放 **Worm Hole Orchard / 虫洞果园**（Season 1）、**Word Match Garden / 词卡小园**、**Wormhole Spotlight / 虫洞探照灯**、**Star Slingshot / 星星弹弓**、**Word Rain Basket / 小篮子接词**、**Submarine Treasure / 海底寻宝潜艇** 以及第 7 款拼读编码游戏 **Phonics Tile Builder / 拼词工坊**（6 款词卡类游戏已全部支持 Stories 1–30 全 30 册与全岛复习）。七款游戏答对时从画面中心爆开暖金、珊瑚和薄荷色小星星与纸屑，金色光环扩开淡出，弹性表扬胶囊弹出随机英文短句并响轻柔双音提示，整局结束后场景保留并叠庆祝条。
 
-进度按本故事写入 `localStorage`（并支持成长报告内 `SWI1:` 跨设备备份与恢复码）。每次有意义的发布请在 `app/public/versions.json` 顶部追加 `{ id, version, date, summary }`（新条目用英文）。当前版本 **0.6.170**。
+进度按本故事写入 `localStorage`（并支持成长报告内 `SWI1:` 跨设备备份与恢复码）。每次有意义的发布请在 `app/public/versions.json` 顶部追加 `{ id, version, date, summary }`（新条目用英文）。当前版本 **0.6.171**。
 
 ## 安装到主屏幕（PWA）
 
@@ -170,7 +170,7 @@ npm run gen-zh-tts -- --prune
 
 1. 打开 https://github.com/sung1011/idea6_nb_en_story/settings/pages
 2. **Source** 选 **GitHub Actions**（不要选 “Deploy from a branch”）
-3. 推送到 `main` 后会跑 `Deploy GitHub Pages` workflow：在 `app/` 执行 `npm ci` + `npm run build`，把 `app/dist` 发布出去
+3. 推送到 `main` 后会跑 `Deploy GitHub Pages` workflow：在 `app/` 执行 `npm ci` + `doctor` + `test` + `build` + `smoke`，通过后把 `app/dist` 发布出去
 4. Vite `base` 已设为 `/idea6_nb_en_story/`，对应项目主页
 5. 首次启用后打开：https://sung1011.github.io/idea6_nb_en_story/
 
