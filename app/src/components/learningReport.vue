@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { computed, onMounted, ref } from 'vue'
-import hashes from 'virtual:media-manifest'
 import type { LearnItem } from '@/types/story'
 import type { StoryIndexEntry } from '@/types/storyIndex'
 import { parseStoryIndex } from '@/types/storyIndex'
@@ -16,7 +15,7 @@ import {
   getWordStat,
   importProgressCode,
 } from '@/utils/mastery'
-import { mediaUrl } from '@/utils/mediaUrl'
+import { hasMedia, mediaUrl } from '@/utils/mediaUrl'
 import { loadAllStoryWords } from '@/utils/storyWordPool'
 import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
 
@@ -59,7 +58,7 @@ function speakWord(word: string) {
   const key = word.trim().toLowerCase()
   const rel = `games/wormhole-orchard/audio/${key}.mp3`
   resetSystemTts()
-  if (hashes[rel]) {
+  if (hasMedia(rel)) {
     if (!wordAudio) wordAudio = new Audio()
     wordAudio.pause()
     wordAudio.src = mediaUrl(rel)

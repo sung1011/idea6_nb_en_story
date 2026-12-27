@@ -1,13 +1,12 @@
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, ref } from 'vue'
-import hashes from 'virtual:media-manifest'
 import { playBellDing, playSparklePop } from '@/utils/correctChime'
 import {
   getWordSrs,
   recordSrsQuizResult,
   type SrsReviewOutcome,
 } from '@/utils/mastery'
-import { mediaUrl } from '@/utils/mediaUrl'
+import { hasMedia, mediaUrl } from '@/utils/mediaUrl'
 import { phonicsSpeakCue } from '@/utils/phonics'
 import {
   buildMemoryQuizSession,
@@ -98,7 +97,7 @@ function speakWord(word: string) {
   const key = word.trim().toLowerCase()
   const rel = `games/wormhole-orchard/audio/${key}.mp3`
   resetSystemTts()
-  if (hashes[rel]) {
+  if (hasMedia(rel)) {
     if (!wordAudio) wordAudio = new Audio()
     wordAudio.pause()
     wordAudio.src = mediaUrl(rel)

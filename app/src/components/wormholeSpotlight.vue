@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
+import { computed, nextTick, onMounted, onUnmounted, ref } from 'vue'
 import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
+import { useCanvasStage } from '@/composables/useCanvasStage'
 import { useGameSession } from '@/composables/useGameSession'
 import type { LearnItem } from '@/types/story'
 import { mediaUrl } from '@/utils/mediaUrl'
@@ -33,8 +34,6 @@ const questionIndex = ref(0)
 const phase = ref<Phase>('play')
 const shakingWord = ref('')
 const spot = ref({ x: 0.5, y: 0.42 })
-const stageW = ref(320)
-const stageH = ref(240)
 const dragging = ref(false)
 const itemMisses = ref(0)
 
@@ -50,12 +49,11 @@ const {
   resetSession,
 } = useGameSession('wormhole-spotlight', { threeStarMax: 1, twoStarMax: 3 })
 
-const stageRef = ref<HTMLElement | null>(null)
+const { stageRef, stageW, stageH, syncSize, capturePointer, releasePointer } = useCanvasStage()
 const stageBg = computed(() => mediaUrl('games/wormhole-spotlight/img/bg.webp'))
 
 let shakeTimer: ReturnType<typeof setTimeout> | null = null
 let advanceTimer: ReturnType<typeof setTimeout> | null = null
-let resizeObserver: ResizeObserver | null = null
 let pointerId: number | null = null
 let startClient = { x: 0, y: 0 }
 let startSpot = { x: 0.5, y: 0.42 }
@@ -64,7 +62,7 @@ let moved = false
 const current = computed(() => questions.value[questionIndex.value] ?? null)
 const total = computed(() => questions.value.length || 6)
 const questionLabel = computed(() => `${Math.min(total.value, questionIndex.value + 1)} / ${total.value}`)
-const radius = computed(() => Math.round(Math.max(76, Math.min(stageW.value, stageH.value) * 0.23)))
+const radius = computed(() => Math.round(Math.max(76, Math.min(stageW.value || 320, stageH.value || 240) * 0.23)))
 
 const stageVars = computed(() => {
   const src = stageBg.value
@@ -102,13 +100,6 @@ function clamp(n: number, min: number, max: number) {
   return Math.min(max, Math.max(min, n))
 }
 
-function syncStageSize() {
-  const el = stageRef.value
-  if (!el) return
-  stageW.value = el.clientWidth || 320
-  stageH.value = el.clientHeight || 240
-}
-
 function resetSpot() {
   spot.value = { x: 0.5, y: 0.42 }
 }
@@ -131,7 +122,7 @@ function dealRound() {
   questionIndex.value = 0
   phase.value = 'play'
   void nextTick(() => {
-    syncStageSize()
+    syncSize()
     enterQuestion()
   })
 }
@@ -197,15 +188,13 @@ function cardAtPoint(clientX: number, clientY: number) {
 }
 
 function onPointerDown(event: PointerEvent) {
-  if (phase.value === 'done' || phase.value === 'correct') return
-  const el = stageRef.value
-  if (!el) return
+  if (phase.value === 'done' || phase.value === 'correct' || !stageRef.value) return
   pointerId = event.pointerId
   moved = false
   dragging.value = false
   startClient = { x: event.clientX, y: event.clientY }
   startSpot = { ...spot.value }
-  el.setPointerCapture(event.pointerId)
+  capturePointer(event.pointerId)
 }
 
 function onPointerMove(event: PointerEvent) {
@@ -231,11 +220,7 @@ function endPointer(event: PointerEvent) {
   pointerId = null
   dragging.value = false
   moved = false
-  try {
-    stageRef.value?.releasePointerCapture(event.pointerId)
-  } catch {
-    /* already released */
-  }
+  releasePointer(event.pointerId)
   if (wasMoved || phase.value !== 'play') return
   if (!pointInSpot(event.clientX, event.clientY)) return
   const word = cardAtPoint(event.clientX, event.clientY)
@@ -262,19 +247,8 @@ onMounted(async () => {
   }
 })
 
-watch(stageRef, (el) => {
-  resizeObserver?.disconnect()
-  resizeObserver = null
-  if (!el || typeof ResizeObserver === 'undefined') return
-  resizeObserver = new ResizeObserver(() => syncStageSize())
-  resizeObserver.observe(el)
-  syncStageSize()
-})
-
 onUnmounted(() => {
   clearTimers()
-  resizeObserver?.disconnect()
-  resizeObserver = null
 })
 </script>
 

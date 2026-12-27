@@ -17,10 +17,11 @@ import PageInteractive from './pageInteractive.vue'
 import GlossPanel from './glossPanel.vue'
 import AppSettings from './appSettings.vue'
 import StorySummary from './storySummary.vue'
-import EchoRecorder from './echoRecorder.vue'
 import CorrectBurst from './correctBurst.vue'
 import ArtInteractionOverlay from './artInteractionOverlay.vue'
 import StoryBeatCard from './storyBeatCard.vue'
+import ReaderNavBar from './readerNavBar.vue'
+import ReaderSentencePanel from './readerSentencePanel.vue'
 
 const props = defineProps<{
   story: Story
@@ -347,84 +348,30 @@ onUnmounted(() => {
       </div>
 
       <section :key="`copy-${page.id}`" class="copy" :class="`turn-${turnDir}`">
-        <div class="line en" :class="{ playing: playingLang === 'en' }">
-          <button
-            v-if="showChinese"
-            type="button"
-            class="chip zh tap cn-inline"
-            :class="{ open: openZh }"
-            aria-label="Chinese translation"
-            :aria-expanded="openZh"
-            @click.stop="toggleZh"
-          >
-            <svg class="cn-icon" viewBox="0 0 24 24" aria-hidden="true">
-              <path
-                fill="currentColor"
-                d="M4.4 3.8h15.2A2.8 2.8 0 0 1 22.4 6.6v8.1a2.8 2.8 0 0 1-2.8 2.8h-7.15l-5.35 4.05v-4.05H4.4A2.8 2.8 0 0 1 1.6 14.7V6.6A2.8 2.8 0 0 1 4.4 3.8Z"
-              />
-            </svg>
-            <span>CN</span>
-          </button>
-          <p
-            class="line-text"
-            role="button"
-            tabindex="0"
-            aria-label="Play English"
-            :aria-pressed="playingLang === 'en'"
-            @click="playEnglish"
-            @keydown="onLineTextKey"
-          >
-            <template v-for="(seg, i) in enSegments" :key="`${page.id}-${i}`">
-              <span
-                :class="{
-                  hl: seg.highlight,
-                  word: seg.wordIndex != null,
-                  follow: followIndex === seg.wordIndex,
-                  'phrase-hl': activePhraseRange != null && i >= activePhraseRange[0] && i <= activePhraseRange[1],
-                  'phrase-hl-start': activePhraseRange != null && i === activePhraseRange[0],
-                  'phrase-hl-end': activePhraseRange != null && i === activePhraseRange[1],
-                }"
-              >{{ seg.text }}</span>
-            </template>
-          </p>
-        </div>
-        <div class="meta">
-          <button
-            v-if="page.phrase"
-            type="button"
-            class="chip phrase tap"
-            :class="{ playing: playingPhrase === page.phrase }"
-            :aria-label="`Play phrase ${page.phrase}`"
-            :aria-pressed="playingPhrase === page.phrase"
-            @click="playPagePhrase(page)"
-          >
-            <svg class="chip-ico" viewBox="0 0 16 16" width="13" height="13" aria-hidden="true">
-              <path
-                fill="currentColor"
-                d="M8.8 2.7a.8.8 0 0 1 .8.8v9a.8.8 0 0 1-1.32.6L4.9 10.3H2.8A1.3 1.3 0 0 1 1.5 9V7a1.3 1.3 0 0 1 1.3-1.3h2.1L8.28 2.9a.8.8 0 0 1 .52-.2Zm2.9 2.3a.75.75 0 0 1 1.06.08 5.2 5.2 0 0 1 0 5.84.75.75 0 1 1-1.14-.98 3.7 3.7 0 0 0 0-3.88.75.75 0 0 1 .08-1.06Z"
-              />
-            </svg>
-            <span class="phrase-en">{{ page.phrase }}</span>
-            <span v-if="page.phraseZh" class="phrase-zh">{{ page.phraseZh }}</span>
-          </button>
-          <button
-            v-for="item in learnItems"
-            :key="`${page.id}-${item.word}`"
-            type="button"
-            class="chip word tap"
-            :class="{ open: isOpenWord(item.word) }"
-            @click="openGloss(item.word, $event)"
-          >{{ item.word }}</button>
-          <EchoRecorder
-            :page-key="`${story.id}:${page.id}`"
-            @start-record="
-              () => {
-                cancelAuto()
-                stop()
-              }
-            "
-          />
-        </div>
+        <ReaderSentencePanel
+          :story-id="story.id"
+          :page="page"
+          :show-chinese="showChinese"
+          :open-zh="openZh"
+          :playing-lang="playingLang"
+          :playing-phrase="playingPhrase"
+          :en-segments="enSegments"
+          :follow-index="followIndex"
+          :active-phrase-range="activePhraseRange"
+          :learn-items="learnItems"
+          :is-open-word="isOpenWord"
+          @toggle-zh="toggleZh"
+          @play-english="playEnglish"
+          @line-key="onLineTextKey"
+          @play-phrase="playPagePhrase"
+          @open-gloss="openGloss"
+          @start-record="
+            () => {
+              cancelAuto()
+              stop()
+            }
+          "
+        />
 
         <StoryBeatCard
           v-if="interactiveEnabled && currentBeat"
@@ -461,48 +408,18 @@ onUnmounted(() => {
       @open-trophy="openTrophies(story.id)"
     />
 
-    <nav class="nav" aria-label="Page navigation">
-      <button
-        type="button"
-        class="prev"
-        :disabled="!prevEnabled"
-        title="Hold to jump to first page"
-        aria-label="Previous page. Hold to jump to first page"
-        @pointerdown="onNavHoldStart($event, 'prev')"
-        @pointerup="onNavHoldClear"
-        @pointercancel="onNavHoldClear"
-        @pointerleave="onNavHoldClear"
-        @click="onNavClick($event, 'prev')"
-      >← Prev</button>
-      <div
-        v-if="!onSummary"
-        class="count-pill"
-        :style="{ '--pct': `${Math.round((page.index / Math.max(1, pageCount)) * 100)}%` }"
-      >
-        <p class="count">{{ page.index }} / {{ pageCount }}</p>
-        <span class="count-bar" aria-hidden="true"><span class="count-fill" /></span>
-      </div>
-      <div v-else class="count-pill summary-pill">
-        <p class="count">★ Summary</p>
-      </div>
-      <button
-        type="button"
-        class="next"
-        :class="{
-          loading: nextPageLoading,
-          'quest-done': justSolvedPageId === page.id && nextEnabled,
-        }"
-        :disabled="!nextEnabled"
-        :aria-busy="nextPageLoading ? true : undefined"
-        title="Hold to jump to last page"
-        aria-label="Next page. Hold to jump to last page"
-        @pointerdown="onNavHoldStart($event, 'next')"
-        @pointerup="onNavHoldClear"
-        @pointercancel="onNavHoldClear"
-        @pointerleave="onNavHoldClear"
-        @click="onNavClick($event, 'next')"
-      >Next →</button>
-    </nav>
+    <ReaderNavBar
+      :on-summary="onSummary"
+      :page-index="page.index"
+      :page-count="pageCount"
+      :prev-enabled="prevEnabled"
+      :next-enabled="nextEnabled"
+      :next-page-loading="nextPageLoading"
+      :quest-done="justSolvedPageId === page.id"
+      @hold-start="onNavHoldStart"
+      @hold-clear="onNavHoldClear"
+      @nav-click="onNavClick"
+    />
     <div v-if="onSummary" class="summary-actions">
       <button
         type="button"
@@ -531,7 +448,7 @@ onUnmounted(() => {
       :playing-zh="playingLang === 'zh'"
       :show-cn="!openLearn"
       :anchor="glossAnchor"
-      :ariaLabel="openLearn ? 'Word meaning' : 'Chinese translation'"
+      :aria-label="openLearn ? 'Word meaning' : 'Chinese translation'"
       @speak-en="speakPanelEn"
       @chinese="speakPanelZh"
       @close="openLearn ? closeGloss() : closeZh()"
@@ -727,383 +644,14 @@ h1 {
   padding: 18px 2px 10px;
 }
 
-.line {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  width: 100%;
-  margin: 0;
-  padding: 13px 16px;
-  border: 2.5px solid rgba(43, 60, 56, 0.13);
-  border-radius: 20px;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.72) 0%, rgba(247, 237, 214, 0.45) 100%);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9);
-  text-align: left;
-  color: inherit;
-  font: inherit;
-  transition: background-color 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
-}
-
-.line.en {
-  display: block;
-  min-height: calc(2 * 1.45em + 26px);
-  font-size: 1.55rem;
-  line-height: 1.45;
-  font-weight: 500;
-  color: var(--ink);
-}
-
-.line.en .cn-inline {
-  display: inline-flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
-  gap: 4px;
-  box-sizing: border-box;
-  width: auto;
-  height: 32px;
-  min-width: 46px;
-  min-height: 32px;
-  margin: 0 0.45em 0 0;
-  padding: 0 11px 0 9px;
-  border: 2px solid var(--outline);
-  border-radius: 999px;
-  background: linear-gradient(180deg, #effaf8 0%, #d5efe9 100%);
-  color: var(--teal-dark);
-  font-family: inherit;
-  font-size: 0.82rem;
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: 0.03em;
-  vertical-align: middle;
-  cursor: pointer;
-  box-shadow: 0 2px 0 rgba(43, 60, 56, 0.24);
-  transition: transform 80ms ease, background-color 120ms ease, box-shadow 120ms ease;
-}
-
-.line.en .cn-inline:active {
-  transform: translateY(1px) scale(0.96);
-  box-shadow: 0 1px 0 rgba(43, 60, 56, 0.24);
-}
-
-.line.en .cn-inline.open,
-.line.en .cn-inline[aria-expanded='true'] {
-  background: rgba(29, 138, 127, 0.28);
-  box-shadow: 0 0 0 3px rgba(29, 138, 127, 0.28);
-}
-
-.line.en .cn-inline .cn-icon {
-  display: block;
-  width: 14px;
-  height: 14px;
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .line.en .cn-inline,
-  .practice-btn,
-  .line,
-  .chip {
+  .practice-btn {
     transition: none;
   }
 
-  .line.en .cn-inline:active,
   .practice-btn:active {
     transform: none;
   }
-}
-
-.line:hover,
-.line:focus-visible {
-  background: rgba(227, 244, 241, 0.65);
-  border-color: rgba(29, 138, 127, 0.42);
-}
-
-.line.playing {
-  background: var(--teal-light);
-  border-color: var(--outline);
-  box-shadow: 0 3px 0 rgba(43, 60, 56, 0.16);
-}
-
-.line-text {
-  display: block;
-  min-width: 0;
-  margin: 0;
-  cursor: pointer;
-}
-
-.line-text:focus-visible {
-  outline: 3px solid rgba(29, 138, 127, 0.55);
-  outline-offset: 2px;
-  border-radius: 8px;
-}
-
-.line.en .line-text {
-  display: inline;
-  min-height: 0;
-}
-
-.hl {
-  color: var(--coral-dark);
-  font-weight: 700;
-  text-decoration: underline;
-  text-decoration-color: rgba(226, 104, 75, 0.35);
-  text-decoration-thickness: 2.5px;
-  text-underline-offset: 4px;
-}
-
-.line.en .word {
-  background-color: transparent;
-  border-radius: 0.22em;
-  transition: background-color 120ms ease;
-}
-
-.line.en .word.follow {
-  background-color: rgba(29, 138, 127, 0.18);
-}
-
-.line.en .phrase-hl {
-  background-color: rgba(29, 138, 127, 0.19);
-  box-shadow: inset 0 -2.5px 0 rgba(19, 102, 94, 0.52);
-  padding: 0.04em 0;
-  transition: background-color 140ms ease, box-shadow 140ms ease;
-}
-
-.line.en .phrase-hl-start {
-  border-top-left-radius: 0.28em;
-  border-bottom-left-radius: 0.28em;
-  padding-left: 0.14em;
-  margin-left: -0.14em;
-}
-
-.line.en .phrase-hl-end {
-  border-top-right-radius: 0.28em;
-  border-bottom-right-radius: 0.28em;
-  padding-right: 0.14em;
-  margin-right: -0.14em;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .line.en .word,
-  .line.en .phrase-hl {
-    transition: none;
-  }
-}
-
-.meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 9px;
-  margin-top: 14px;
-}
-
-.chip {
-  padding: 7px 14px;
-  border: 2px solid rgba(19, 102, 94, 0.36);
-  border-radius: 999px;
-  background: linear-gradient(180deg, #f3fbf9 0%, #dff2ee 100%);
-  color: var(--teal-dark);
-  font-size: 0.94rem;
-  font-weight: 700;
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.85),
-    0 2.5px 0 rgba(19, 102, 94, 0.24);
-  transition: transform 80ms ease, box-shadow 80ms ease, background 120ms ease;
-}
-
-.chip:active:not(:disabled) {
-  transform: translateY(2px);
-  box-shadow: 0 0.5px 0 rgba(19, 102, 94, 0.24);
-}
-
-.chip.word {
-  border-color: rgba(180, 67, 41, 0.38);
-  background: linear-gradient(180deg, #fff6f2 0%, #fde5dc 100%);
-  color: var(--coral-dark);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.9),
-    0 2.5px 0 rgba(180, 67, 41, 0.24);
-}
-
-.chip.word:active:not(:disabled) {
-  box-shadow: 0 0.5px 0 rgba(180, 67, 41, 0.24);
-}
-
-.chip.open {
-  background: #fbd7ca;
-  border-color: var(--coral-dark);
-  box-shadow: 0 0 0 3px rgba(226, 104, 75, 0.28);
-}
-
-.chip.zh.open {
-  background: rgba(29, 138, 127, 0.28);
-  box-shadow: 0 0 0 3px rgba(29, 138, 127, 0.28);
-}
-
-.chip.tap {
-  min-height: 40px;
-}
-
-.chip.phrase {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.38em;
-  max-width: 100%;
-  margin: 0;
-  white-space: nowrap;
-  overflow: hidden;
-}
-
-.chip-ico {
-  flex-shrink: 0;
-  opacity: 0.78;
-}
-
-.chip.phrase .phrase-en {
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.chip.phrase .phrase-zh {
-  flex-shrink: 0;
-  font-size: 0.76em;
-  font-weight: 600;
-  color: var(--muted);
-}
-
-.chip.phrase.playing {
-  background: #cdece7;
-  border-color: var(--teal-dark);
-  box-shadow: 0 0 0 3px rgba(29, 138, 127, 0.26);
-}
-
-.chip:disabled {
-  cursor: default;
-}
-
-.nav {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  align-items: center;
-  gap: 12px;
-  padding: 14px 0 4px;
-}
-
-.nav button {
-  min-height: 56px;
-  min-width: 124px;
-  border: 3px solid var(--outline);
-  border-radius: 20px;
-  padding: 12px 18px;
-  font-size: 1.08rem;
-  font-weight: 800;
-  transition: transform 90ms ease, box-shadow 90ms ease, opacity 0.2s ease, filter 0.2s ease;
-}
-
-.nav .prev {
-  justify-self: start;
-  background: linear-gradient(180deg, #fffdf8 0%, #efe2c6 100%);
-  color: var(--ink);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.9),
-    0 4px 0 var(--outline);
-}
-
-.nav .next {
-  justify-self: end;
-  background: linear-gradient(180deg, #27a497 0%, var(--teal) 55%, var(--teal-dark) 100%);
-  color: #fff;
-  text-shadow: 0 1px 0 rgba(10, 56, 51, 0.4);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.35),
-    0 4px 0 var(--outline);
-}
-
-.nav button:active:not(:disabled) {
-  transform: translateY(3px);
-  box-shadow: 0 1px 0 var(--outline);
-}
-
-.nav button:disabled {
-  opacity: 0.38;
-  cursor: not-allowed;
-  box-shadow: none;
-}
-
-.nav .next.loading {
-  opacity: 0.55;
-  filter: saturate(0.7);
-}
-
-.nav .next.quest-done {
-  animation: next-glow 1.3s ease-in-out infinite;
-}
-
-@keyframes next-glow {
-  0%,
-  100% {
-    box-shadow:
-      0 0 0 3px rgba(255, 206, 92, 0.45),
-      inset 0 1px 0 rgba(255, 255, 255, 0.4),
-      0 4px 0 var(--outline);
-  }
-  50% {
-    box-shadow:
-      0 0 0 6px rgba(255, 206, 92, 0.72),
-      inset 0 1px 0 rgba(255, 255, 255, 0.4),
-      0 4px 0 var(--outline);
-  }
-}
-
-.count-pill {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 5px;
-  min-width: 96px;
-  padding: 7px 14px 8px;
-  border-radius: 999px;
-  background: var(--cream);
-  border: 2px solid rgba(43, 60, 56, 0.2);
-  box-shadow: inset 0 1px 2px rgba(43, 60, 56, 0.08);
-}
-
-.summary-pill {
-  padding: 8px 16px;
-  background: var(--gold-light);
-  border-color: rgba(156, 100, 18, 0.35);
-}
-
-.summary-pill .count {
-  color: var(--gold-dark);
-}
-
-.count {
-  margin: 0;
-  font-weight: 800;
-  font-size: 0.98rem;
-  line-height: 1;
-  color: var(--ink);
-  font-variant-numeric: tabular-nums;
-}
-
-.count-bar {
-  display: block;
-  width: 64px;
-  height: 5px;
-  border-radius: 999px;
-  background: rgba(43, 60, 56, 0.12);
-  overflow: hidden;
-}
-
-.count-fill {
-  display: block;
-  height: 100%;
-  width: var(--pct, 5%);
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--teal) 0%, #37b7a9 100%);
-  transition: width 220ms ease;
 }
 
 .summary-actions {
@@ -1161,27 +709,6 @@ h1 {
     font-size: 1.35rem;
   }
 
-  .line.en {
-    font-size: 1.28rem;
-  }
-
-  .nav button {
-    min-width: 0;
-    width: 100%;
-    min-height: 54px;
-    padding: 10px 12px;
-    font-size: 1rem;
-  }
-
-  .count-pill {
-    min-width: 82px;
-    padding: 6px 10px 7px;
-  }
-
-  .count-bar {
-    width: 50px;
-  }
-
   .summary-actions {
     grid-template-columns: 1fr;
   }
@@ -1194,16 +721,6 @@ h1 {
 
   h1 {
     font-size: 1.9rem;
-  }
-
-  .line.en {
-    font-size: 1.75rem;
-  }
-
-  .nav button {
-    min-height: 62px;
-    min-width: 148px;
-    font-size: 1.15rem;
   }
 }
 
@@ -1257,10 +774,6 @@ h1 {
     grid-row: 2;
     padding: 6px 0 12px;
     align-self: center;
-  }
-
-  .reader:not(.is-summary) .line.en {
-    font-size: 1.62rem;
   }
 
   .reader:not(.is-summary) .nav {

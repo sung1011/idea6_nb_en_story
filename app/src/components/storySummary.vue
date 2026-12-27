@@ -1,8 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import hashes from 'virtual:media-manifest'
 import type { LearnItem, StoryPhrase } from '@/types/story'
-import { mediaUrl } from '@/utils/mediaUrl'
+import { hasMedia, mediaUrl } from '@/utils/mediaUrl'
 import { playTileTap } from '@/utils/correctChime'
 
 const props = defineProps<{
@@ -23,7 +22,7 @@ const emit = defineEmits<{
 const trophyThumbUrl = computed(() => {
   if (!props.storyId) return ''
   const rel = `images/trophies/${props.storyId}.webp`
-  return hashes[rel] ? mediaUrl(rel) : ''
+  return hasMedia(rel) ? mediaUrl(rel) : ''
 })
 
 const activePattern = ref<string | null>(null)

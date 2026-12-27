@@ -15,7 +15,7 @@ declare module '*.mjs' {
   }>
 }
 
-declare module 'virtual:media-manifest' {
-  const hashes: Record<string, string>
-  export default hashes
+declare module 'virtual:media-manifest-url' {
+  const manifestFile: string
+  export default manifestFile
 }

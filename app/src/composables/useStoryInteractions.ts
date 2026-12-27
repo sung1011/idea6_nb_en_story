@@ -1,5 +1,4 @@
 import { computed, onUnmounted, ref, watch, type Ref } from 'vue'
-import hashes from 'virtual:media-manifest'
 import {
   buildMagicSpellTiles,
   isPointInTarget,
@@ -20,7 +19,7 @@ import {
   warmCorrectChime,
 } from '@/utils/correctChime'
 import { recordWordHit, recordWordMiss } from '@/utils/mastery'
-import { mediaUrl } from '@/utils/mediaUrl'
+import { hasMedia, mediaUrl } from '@/utils/mediaUrl'
 import { pickPraiseLine } from '@/utils/praiseLine'
 import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
 
@@ -112,7 +111,7 @@ export function useStoryInteractions(opts: UseStoryInteractionsOptions) {
     const cleanWord = String(word || '').trim().toLowerCase()
     if (cleanWord) {
       const wordRel = `games/wormhole-orchard/audio/${cleanWord}.mp3`
-      if (hashes[wordRel]) {
+      if (hasMedia(wordRel)) {
         const el = new Audio(mediaUrl(wordRel))
         audio = el
         void el.play().catch(() => {})
@@ -124,7 +123,7 @@ export function useStoryInteractions(opts: UseStoryInteractionsOptions) {
     if (!spokenText) return
     const slug = phraseSlug(spokenText)
     const phraseRel = slug ? `audio/phrases/${slug}.mp3` : ''
-    if (phraseRel && hashes[phraseRel]) {
+    if (phraseRel && hasMedia(phraseRel)) {
       const el = new Audio(mediaUrl(phraseRel))
       audio = el
       void el.play().catch(() => {})

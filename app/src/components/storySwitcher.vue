@@ -1,9 +1,8 @@
 <script setup lang="ts">
 import { computed, onMounted, onUnmounted, ref } from 'vue'
-import hashes from 'virtual:media-manifest'
 import type { StoryIndexEntry } from '@/types/storyIndex'
 import { getStoryProgress } from '@/utils/mastery'
-import { mediaUrl } from '@/utils/mediaUrl'
+import { hasMedia, mediaUrl } from '@/utils/mediaUrl'
 
 const props = defineProps<{
   stories: StoryIndexEntry[]
@@ -52,9 +51,9 @@ const currentTag = computed(() => {
 
 function coverSrc(id: string): string {
   const thumb = `images/${id}/cover-sm.webp`
-  if (hashes[thumb]) return mediaUrl(thumb)
+  if (hasMedia(thumb)) return mediaUrl(thumb)
   const rel = `images/${id}/p01.webp`
-  if (!hashes[rel]) return ''
+  if (!hasMedia(rel)) return ''
   return mediaUrl(rel)
 }
 

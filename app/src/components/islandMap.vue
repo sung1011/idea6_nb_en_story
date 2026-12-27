@@ -1,12 +1,13 @@
 <script setup lang="ts">
 import { computed, onMounted, ref, toRef } from 'vue'
-import hashes from 'virtual:media-manifest'
 import type { StoryIndexEntry } from '@/types/storyIndex'
-import { mediaUrl } from '@/utils/mediaUrl'
+import { hasMedia, mediaUrl } from '@/utils/mediaUrl'
 import { getAtlasSummaryCounts, getStoryProgress, getStoryTotalStars } from '@/utils/mastery'
 import { playSparklePop } from '@/utils/correctChime'
 import { useIslandPreload } from '@/composables/useStoryPreload'
 import AppSettings from './appSettings.vue'
+import IslandPreviewCard from './islandPreviewCard.vue'
+import IslandStoryShelf from './islandStoryShelf.vue'
 
 const GAME_IDS = [
   'wormhole-orchard',
@@ -72,13 +73,13 @@ const activeIsland = ref<IslandKey>(initialIsland())
 
 function coverSrc(id: string): string {
   const sm = `images/${id}/cover-sm.webp`
-  if (hashes[sm]) return mediaUrl(sm)
+  if (hasMedia(sm)) return mediaUrl(sm)
   const p1 = `images/${id}/p01.webp`
-  return hashes[p1] ? mediaUrl(p1) : ''
+  return hasMedia(p1) ? mediaUrl(p1) : ''
 }
 
 function hasTrophyFor(id: string): boolean {
-  return Boolean(hashes[`images/trophies/${id}.webp`])
+  return hasMedia(`images/trophies/${id}.webp`)
 }
 
 const landmarkById = computed(() => {
@@ -88,7 +89,7 @@ const landmarkById = computed(() => {
   return m
 })
 
-const hasS3Map = computed(() => Boolean(hashes['images/island/map-s3-day.webp']))
+const hasS3Map = computed(() => hasMedia('images/island/map-s3-day.webp'))
 
 const mapImageUrl = computed(() => {
   if (activeIsland.value === 's3' && hasS3Map.value) {
@@ -446,96 +447,23 @@ onMounted(async () => {
       </div>
 
       <!-- Focused Story Preview Card -->
-      <aside v-if="focusedStory" class="preview-card">
-        <div class="preview-cover">
-          <img
-            v-if="focusedStory.coverThumb"
-            :src="focusedStory.coverThumb"
-            :alt="focusedStory.title"
-          />
-          <span class="cover-tag">Story {{ focusedStory.index }} · {{ focusedStory.zone }}</span>
-        </div>
-
-        <div class="preview-info">
-          <div class="preview-head">
-            <h2>{{ focusedStory.title }}</h2>
-            <span v-if="focusedStory.titleZh" class="preview-zh">{{ focusedStory.titleZh }}</span>
-          </div>
-
-          <div class="preview-stats">
-            <span class="stat-pill" :class="{ done: focusedStory.completed }">
-              {{ focusedStory.completed ? '✓ Completed · 已读完' : `Progress ${focusedStory.percent}%` }}
-            </span>
-            <span class="stat-pill stars">★ {{ focusedStory.starsEarned }} / {{ focusedStory.starsMax }}</span>
-            <span v-if="focusedStory.isCurrent" class="stat-pill current">📍 Reading</span>
-          </div>
-
-          <div class="preview-actions">
-            <button
-              type="button"
-              class="read-btn"
-              @click="emit('selectStory', focusedStory.id)"
-            >
-              <span>{{ focusedCtaLabel }}</span>
-            </button>
-            <button
-              v-if="focusedStory.hasTrophy"
-              type="button"
-              class="trophy-btn"
-              @click="emit('openTrophy', focusedStory.id)"
-            >
-              <span>🏆 Spin 3D Trophy</span>
-            </button>
-          </div>
-        </div>
-      </aside>
+      <IslandPreviewCard
+        v-if="focusedStory"
+        :story="focusedStory"
+        :cta-label="focusedCtaLabel"
+        @select-story="emit('selectStory', $event)"
+        @open-trophy="emit('openTrophy', $event)"
+      />
     </div>
 
     <!-- Full Storybooks Grid (1-tap story selection across S1, S2, and S3) -->
-    <div class="shelf-section">
-      <div class="shelf-head">
-        <h2>
-          All Storybooks
-          <span class="zh-sub">· 点击直接打开绘本 ({{ shelfStories.length }})</span>
-        </h2>
-        <div class="season-pills" role="tablist" aria-label="Filter storybooks by season">
-          <button type="button" class="s-pill" :class="{ active: seasonFilter === 'all' }" @click="setShelfFilter('all')">All ({{ seasonCounts.all }})</button>
-          <button type="button" class="s-pill" :class="{ active: seasonFilter === 1 }" @click="setShelfFilter(1)">S1 ({{ seasonCounts.s1 }})</button>
-          <button type="button" class="s-pill" :class="{ active: seasonFilter === 2 }" @click="setShelfFilter(2)">S2 ({{ seasonCounts.s2 }})</button>
-          <button v-if="seasonCounts.s3 > 0" type="button" class="s-pill" :class="{ active: seasonFilter === 3 }" @click="setShelfFilter(3)">S3 ({{ seasonCounts.s3 }})</button>
-        </div>
-      </div>
-
-      <div class="story-shelf-grid">
-        <button
-          v-for="item in shelfStories"
-          :key="item.id"
-          type="button"
-          class="story-card"
-          :class="{
-            current: item.isCurrent,
-            completed: item.completed,
-            s3: item.season === 3,
-          }"
-          @click="openFromShelf(item.id)"
-        >
-          <div class="card-thumb">
-            <img v-if="item.coverThumb" :src="item.coverThumb" :alt="item.title" loading="lazy" />
-            <span class="card-num">#{{ item.index }}</span>
-            <span v-if="item.isCurrent" class="card-flag current">Reading</span>
-            <span v-else-if="item.completed" class="card-flag done">★ Done</span>
-            <span v-else class="card-flag season">{{ item.tag }}</span>
-          </div>
-          <div class="card-body">
-            <strong class="card-title">{{ item.title }}</strong>
-            <span v-if="item.titleZh" class="card-zh">{{ item.titleZh }}</span>
-            <span class="card-bar" aria-hidden="true">
-              <span class="card-fill" :style="{ width: `${item.percent}%` }" />
-            </span>
-          </div>
-        </button>
-      </div>
-    </div>
+    <IslandStoryShelf
+      :stories="shelfStories"
+      :season-filter="seasonFilter"
+      :season-counts="seasonCounts"
+      @filter-change="setShelfFilter"
+      @open-story="openFromShelf"
+    />
   </section>
 </template>
 
@@ -961,322 +889,6 @@ h1 {
 .landmark-pin.focused .pin-tip,
 .landmark-pin.current .pin-tip {
   opacity: 1;
-}
-
-/* ---------- Focused Preview Card ---------- */
-.preview-card {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 12px;
-  padding: 14px;
-  border-radius: 24px;
-  border: 2.5px solid var(--outline);
-  background: linear-gradient(180deg, #fffdf8 0%, #f9efda 100%);
-  box-shadow: 0 5px 0 rgba(43, 60, 56, 0.22);
-}
-
-@media (min-width: 680px) and (max-width: 959px) {
-  .preview-card {
-    grid-template-columns: 240px 1fr;
-    align-items: center;
-  }
-}
-
-.preview-cover {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  border-radius: 16px;
-  overflow: hidden;
-  border: 2px solid var(--outline);
-  background: var(--sand);
-}
-
-.preview-cover img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.cover-tag {
-  position: absolute;
-  left: 8px;
-  bottom: 8px;
-  padding: 3px 9px;
-  border-radius: 999px;
-  background: rgba(43, 60, 56, 0.84);
-  color: #fffdf5;
-  font-size: 0.72rem;
-  font-weight: 800;
-}
-
-.preview-info {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.preview-head h2 {
-  margin: 0;
-  color: var(--ink);
-  font-size: 1.24rem;
-  font-weight: 800;
-  line-height: 1.2;
-}
-
-.preview-zh {
-  color: var(--muted);
-  font-size: 0.9rem;
-  font-weight: 700;
-}
-
-.preview-stats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-
-.stat-pill {
-  padding: 3px 9px;
-  border-radius: 999px;
-  border: 1.5px solid rgba(43, 60, 56, 0.18);
-  background: var(--cream);
-  color: var(--ink);
-  font-size: 0.76rem;
-  font-weight: 800;
-}
-
-.stat-pill.done {
-  background: #ddf6e3;
-  color: #1f6b3a;
-}
-
-.stat-pill.stars {
-  background: #fff5cc;
-  color: #7d4c08;
-}
-
-.stat-pill.current {
-  background: #ffe3d9;
-  color: var(--coral-dark);
-}
-
-.preview-actions {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.read-btn,
-.trophy-btn {
-  width: 100%;
-  min-height: 42px;
-  padding: 0 14px;
-  border-radius: 15px;
-  border: 2.5px solid var(--outline);
-  font: inherit;
-  font-size: 0.9rem;
-  font-weight: 800;
-  cursor: pointer;
-  box-shadow: 0 3px 0 var(--outline);
-  transition: transform 100ms ease;
-}
-
-.read-btn {
-  background: linear-gradient(180deg, #f18367 0%, #df6548 100%);
-  color: #fff;
-}
-
-.trophy-btn {
-  background: linear-gradient(180deg, #fff6cf 0%, #f5d471 100%);
-  color: #6b4108;
-}
-
-.read-btn:hover,
-.trophy-btn:hover {
-  transform: translateY(-1px);
-}
-
-.read-btn:active,
-.trophy-btn:active {
-  transform: translateY(2px);
-}
-
-/* ---------- Full Storybooks Shelf ---------- */
-.shelf-section {
-  margin-top: 22px;
-}
-
-.shelf-head {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  margin-bottom: 12px;
-}
-
-.shelf-head h2 {
-  margin: 0;
-  color: var(--teal-dark);
-  font-size: 1.16rem;
-  font-weight: 800;
-}
-
-.season-pills {
-  display: inline-flex;
-  padding: 2px;
-  border-radius: 999px;
-  border: 2px solid var(--outline);
-  background: #fffdf7;
-}
-
-.s-pill {
-  min-height: 28px;
-  padding: 0 10px;
-  border: none;
-  border-radius: 999px;
-  background: transparent;
-  color: var(--muted);
-  font: inherit;
-  font-size: 0.78rem;
-  font-weight: 800;
-  cursor: pointer;
-}
-
-.s-pill.active {
-  background: var(--teal);
-  color: #fff;
-}
-
-.story-shelf-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(176px, 1fr));
-  gap: 12px;
-}
-
-.story-card {
-  display: flex;
-  flex-direction: column;
-  overflow: hidden;
-  padding: 0;
-  border-radius: 20px;
-  border: 2.5px solid var(--outline);
-  background: linear-gradient(180deg, #ffffff 0%, #faf1de 100%);
-  color: inherit;
-  font: inherit;
-  text-align: left;
-  cursor: pointer;
-  box-shadow: 0 4px 0 rgba(43, 60, 56, 0.22);
-  transition: transform 110ms ease, box-shadow 110ms ease, border-color 140ms ease;
-}
-
-.story-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 0 rgba(43, 60, 56, 0.22);
-}
-
-.story-card:active {
-  transform: translateY(2px);
-  box-shadow: 0 2px 0 rgba(43, 60, 56, 0.22);
-}
-
-.story-card.current {
-  border-color: var(--coral-dark);
-  box-shadow: 0 0 0 3px rgba(226, 104, 75, 0.24), 0 4px 0 var(--coral-dark);
-}
-
-.card-thumb {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 10;
-  background: var(--sand);
-  overflow: hidden;
-  border-bottom: 2px solid rgba(43, 60, 56, 0.14);
-}
-
-.card-thumb img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-.card-num {
-  position: absolute;
-  top: 7px;
-  left: 7px;
-  padding: 1px 7px;
-  border-radius: 999px;
-  background: rgba(43, 60, 56, 0.82);
-  color: #fffdf5;
-  font-size: 0.7rem;
-  font-weight: 800;
-}
-
-.card-flag {
-  position: absolute;
-  top: 7px;
-  right: 7px;
-  padding: 1px 7px;
-  border-radius: 999px;
-  font-size: 0.68rem;
-  font-weight: 800;
-  border: 1.5px solid rgba(43, 60, 56, 0.22);
-}
-
-.card-flag.current {
-  background: #ffe0d6;
-  color: var(--coral-dark);
-}
-
-.card-flag.done {
-  background: #fff3b8;
-  color: #6b4108;
-}
-
-.card-flag.season {
-  background: rgba(255, 252, 243, 0.92);
-  color: var(--teal-dark);
-}
-
-.card-body {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  padding: 9px 10px 10px;
-}
-
-.card-title {
-  font-size: 0.9rem;
-  font-weight: 800;
-  color: var(--ink);
-  line-height: 1.2;
-}
-
-.card-zh {
-  font-size: 0.76rem;
-  font-weight: 600;
-  color: var(--muted);
-  line-height: 1.2;
-}
-
-.card-bar {
-  display: block;
-  width: 100%;
-  height: 5px;
-  margin-top: 6px;
-  border-radius: 999px;
-  background: rgba(43, 60, 56, 0.12);
-  overflow: hidden;
-}
-
-.card-fill {
-  display: block;
-  height: 100%;
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--teal) 0%, #f2b733 100%);
 }
 
 @keyframes beacon-ring {

@@ -1,7 +1,9 @@
 <script setup lang="ts">
-import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
+import { computed, nextTick, onMounted, onUnmounted, ref } from 'vue'
 import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
+import { useCanvasStage } from '@/composables/useCanvasStage'
+import { useGameLoop } from '@/composables/useGameLoop'
 import { useGameSession } from '@/composables/useGameSession'
 import type { LearnItem } from '@/types/story'
 import { warmCorrectChime } from '@/utils/correctChime'
@@ -48,7 +50,6 @@ const angle = ref(0)
 const rope = ref(48)
 const holding = ref(false)
 const box = ref<ClawMetrics | null>(null)
-const stageRef = ref<HTMLElement | null>(null)
 
 const {
   burstTick,
@@ -64,15 +65,9 @@ const {
 } = useGameSession('sub-treasure-claw', { threeStarMax: 1, twoStarMax: 3 })
 
 let advanceTimer: ReturnType<typeof setTimeout> | null = null
-let resizeObserver: ResizeObserver | null = null
 let sim: ClawSim | null = null
 let metrics: ClawMetrics | null = null
-let raf = 0
-let lastStamp = 0
-let reduceMotion = false
-let mounted = true
 let needsSpawn = false
-let stopMotionWatch = () => {}
 
 const current = computed(() => questions.value[questionIndex.value] ?? null)
 const total = computed(() => questions.value.length)
@@ -133,10 +128,8 @@ function publish() {
   holding.value = clawHolding(sim)
 }
 
-function syncStageSize() {
-  const el = stageRef.value
-  if (!el) return
-  const next = clawMetrics(el.clientWidth || 0, el.clientHeight || 0)
+const { stageRef, syncSize } = useCanvasStage((w, h) => {
+  const next = clawMetrics(w, h)
   if (sim && metrics && metrics.width > 40 && next.width > 40) syncClawStage(sim, metrics, next)
   metrics = next
   box.value = next
@@ -146,7 +139,7 @@ function syncStageSize() {
     needsSpawn = false
   }
   publish()
-}
+})
 
 function beginQuestion() {
   clearTimers()
@@ -197,13 +190,13 @@ function replay() {
 }
 
 function onClawEvent(event: ClawEvent) {
-  if (!mounted || phase.value === 'done') return
+  if (!isMounted.value || phase.value === 'done') return
   if (event.type === 'correct') {
     caught.value += 1
     celebrateHit(event.word)
     if (advanceTimer) clearTimeout(advanceTimer)
     advanceTimer = setTimeout(() => {
-      if (mounted) goNext()
+      if (isMounted.value) goNext()
     }, CLAW_ADVANCE_MS)
     return
   }
@@ -213,22 +206,13 @@ function onClawEvent(event: ClawEvent) {
   if (targetWord.value) playWordAudio(targetWord.value)
 }
 
-function loop(now: number) {
-  raf = requestAnimationFrame(loop)
-  if (!mounted || !sim || !metrics || metrics.width < 40) return
-  const dt = lastStamp ? Math.min(0.034, (now - lastStamp) / 1000) : 0.016
-  lastStamp = now
+const { isMounted, start: startLoop } = useGameLoop((dt, reduceMotion) => {
+  if (!sim || !metrics || metrics.width < 40) return
   const events = stepClaw(sim, dt, metrics, reduceMotion)
   publish()
   if (phase.value === 'done') return
   for (const event of events) onClawEvent(event)
-}
-
-function startLoop() {
-  if (raf) return
-  lastStamp = 0
-  raf = requestAnimationFrame(loop)
-}
+})
 
 function tryDrop() {
   if (phase.value === 'done' || !sim) return
@@ -237,6 +221,7 @@ function tryDrop() {
 }
 
 function onPointerDown() {
+  if (!stageRef.value) return
   tryDrop()
 }
 
@@ -275,17 +260,10 @@ function bitStyle(bit: BubbleBit) {
 }
 
 onMounted(async () => {
-  const motion = window.matchMedia('(prefers-reduced-motion: reduce)')
-  reduceMotion = motion.matches
-  const onMotion = () => {
-    reduceMotion = motion.matches
-  }
-  motion.addEventListener('change', onMotion)
-  stopMotionWatch = () => motion.removeEventListener('change', onMotion)
   window.addEventListener('keydown', onKeyDown)
   try {
     const loaded = await loadStoryWordPool(props.storyId)
-    if (!mounted) return
+    if (!isMounted.value) return
     const cards = loaded.items
     if (!cards.length) {
       error.value = 'Need at least 1 word card to play.'
@@ -294,37 +272,22 @@ onMounted(async () => {
     pool.value = cards
     loading.value = false
     await nextTick()
-    if (!mounted) return
-    syncStageSize()
+    if (!isMounted.value) return
+    syncSize()
     dealRound()
     startLoop()
   } catch (err) {
-    if (!mounted) return
+    if (!isMounted.value) return
     error.value = err instanceof Error ? err.message : 'Failed to load submarine'
   } finally {
     loading.value = false
   }
 })
 
-watch(stageRef, (el) => {
-  resizeObserver?.disconnect()
-  resizeObserver = null
-  if (!el || typeof ResizeObserver === 'undefined') return
-  resizeObserver = new ResizeObserver(() => syncStageSize())
-  resizeObserver.observe(el)
-  syncStageSize()
-})
-
 onUnmounted(() => {
-  mounted = false
-  stopMotionWatch()
   window.removeEventListener('keydown', onKeyDown)
-  if (raf) cancelAnimationFrame(raf)
-  raf = 0
   stopAudio()
   clearTimers()
-  resizeObserver?.disconnect()
-  resizeObserver = null
 })
 </script>
 

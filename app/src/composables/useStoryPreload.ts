@@ -1,9 +1,8 @@
 import { computed, nextTick, onMounted, onUnmounted, ref, watch, type Ref } from 'vue'
-import hashes from 'virtual:media-manifest'
 import type { Story, StoryPage } from '@/types/story'
 import type { StoryIndexEntry } from '@/types/storyIndex'
 import { getStoryProgress } from '@/utils/mastery'
-import { mediaUrl } from '@/utils/mediaUrl'
+import { hasMedia, mediaUrl } from '@/utils/mediaUrl'
 import {
   recordAndPruneStoryCache,
   shouldPreserveOnEvict,
@@ -49,7 +48,7 @@ function timingsRelFromAudio(audioEn: string | null | undefined): string {
   const slash = clean.lastIndexOf('/')
   if (slash <= 0) return ''
   const rel = `${clean.slice(0, slash)}/timings.json`
-  return hashes[rel] ? rel : ''
+  return hasMedia(rel) ? rel : ''
 }
 
 export function pageWarmUrls(page: StoryPage): string[] {
@@ -64,7 +63,7 @@ export function pageWarmUrls(page: StoryPage): string[] {
     urls.push(mediaUrl(item.image))
     const wordKey = String(item.word || '').trim().toLowerCase()
     const wordAudioRel = wordKey ? `games/wormhole-orchard/audio/${wordKey}.mp3` : ''
-    if (wordAudioRel && hashes[wordAudioRel]) {
+    if (wordAudioRel && hasMedia(wordAudioRel)) {
       urls.push(mediaUrl(wordAudioRel))
     }
   }
@@ -235,7 +234,7 @@ export function useStoryPreload(story: Ref<Story>, pageIndex: Ref<number>) {
   })
 
   const nextPageLoading = computed(() => {
-    cacheTick.value
+    void cacheTick.value
     if (cacheSkipped.value) return false
     const next = story.value.pages.find((page) => page.index === pageIndex.value + 1)
     if (!next) return false
@@ -341,7 +340,7 @@ function pageAssetUrls(storyId: string, pageNum: number): string[] {
   ]
   const out: string[] = []
   for (const rel of rels) {
-    if (hashes[rel]) out.push(mediaUrl(rel))
+    if (hasMedia(rel)) out.push(mediaUrl(rel))
   }
   return out
 }
@@ -356,7 +355,7 @@ export function chapterFirstPageUrls(storyId: string, resumePage = 1): string[] 
   }
   urls.push(...pageAssetUrls(clean, 1))
   const timingsRel = `audio/${clean}/timings.json`
-  if (hashes[timingsRel]) urls.push(mediaUrl(timingsRel))
+  if (hasMedia(timingsRel)) urls.push(mediaUrl(timingsRel))
   return uniqueUrls(urls)
 }
 
@@ -413,7 +412,7 @@ export function useIslandPreload(
 
     // Gently warm alternate island maps too so switching Island 1 <-> Island 2 is instant
     for (const mapRel of ['images/island/map-day.webp', 'images/island/map-s3-day.webp']) {
-      if (hashes[mapRel]) urls.push(mediaUrl(mapRel))
+      if (hasMedia(mapRel)) urls.push(mediaUrl(mapRel))
     }
     return uniqueUrls(urls)
   }

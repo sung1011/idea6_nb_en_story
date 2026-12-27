@@ -1,7 +1,9 @@
 <script setup lang="ts">
-import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
+import { computed, nextTick, onMounted, onUnmounted, ref } from 'vue'
 import CorrectBurst from '@/components/correctBurst.vue'
 import GameWinBanner from '@/components/gameWinBanner.vue'
+import { useCanvasStage } from '@/composables/useCanvasStage'
+import { useGameLoop } from '@/composables/useGameLoop'
 import { useGameSession } from '@/composables/useGameSession'
 import type { LearnItem } from '@/types/story'
 import { warmCorrectChime } from '@/utils/correctChime'
@@ -49,8 +51,6 @@ const phase = ref<Phase>('aim')
 const bubbles = ref<BubbleBody[]>([])
 const shakingWord = ref('')
 const poppedWord = ref('')
-const stageW = ref(0)
-const stageH = ref(0)
 const aiming = ref(false)
 const aimPull = ref(false)
 const aimOrigin = ref<Point | null>(null)
@@ -58,7 +58,6 @@ const aimPts = ref<Point[]>([])
 const flightX = ref(0)
 const flightY = ref(0)
 const trail = ref<Point[]>([])
-const stageRef = ref<HTMLElement | null>(null)
 
 const {
   burstTick,
@@ -75,18 +74,17 @@ const {
 
 let shakeTimer: ReturnType<typeof setTimeout> | null = null
 let advanceTimer: ReturnType<typeof setTimeout> | null = null
-let resizeObserver: ResizeObserver | null = null
 let pointerId: number | null = null
 let moved = false
 let startPoint: Point = { x: 0, y: 0 }
 let body: StarBody = { x: 0, y: 0, vx: 0, vy: 0 }
-let raf = 0
-let lastStamp = 0
 let laidW = 0
 let laidH = 0
-let reduceMotion = false
-let mounted = true
-let stopMotionWatch = () => {}
+
+const { stageRef, stageW, stageH, syncSize, localPoint, capturePointer, releasePointer } = useCanvasStage(() => {
+  ensureLayout(false)
+  if (phase.value === 'aim' && pointerId === null) parkStar()
+})
 
 const current = computed(() => questions.value[questionIndex.value] ?? null)
 const total = computed(() => questions.value.length)
@@ -148,15 +146,6 @@ function clearTimers() {
     clearTimeout(advanceTimer)
     advanceTimer = null
   }
-}
-
-function syncStageSize() {
-  const el = stageRef.value
-  if (!el) return
-  stageW.value = el.clientWidth || 0
-  stageH.value = el.clientHeight || 0
-  ensureLayout(false)
-  if (phase.value === 'aim' && pointerId === null) parkStar()
 }
 
 function ensureLayout(force: boolean) {
@@ -250,7 +239,7 @@ function resolveHit(word: string) {
     phase.value = 'correct'
     celebrateHit(target)
     advanceTimer = setTimeout(() => {
-      if (mounted) goNext()
+      if (isMounted.value) goNext()
     }, 700)
     return
   }
@@ -271,16 +260,12 @@ function pushTrail(point: Point) {
   trail.value = [...trail.value, point].slice(-8)
 }
 
-function loop(now: number) {
-  raf = requestAnimationFrame(loop)
-  if (!mounted) return
-  const dt = lastStamp ? Math.min(0.034, (now - lastStamp) / 1000) : 0.016
-  lastStamp = now
+const { isMounted, start: startLoop } = useGameLoop((dt, reduceMotion, nowSec) => {
   const w = stageW.value
   const h = stageH.value
   if (w < 40 || h < 40) return
   if (bubbles.value.length) {
-    bubbles.value = stepBubbles(bubbles.value, dt, now / 1000, w, h, reduceMotion, poppedWord.value)
+    bubbles.value = stepBubbles(bubbles.value, dt, nowSec, w, h, reduceMotion, poppedWord.value)
   }
   if (phase.value !== 'fly') return
   const radius = starRadiusFor(w)
@@ -298,20 +283,7 @@ function loop(now: number) {
   flightY.value = body.y
   pushTrail({ x: body.x, y: body.y })
   if (advanced.missed) resolveMiss()
-}
-
-function startLoop() {
-  if (raf) return
-  lastStamp = 0
-  raf = requestAnimationFrame(loop)
-}
-
-function localPoint(event: PointerEvent): Point {
-  const el = stageRef.value
-  if (!el) return { x: 0, y: 0 }
-  const box = el.getBoundingClientRect()
-  return { x: event.clientX - box.left, y: event.clientY - box.top }
-}
+})
 
 function updateAim(point: Point) {
   const layout = slingshotLayout(stageW.value, stageH.value)
@@ -357,18 +329,12 @@ function tryLaunch(point: Point) {
 }
 
 function onPointerDown(event: PointerEvent) {
-  if (phase.value !== 'aim' || pointerId !== null) return
-  const el = stageRef.value
-  if (!el) return
+  if (phase.value !== 'aim' || pointerId !== null || !stageRef.value) return
   pointerId = event.pointerId
   moved = false
   startPoint = localPoint(event)
   warmCorrectChime()
-  try {
-    el.setPointerCapture(event.pointerId)
-  } catch {
-    /* already captured */
-  }
+  capturePointer(event.pointerId)
 }
 
 function onPointerMove(event: PointerEvent) {
@@ -386,11 +352,7 @@ function onPointerUp(event: PointerEvent) {
   const wasDrag = moved
   pointerId = null
   moved = false
-  try {
-    stageRef.value?.releasePointerCapture(event.pointerId)
-  } catch {
-    /* already released */
-  }
+  releasePointer(event.pointerId)
   if (phase.value !== 'aim') {
     aiming.value = false
     aimPts.value = []
@@ -417,11 +379,7 @@ function onPointerCancel(event: PointerEvent) {
   aimPull.value = false
   aimOrigin.value = null
   aimPts.value = []
-  try {
-    stageRef.value?.releasePointerCapture(event.pointerId)
-  } catch {
-    /* already released */
-  }
+  releasePointer(event.pointerId)
 }
 
 function onLostCapture(event: PointerEvent) {
@@ -435,16 +393,9 @@ function onLostCapture(event: PointerEvent) {
 }
 
 onMounted(async () => {
-  const motion = window.matchMedia('(prefers-reduced-motion: reduce)')
-  reduceMotion = motion.matches
-  const onMotion = () => {
-    reduceMotion = motion.matches
-  }
-  motion.addEventListener('change', onMotion)
-  stopMotionWatch = () => motion.removeEventListener('change', onMotion)
   try {
     const loaded = await loadStoryWordPool(props.storyId)
-    if (!mounted) return
+    if (!isMounted.value) return
     const cards = loaded.items
     if (cards.length < SLINGSHOT_MIN_WORDS) {
       error.value = 'Need at least 3 word cards to play.'
@@ -453,36 +404,21 @@ onMounted(async () => {
     pool.value = cards
     loading.value = false
     await nextTick()
-    if (!mounted) return
-    syncStageSize()
+    if (!isMounted.value) return
+    syncSize()
     dealRound()
     startLoop()
   } catch (err) {
-    if (!mounted) return
+    if (!isMounted.value) return
     error.value = err instanceof Error ? err.message : 'Failed to load slingshot'
   } finally {
     loading.value = false
   }
 })
 
-watch(stageRef, (el) => {
-  resizeObserver?.disconnect()
-  resizeObserver = null
-  if (!el || typeof ResizeObserver === 'undefined') return
-  resizeObserver = new ResizeObserver(() => syncStageSize())
-  resizeObserver.observe(el)
-  syncStageSize()
-})
-
 onUnmounted(() => {
-  mounted = false
-  stopMotionWatch()
-  if (raf) cancelAnimationFrame(raf)
-  raf = 0
   stopAudio()
   clearTimers()
-  resizeObserver?.disconnect()
-  resizeObserver = null
 })
 </script>
 

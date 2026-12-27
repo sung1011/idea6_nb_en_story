@@ -1,13 +1,18 @@
 {
   "name": "idea6-nb-en-story",
   "private": true,
-  "version": "0.6.171",
+  "version": "0.6.172",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src scripts/*.mjs vite.config.ts",
+    "lint:fix": "eslint --fix src scripts/*.mjs vite.config.ts",
+    "format": "prettier --write src scripts/*.mjs vite.config.ts",
+    "format:check": "prettier --check src scripts/*.mjs vite.config.ts",
     "doctor": "node scripts/storyDoctor.mjs",
     "smoke": "python3 scripts/smokeTest.py",
     "parse-stories": "node scripts/parseStory.mjs",
@@ -21,8 +26,18 @@
     "vue": "^3.5.22"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@vitejs/plugin-vue": "^6.0.1",
+    "@vitest/coverage-v8": "^5.1.2",
+    "@vue/test-utils": "^2.6.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-vue": "^10.14.0",
+    "globals": "^17.15.1",
+    "jsdom": "^31.3.0",
+    "prettier": "^3.10.3",
     "typescript": "~5.9.3",
+    "typescript-eslint": "^8.77.0",
     "vite": "^7.3.8",
     "vite-plugin-pwa": "^2.0.0",
     "vitest": "^5.1.2",
@@ -31,6 +46,13 @@
   "overrides": {
     "workbox-build": {
       "glob": "^15.0.15"
+    },
+    "js-beautify": {
+      "glob": "^15.0.15",
+      "minimatch": "^11.0.27"
+    },
+    "editorconfig": {
+      "minimatch": "^11.0.27"
     }
   }
 }

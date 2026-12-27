@@ -7,10 +7,15 @@ import '@fontsource/fredoka/700.css'
 import './style.css'
 import { clearStaleDisplayModeKeys } from './utils/appStorage'
 import { captureInstallPrompt } from './utils/addToHome'
+import { loadMediaManifest } from './utils/mediaUrl'
 import App from './app.vue'
 
-captureInstallPrompt()
-clearStaleDisplayModeKeys()
-registerSW({ immediate: true })
+async function bootstrap() {
+  captureInstallPrompt()
+  clearStaleDisplayModeKeys()
+  registerSW({ immediate: true })
+  await loadMediaManifest()
+  createApp(App).mount('#app')
+}
 
-createApp(App).mount('#app')
+void bootstrap()

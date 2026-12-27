@@ -1,3 +1,4 @@
+import crypto from 'node:crypto'
 import path from 'node:path'
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig, type Plugin } from 'vite'
@@ -35,7 +36,7 @@ function parseStoriesPlugin(): Plugin {
   }
 }
 
-const MEDIA_VIRTUAL = 'virtual:media-manifest'
+const MEDIA_VIRTUAL = 'virtual:media-manifest-url'
 const MEDIA_RESOLVED = `\0${MEDIA_VIRTUAL}`
 
 function mediaManifestPlugin(): Plugin {
@@ -44,19 +45,63 @@ function mediaManifestPlugin(): Plugin {
   const audioDir = path.join(publicDir, 'audio')
   const gamesDir = path.join(publicDir, 'games')
   const modelsDir = path.join(publicDir, 'models')
-  let hashes: Record<string, string> = {}
+  let manifestJson = '{}'
+  let manifestFile = 'assets/media-manifest.json'
+  let isBuild = false
 
   function refresh() {
-    hashes = buildMediaManifest(publicDir)
+    const hashes = buildMediaManifest(publicDir)
+    manifestJson = JSON.stringify(hashes)
+    const digest = crypto.createHash('sha1').update(manifestJson).digest('hex').slice(0, 8)
+    manifestFile = isBuild ? `assets/media-manifest-${digest}.json` : 'assets/media-manifest.json'
   }
 
   return {
     name: 'media-manifest',
+    configResolved(config) {
+      isBuild = config.command === 'build'
+    },
     buildStart() {
       refresh()
     },
+    generateBundle() {
+      this.emitFile({
+        type: 'asset',
+        fileName: manifestFile,
+        source: manifestJson,
+      })
+    },
+    transformIndexHtml() {
+      if (!isBuild) return []
+      return [
+        {
+          tag: 'link',
+          attrs: {
+            rel: 'preload',
+            href: `${APP_BASE}${manifestFile}`,
+            as: 'fetch',
+            crossorigin: 'anonymous',
+          },
+          injectTo: 'head',
+        },
+      ]
+    },
     configureServer(server) {
       refresh()
+      server.middlewares.use((req, res, next) => {
+        const reqPath = (req.url || '').split('?')[0]
+        if (
+          reqPath === `${APP_BASE}${manifestFile}` ||
+          reqPath === `/${manifestFile}` ||
+          reqPath === `${APP_BASE}media-manifest.json`
+        ) {
+          res.setHeader('Content-Type', 'application/json; charset=utf-8')
+          res.setHeader('Cache-Control', 'no-store')
+          res.end(manifestJson)
+          return
+        }
+        next()
+      })
       server.watcher.add(imagesDir)
       server.watcher.add(audioDir)
       server.watcher.add(gamesDir)
@@ -71,8 +116,6 @@ function mediaManifestPlugin(): Plugin {
           return
         }
         refresh()
-        const mod = server.moduleGraph.getModuleById(MEDIA_RESOLVED)
-        if (mod) void server.reloadModule(mod)
       })
     },
     resolveId(id) {
@@ -80,7 +123,7 @@ function mediaManifestPlugin(): Plugin {
     },
     load(id) {
       if (id !== MEDIA_RESOLVED) return
-      return `export default ${JSON.stringify(hashes)}`
+      return `export default ${JSON.stringify(manifestFile)}`
     },
   }
 }
@@ -130,6 +173,7 @@ export default defineConfig({
           'index.html',
           'manifest.json',
           '**/*.{js,css,woff,woff2}',
+          'assets/media-manifest-*.json',
           'stories/**/*.json',
           'games/**/*.json',
         ],

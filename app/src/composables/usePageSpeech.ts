@@ -1,8 +1,7 @@
 import { onMounted, onUnmounted, ref, watch, type Ref } from 'vue'
-import hashes from 'virtual:media-manifest'
 import type { StoryPage } from '@/types/story'
 import { asWordCues, followWordAt, type WordCue } from '@/utils/followCue'
-import { mediaUrl } from '@/utils/mediaUrl'
+import { hasMedia, mediaUrl } from '@/utils/mediaUrl'
 import { pickBestZhVoice, resetSystemTts, speakSystemTts, zhClipHash } from '@/utils/systemTts'
 import { useVoiceSpeed } from '@/composables/useVoiceSpeed'
 
@@ -301,7 +300,7 @@ export function usePageSpeech(page: Ref<StoryPage | undefined>) {
     const clean = plainSpeakText(text)
     if (!clean) return ''
     const rel = `audio/zh-clips/${zhClipHash(clean)}.mp3`
-    return hashes[rel] ? mediaUrl(rel) : ''
+    return hasMedia(rel) ? mediaUrl(rel) : ''
   }
 
   function speakZhText(
@@ -393,7 +392,7 @@ export function usePageSpeech(page: Ref<StoryPage | undefined>) {
     const key = word.trim().toLowerCase()
     if (!key) return ''
     const rel = `games/wormhole-orchard/audio/${key}.mp3`
-    return hashes[rel] ? mediaUrl(rel) : ''
+    return hasMedia(rel) ? mediaUrl(rel) : ''
   }
 
   function playWord(word: string) {
@@ -477,7 +476,7 @@ export function usePageSpeech(page: Ref<StoryPage | undefined>) {
     const slug = phraseSlug(spokenEn)
     if (slug) {
       const rel = `audio/phrases/${slug}.mp3`
-      if (hashes[rel]) return mediaUrl(rel)
+      if (hasMedia(rel)) return mediaUrl(rel)
     }
     const current = page.value
     if (current?.audioEn && plainSpeakText(current.en).toLowerCase() === spokenEn.toLowerCase()) {

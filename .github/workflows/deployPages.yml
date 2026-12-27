@@ -37,6 +37,9 @@ jobs:
       - name: Story & Media Doctor
         run: npm run doctor
 
+      - name: Lint
+        run: npm run lint
+
       - name: Unit Tests
         run: npm test
 

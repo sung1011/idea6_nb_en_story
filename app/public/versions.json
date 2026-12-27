@@ -1,5 +1,10 @@
 [
   {
+    "version": "0.6.172",
+    "date": "2026-12-26",
+    "summary": "Architecture, bundle & quality upgrade: externalized the 239 KB media manifest into a preloaded content-hashed JSON file (cutting main JS bundle by 52.5% from 450 KB to 214 KB), split large reader/atlas/map views into focused components and extracted shared useGameLoop/useCanvasStage game composables, added ESLint + Prettier with CI lint gating, expanded automated unit/composable/component tests to 70 passing tests (90.6% src/utils statement coverage), and added an Orpheus-3B Google Colab task for unifying all 442 words and 718 phrases to the tara storyteller voice."
+  },
+  {
     "version": "0.6.171",
     "date": "2026-12-26",
     "summary": "Engineering & CI hardening: resolved all 10 dev-dependency security advisories (0 vulnerabilities), upgraded GitHub Actions to Node 24-native versions, added automated Playwright smoke tests to CI before Pages deploys, split three.js into a dedicated lazy vendor chunk, compressed PWA icons by 82% (pwa512.png 478 KB -> 84 KB), and refreshed README/PWA descriptions to match Style A and all 30 stories."

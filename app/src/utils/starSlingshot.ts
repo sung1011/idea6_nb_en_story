@@ -410,7 +410,7 @@ export function advanceStar(
   let x = body.x
   let y = body.y
   let vx = body.vx
-  let vy = body.vy
+  const vy = body.vy
   const path = [{ x, y }]
   if (y <= bounds.top || y >= bounds.bottom) {
     return { body: { x, y, vx, vy }, path, missed: true }
@@ -459,7 +459,6 @@ export function advanceStar(
     }
     if (wall && tWall < 1) {
       const used = remain * tWall
-      x += vx * used
       y += vy * used
       x = wall === 'left' ? bounds.left : bounds.right
       vx = -vx

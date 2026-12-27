@@ -1,8 +1,7 @@
 import { onUnmounted, ref } from 'vue'
-import hashes from 'virtual:media-manifest'
 import { playCorrectChime, playWrongWood } from '@/utils/correctChime'
 import { recordGameWin, recordWordHit, recordWordMiss, useWordOnlyMode } from '@/utils/mastery'
-import { mediaUrl } from '@/utils/mediaUrl'
+import { hasMedia, mediaUrl } from '@/utils/mediaUrl'
 import { pickPraiseLine } from '@/utils/praiseLine'
 import { resetSystemTts, speakSystemTts } from '@/utils/systemTts'
 
@@ -64,7 +63,7 @@ export function useGameSession(gameId: string, thresholds: GameStarThresholds = 
     const key = word.trim().toLowerCase()
     if (!key) return
     const file = `games/wormhole-orchard/audio/${key}.mp3`
-    if (!hashes[file]) {
+    if (!hasMedia(file)) {
       speakFallback(key, fallbackRate)
       return
     }
